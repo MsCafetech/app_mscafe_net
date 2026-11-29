@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-15",
+  "language": "ja",
+  "questions": [
+    {
+      "question_id": "20261015-001",
+      "related": [
+        {
+          "id": "20261015-001-R01",
+          "relation_type": "answer",
+          "title": "電気を通す物質と半導体",
+          "description": "銅（どう）など電気を通しやすい物質を導体（どうたい）、ガラスなど通しにくい物質を絶縁体（ぜつえんたい）といいます。半導体はその中間的な性質をもち、電気の流れやすさを調整できます。この性質を使って、電気の流れを切り替（か）える部品などがつくられています。",
+          "relationship": "シリコンを使う半導体の特徴（とくちょう）を学びます。",
+          "keywords": [
+            "導体",
+            "絶縁体",
+            "半導体",
+            "シリコン"
+          ],
+          "sources": [
+            {
+              "name": "電子情報技術産業協会",
+              "url": "https://semicon.jeita.or.jp/word/word.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261015-002",
+      "related": [
+        {
+          "id": "20261015-002-R01",
+          "relation_type": "question",
+          "title": "金属の腐食を防ぐ工夫",
+          "description": "鉄は水や酸素（さんそ）のあるところでさびやすくなります。さびを防ぐ方法の一つが、鉄の表面を塗料（とりょう）でおおい、水や酸素が届きにくくすることです。橋などに使われる鉄は、状態を調べながら手入れすることも大切です。",
+          "relationship": "鉄さびができるしくみから、金属を長く使う工夫へ学びを広げます。",
+          "keywords": [
+            "鉄",
+            "さび",
+            "腐食",
+            "塗装"
+          ],
+          "sources": [
+            {
+              "name": "名古屋工業大学",
+              "url": "https://kawasaki.web.nitech.ac.jp/jp/lesson/corosion_text.pdf"
+            },
+            {
+              "name": "大阪大学機関リポジトリ",
+              "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/82362/ztk_66_3_93.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "question_count": 2,
+  "related_count": 2
+}
