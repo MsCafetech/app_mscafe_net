@@ -3,8 +3,8 @@
   "date": "2026-11-28",
   "language": "ja",
   "question_count": 6,
-  "related_count": 8,
-  "image_count": 13,
+  "related_count": 10,
+  "image_count": 15,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -146,6 +146,24 @@
               "usage_notes": "作者・出典・ライセンスを表示し、変更時は明記。"
             }
           ]
+        },
+        {
+          "related_id": "20261128-003-R01",
+          "images": [
+            {
+              "id": "20261128-003-R01-I01",
+              "type": "map",
+              "title": "地中海と周辺の地図",
+              "caption": "資料地図：地中海と、その周りのヨーロッパ、アフリカ、アジア。",
+              "is_reference": true,
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mediterranean_Sea_political_map-en.svg/960px-Mediterranean_Sea_political_map-en.svg.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Mediterranean_Sea_political_map-en.svg",
+              "credit": "Eric Gaba (Sting), NASA World Wind",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Mediterranean_Sea_political_map-en.svg",
+              "usage_notes": "作者がパブリックドメインとして公開。出典と作者を表示。"
+            }
+          ]
         }
       ]
     },
@@ -251,7 +269,26 @@
           "usage_notes": "作者・出典・ライセンスを表示。改変時は変更を明示し、同一または互換ライセンスで公開。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261128-006-R02",
+          "images": [
+            {
+              "id": "20261128-006-R02-I01",
+              "type": "historical",
+              "title": "カニの脱皮",
+              "caption": "資料図：カニが古い殻から抜け出す様子を順に示しています。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Callinectes_sapidus.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Callinectes_sapidus.jpg",
+              "credit": "W. P. Hay / NOAA; Luis Fernández García による再配置",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Callinectes_sapidus.jpg",
+              "usage_notes": "パブリックドメイン。出典と作者を表示。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
