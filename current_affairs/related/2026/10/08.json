@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-08",
+  "language": "ja",
+  "question_count": 2,
+  "related_count": 2,
+  "questions": [
+    {
+      "question_id": "20261008-001",
+      "related": [
+        {
+          "id": "20261008-001-R01",
+          "relation_type": "answer",
+          "title": "カナダの自然と産業",
+          "description": "カナダには広い森林（しんりん）があり、木を育てたり、木材として利用したりする林業が行われています。とれた木は、建物に使う木材や紙の原料などになります。自然の資源（しげん）は、地域の仕事や暮らしを支えています。",
+          "relationship": "カナダの地理を、広い森林と産業に結びつけて学びます。",
+          "keywords": [
+            "カナダ",
+            "森林",
+            "林業",
+            "木材"
+          ],
+          "sources": [
+            {
+              "name": "カナダ統計局",
+              "url": "https://www150.statcan.gc.ca/n1/pub/16-201-s/2011001/part-partie5-eng.htm"
+            },
+            {
+              "name": "カナダ統計局",
+              "url": "https://www150.statcan.gc.ca/n1/pub/16-508-x/16-508-x2025002-eng.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261008-002",
+      "related": [
+        {
+          "id": "20261008-002-R01",
+          "relation_type": "question",
+          "title": "医療と安全の確認",
+          "description": "手術のとき、麻酔科医（ますいかい）は患者（かんじゃ）の呼吸（こきゅう）や血圧、心臓（しんぞう）の動きなどを観察します。体の状態に変化があれば、必要な対応を行います。手術が終わった後も、呼吸や意識（いしき）が回復しているか確かめます。",
+          "relationship": "全身麻酔の間や手術後に、体の状態を見守る役割（やくわり）を学びます。",
+          "keywords": [
+            "麻酔科医",
+            "呼吸",
+            "血圧",
+            "医療安全"
+          ],
+          "sources": [
+            {
+              "name": "日本麻酔科学会",
+              "url": "https://anesth.or.jp/users/common/role?page=2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
