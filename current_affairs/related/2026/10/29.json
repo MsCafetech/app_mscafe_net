@@ -227,8 +227,108 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20261029-005",
+      "related": [
+        {
+          "id": "20261029-005-R01",
+          "relation_type": "answer",
+          "title": "細胞の核と遺伝情報",
+          "description": "人や植物などの真核生物（しんかくせいぶつ）の細胞（さいぼう）には核（かく）があります。核には、体のつくりや働きに関わる遺伝情報（いでんじょうほう）を持つDNAの大部分が入っています。DNAの情報は細胞が増えるときにも受け継（つ）がれます。",
+          "relationship": "真核生物の細胞にある核の働きを学びます。",
+          "keywords": [
+            "細胞",
+            "核",
+            "DNA",
+            "遺伝情報"
+          ],
+          "sources": [
+            {
+              "name": "東京大学",
+              "url": "https://park.itc.u-tokyo.ac.jp/iu/textbook/chapter1.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-005-R02",
+          "relation_type": "question",
+          "title": "動物と植物の細胞",
+          "description": "動物と植物の細胞（さいぼう）には、どちらも核（かく）や細胞膜（さいぼうまく）があります。植物の細胞には細胞膜の外側に細胞壁（さいぼうへき）があり、葉など光合成（こうごうせい）を行う細胞には葉緑体（ようりょくたい）があります。",
+          "relationship": "真核生物の例として、動物と植物の細胞を比べます。",
+          "keywords": [
+            "動物細胞",
+            "植物細胞",
+            "細胞壁",
+            "葉緑体"
+          ],
+          "sources": [
+            {
+              "name": "茨城大学",
+              "url": "https://www.ibaraki.ac.jp/guidance/common/pdf/guidance/2023s_ess_T3_kaitou.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261029-005-R03",
+          "relation_type": "question",
+          "title": "単細胞生物と多細胞生物",
+          "description": "一つの細胞（さいぼう）で体ができている生き物を単細胞生物といいます。ゾウリムシや酵母（こうぼ）はその例です。人のように、多数の細胞が集まって体を作る生き物は多細胞生物といいます。",
+          "relationship": "微生物（びせいぶつ）の研究から、生き物を作る細胞の数の違いを学びます。",
+          "keywords": [
+            "単細胞生物",
+            "多細胞生物",
+            "ゾウリムシ",
+            "細胞"
+          ],
+          "sources": [
+            {
+              "name": "秋田県立大学",
+              "url": "https://www.akita-pu.ac.jp/bioresource/dbt/biochem/makoba/animal.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-005-R04",
+          "relation_type": "question",
+          "title": "微生物の分離と培養",
+          "description": "微生物（びせいぶつ）を研究するときには、さまざまな生物が混（ま）ざった試料から目的の生物を分け、育つ条件を整えて培養（ばいよう）することがあります。育てた生物を使うと、その体のつくりや生き方をくわしく調べられます。",
+          "relationship": "アーキアを分けて育てた研究から、培養の目的を考えます。",
+          "keywords": [
+            "微生物",
+            "分離",
+            "培養",
+            "アーキア"
+          ],
+          "sources": [
+            {
+              "name": "京都大学",
+              "url": "https://www.kyoto-u.ac.jp/ja/research-news/2026-10-29-0"
+            }
+          ]
+        },
+        {
+          "id": "20261029-005-R05",
+          "relation_type": "question",
+          "title": "微生物と物質の循環",
+          "description": "土の中には、落ち葉などを分解（ぶんかい）する微生物（びせいぶつ）がいます。分解によって物質は再び環境（かんきょう）の中をめぐり、植物や他の生き物に利用されます。目に見えにくい微生物も、自然の物質の循環（じゅんかん）を支えています。",
+          "relationship": "微生物を調べることと、自然の中の物質の流れを結びつけます。",
+          "keywords": [
+            "微生物",
+            "分解者",
+            "土",
+            "物質循環"
+          ],
+          "sources": [
+            {
+              "name": "森林総合研究所",
+              "url": "https://www.ffpri.go.jp/research/saizensen/2021/20211011-02.html"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 3,
-  "related_count": 11
+  "question_count": 4,
+  "related_count": 16
 }
