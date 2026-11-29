@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 3,
+  "question_count": 3,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -48,6 +48,24 @@
               "url": "https://www.env.go.jp/water/heisa/heisa_net/setouchiNet/seto/g2/g2cat01/kishou/index.html"
             }
           ]
+        },
+        {
+          "relation_type": "question",
+          "title": "広島平和記念資料館と平和学習",
+          "description": "広島平和記念資料館は、原爆（げんばく）で被爆（ひばく）した人の遺品（いひん）や写真などを集めて展示（てんじ）しています。原爆が人々にもたらした被害や広島の歩みを知り、平和について考えるための資料館です。",
+          "relationship": "原爆ドームとともに、原爆の被害と平和について学ぶ場所です。",
+          "keywords": [
+            "広島平和記念資料館",
+            "被爆",
+            "平和学習"
+          ],
+          "sources": [
+            {
+              "name": "広島市",
+              "url": "https://www.city.hiroshima.lg.jp/faq/atomicbomb-peace/1001613/1002380.html"
+            }
+          ],
+          "id": "20261128-001-R03"
         }
       ]
     },
@@ -71,6 +89,66 @@
               "url": "https://www.jma.go.jp/jma/kishou/know/jishin/jishin/about_eq.html"
             }
           ]
+        },
+        {
+          "relation_type": "answer",
+          "title": "半島（はんとう）と能登半島",
+          "description": "半島とは、陸地の一部が海に長くつき出した地形です。能登半島は三方を海に囲まれ、山がちな地形をしています。地震で道路が被害を受けた際（さい）には、奥（おく）の地域へ向かう道が限られることが課題となりました。",
+          "relationship": "石川県にある能登半島の地形と災害時の課題を学びます。",
+          "keywords": [
+            "能登半島",
+            "半島",
+            "地形"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省北陸地方整備局",
+              "url": "https://www.hrr.mlit.go.jp/bosai/R6notojishin/pdf/241223dourobukaigi_shiryou3.pdf"
+            }
+          ],
+          "id": "20261128-002-R02"
+        },
+        {
+          "relation_type": "question",
+          "title": "文化財の保存と修理",
+          "description": "地震などで文化財がこわれたときは、これ以上傷（いた）まないように応急処置（おうきゅうしょち）を行い、保存につなげます。国宝や重要文化財の美術工芸品を修理する際（さい）は、文化庁などに相談し、知識や技術を持った人に修理を任せます。",
+          "relationship": "寺の建物が地震で被害を受け、修復（しゅうふく）された話から、文化財を守る方法を学びます。",
+          "keywords": [
+            "文化財",
+            "保存",
+            "修理",
+            "災害"
+          ],
+          "sources": [
+            {
+              "name": "文化庁",
+              "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/yukei_bijutsukogei/kanri_todokede/index.html"
+            }
+          ],
+          "id": "20261128-002-R03"
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-004",
+      "related": [
+        {
+          "relation_type": "question",
+          "title": "東アジアの季節風",
+          "description": "季節によって風向きが大きく変わる風を季節風（きせつふう）といいます。東アジアでは、冬に大陸から海の方へ北西の風が吹（ふ）きやすくなります。日本付近では、夏は海からの南寄りの風が湿（しめ）った空気を運びます。",
+          "relationship": "台湾（たいわん）を含む東アジアの気候を考える手がかりになります。",
+          "keywords": [
+            "東アジア",
+            "季節風",
+            "気候"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/cpdinfo/ccj/2025/html_honpen/cc2025_honpen_12.html"
+            }
+          ],
+          "id": "20261128-004-R01"
         }
       ]
     }
