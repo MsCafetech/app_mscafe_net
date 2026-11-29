@@ -2,13 +2,27 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
-  "image_count": 3,
+  "question_count": 4,
+  "related_count": 5,
+  "image_count": 6,
   "questions": [
     {
       "question_id": "20261129-001",
-      "images": [],
+      "images": [
+        {
+          "id": "20261129-001-I01",
+          "type": "photo",
+          "title": "海上の石油掘削施設",
+          "caption": "資料写真：アメリカ・カリフォルニア沖にある石油開発の施設。記事の海域とは異なります。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Oil_platform.jpeg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Oil_platform.jpeg",
+          "credit": "NASA",
+          "license": "Public domain (NASA)",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+          "usage_notes": "出典を示し、NASAによる推薦を示唆しない。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261129-001-R01",
@@ -73,6 +87,48 @@
               "license": "Public domain",
               "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
               "usage_notes": "出典・作者を表示。米国政府による推薦を示唆しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-005",
+      "images": [],
+      "related": [
+        {
+          "related_id": "20261129-005-R01",
+          "images": [
+            {
+              "id": "20261129-005-R01-I01",
+              "type": "satellite",
+              "title": "宇宙から見たナイル川とデルタ",
+              "caption": "資料画像：人工衛星から見たナイル川と、地中海に注ぐ河口のデルタ。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nile_River_and_delta_from_orbit.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg",
+              "credit": "Jacques Descloitres / MODIS Rapid Response Team / NASA",
+              "license": "Public domain (NASA)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+              "usage_notes": "出典と制作者を示し、NASAによる推薦を示唆しない。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-005-R02",
+          "images": [
+            {
+              "id": "20261129-005-R02-I01",
+              "type": "satellite",
+              "title": "宇宙から見たナイル川とデルタ",
+              "caption": "資料画像：人工衛星から見たナイル川と、地中海に注ぐ河口のデルタ。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nile_River_and_delta_from_orbit.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Nile_River_and_delta_from_orbit.jpg",
+              "credit": "Jacques Descloitres / MODIS Rapid Response Team / NASA",
+              "license": "Public domain (NASA)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+              "usage_notes": "出典と制作者を示し、NASAによる推薦を示唆しない。"
             }
           ]
         }
