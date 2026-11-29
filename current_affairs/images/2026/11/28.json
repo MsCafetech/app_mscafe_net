@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 2,
-  "image_count": 2,
+  "question_count": 2,
+  "related_count": 4,
+  "image_count": 4,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -43,6 +43,48 @@
               "license": "CC BY-SA 3.0",
               "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "usage_notes": "作者・出典・ライセンスを表示。改変時は変更を明示し、同一または互換ライセンスで公開。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261128-001-R03",
+          "images": [
+            {
+              "id": "20261128-001-R03-I01",
+              "type": "photo",
+              "title": "広島平和記念資料館",
+              "caption": "資料写真：広島平和記念資料館と広島国際会議場。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hiroshima_Peace_Memorial_Museum_and_International_Conference_Center_Hiroshima.JPG",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_and_International_Conference_Center_Hiroshima.JPG",
+              "credit": "Taisyo",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "usage_notes": "作者・出典・ライセンスを表示し、変更時は明示。改変物は同一または互換ライセンスで公開。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-003",
+      "images": [],
+      "related": [
+        {
+          "related_id": "20261128-003-R02",
+          "images": [
+            {
+              "id": "20261128-003-R02-I01",
+              "type": "satellite",
+              "title": "宇宙から見たスエズ運河",
+              "caption": "資料画像：地中海と紅海を結ぶスエズ運河を人工衛星から撮影。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SuezCanal-EO.JPG",
+              "source_url": "https://commons.wikimedia.org/wiki/File:SuezCanal-EO.JPG",
+              "credit": "NASA",
+              "license": "Public domain (NASA)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+              "usage_notes": "NASAによる画像。出典とNASAのクレジットを表示し、NASAの推薦を示唆しない。"
             }
           ]
         }
