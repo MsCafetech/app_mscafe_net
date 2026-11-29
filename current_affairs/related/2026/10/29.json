@@ -28,6 +28,80 @@
               "url": "https://www.jma.go.jp/jma/kishou/know/whitep/1-1-2.html"
             }
           ]
+        },
+        {
+          "id": "20261029-001-R02",
+          "relation_type": "answer",
+          "title": "水蒸気と飽和水蒸気量",
+          "description": "空気が水蒸気（すいじょうき）を含（ふく）める量の上限を、飽和水蒸気量（ほうわすいじょうきりょう）といいます。気温が高いほど、この上限は大きくなります。水蒸気を多く含む空気が冷やされると、小さな水のつぶができることがあります。",
+          "relationship": "大雨の材料となる水蒸気と気温の関係を学びます。",
+          "keywords": [
+            "水蒸気",
+            "飽和水蒸気量",
+            "気温"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/cpdinfo/ccj/2025/html_honpen/cc2025_honpen_5.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-001-R03",
+          "relation_type": "question",
+          "title": "水の循環と雲・雨",
+          "description": "海の水などは太陽の熱で蒸発（じょうはつ）し、水蒸気（すいじょうき）になります。空で冷えて小さな水や氷のつぶになると雲ができ、雨や雪が降ります。降った水は川や地下を通って海に戻（もど）り、姿（すがた）を変えながら地球をめぐります。",
+          "relationship": "大雨を生む水蒸気が、地球上をめぐる仕組みを学びます。",
+          "keywords": [
+            "水の循環",
+            "蒸発",
+            "雲",
+            "雨"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省 荒川上流河川事務所",
+              "url": "https://www.ktr.mlit.go.jp/arajo/arajo00593.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-001-R04",
+          "relation_type": "question",
+          "title": "線状降水帯と大雨",
+          "description": "発達した積乱雲（せきらんうん）が次々とでき、列をなしてほぼ同じ場所にとどまると、線状（せんじょう）に長くのびる強い雨の区域ができることがあります。これを線状降水帯（こうすいたい）といい、大雨による災害（さいがい）の危険が急に高まります。",
+          "relationship": "台風を含む大雨への備えを考えるため、強い雨が続く仕組みを学びます。",
+          "keywords": [
+            "線状降水帯",
+            "積乱雲",
+            "大雨"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/know/bosai/kishojoho_senjoukousuitai.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-001-R05",
+          "relation_type": "question",
+          "title": "洪水ハザードマップと避難",
+          "description": "洪水（こうずい）ハザードマップは、川の水があふれた場合に浸水（しんすい）が想定される場所や、避難（ひなん）場所などを示した地図です。市町村が作成します。大雨の前に、自宅や学校の周辺と避難先を確認しておくことが大切です。",
+          "relationship": "大雨による被害に備え、地図を使った防災（ぼうさい）を学びます。",
+          "keywords": [
+            "洪水",
+            "ハザードマップ",
+            "避難",
+            "防災"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省 利根川上流河川事務所",
+              "url": "https://www.ktr.mlit.go.jp/tonejo/tonejo00127.html"
+            }
+          ]
         }
       ]
     },
@@ -431,5 +505,5 @@
     }
   ],
   "question_count": 5,
-  "related_count": 21
+  "related_count": 25
 }
