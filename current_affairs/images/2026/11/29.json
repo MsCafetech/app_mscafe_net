@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 6,
-  "image_count": 8,
+  "question_count": 5,
+  "related_count": 7,
+  "image_count": 9,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -161,6 +161,30 @@
               "license": "Public domain (NASA)",
               "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
               "usage_notes": "出典を示し、NASAによる推奨を示唆しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-006",
+      "images": [],
+      "related": [
+        {
+          "related_id": "20261129-006-R01",
+          "images": [
+            {
+              "id": "20261129-006-R01-I01",
+              "type": "photo",
+              "title": "ウラン鉱石",
+              "caption": "資料写真：ウランを含む鉱石の標本。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Uraniumore.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Uraniumore.jpg",
+              "credit": "Andrew Silver / USGS",
+              "license": "Public domain (USGS)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Interior-USGS",
+              "usage_notes": "写真の出典と撮影者を表示。"
             }
           ]
         }
