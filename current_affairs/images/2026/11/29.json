@@ -3,8 +3,8 @@
   "date": "2026-11-29",
   "language": "ja",
   "question_count": 8,
-  "related_count": 20,
-  "image_count": 28,
+  "related_count": 22,
+  "image_count": 30,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -281,6 +281,24 @@
               "usage_notes": "NASAの資料画像。出典を表示し、NASAの推薦を示唆しない。"
             }
           ]
+        },
+        {
+          "related_id": "20261129-005-R04",
+          "images": [
+            {
+              "id": "20261129-005-R04-I01",
+              "type": "map",
+              "title": "メソポタミアと二つの川",
+              "caption": "資料地図：チグリス川とユーフラテス川に挟まれたメソポタミア。",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Fertile_Crescent.svg/960px-Fertile_Crescent.svg.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Fertile_Crescent.svg",
+              "credit": "Astroskiandhike",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+              "is_reference": true
+            }
+          ]
         }
       ]
     },
@@ -481,6 +499,24 @@
               "credit": "Comyu",
               "license": "CC BY-SA 3.0",
               "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+              "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-007-R05",
+          "images": [
+            {
+              "id": "20261129-007-R05-I01",
+              "type": "photo",
+              "title": "横断歩道を渡る歩行者",
+              "caption": "資料写真：東京・渋谷の横断歩道を渡る人たち。2018年撮影。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg",
+              "credit": "Benh LIEU SONG",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
               "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
               "is_reference": true
             }
