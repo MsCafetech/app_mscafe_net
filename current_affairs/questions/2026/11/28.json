@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 3,
+  "question_count": 4,
   "questions": [
     {
       "id": "20261128-001",
@@ -93,6 +93,35 @@
         {
           "name": "外務省",
           "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/data/zyoukyou/ngo_m/middle_e/palestine/pdfs/120227_01.pdf"
+        }
+      ]
+    },
+    {
+      "id": "20261128-004",
+      "news_date": "2026-11-28",
+      "category": "international",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "台湾（たいわん）で統一地方選挙（とういつちほうせんきょ）",
+      "news_summary": "台湾の統一地方選挙で自治体の長などが選ばれた。",
+      "question": "台湾では、自治体の長などを選ぶ統一地方選挙が行われました。その中で、政治や経済の中心地の市長選挙も注目されました。\n\nその市はどこですか。",
+      "choices": [
+        "台北（タイペイ）",
+        "台中（タイチュウ）",
+        "台南（タイナン）",
+        "高雄（カオシュン）"
+      ],
+      "correct_index": 0,
+      "explanation": "台北市は台湾の北部にあり、政治や経済の中心地です。統一地方選挙では、台北市を含む各地の自治体の長などが選ばれました。地図で台湾と日本の位置関係を確かめましょう。",
+      "keywords": [
+        "地方自治",
+        "投票",
+        "東アジア"
+      ],
+      "sources": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000551322.html"
         }
       ]
     }
