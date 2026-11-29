@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-27",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 2,
+  "question_count": 5,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261027-001",
@@ -43,6 +43,98 @@
             {
               "name": "国立天文台 暦計算室 恒星時について",
               "url": "https://eco.mtk.nao.ac.jp/koyomi/topics/html/topics2015.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261027-002",
+      "related": [
+        {
+          "id": "20261027-002-R01",
+          "relation_type": "question",
+          "title": "森林と水の循環",
+          "description": "森林の土には雨水をたくわえ、少しずつ川に流す働きがあります。これにより川の水の量を安定させたり、洪水（こうずい）をやわらげたりします。また、雨水が土を通る間に水がきれいになる働きもあります。",
+          "relationship": "森林が暮らしを支える働きを学ぶ。",
+          "keywords": [
+            "森林",
+            "水源",
+            "土壌"
+          ],
+          "sources": [
+            {
+              "name": "林野庁",
+              "url": "https://www.rinya.maff.go.jp/j/keikaku/tamenteki/con_2_4.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261027-003",
+      "related": [
+        {
+          "id": "20261027-003-R01",
+          "relation_type": "question",
+          "title": "金星の大気と温室効果",
+          "description": "金星は二酸化炭素（にさんかたんそ）を主な成分とする厚い大気におおわれています。この大気の温室効果（おんしつこうか）によって、地表付近の温度は約460度にもなります。",
+          "relationship": "金星の環境と大気の働きを学ぶ。",
+          "keywords": [
+            "金星",
+            "大気",
+            "温室効果"
+          ],
+          "sources": [
+            {
+              "name": "JAXA",
+              "url": "https://akatsuki.isas.jaxa.jp/mission/venus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261027-004",
+      "related": [
+        {
+          "id": "20261027-004-R01",
+          "relation_type": "question",
+          "title": "光合成と海の生産者",
+          "description": "海の植物プランクトンは、光合成（こうごうせい）によって二酸化炭素（にさんかたんそ）から生きるための物質を作ります。海では、このように自分で物質を作る生物が、ほかの生き物のくらしを支える出発点になります。",
+          "relationship": "海の小さな生物が果たす役割を学ぶ。",
+          "keywords": [
+            "植物プランクトン",
+            "光合成",
+            "海"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/cpdinfo/ccj/2025/pdf/cc2025_shousai_14.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261027-005",
+      "related": [
+        {
+          "id": "20261027-005-R01",
+          "relation_type": "answer",
+          "title": "河川がつくる三角州",
+          "description": "三角州（さんかくす）は、川が運んできた砂やどろが河口近くに積もってできる、平らで低い地形です。国土地理院（こくどちりいん）の地形の例には、広島平野などがあります。",
+          "relationship": "大きな川の河口付近に広がる地形を学ぶ。",
+          "keywords": [
+            "三角州",
+            "河口",
+            "堆積"
+          ],
+          "sources": [
+            {
+              "name": "国土地理院",
+              "url": "https://www.gsi.go.jp/kikaku/tenkei_kasen.html"
             }
           ]
         }
