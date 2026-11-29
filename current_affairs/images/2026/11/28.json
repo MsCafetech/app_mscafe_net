@@ -3,8 +3,8 @@
   "date": "2026-11-28",
   "language": "ja",
   "question_count": 6,
-  "related_count": 12,
-  "image_count": 18,
+  "related_count": 14,
+  "image_count": 20,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -206,6 +206,24 @@
               "usage_notes": "出典・制作者を表示し、NASAの推薦を示唆しない。"
             }
           ]
+        },
+        {
+          "related_id": "20261128-002-R03",
+          "images": [
+            {
+              "id": "20261128-002-R03-I01",
+              "type": "photo",
+              "title": "修復中の興福寺五重塔",
+              "caption": "資料写真：文化財を守るため、修復工事が行われている興福寺の五重塔。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/K%C5%8Dfuku-ji_Five-storied_pagoda_Under_Repair_20241006_01.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:K%C5%8Dfuku-ji_Five-storied_pagoda_Under_Repair_20241006_01.jpg",
+              "credit": "Keeezawa",
+              "is_reference": true,
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。商用利用・改変可能。"
+            }
+          ]
         }
       ]
     },
@@ -264,7 +282,26 @@
           "usage_notes": "出典・撮影者を表示し、米政府による推薦を示唆しない。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261128-005-R02",
+          "images": [
+            {
+              "id": "20261128-005-R02-I01",
+              "type": "diagram",
+              "title": "放射線をさえぎる物",
+              "caption": "資料図：放射線の種類によって、さえぎることができる物は異なります。",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E6%94%BE%E5%B0%84%E7%B7%9A%E3%81%AE%E9%80%8F%E9%81%8E%E6%80%A7.svg/960px-%E6%94%BE%E5%B0%84%E7%B7%9A%E3%81%AE%E9%80%8F%E9%81%8E%E6%80%A7.svg.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:%E6%94%BE%E5%B0%84%E7%B7%9A%E3%81%AE%E9%80%8F%E9%81%8E%E6%80%A7.svg",
+              "credit": "すじにくシチュー",
+              "is_reference": true,
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。商用利用・改変可能。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261128-006",
