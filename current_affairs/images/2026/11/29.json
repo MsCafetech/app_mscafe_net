@@ -3,8 +3,8 @@
   "date": "2026-11-29",
   "language": "ja",
   "question_count": 8,
-  "related_count": 22,
-  "image_count": 30,
+  "related_count": 24,
+  "image_count": 32,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -133,6 +133,24 @@
               "usage_notes": "作者・出典・ライセンスを表示。改変時は明記し、同一または互換ライセンスで公開。"
             }
           ]
+        },
+        {
+          "related_id": "20261129-002-R05",
+          "images": [
+            {
+              "id": "20261129-002-R05-I01",
+              "type": "photo",
+              "title": "津軽平野と岩木山",
+              "caption": "資料写真：青森県の津軽平野と岩木山。2018年撮影。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Tsugaru_Plain_and_Mt.Iwaki_20180917.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Tsugaru_Plain_and_Mt.Iwaki_20180917.jpg",
+              "credit": "掬茶",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+              "is_reference": true
+            }
+          ]
         }
       ]
     },
@@ -187,6 +205,24 @@
               "license": "Public domain (US government)",
               "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
               "usage_notes": "出典と撮影者を表示。米国政府による推薦を示唆しない。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-004-R01",
+          "images": [
+            {
+              "id": "20261129-004-R01-I01",
+              "type": "photo",
+              "title": "環境DNA調査のための採水",
+              "caption": "資料写真：環境DNAを調べるため、米国の水路で水を採取する様子。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/EDNA_Water_Sampling_%2836024122736%29.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:EDNA_Water_Sampling_(36024122736).jpg",
+              "credit": "Monica Blaser / U.S. Fish and Wildlife Service",
+              "license": "Public domain (U.S. Government)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Interior-FWS",
+              "usage_notes": "撮影者・出典を表示し、米国政府の推薦を示唆しない。",
+              "is_reference": true
             }
           ]
         }
