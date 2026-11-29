@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-13",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261013-001",
@@ -47,6 +47,54 @@
             {
               "name": "IMF The IMF and the World Bank",
               "url": "https://www.imf.org/en/About/Factsheets/Sheets/2022/IMF-World-Bank-New"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261013-003",
+      "related": [
+        {
+          "id": "20261013-003-R01",
+          "relation_type": "answer",
+          "title": "呼吸とエネルギー",
+          "description": "細胞（さいぼう）は、食べ物から得たブドウ糖（とう）などを分解して、生命活動に必要なエネルギーを取り出します。その過程（かてい）ではATPという物質がつくられ、細胞内のさまざまな活動に使われます。酸素（さんそ）を利用してATPをつくる仕組みもあります。",
+          "relationship": "ATPと、食べ物からエネルギーを得る働きの関係を学びます。",
+          "keywords": [
+            "ATP",
+            "細胞",
+            "呼吸",
+            "ブドウ糖"
+          ],
+          "sources": [
+            {
+              "name": "理化学研究所",
+              "url": "https://www.riken.jp/press/2021/20211207_1/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261013-004",
+      "related": [
+        {
+          "id": "20261013-004-R01",
+          "relation_type": "question",
+          "title": "気候と米作りの工夫",
+          "description": "稲（いね）の実が育つ時期に高温が続くと、米の粒（つぶ）が白くにごり、品質（ひんしつ）が下がることがあります。農研機構（のうけんきこう）は、暑さに強い性質などを持つ品種「にじのきらめき」を育てました。気候に合う品種を選ぶことは、米を安定して作るための工夫の一つです。",
+          "relationship": "稲の品種改良が、暑さへの対応にどう役立つかを学びます。",
+          "keywords": [
+            "米",
+            "稲",
+            "高温",
+            "品種改良"
+          ],
+          "sources": [
+            {
+              "name": "農研機構",
+              "url": "https://www.naro.go.jp/publicity_report/season/171307.html"
             }
           ]
         }
