@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 7,
+  "question_count": 4,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -149,6 +149,103 @@
             }
           ],
           "id": "20261128-004-R01"
+        },
+        {
+          "relation_type": "answer",
+          "title": "日本の地方自治（じち）と選挙",
+          "description": "地方自治は、地域のことを住民に身近な自治体が考え、進めていく仕組みです。日本では有権者（ゆうけんしゃ）が知事や市町村長、議会の議員を選挙で選びます。地方議会は条例（じょうれい）や予算の案を話し合って決めます。",
+          "relationship": "台湾（たいわん）の地方選挙をきっかけに、日本の地方自治の仕組みを学びます。",
+          "keywords": [
+            "地方自治",
+            "地方選挙",
+            "地方議会"
+          ],
+          "sources": [
+            {
+              "name": "福岡県",
+              "url": "https://www.pref.fukuoka.lg.jp/contents/gyousei-seiji.html"
+            }
+          ],
+          "id": "20261128-004-R02"
+        },
+        {
+          "relation_type": "question",
+          "title": "台湾（たいわん）と日本の位置関係",
+          "description": "台湾は、日本の与那国島（よなぐにじま）から西に約111キロメートルの位置にあります。台北（タイペイ）は台湾の北部にある都市です。地図で与那国島と台湾の位置を確かめてみましょう。",
+          "relationship": "台北市がある台湾と日本の位置関係を学びます。",
+          "keywords": [
+            "台湾",
+            "台北",
+            "与那国島",
+            "東アジア"
+          ],
+          "sources": [
+            {
+              "name": "観光庁",
+              "url": "https://www.mlit.go.jp/kankocho/kaigai-kyoikuryoko/taiwan.html"
+            }
+          ],
+          "id": "20261128-004-R03"
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-003",
+      "related": [
+        {
+          "relation_type": "answer",
+          "title": "地中海の位置と周辺地域",
+          "description": "地中海は、ヨーロッパ、アフリカ、アジアに囲まれた海です。西はジブラルタル海峡（かいきょう）を通じて大西洋につながり、南東はスエズ運河を通じて紅海（こうかい）とつながっています。",
+          "relationship": "ガザ地区が面する地中海の位置を学びます。",
+          "keywords": [
+            "地中海",
+            "ジブラルタル海峡",
+            "スエズ運河"
+          ],
+          "sources": [
+            {
+              "name": "国連環境計画",
+              "url": "https://wedocs.unep.org/bitstream/handle/20.500.11822/44716/23ig26_22_2603_eng.pdf"
+            }
+          ],
+          "id": "20261128-003-R01"
+        },
+        {
+          "relation_type": "question",
+          "title": "スエズ運河と海上交通",
+          "description": "スエズ運河は、エジプトの北東部にあり、地中海と紅海（こうかい）を結んでいます。この運河を通る船はアフリカ大陸の南端（なんたん）を回らずにヨーロッパとアジアの間を行き来でき、海上交通の重要な道になっています。",
+          "relationship": "ガザ地区が面する地中海と、アジアを結ぶ海上交通を学びます。",
+          "keywords": [
+            "スエズ運河",
+            "地中海",
+            "紅海",
+            "海上交通"
+          ],
+          "sources": [
+            {
+              "name": "国際協力機構",
+              "url": "https://www.jica.go.jp/information/press/2025/__icsFiles/afieldfile/2026/01/14/jizen_JPN_Egypt.pdf"
+            }
+          ],
+          "id": "20261128-003-R02"
+        },
+        {
+          "relation_type": "question",
+          "title": "国際連合と人道支援（じんどうしえん）",
+          "description": "紛争（ふんそう）や災害で生活が苦しくなった人々の命や暮らしを守るため、人道支援が行われます。国連の機関であるユニセフは、子どもたちが安全な水や医療、教育などを受けられるよう支えています。",
+          "relationship": "ガザ地区の復興（ふっこう）と国際協力を考えるため、緊急時の支援を学びます。",
+          "keywords": [
+            "国際連合",
+            "ユニセフ",
+            "人道支援"
+          ],
+          "sources": [
+            {
+              "name": "ユニセフ",
+              "url": "https://www.unicef.org/appeals"
+            }
+          ],
+          "id": "20261128-003-R03"
         }
       ]
     }
