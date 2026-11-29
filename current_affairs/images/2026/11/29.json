@@ -3,8 +3,8 @@
   "date": "2026-11-29",
   "language": "ja",
   "question_count": 8,
-  "related_count": 27,
-  "image_count": 35,
+  "related_count": 30,
+  "image_count": 38,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -92,6 +92,24 @@
               "license": "CC BY-SA 4.0",
               "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+              "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-001-R05",
+          "images": [
+            {
+              "id": "20261129-001-R05-I01",
+              "type": "photo",
+              "title": "日本の石油タンカー",
+              "caption": "資料写真：日本で撮影された石油タンカー。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oil_tanker_in_Japan.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Oil_tanker_in_Japan.jpg",
+              "credit": "Mohan R",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0/",
+              "usage_notes": "作者・出典・ライセンスを表示し、改変時は明示。",
               "is_reference": true
             }
           ]
@@ -647,6 +665,42 @@
               "license": "CC0 1.0",
               "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "usage_notes": "CC0 1.0。商用利用・改変可能。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-008-R01",
+          "images": [
+            {
+              "id": "20261129-008-R01-I01",
+              "type": "illustration",
+              "title": "ソフトウェア更新を表すアイコン",
+              "caption": "資料画像：ソフトウェアの更新を表すアイコンの例。",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/System-software-update.svg/500px-System-software-update.svg.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:System-software-update.svg",
+              "credit": "Tango Desktop Project",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:System-software-update.svg",
+              "usage_notes": "作者がパブリックドメインに提供。出典と作者を表示。",
+              "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-008-R05",
+          "images": [
+            {
+              "id": "20261129-008-R05-I01",
+              "type": "photo",
+              "title": "外付けハードディスク",
+              "caption": "資料写真：ファイルのバックアップ先として使える外付けハードディスクの例。",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Typical_External_Hard_Drive.JPG/960px-Typical_External_Hard_Drive.JPG",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Typical_External_Hard_Drive.JPG",
+              "credit": "Armchair",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+              "is_reference": true
             }
           ]
         }
