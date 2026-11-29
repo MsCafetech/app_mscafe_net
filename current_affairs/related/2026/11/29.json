@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 20,
+  "question_count": 5,
+  "related_count": 23,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -368,6 +368,68 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/nature/biodic/kaiyo-hozen/guideline/05-1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-005",
+      "related": [
+        {
+          "id": "20261129-005-R01",
+          "relation_type": "question",
+          "title": "古代都市ブトとナイル川のデルタ",
+          "description": "エジプトの古代都市ブトは、ナイル川が地中海に注ぐ近くのデルタ地帯にあります。デルタは、川が運んだ土砂（どしゃ）が河口付近に積もってできた地形です。ブトでは、地中に残る古い建物の跡が調べられています。",
+          "relationship": "ニュースの遺跡（いせき）の場所と地形を学びます。",
+          "keywords": [
+            "ブト",
+            "ナイル川",
+            "デルタ",
+            "河口"
+          ],
+          "sources": [
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/fringe/35255557.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-005-R02",
+          "relation_type": "answer",
+          "title": "ナイル川の流域と農業",
+          "description": "ナイル川流域（りゅういき）では、昔から川の水を農業に使ってきました。洪水（こうずい）で運ばれた土が川沿いの土地に積もり、作物を育てやすい土地ができました。現在も水路を通して畑に水を引いています。",
+          "relationship": "ナイル川の水がエジプトの農業を支えてきたことを学びます。",
+          "keywords": [
+            "ナイル川",
+            "農業",
+            "洪水",
+            "かんがい"
+          ],
+          "sources": [
+            {
+              "name": "海外農業開発コンサルタンツ協会",
+              "url": "https://www.adca.or.jp/contents/file/info_kb/09KB.PDF"
+            }
+          ]
+        },
+        {
+          "id": "20261129-005-R03",
+          "relation_type": "question",
+          "title": "人工衛星を使った遺跡調査",
+          "description": "人工衛星（じんこうえいせい）から得た画像を調べると、広い範囲（はんい）の地形や地表の変化を知る手がかりになります。研究者は画像を使って遺跡のありそうな場所を探し、現地で発掘（はっくつ）して確かめることがあります。",
+          "relationship": "ブトの遺跡の発見にも役立った衛星画像の使い方を学びます。",
+          "keywords": [
+            "人工衛星",
+            "遺跡調査",
+            "衛星画像",
+            "考古学"
+          ],
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu3/toushin/attach/1332143.htm"
             }
           ]
         }
