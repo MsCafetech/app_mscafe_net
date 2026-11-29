@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "language": "ja",
   "question_count": 4,
-  "related_count": 11,
+  "related_count": 14,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -153,6 +153,40 @@
               "url": "https://www.rekihaku.ac.jp/assets/pdf/learning/for_teacher/practice/S_r04_abe.pdf"
             }
           ]
+        },
+        {
+          "id": "20261129-003-R03",
+          "relation_type": "question",
+          "title": "幕末の開国と日米修好通商条約",
+          "description": "江戸時代の終わりごろ、幕府は1854年にアメリカと日米和親条約（にちべいわしんじょうやく）を結びました。その後、1858年には日米修好通商条約（にちべいしゅうこうつうしょうじょうやく）を結び、貿易（ぼうえき）などについて取り決めました。",
+          "relationship": "家茂や篤姫が生きた幕末の対外関係を学ぶ",
+          "keywords": [
+            "幕末の開国と日米修好通商条約",
+            "開国の経緯と日米修好通商条約の内容"
+          ],
+          "sources": [
+            {
+              "name": "国立公文書館",
+              "url": "https://www.archives.go.jp/exhibition/digital/bakumatsu/contents/20.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-003-R04",
+          "relation_type": "answer",
+          "title": "大政奉還と明治維新",
+          "description": "1867年、15代将軍の徳川慶喜（とくがわよしのぶ）は、大政奉還（たいせいほうかん）を行いました。その年の終わりには、朝廷（ちょうてい）を中心とする新しい政府の成立が宣言され、日本の政治は大きく変わっていきました。",
+          "relationship": "徳川将軍の政治が終わる過程を知る",
+          "keywords": [
+            "大政奉還と明治維新",
+            "大政奉還の意味と明治時代への移り変わり"
+          ],
+          "sources": [
+            {
+              "name": "国立国会図書館",
+              "url": "https://www.ndl.go.jp/modern/cha1/description03.html"
+            }
+          ]
         }
       ]
     },
@@ -207,6 +241,23 @@
             {
               "name": "国立遺伝学研究所",
               "url": "https://www.nig.ac.jp/highlights/4606/"
+            }
+          ]
+        },
+        {
+          "id": "20261129-004-R04",
+          "relation_type": "question",
+          "title": "淡水魚と水辺の生息環境",
+          "description": "淡水魚（たんすいぎょ）は、川や池などの塩分の少ない水でくらす魚です。日本には、川だけでなく水田や水路などを行き来してくらす淡水魚もいます。水辺のつながりを守ることは、こうした魚の保全（ほぜん）に役立ちます。",
+          "relationship": "水路や川に暮らす魚と環境の関係を学ぶ",
+          "keywords": [
+            "淡水魚と水辺の生息環境",
+            "淡水魚の生息環境と水路のつながり、保全"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/nature/kisho/tansuigyo/index.html"
             }
           ]
         }
