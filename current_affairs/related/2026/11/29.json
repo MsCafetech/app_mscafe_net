@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 35,
+  "question_count": 8,
+  "related_count": 40,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -653,6 +653,91 @@
             {
               "name": "警察庁",
               "url": "https://www.npa.go.jp/bureau/traffic/oudanhodou/info.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-008",
+      "related": [
+        {
+          "id": "20261129-008-R01",
+          "relation_type": "question",
+          "title": "脆弱性とセキュリティ更新",
+          "description": "脆弱性（ぜいじゃくせい）は、コンピューターのソフトウェアなどにある、攻撃に悪用されるおそれのある弱点です。提供元が弱点を直す更新プログラムを出したら、内容を確認して適用することが大切です。",
+          "relationship": "攻撃者に悪用されうる欠陥と、提供元が修正する更新の役割を区別する",
+          "keywords": [
+            "脆弱性 セキュリティ更新 修正"
+          ],
+          "sources": [
+            {
+              "name": "情報処理推進機構",
+              "url": "https://www.ipa.go.jp/security/seminar/vuln/nq6ept000000fwv1-att/SCAP_2024-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-008-R02",
+          "relation_type": "question",
+          "title": "ゼロデイ攻撃とは",
+          "description": "ゼロデイ攻撃（こうげき）は、弱点を直すプログラムが公開される前などに、その弱点を悪用する攻撃です。修正が間に合わない場合もあるため、提供元の情報を確認し、それまでの対策を考える必要があります。",
+          "relationship": "修正や対策が間に合わない段階で脆弱性が悪用される攻撃と、その呼び方の意味を調べる",
+          "keywords": [
+            "ゼロデイ攻撃 脆弱性 修正前"
+          ],
+          "sources": [
+            {
+              "name": "情報処理推進機構",
+              "url": "https://www.ipa.go.jp/security/seminar/vuln/nq6ept000000fwv1-att/SCAP_2024-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-008-R03",
+          "relation_type": "answer",
+          "title": "ネットワークからの切り離しと回避策",
+          "description": "ネットワークから機器（きき）を切り離すと、ネットを通じた攻撃や被害の広がりをおさえられる場合があります。一方、遠くからの操作など、ネットを使う機能も使えなくなるため、影響（えいきょう）を確かめて対応します。",
+          "relationship": "更新が未提供の間に接続を制限する目的と、業務や機能への影響を確認する",
+          "keywords": [
+            "脆弱性 ネットワーク 切り離し 回避策"
+          ],
+          "sources": [
+            {
+              "name": "情報処理推進機構",
+              "url": "https://www.ipa.go.jp/archive/publish/qv6pgp000000114a-att/000060387.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-008-R04",
+          "relation_type": "question",
+          "title": "ネットにつながる身近な機器とIoT",
+          "description": "IoT（アイオーティー）は、家電やカメラなど、さまざまな物をインターネットにつなぐ仕組みです。便利になる一方、つながった機器（きき）も攻撃の対象になりうるため、更新などの安全対策が必要です。",
+          "relationship": "家庭のルーターや家電がネットにつながる仕組みと安全管理を学ぶ",
+          "keywords": [
+            "IoT ルーター 家電 セキュリティ"
+          ],
+          "sources": [
+            {
+              "name": "情報処理推進機構",
+              "url": "https://www.ipa.go.jp/security/iot/about.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-008-R05",
+          "relation_type": "answer",
+          "title": "多層防御とバックアップ",
+          "description": "情報を守るには、機器（きき）の更新や接続（せつぞく）の制限など、複数の対策を組み合わせることが役立ちます。さらにデータの予備を別に保存するバックアップは、故障や攻撃でデータが失われたときの復元（ふくげん）に役立ちます。",
+          "relationship": "更新・接続制限・バックアップなど複数の対策を組み合わせる理由を学ぶ",
+          "keywords": [
+            "情報セキュリティ 多層防御 バックアップ"
+          ],
+          "sources": [
+            {
+              "name": "情報処理推進機構",
+              "url": "https://www.ipa.go.jp/security/anshin/measures/everyday.html"
             }
           ]
         }
