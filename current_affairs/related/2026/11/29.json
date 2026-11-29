@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 23,
+  "question_count": 6,
+  "related_count": 30,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -430,6 +430,144 @@
             {
               "name": "文部科学省",
               "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu3/toushin/attach/1332143.htm"
+            }
+          ]
+        },
+        {
+          "id": "20261129-005-R04",
+          "relation_type": "answer",
+          "title": "大河と古代文明",
+          "description": "古代メソポタミアの人々は、チグリス川とユーフラテス川の周辺でくらしました。川の水は飲み水や農業に使われ、船による交通にも役立ちました。エジプトでもナイル川の水が農業を支えました。",
+          "relationship": "ナイル川とともに、別の古代文明を支えた川を学びます。",
+          "keywords": [
+            "大河",
+            "メソポタミア",
+            "チグリス川",
+            "ユーフラテス川"
+          ],
+          "sources": [
+            {
+              "name": "イリノイ大学博物館",
+              "url": "https://www.spurlock.illinois.edu/exhibits/permanent/mso/"
+            }
+          ]
+        },
+        {
+          "id": "20261129-005-R05",
+          "relation_type": "answer",
+          "title": "ナイル川とアスワン・ハイ・ダム",
+          "description": "エジプトのナイル川にはアスワン・ハイ・ダムがあります。ダムなどの水利施設（すいりしせつ）で川の水を調節し、水路を通じて農地に水を送っています。",
+          "relationship": "ナイル川の水を現代の農業に使う工夫を学びます。",
+          "keywords": [
+            "ナイル川",
+            "アスワン・ハイ・ダム",
+            "農業",
+            "水路"
+          ],
+          "sources": [
+            {
+              "name": "海外農業開発コンサルタンツ協会",
+              "url": "https://www.adca.or.jp/contents/file/info_kb/09KB.PDF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-006",
+      "related": [
+        {
+          "id": "20261129-006-R01",
+          "relation_type": "answer",
+          "title": "ウランと核燃料",
+          "description": "ウランは、地中の鉱石（こうせき）などにふくまれる元素です。鉱石からウランを取り出し、加工して原子力発電の燃料（ねんりょう）にします。燃料は原子炉（げんしろ）で使われます。",
+          "relationship": "原子力発電の燃料となるウランについて学びます。",
+          "keywords": [
+            "ウラン",
+            "核燃料",
+            "鉱石",
+            "原子炉"
+          ],
+          "sources": [
+            {
+              "name": "国際原子力機関",
+              "url": "https://infcis.iaea.org/NFCFDB/NFCFDB/"
+            }
+          ]
+        },
+        {
+          "id": "20261129-006-R02",
+          "relation_type": "question",
+          "title": "台湾の電力とエネルギー",
+          "description": "台湾（たいわん）の2024年の発電量では、天然ガスと石炭を使う発電が大きな割合をしめました。太陽光や風力などの再生可能（さいせいかのう）エネルギーも使われています。",
+          "relationship": "台湾の発電方法には原子力以外にもさまざまな種類があることを学びます。",
+          "keywords": [
+            "台湾",
+            "電力",
+            "天然ガス",
+            "再生可能エネルギー"
+          ],
+          "sources": [
+            {
+              "name": "台湾環境部",
+              "url": "https://service.cca.gov.tw/File/Get/cca/zh-tw/jyk9jeXbsxJf7B7"
+            }
+          ]
+        },
+        {
+          "id": "20261129-006-R03",
+          "relation_type": "answer",
+          "title": "原子力発電の仕組み",
+          "description": "原子力発電では、ウランなどの原子核（げんしかく）が分かれる核分裂（かくぶんれつ）で出る熱を利用します。熱で水から蒸気（じょうき）を作り、タービンと発電機を回して電気を生み出します。",
+          "relationship": "原子力発電で燃料から電気を作る流れを学びます。",
+          "keywords": [
+            "原子力発電",
+            "核分裂",
+            "蒸気",
+            "タービン"
+          ],
+          "sources": [
+            {
+              "name": "国際原子力機関",
+              "url": "https://www.iaea.org/sites/default/files/18/10/nuclearfuelcycle.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-006-R04",
+          "relation_type": "question",
+          "title": "発電方法と二酸化炭素",
+          "description": "石炭や石油を燃やす火力発電では、燃焼（ねんしょう）によって二酸化炭素（にさんかたんそ）が出ます。原子力や太陽光は発電時に燃料を燃やしませんが、設備の建設などを含めると排出（はいしゅつ）はゼロではありません。",
+          "relationship": "発電方法によって二酸化炭素の出方が異なることを学びます。",
+          "keywords": [
+            "火力発電",
+            "原子力発電",
+            "二酸化炭素",
+            "太陽光"
+          ],
+          "sources": [
+            {
+              "name": "環境省公開資料",
+              "url": "https://www.env.go.jp/content/900442244.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-006-R05",
+          "relation_type": "question",
+          "title": "使用済み燃料の管理",
+          "description": "原子力発電で使い終えた燃料（ねんりょう）には、放射線（ほうしゃせん）を出し、熱を持つものがあります。そのため、取り出した後は水の中で冷やし、放射線をさえぎりながら保管します。",
+          "relationship": "原子力発電にともなう使用済み燃料の管理を学びます。",
+          "keywords": [
+            "使用済み燃料",
+            "放射線",
+            "冷却",
+            "保管"
+          ],
+          "sources": [
+            {
+              "name": "国際原子力機関",
+              "url": "https://www.iaea.org/sites/default/files/18/10/nuclearfuelcycle.pdf"
             }
           ]
         }
