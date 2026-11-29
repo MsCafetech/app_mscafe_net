@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 5,
+  "question_count": 6,
   "questions": [
     {
       "id": "20261129-001",
@@ -151,6 +151,36 @@
         {
           "name": "CNN.co.jp",
           "url": "https://www.cnn.co.jp/fringe/35255557.html"
+        }
+      ]
+    },
+    {
+      "id": "20261129-006",
+      "news_date": "2026-11-29",
+      "category": "international",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "台湾（たいわん）で脱原発（だつげんぱつ）政策の見直しに賛成多数",
+      "news_summary": "台湾で脱原発政策の撤廃を問う住民投票が行われ、賛成多数で可決した。",
+      "question": "台湾で11月28日、原子力発電を使わない政策をやめることへの賛否を問う住民投票が行われ、賛成多数で可決されました。\n\n原子力発電の燃料（ねんりょう）として使われる資源（しげん）はどれですか。",
+      "choices": [
+        "ウラン",
+        "石炭",
+        "石油",
+        "天然ガス"
+      ],
+      "correct_index": 0,
+      "explanation": "原子力発電では、ウランなどの原子核が分裂（ぶんれつ）するときに出る熱を利用して蒸気（じょうき）を作り、発電機を回します。石炭や石油、天然ガスは主に火力発電の燃料として使われます。",
+      "keywords": [
+        "台湾",
+        "住民投票",
+        "エネルギー政策",
+        "電力"
+      ],
+      "sources": [
+        {
+          "name": "中央通訊社",
+          "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx"
         }
       ]
     }
