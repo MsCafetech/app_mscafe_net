@@ -327,8 +327,109 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20261029-003",
+      "related": [
+        {
+          "id": "20261029-003-R01",
+          "relation_type": "answer",
+          "title": "根の成長点と細胞分裂",
+          "description": "植物の根の先端（せんたん）付近には、細胞分裂（さいぼうぶんれつ）がさかんに起こる部分があります。そこで新しい細胞が作られ、できた細胞が伸（の）びることによって、根が長く成長します。",
+          "relationship": "根の成長点で作られた細胞が根を伸ばす仕組みを学びます。",
+          "keywords": [
+            "根",
+            "成長点",
+            "細胞分裂",
+            "伸長"
+          ],
+          "sources": [
+            {
+              "name": "自治医科大学",
+              "url": "https://www.jichi.ac.jp/assets/pdf/exam/medicine/entrance_examination/medicine_test_science_2020.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261029-003-R02",
+          "relation_type": "question",
+          "title": "根から吸った水の通り道",
+          "description": "植物は、根から土の中の水や水にとけた養分を吸（す）い上げます。根毛（こんもう）という細い部分も水を取り入れるのに役立ちます。吸い上げた水は道管（どうかん）などを通って茎（くき）や葉へ運ばれ、葉から水蒸気（すいじょうき）として出るものもあります。",
+          "relationship": "根の成長から、根が水を取り入れて運ぶ働きを学びます。",
+          "keywords": [
+            "根毛",
+            "道管",
+            "吸水",
+            "蒸散"
+          ],
+          "sources": [
+            {
+              "name": "神戸大学",
+              "url": "https://www2.kobe-u.ac.jp/~kurodak/Health_2.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-003-R03",
+          "relation_type": "question",
+          "title": "植物ホルモンと成長",
+          "description": "植物ホルモンは、植物の成長などを調節する物質です。ジベレリンもその一つで、根が伸（の）びることに関わります。研究では、根の中でジベレリンがどこで働くかが、成長にとって大切だと分かりました。",
+          "relationship": "ニュースに登場したジベレリンの働きを学びます。",
+          "keywords": [
+            "植物ホルモン",
+            "ジベレリン",
+            "根",
+            "成長"
+          ],
+          "sources": [
+            {
+              "name": "理化学研究所",
+              "url": "https://www.riken.jp/press/2026/20261029_2/index.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-003-R04",
+          "relation_type": "question",
+          "title": "光合成と植物の養分",
+          "description": "植物は葉などの葉緑体（ようりょくたい）で、光の力を使って、水と二酸化炭素（にさんかたんそ）から養分を作ります。この働きを光合成（こうごうせい）といい、酸素（さんそ）も生じます。作られた養分は、植物の成長などに使われます。",
+          "relationship": "根が吸（す）い上げる水が、植物の養分作りにも使われることを学びます。",
+          "keywords": [
+            "光合成",
+            "葉緑体",
+            "水",
+            "二酸化炭素"
+          ],
+          "sources": [
+            {
+              "name": "農林水産省",
+              "url": "https://www.maff.go.jp/j/kids/kodomo_kasumi/2022/content/img/2022_drill_answer.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261029-003-R05",
+          "relation_type": "question",
+          "title": "種子の発芽と根",
+          "description": "種子（しゅし）が発芽（はつが）するときには、水、空気、適した温度が関係します。発芽し始めた植物は、最初は種子の中にたくわえた養分を利用します。その後、根を伸（の）ばして水を吸（す）い上げながら育ちます。",
+          "relationship": "根の成長を、種子から植物が育ち始める過程（かてい）と結びつけて学びます。",
+          "keywords": [
+            "発芽",
+            "種子",
+            "水",
+            "空気",
+            "温度"
+          ],
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/a_menu/shotou/new-cs/youryou/syo/ri.htm"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 4,
-  "related_count": 16
+  "question_count": 5,
+  "related_count": 21
 }
