@@ -3,8 +3,8 @@
   "date": "2026-11-29",
   "language": "ja",
   "question_count": 5,
-  "related_count": 7,
-  "image_count": 9,
+  "related_count": 8,
+  "image_count": 11,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -84,7 +84,21 @@
     },
     {
       "question_id": "20261129-004",
-      "images": [],
+      "images": [
+        {
+          "id": "20261129-004-I01",
+          "type": "photo",
+          "title": "淡水魚のドジョウ",
+          "caption": "資料写真：淡水魚のドジョウ。ニュースのジンダイドジョウとは別の種類です。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Misgurnus_anguillicaudatus.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Misgurnus_anguillicaudatus.jpg",
+          "credit": "Noel Burkhead / USGS",
+          "license": "Public domain (US government)",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "usage_notes": "出典と撮影者を表示。米国政府による推薦を示唆しない。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261129-004-R03",
@@ -101,6 +115,24 @@
               "license": "Public domain",
               "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
               "usage_notes": "出典・作者を表示。米国政府による推薦を示唆しない。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-004-R04",
+          "images": [
+            {
+              "id": "20261129-004-R04-I01",
+              "type": "photo",
+              "title": "淡水魚のドジョウ",
+              "caption": "資料写真：淡水魚のドジョウ。ニュースのジンダイドジョウとは別の種類です。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Misgurnus_anguillicaudatus.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Misgurnus_anguillicaudatus.jpg",
+              "credit": "Noel Burkhead / USGS",
+              "license": "Public domain (US government)",
+              "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "usage_notes": "出典と撮影者を表示。米国政府による推薦を示唆しない。"
             }
           ]
         }
