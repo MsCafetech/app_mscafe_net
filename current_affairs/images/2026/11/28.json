@@ -3,8 +3,8 @@
   "date": "2026-11-28",
   "language": "ja",
   "question_count": 6,
-  "related_count": 14,
-  "image_count": 20,
+  "related_count": 16,
+  "image_count": 23,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -169,7 +169,21 @@
     },
     {
       "question_id": "20261128-002",
-      "images": [],
+      "images": [
+        {
+          "id": "20261128-002-I01",
+          "type": "photo",
+          "title": "總持寺祖院の山門と僧堂",
+          "caption": "資料写真：修復前の總持寺祖院の山門と僧堂。2011年撮影。",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Souijisoinnsoudou.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Souijisoinnsoudou.jpg",
+          "credit": "紫煙",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+          "is_reference": true
+        }
+      ],
       "related": [
         {
           "related_id": "20261128-002-R01",
@@ -262,6 +276,24 @@
               "usage_notes": "作者・出典・ライセンスを表示。変更時は明示し、改変物は同一または互換ライセンスで公開。"
             }
           ]
+        },
+        {
+          "related_id": "20261128-004-R01",
+          "images": [
+            {
+              "id": "20261128-004-R01-I01",
+              "type": "map",
+              "title": "東アジアの冬の天気図",
+              "caption": "資料図：冬の東アジアに見られる西高東低の気圧配置の例。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Weathermap_eastasia_1.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Weathermap_eastasia_1.png",
+              "credit": "気象庁",
+              "license": "CC BY 4.0",
+              "license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "usage_notes": "出典・ライセンスを表示し、変更時は明示。",
+              "is_reference": true
+            }
+          ]
         }
       ]
     },
@@ -298,6 +330,24 @@
               "license": "CC0 1.0",
               "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "usage_notes": "CC0 1.0。商用利用・改変可能。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261128-005-R03",
+          "images": [
+            {
+              "id": "20261128-005-R03-I01",
+              "type": "photo",
+              "title": "遠隔技術による燃料取り出し",
+              "caption": "資料写真：2020年、福島第一原発3号機で遠隔技術を使って燃料を取り出す様子。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Removing_fuel_from_Fukushima_I_Nuclear_Power_Plant_Unit_3_using_remote_technology_2020.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Removing_fuel_from_Fukushima_I_Nuclear_Power_Plant_Unit_3_using_remote_technology_2020.jpg",
+              "credit": "資源エネルギー庁",
+              "license": "CC BY 4.0",
+              "license_url": "https://creativecommons.org/licenses/by/4.0/",
+              "usage_notes": "出典・ライセンスを表示し、変更時は明示。",
+              "is_reference": true
             }
           ]
         }
