@@ -30,8 +30,106 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20261029-002",
+      "related": [
+        {
+          "id": "20261029-002-R01",
+          "relation_type": "answer",
+          "title": "ASEANと地域協力",
+          "description": "ASEAN（アセアン）は東南アジア諸国連合（しょこくれんごう）のことで、1967年に発足した地域協力の組織（そしき）です。加盟する国々は、経済だけでなく、政治や安全、社会や文化の分野でも協力を進めています。",
+          "relationship": "会合に参加したASEANの成り立ちと協力の分野を学びます。",
+          "keywords": [
+            "ASEAN",
+            "東南アジア",
+            "地域協力"
+          ],
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/area/asean/page25_001325.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-002-R02",
+          "relation_type": "question",
+          "title": "インドと南アジアの地理",
+          "description": "インドは南アジアにある国です。北にはヒマラヤ山脈（さんみゃく）があり、南はインド洋に面しています。東側にはベンガル湾（わん）、西側にはアラビア海が広がっています。",
+          "relationship": "ASEANに加盟していないインドの位置を、地図で確かめます。",
+          "keywords": [
+            "インド",
+            "南アジア",
+            "インド洋",
+            "ヒマラヤ山脈"
+          ],
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/fp/pp/pageit_000001_00136.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-002-R03",
+          "relation_type": "question",
+          "title": "自然災害と国際協力",
+          "description": "東南アジアでは、大きな地震（じしん）などの災害に備え、ASEANが防災（ぼうさい）や緊急（きんきゅう）対応を調整するセンターを設けています。日本も支援物資の備えや、災害に対応する人を育てる取り組みを支えています。",
+          "relationship": "会合の話題となった災害対応について、国どうしの協力を学びます。",
+          "keywords": [
+            "ASEAN",
+            "防災",
+            "国際協力",
+            "AHAセンター"
+          ],
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/files/101009736.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261029-002-R04",
+          "relation_type": "question",
+          "title": "東南アジアの季節風と稲作",
+          "description": "東南アジアの一部には、雨が多い雨季（うき）と雨が少ない乾季（かんき）がはっきり分かれる地域があります。季節によって風向きが変わる季節風（きせつふう）は、雨の降る時期に関係します。田んぼの水に雨を利用する稲作（いなさく）では、雨の降る時期が大切です。",
+          "relationship": "ASEANがある東南アジアの自然と農業の関係を学びます。",
+          "keywords": [
+            "東南アジア",
+            "季節風",
+            "雨季",
+            "稲作"
+          ],
+          "sources": [
+            {
+              "name": "農林水産政策研究所",
+              "url": "https://www.maff.go.jp/primaff/kanko/nosoken/attach/pdf/195301_nsk07_1_03.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261029-002-R05",
+          "relation_type": "question",
+          "title": "マラッカ海峡と海上交通",
+          "description": "マラッカ海峡（かいきょう）は、東南アジアのマレー半島とスマトラ島の間にある海の通り道です。多くの船が通り、日本に原油などを運ぶうえでも重要です。安全に船が通れるよう、周辺国などが協力しています。",
+          "relationship": "ASEANの地域にある、国際的な海上交通の道を学びます。",
+          "keywords": [
+            "マラッカ海峡",
+            "東南アジア",
+            "海上交通"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/kisha/kisha07/01/011116/06.pdf"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 1,
-  "related_count": 1
+  "question_count": 2,
+  "related_count": 6
 }
