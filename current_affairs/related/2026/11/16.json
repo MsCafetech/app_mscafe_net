@@ -179,6 +179,42 @@
               "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/sankou/pdf/usage.pdf"
             }
           ]
+        },
+        {
+          "id": "20261116-100-R04",
+          "relation_type": "question",
+          "title": "物価指数と家計",
+          "description": "消費者物価指数（しょうひしゃぶっかしすう）は、家庭が買うさまざまな商品やサービスの値段の動きをまとめて表す指標（しひょう）です。決まった品物を買い物かごに入れたと考え、同じ内容のかごを買う費用がどう変わるかを比べます。",
+          "relationship": "物価の変化を取り除いて考える実質GDPと、身近な家計の物価を結びつけます。",
+          "keywords": [
+            "消費者物価指数",
+            "物価",
+            "家計"
+          ],
+          "sources": [
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/library/faq/faq17/faq17a03.html"
+            }
+          ]
+        },
+        {
+          "id": "20261116-100-R05",
+          "relation_type": "question",
+          "title": "一人当たりGDPと経済",
+          "description": "一人当たりGDPは、国内総生産（こくないそうせいさん）を人口で割（わ）った値です。人口の違う国の経済を比べるときの手がかりになります。ただし平均の値なので、人ごとの収入の差や、暮らしの豊かさのすべてが分かるわけではありません。",
+          "relationship": "GDPの合計だけでなく、人口も合わせて経済を考える見方を学びます。",
+          "keywords": [
+            "一人当たりGDP",
+            "国内総生産",
+            "人口"
+          ],
+          "sources": [
+            {
+              "name": "世界銀行",
+              "url": "https://databank.worldbank.org/metadataglossary/africa-development-indicators/series/NY.GDP.PCAP.KD"
+            }
+          ]
         }
       ]
     },
@@ -250,6 +286,45 @@
             {
               "name": "資源エネルギー庁",
               "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/suiso_tukurikata.html"
+            }
+          ]
+        },
+        {
+          "id": "20261116-101-R04",
+          "relation_type": "question",
+          "title": "燃料電池の利用",
+          "description": "燃料電池（ねんりょうでんち）は、水素と酸素を反応させて電気を取り出す装置（そうち）です。その電気でモーターを回す燃料電池自動車があります。家庭用の装置では、発電するときに出る熱を、お湯をわかすために使うこともできます。",
+          "relationship": "水素を使って発電する仕組みと、身近な利用例を学びます。",
+          "keywords": [
+            "燃料電池",
+            "水素",
+            "自動車",
+            "エネファーム"
+          ],
+          "sources": [
+            {
+              "name": "新エネルギー・産業技術総合開発機構",
+              "url": "https://webmagazine.nedo.go.jp/kids/suiso/"
+            }
+          ]
+        },
+        {
+          "id": "20261116-101-R05",
+          "relation_type": "question",
+          "title": "カニやエビの殻と資源",
+          "description": "カニやエビの殻（から）には、キチンという物質が含（ふく）まれています。キチンを原料として加工したキトサンは、医療（いりょう）や環境（かんきょう）などの分野で使われています。使い終えた殻も、新しい材料につながる資源として考えられます。",
+          "relationship": "水素を作る研究に使われた生物由来の材料から、資源の利用を学びます。",
+          "keywords": [
+            "カニ",
+            "エビ",
+            "殻",
+            "キチン",
+            "キトサン"
+          ],
+          "sources": [
+            {
+              "name": "北海道大学",
+              "url": "https://www.es.hokudai.ac.jp/press-releases/2026-11-11-phnm/"
             }
           ]
         }
@@ -356,5 +431,5 @@
     }
   ],
   "question_count": 4,
-  "related_count": 16
+  "related_count": 20
 }
