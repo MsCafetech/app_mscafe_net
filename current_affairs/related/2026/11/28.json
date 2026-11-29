@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "language": "ja",
+  "question_count": 2,
+  "related_count": 3,
+  "questions": [
+    {
+      "question_id": "20261128-001",
+      "related": [
+        {
+          "id": "20261128-001-R01",
+          "relation_type": "answer",
+          "title": "世界遺産（せかいいさん）条約とユネスコ",
+          "description": "世界遺産条約は、世界の大切な文化や自然を未来に伝えるための国際的な約束です。1972年にユネスコの総会で採択（さいたく）されました。条約に参加する国々は、遺産を守るために協力します。",
+          "relationship": "原爆（げんばく）ドームと厳島神社（いつくしまじんじゃ）も世界遺産です。",
+          "keywords": [
+            "世界遺産条約",
+            "ユネスコ",
+            "文化遺産",
+            "自然遺産"
+          ],
+          "sources": [
+            {
+              "name": "ユネスコ世界遺産センター",
+              "url": "https://whc.unesco.org/en/convention"
+            }
+          ]
+        },
+        {
+          "id": "20261128-001-R02",
+          "relation_type": "question",
+          "title": "瀬戸内海（せとないかい）の地理と気候",
+          "description": "瀬戸内海は本州、四国、九州に囲まれ、多くの島があります。周辺は比較的あたたかく、雨が少ない瀬戸内の気候で知られています。",
+          "relationship": "広島県の宮島は瀬戸内海にあります。",
+          "keywords": [
+            "瀬戸内海",
+            "瀬戸内の気候",
+            "宮島"
+          ],
+          "sources": [
+            {
+              "name": "環境省・海洋生物多様性保全戦略",
+              "url": "https://www.env.go.jp/nature/biodic/kaiyo-hozen/guideline/06-3-table.html"
+            },
+            {
+              "name": "環境省・せとうちネット",
+              "url": "https://www.env.go.jp/water/heisa/heisa_net/setouchiNet/seto/g2/g2cat01/kishou/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-002",
+      "related": [
+        {
+          "id": "20261128-002-R01",
+          "relation_type": "question",
+          "title": "日本の地震とプレート",
+          "description": "地球の表面は、ゆっくり動くプレートと呼ばれる板状（ばんじょう）の岩盤（がんばん）におおわれています。日本付近では海のプレートが陸のプレートの下に沈（しず）みこみます。地震はプレートの境界だけでなく、プレートの内部に力が加わった場所でも起こります。",
+          "relationship": "能登半島地震をきっかけに、日本付近で起こる地震の仕組みを学びます。",
+          "keywords": [
+            "地震",
+            "プレート",
+            "プレート境界"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/know/jishin/jishin/about_eq.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
