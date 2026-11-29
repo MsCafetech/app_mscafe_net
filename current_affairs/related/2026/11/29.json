@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 30,
+  "question_count": 7,
+  "related_count": 35,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -568,6 +568,91 @@
             {
               "name": "国際原子力機関",
               "url": "https://www.iaea.org/sites/default/files/18/10/nuclearfuelcycle.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-007",
+      "related": [
+        {
+          "id": "20261129-007-R01",
+          "relation_type": "question",
+          "title": "運転技能検査の対象と目的",
+          "description": "運転技能検査（うんてんぎのうけんさ）は、運転免許（うんてんめんきょ）の更新時に運転の技能を調べる検査です。75歳以上で一定の交通違反（いはん）のある人は、合格しなければ免許を更新できません。",
+          "relationship": "一定の違反歴がある高齢運転者の免許更新時に行われる検査について、その対象や交通安全上の目的を学ぶ",
+          "keywords": [
+            "運転技能検査 対象 75歳 更新"
+          ],
+          "sources": [
+            {
+              "name": "警察庁",
+              "url": "https://www.npa.go.jp/policies/application/license_renewal/ginoukensa.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-007-R02",
+          "relation_type": "question",
+          "title": "方向変換と安全確認",
+          "description": "車の方向を変えるときには、前進や後退（こうたい）を組み合わせます。後退するときは、後ろだけでなく車の周りも広く見て、人や車がいないか確かめながらゆっくり動きます。",
+          "relationship": "追加される方向変換の操作から、後退時の周囲確認と安全運転を学ぶ",
+          "keywords": [
+            "運転技能検査 方向変換 後退 安全確認"
+          ],
+          "sources": [
+            {
+              "name": "警察庁",
+              "url": "https://www.npa.go.jp/laws/notification/koutuu/menkyo/menkyo20250228_011.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-007-R03",
+          "relation_type": "question",
+          "title": "運転免許の自主返納",
+          "description": "運転免許（うんてんめんきょ）が不要になった人や運転に不安がある人は、自分の意思で免許を返納（へんのう）できます。返納した人への支援（しえん）は、地域により自治体や事業者が行っています。",
+          "relationship": "高齢者の安全な移動を考える別の選択肢として免許の自主返納を学ぶ",
+          "keywords": [
+            "運転免許 自主返納 高齢者 支援"
+          ],
+          "sources": [
+            {
+              "name": "警察庁",
+              "url": "https://www.npa.go.jp/policies/application/license_renewal/jishuhennou.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-007-R04",
+          "relation_type": "question",
+          "title": "高齢化と地域交通",
+          "description": "高齢化（こうれいか）とは、人口にしめる高齢者の割合が高くなることです。車を運転しない人も買い物や通院ができるように、地域でバスや乗合タクシーなどの移動手段を確保することが大切です。",
+          "relationship": "高齢運転者をめぐる問題から高齢化と地域の移動手段を考える",
+          "keywords": [
+            "日本 高齢化 地域交通 バス"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/statistics/file000004/html/n1113000.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-007-R05",
+          "relation_type": "answer",
+          "title": "横断歩道と歩行者の保護",
+          "description": "横断歩道（おうだんほどう）を人が渡っているときや渡ろうとしているとき、車の運転者は手前で一時停止して道をゆずらなければなりません。歩行者も安全を確かめてから渡ることが大切です。",
+          "relationship": "運転技能の一つである周囲の安全確認から歩行者保護を考える",
+          "keywords": [
+            "横断歩道 歩行者 優先 交通安全"
+          ],
+          "sources": [
+            {
+              "name": "警察庁",
+              "url": "https://www.npa.go.jp/bureau/traffic/oudanhodou/info.html"
             }
           ]
         }
