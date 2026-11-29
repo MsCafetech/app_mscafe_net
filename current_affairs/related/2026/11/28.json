@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 12,
+  "question_count": 6,
+  "related_count": 18,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -246,6 +246,128 @@
             }
           ],
           "id": "20261128-003-R03"
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-005",
+      "related": [
+        {
+          "id": "20261128-005-R01",
+          "relation_type": "answer",
+          "title": "放射線（ほうしゃせん）・放射性物質・放射能の違い",
+          "description": "放射性物質とは、放射線を出す物質です。放射能は、その物質が放射線を出す能力を表す言葉です。電球にたとえると、放射性物質は電球、放射線はそこから出る光、放射能は光を出す能力にあたります。",
+          "relationship": "ロボットが調べた放射性物質について、似た言葉の意味を整理します。",
+          "keywords": [
+            "放射線",
+            "放射性物質",
+            "放射能"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/chemi/rhm/current/01-01-02.html"
+            }
+          ]
+        },
+        {
+          "id": "20261128-005-R02",
+          "relation_type": "question",
+          "title": "外部被ばくを減らす三つの方法",
+          "description": "体の外から受ける放射線を減らすには、放射性物質から離れる、間に物を置いて放射線をさえぎる、放射線の強い場所にいる時間を短くする、という三つの方法があります。建物の中に入ることも、さえぎる方法の一つです。",
+          "relationship": "作業する人が受ける放射線を減らす方法を学びます。",
+          "keywords": [
+            "外部被ばく",
+            "距離",
+            "遮へい",
+            "時間"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/chemi/rhm/current/04-03-01.html"
+            }
+          ]
+        },
+        {
+          "id": "20261128-005-R03",
+          "relation_type": "question",
+          "title": "廃炉（はいろ）と遠隔操作（えんかくそうさ）ロボット",
+          "description": "廃炉とは、使い終えた原子炉（げんしろ）を安全に解体するなどの作業です。福島第一原発では、人が入りにくい放射線の強い場所を、遠くから操作するロボットで調べる技術が使われています。",
+          "relationship": "放射線の分布を調べるロボットが、廃炉作業にどう役立つかを学びます。",
+          "keywords": [
+            "廃炉",
+            "遠隔操作",
+            "ロボット"
+          ],
+          "sources": [
+            {
+              "name": "日本原子力研究開発機構",
+              "url": "https://www.jaea.go.jp/02/press2018/p18082801/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-006",
+      "related": [
+        {
+          "id": "20261128-006-R01",
+          "relation_type": "answer",
+          "title": "カニの体とくらし",
+          "description": "カニは甲殻類（こうかくるい）の仲間です。かたい甲羅（こうら）をもち、はさみをふくめて五対、合わせて十本の足があります。甲殻類にはカニやエビがふくまれ、海や川などさまざまな場所でくらしています。",
+          "relationship": "見つかったカニの仲間の体のつくりを学びます。",
+          "keywords": [
+            "カニ",
+            "甲殻類",
+            "甲羅",
+            "脚"
+          ],
+          "sources": [
+            {
+              "name": "鹿児島大学総合研究博物館",
+              "url": "https://www.museum.kagoshima-u.ac.jp/publications/pdf_images/newsletter/News%20letter%20No39.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261128-006-R02",
+          "relation_type": "question",
+          "title": "カニの脱皮（だっぴ）と成長",
+          "description": "カニは、成長するときに古いかたい甲羅（こうら）をぬぎ捨てます。これを脱皮といい、くり返すことで大きくなります。脱皮したばかりの体はやわらかく、外からの攻撃（こうげき）を受けやすい状態です。",
+          "relationship": "カニなどの甲殻類（こうかくるい）が成長する仕組みを学びます。",
+          "keywords": [
+            "カニ",
+            "脱皮",
+            "成長"
+          ],
+          "sources": [
+            {
+              "name": "環境省・せとうちネット",
+              "url": "https://www.env.go.jp/water/heisa/heisa_net/setouchiNet/seto/g1/g1chapter4/g1chapter4-2/ikimono-kani.html"
+            }
+          ]
+        },
+        {
+          "id": "20261128-006-R03",
+          "relation_type": "question",
+          "title": "海の生物多様性（せいぶつたようせい）とすみか",
+          "description": "海には、干潟（ひがた）、海草が育つ藻場（もば）、サンゴ礁（しょう）など、さまざまな環境があります。これらは生き物がえさを取ったり、子どもを育てたりする場所になります。多様な生き物を守るには、それぞれのすみかを守ることも大切です。",
+          "relationship": "カニをふくむ海の生き物と、くらしを支える環境のつながりを学びます。",
+          "keywords": [
+            "海洋",
+            "生物多様性",
+            "干潟",
+            "藻場",
+            "サンゴ礁"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/nature/biodic/kaiyo-hozen/guideline/05-2.html"
+            }
+          ]
         }
       ]
     }
