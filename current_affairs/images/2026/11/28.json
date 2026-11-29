@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 4,
+  "question_count": 6,
   "related_count": 8,
-  "image_count": 10,
+  "image_count": 12,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -201,6 +201,44 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20261128-005",
+      "images": [
+        {
+          "id": "20261128-005-I01",
+          "type": "photo",
+          "title": "遠隔操作ロボット",
+          "caption": "資料写真：米国で遠隔操作ロボットの試験をする様子。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%27Johnny_Five%27_keeps_9th_CST_members_out_of_hot_zone%2C_Cal_Guard_pilot_program_tests_robot_for_chemical%2C_biological%2C_radiological%2C_nuclear_response_151111-A-AB123-003.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%27Johnny_Five%27_keeps_9th_CST_members_out_of_hot_zone,_Cal_Guard_pilot_program_tests_robot_for_chemical,_biological,_radiological,_nuclear_response_151111-A-AB123-003.jpg",
+          "credit": "Brandon Honig / U.S. Army",
+          "license": "Public domain (U.S. Government)",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Army",
+          "usage_notes": "出典・撮影者を表示し、米政府による推薦を示唆しない。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261128-006",
+      "images": [
+        {
+          "id": "20261128-006-I01",
+          "type": "photo",
+          "title": "水族館の海の生き物",
+          "caption": "資料写真：米国の水族館にある、海の生き物を展示した水槽。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Large_aquarium_in_the_%22Coral_Reef%22_habitat_in_the_Florida_Aquarium_in_Tampa%2C_Florida%2C_on_13_January_2025_%2802%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Large_aquarium_in_the_%22Coral_Reef%22_habitat_in_the_Florida_Aquarium_in_Tampa,_Florida,_on_13_January_2025_(02).jpg",
+          "credit": "MatthewHoobin",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "usage_notes": "CC0。出典と撮影者を表示。"
+        }
+      ],
+      "related": []
     }
   ]
 }
