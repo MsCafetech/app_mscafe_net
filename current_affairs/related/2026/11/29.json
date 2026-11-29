@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "language": "ja",
   "question_count": 4,
-  "related_count": 14,
+  "related_count": 20,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -56,6 +56,40 @@
             {
               "name": "海上保安庁",
               "url": "https://www.kaiho.mlit.go.jp/questions/situgi/faq16.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-001-R04",
+          "relation_type": "question",
+          "title": "南大西洋と南アメリカの地理",
+          "description": "フォークランド諸島（しょとう）は、南アメリカ大陸の南のはしより東側の南大西洋にあります。南アメリカ大陸の南部にはアルゼンチンがあります。地図で大陸と諸島の位置関係を確かめてみましょう。",
+          "relationship": "ニュースの舞台を世界地図で捉える",
+          "keywords": [
+            "南大西洋と南アメリカの地理",
+            "南アメリカ大陸と南大西洋、諸島の位置"
+          ],
+          "sources": [
+            {
+              "name": "防衛研究所",
+              "url": "https://www.nids.mod.go.jp/publication/falkland/pdf/013.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-001-R05",
+          "relation_type": "question",
+          "title": "石油資源と日本のエネルギー",
+          "description": "日本はエネルギー源となる原油の多くを海外から輸入（ゆにゅう）しています。資源エネルギー庁の資料では、2024年の原油輸入先のうち、中東地域が約95％をしめていました。安定して資源を手に入れることは、日本にとって大切です。",
+          "relationship": "沖合の石油開発からエネルギーの利用を考える",
+          "keywords": [
+            "石油資源と日本のエネルギー",
+            "日本の石油の輸入と発電・輸送での利用"
+          ],
+          "sources": [
+            {
+              "name": "資源エネルギー庁",
+              "url": "https://www.enecho.meti.go.jp/about/pamphlet/pdf/energy_in_japan2025.pdf"
             }
           ]
         }
@@ -112,6 +146,48 @@
             {
               "name": "大阪府柏原市",
               "url": "https://www.city.kashiwara.lg.jp/docs/2020101900038/"
+            }
+          ]
+        },
+        {
+          "id": "20261129-002-R04",
+          "relation_type": "question",
+          "title": "地方自治と条例",
+          "description": "条例（じょうれい）は、地方議会で話し合い、決められる地域のきまりです。例えば奈良市は、まちをきれいにするため、空き缶などのポイ捨てを防ぐ条例を定めています。",
+          "relationship": "自治体が地域のルールを定める仕組みを知る",
+          "keywords": [
+            "地方自治と条例",
+            "条例の意味と議会の議決との関係"
+          ],
+          "sources": [
+            {
+              "name": "政府広報オンライン",
+              "url": "https://www.gov-online.go.jp/useful/article/201602/img/000815495.pdf"
+            },
+            {
+              "name": "奈良市",
+              "url": "https://www.city.nara.lg.jp/site/ordinance/7607.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-002-R05",
+          "relation_type": "question",
+          "title": "青森県と津軽平野",
+          "description": "板柳町（いたやなぎまち）は青森県西部の津軽（つがる）地方にあります。町の西には岩木川（いわきがわ）が流れ、平らな土地が広がっています。岩木川は津軽平野を北に流れ、日本海に注ぎます。",
+          "relationship": "板柳町のある青森県の地理を学ぶ",
+          "keywords": [
+            "青森県と津軽平野",
+            "津軽平野の位置と岩木川、農業との関係"
+          ],
+          "sources": [
+            {
+              "name": "板柳町",
+              "url": "https://www.town.itayanagi.aomori.jp/about/about/"
+            },
+            {
+              "name": "国土交通省",
+              "url": "https://www.thr.mlit.go.jp/aomori/river/related/thinks/qa.html"
             }
           ]
         }
@@ -187,6 +263,23 @@
               "url": "https://www.ndl.go.jp/modern/cha1/description03.html"
             }
           ]
+        },
+        {
+          "id": "20261129-003-R05",
+          "relation_type": "question",
+          "title": "和紙と歴史資料の保存",
+          "description": "和紙は、昔の文書などを残すための修復（しゅうふく）にも使われます。例えば、破（やぶ）れた部分を和紙でつくろったり、裏（うら）から和紙をはって強くしたりします。資料に合った種類や厚さを選ぶことが大切です。",
+          "relationship": "見つかった和紙の史料から記録を伝える工夫を学ぶ",
+          "keywords": [
+            "和紙と歴史資料の保存",
+            "和紙の原料・製法と古文書の保存方法"
+          ],
+          "sources": [
+            {
+              "name": "国立国会図書館",
+              "url": "https://www.ndl.go.jp/file/preservation/iflapac/pac_faq_wasi_shuhuku.pdf"
+            }
+          ]
         }
       ]
     },
@@ -258,6 +351,23 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/nature/kisho/tansuigyo/index.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-004-R05",
+          "relation_type": "question",
+          "title": "生物多様性と生態系",
+          "description": "生物多様性（せいぶつたようせい）とは、生き物の種類や、それぞれの生き物に違いがあることなどを表します。森や川のような、さまざまな生き物が関わり合う生態系（せいたいけい）の多様さも含まれます。",
+          "relationship": "ドジョウの保全から生き物のつながりを考える",
+          "keywords": [
+            "生物多様性と生態系",
+            "生物多様性の意味と生息環境保全の重要性"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/nature/biodic/kaiyo-hozen/guideline/05-1.html"
             }
           ]
         }
