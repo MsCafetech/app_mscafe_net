@@ -4,7 +4,7 @@
   "language": "ja",
   "question_count": 4,
   "related_count": 5,
-  "image_count": 6,
+  "image_count": 7,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -46,7 +46,21 @@
     },
     {
       "question_id": "20261129-002",
-      "images": [],
+      "images": [
+        {
+          "id": "20261129-002-I01",
+          "type": "photo",
+          "title": "投票箱の例",
+          "caption": "資料写真：選挙などで投票用紙を入れる箱の例。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tiobox_transparent_plastic_ballot_box.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tiobox_transparent_plastic_ballot_box.jpg",
+          "credit": "Topjur01",
+          "license": "Public domain",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Tiobox_transparent_plastic_ballot_box.jpg",
+          "usage_notes": "作者がパブリックドメインとして公開。出典と作者を表示。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261129-002-R02",
