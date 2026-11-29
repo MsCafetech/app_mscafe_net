@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-16",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 8,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261016-001",
@@ -70,6 +70,24 @@
             {
               "name": "文化庁",
               "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/"
+            }
+          ]
+        },
+        {
+          "id": "20261016-003-R02",
+          "relation_type": "answer",
+          "title": "日本海側の気候と季節風",
+          "description": "冬には大陸から冷たい季節風（きせつふう）が日本海をわたり、海から水蒸気（すいじょうき）を受け取って雪雲を作ります。雪雲が山にぶつかると、日本海側の山沿いを中心に雪が多くなります。",
+          "relationship": "日本海に面する地域の冬の天気を学ぶ。",
+          "keywords": [
+            "日本海",
+            "季節風",
+            "雪"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/cpd/j_climate/tohoku/winter.html"
             }
           ]
         }
@@ -141,6 +159,52 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/policy/hakusyo/r08/html/hj26020301.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261016-004",
+      "related": [
+        {
+          "id": "20261016-004-R01",
+          "relation_type": "answer",
+          "title": "豊臣秀吉と天下統一",
+          "description": "豊臣秀吉（とよとみひでよし）は、大坂城を築（きず）いて全国統一を進め、1590年に成しとげました。土地の面積や収穫量（しゅうかくりょう）を同じ基準で調べる太閤検地（たいこうけんち）も行いました。",
+          "relationship": "大坂城を築いた秀吉の政治を学ぶ。",
+          "keywords": [
+            "豊臣秀吉",
+            "全国統一",
+            "太閤検地"
+          ],
+          "sources": [
+            {
+              "name": "東京外国語大学",
+              "url": "https://www.tufs.ac.jp/documents/institutions/ojec/materials/jsl/japanese-history/japanese_904.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261016-006",
+      "related": [
+        {
+          "id": "20261016-006-R01",
+          "relation_type": "question",
+          "title": "人口減少と地域の交通",
+          "description": "地域の鉄道や路線バスは、住民の移動を支えています。しかし、人口の減少や自家用車の普及（ふきゅう）などで利用者が減る一方、運転手不足も深刻（しんこく）になり、交通を維持（いじ）することが難しくなっています。",
+          "relationship": "公共交通を確保する背景にある課題を学ぶ。",
+          "keywords": [
+            "人口減少",
+            "地域交通",
+            "路線バス"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/statistics/file000004/html/n1213000.html"
             }
           ]
         }
