@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 8,
-  "image_count": 11,
+  "question_count": 6,
+  "related_count": 9,
+  "image_count": 14,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -200,7 +200,21 @@
     },
     {
       "question_id": "20261129-006",
-      "images": [],
+      "images": [
+        {
+          "type": "photo",
+          "is_reference": true,
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+          "title": "台湾の原子力発電所",
+          "caption": "資料写真：台湾の馬鞍山原子力発電所を海岸から見た様子。2012年撮影。",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Maanshan_nuclear_power_plant.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Maanshan_nuclear_power_plant.jpg",
+          "credit": "Sgroey",
+          "id": "20261129-006-I01"
+        }
+      ],
       "related": [
         {
           "related_id": "20261129-006-R01",
@@ -217,6 +231,44 @@
               "license": "Public domain (USGS)",
               "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Interior-USGS",
               "usage_notes": "写真の出典と撮影者を表示。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-003",
+      "images": [
+        {
+          "type": "photo",
+          "is_reference": true,
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+          "title": "和紙を作る様子",
+          "caption": "資料写真：越前和紙を作る様子。",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Echizen_washi_image.01.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Echizen_washi_image.01.jpg",
+          "credit": "UFshio",
+          "id": "20261129-003-I01"
+        }
+      ],
+      "related": [
+        {
+          "related_id": "20261129-003-R05",
+          "images": [
+            {
+              "type": "photo",
+              "is_reference": true,
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。",
+              "title": "和紙を作る様子",
+              "caption": "資料写真：越前和紙を作る様子。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Echizen_washi_image.01.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Echizen_washi_image.01.jpg",
+              "credit": "UFshio",
+              "id": "20261129-003-R05-I01"
             }
           ]
         }
