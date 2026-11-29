@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 9,
-  "image_count": 14,
+  "question_count": 7,
+  "related_count": 12,
+  "image_count": 19,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -140,7 +140,21 @@
     },
     {
       "question_id": "20261129-005",
-      "images": [],
+      "images": [
+        {
+          "id": "20261129-005-I01",
+          "type": "satellite",
+          "title": "宇宙から見たギザの遺跡",
+          "caption": "資料写真：国際宇宙ステーションから見たエジプトのギザのピラミッド。ニュースの遺跡とは別の場所です。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Space_Station_view_of_the_Pyramids_at_Giza_%281842%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Space_Station_view_of_the_Pyramids_at_Giza_(1842).jpg",
+          "credit": "NASA / Johnson Space Center",
+          "license": "Public domain (NASA)",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+          "usage_notes": "NASAの資料画像。出典を表示し、NASAの推薦を示唆しない。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261129-005-R01",
@@ -193,6 +207,24 @@
               "license": "Public domain (NASA)",
               "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
               "usage_notes": "出典を示し、NASAによる推奨を示唆しない。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-005-R03",
+          "images": [
+            {
+              "id": "20261129-005-R03-I01",
+              "type": "satellite",
+              "title": "宇宙から見たギザの遺跡",
+              "caption": "資料写真：国際宇宙ステーションから見たエジプトのギザのピラミッド。ニュースの遺跡とは別の場所です。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Space_Station_view_of_the_Pyramids_at_Giza_%281842%29.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Space_Station_view_of_the_Pyramids_at_Giza_(1842).jpg",
+              "credit": "NASA / Johnson Space Center",
+              "license": "Public domain (NASA)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+              "usage_notes": "NASAの資料画像。出典を表示し、NASAの推薦を示唆しない。"
             }
           ]
         }
@@ -269,6 +301,62 @@
               "source_url": "https://commons.wikimedia.org/wiki/File:Echizen_washi_image.01.jpg",
               "credit": "UFshio",
               "id": "20261129-003-R05-I01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-007",
+      "images": [
+        {
+          "id": "20261129-007-I01",
+          "type": "photo",
+          "title": "運転免許試験のコース",
+          "caption": "資料写真：埼玉県の運転免許センターにある試験コース。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+          "credit": "tokorokoko",
+          "license": "Public domain",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+          "usage_notes": "作者がパブリックドメインとして公開。作者と出典を表示。"
+        }
+      ],
+      "related": [
+        {
+          "related_id": "20261129-007-R01",
+          "images": [
+            {
+              "id": "20261129-007-R01-I01",
+              "type": "photo",
+              "title": "運転免許試験のコース",
+              "caption": "資料写真：埼玉県の運転免許センターにある試験コース。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+              "credit": "tokorokoko",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+              "usage_notes": "作者がパブリックドメインとして公開。作者と出典を表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261129-007-R02",
+          "images": [
+            {
+              "id": "20261129-007-R02-I01",
+              "type": "photo",
+              "title": "運転免許試験のコース",
+              "caption": "資料写真：埼玉県の運転免許センターにある試験コース。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+              "credit": "tokorokoko",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Driving_Test_Course_-_Saitama_Prefectural_Driver%27s_License_Center.jpg",
+              "usage_notes": "作者がパブリックドメインとして公開。作者と出典を表示。"
             }
           ]
         }
