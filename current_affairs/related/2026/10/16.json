@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-16",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261016-001",
@@ -47,6 +47,100 @@
             {
               "name": "農林水産省・食品ロス・食品リサイクル",
               "url": "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261016-003",
+      "related": [
+        {
+          "id": "20261016-003-R01",
+          "relation_type": "question",
+          "title": "伝統的建造物群保存地区",
+          "description": "伝統的建造物群（でんとうてきけんぞうぶつぐん）保存地区は、昔からの建物がまとまって残る町並みや集落を、周りの環境とともに守るための地区です。市町村が地区を定め、国は申し出を受けて、特に価値の高い地区を重要伝統的建造物群保存地区に選びます。",
+          "relationship": "舞鶴市吉原の町並みを守る制度を学ぶ。",
+          "keywords": [
+            "町並み",
+            "文化財",
+            "保存地区"
+          ],
+          "sources": [
+            {
+              "name": "文化庁",
+              "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261016-005",
+      "related": [
+        {
+          "id": "20261016-005-R01",
+          "relation_type": "question",
+          "title": "無形文化財と伝統技術",
+          "description": "無形文化財（むけいぶんかざい）は、演劇（えんげき）や音楽、工芸技術（こうげいぎじゅつ）など、人が身につけて伝える「わざ」です。国は特に重要なものを指定し、その技を受けつぐ人や団体を認定して、伝承（でんしょう）を支えています。",
+          "relationship": "立花などの技術を守り、次の世代に伝える制度を学ぶ。",
+          "keywords": [
+            "無形文化財",
+            "伝統技術",
+            "継承"
+          ],
+          "sources": [
+            {
+              "name": "文化庁",
+              "url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/mukei/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261016-007",
+      "related": [
+        {
+          "id": "20261016-007-R01",
+          "relation_type": "question",
+          "title": "輸送手段の組み合わせ",
+          "description": "荷物をトラックだけで運ぶ方法から、鉄道や船を使う方法に切りかえることをモーダルシフトといいます。鉄道や船の利用を進めることで、荷物を運ぶときに環境（かんきょう）にかかる負担を減らすことにつながります。",
+          "relationship": "中継輸送とあわせて、物流を続けるための輸送方法を学ぶ。",
+          "keywords": [
+            "モーダルシフト",
+            "鉄道",
+            "船",
+            "物流"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/seisakutokatsu/freight/modalshift.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261016-008",
+      "related": [
+        {
+          "id": "20261016-008-R01",
+          "relation_type": "question",
+          "title": "ごみの処理と最終処分場",
+          "description": "集められたごみは、燃（も）やす処理や、資源として使える物の選別（せんべつ）などを受けます。資源として利用できないものなどは最終処分（さいしゅうしょぶん）されます。ごみを減らし、使える物をくり返し使うことは、処分する量を減らすことにもつながります。",
+          "relationship": "リユースと、ごみを減らすことの意味を学ぶ。",
+          "keywords": [
+            "ごみ",
+            "焼却",
+            "最終処分",
+            "資源"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/policy/hakusyo/r08/html/hj26020301.html"
             }
           ]
         }
