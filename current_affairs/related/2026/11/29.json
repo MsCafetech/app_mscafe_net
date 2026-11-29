@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261129-001",
@@ -22,6 +22,62 @@
             {
               "name": "国際海洋法裁判所",
               "url": "https://www.itlos.org/en/main/the-tribunal/the-tribunal/"
+            }
+          ]
+        },
+        {
+          "id": "20261129-001-R02",
+          "relation_type": "answer",
+          "title": "排他的経済水域と漁業",
+          "description": "排他的経済水域（はいたてきけいざいすいいき）は、海岸付近の基準の線から最大200海里まで設けられる海域です。沿岸国（えんがんこく）は、魚などの資源を管理する権利を持ちます。ほかの国の船も航行できます。",
+          "relationship": "海の利用に関する条約から資源の管理へ",
+          "keywords": [
+            "排他的経済水域と漁業",
+            "排他的経済水域の範囲と沿岸国の資源に関する権利"
+          ],
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/files/000243495.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261129-002",
+      "related": [
+        {
+          "id": "20261129-002-R01",
+          "relation_type": "question",
+          "title": "地方議会と首長の役割",
+          "description": "地方自治では、住民が選挙で議員と首長（しゅちょう）を選びます。議会は予算や条例（じょうれい）などを話し合って決め、首長は決められた内容に基づいて行政を進めます。",
+          "relationship": "町議会の解散から地方自治の仕組みを学ぶ",
+          "keywords": [
+            "地方議会と首長の役割",
+            "地方議会と首長の役割、住民による直接選挙"
+          ],
+          "sources": [
+            {
+              "name": "静岡市議会",
+              "url": "https://www.city.shizuoka.lg.jp/gikai/s006672.html"
+            }
+          ]
+        },
+        {
+          "id": "20261129-002-R02",
+          "relation_type": "question",
+          "title": "青森県のりんご栽培",
+          "description": "青森県は、りんごの生産がさかんな地域です。農林水産省の資料によると、全国のりんごの出荷量の約６割を青森県がしめています。りんごには「ふじ」などの品種があります。",
+          "relationship": "ニュースの舞台から地域の農業に発展する",
+          "keywords": [
+            "青森県のりんご栽培",
+            "青森県におけるりんご栽培と気候・土地利用"
+          ],
+          "sources": [
+            {
+              "name": "農林水産省",
+              "url": "https://www.maff.go.jp/tohoku/seisan/kazyu/attach/pdf/index-44.pdf"
             }
           ]
         }
@@ -66,6 +122,23 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/policy/kenkyu/special/houkoku/data_h27/pdf/4RF-1302.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261129-004-R02",
+          "relation_type": "question",
+          "title": "絶滅危惧種とレッドリスト",
+          "description": "絶滅危惧種（ぜつめつきぐしゅ）とは、絶滅のおそれがある生き物のことです。環境省（かんきょうしょう）のレッドリストは、日本の野生生物を対象に、専門家が絶滅の危険度を調べてまとめた一覧です。",
+          "relationship": "生存の可能性が報告された魚から生物保全を考える",
+          "keywords": [
+            "絶滅危惧種とレッドリスト",
+            "レッドリストの目的と絶滅危惧の区分"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/nature/kisho/hozen/redlist/"
             }
           ]
         }
