@@ -36,7 +36,8 @@
   ]
 }
 ```
-上は構造例（空値、question_count は実データに置換する）。category: politics, international, economy, society, environment, science, space, geography, history_culture, sports。difficulty: 1～3。correct_index: 0～3。question_type: current_affairs または related_knowledge（時事ニュース収集タスクの新規問題は current_affairs）。
+上は構造例（空値、question_count は実データに置換する）。category: politics, international, economy, society, environment, science, biology, medicine, space, geography, history_culture, sports（12分野）。difficulty: 1～3。correct_index: 0～3。question_type: current_affairs または related_knowledge（時事ニュース収集タスクの新規問題は current_affairs）。
+- category は1問に1つ、ニュースの主題で選ぶ。biology（生物）= 生き物そのもの（生態・行動・新種・進化・遺伝やゲノム・病気と関係しない体のしくみ・化石）。medicine（医学・医療）= 人の病気・健康（原因・診断・治療・薬・ワクチン・再生医療、人の感染症の流行や予防、医療制度・医療保険・臓器移植）。science（科学）= 物理・化学・地学・気象・技術。生き物を材料や道具に使う技術は science。environment（環境）= 気候変動・汚染・廃棄物、自然保護・外来種対策・野生生物の保全や被害対策。生き物の生態そのものなら biology。society（社会）= 医療が背景にとどまる事件・事故・福祉・介護など。公害の対策・歴史は environment、被害者の診断・治療・健康調査は medicine。動物の感染症の発生と防疫は society、病原体の研究は biology。詳細と例は plan/jijiq/README.md 25章。
 
 manifest:
 ```json
