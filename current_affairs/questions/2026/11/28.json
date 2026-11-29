@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 2,
+  "question_count": 3,
   "questions": [
     {
       "id": "20261128-001",
@@ -59,6 +59,40 @@
         {
           "name": "石川テレビ（FNN）",
           "url": "https://www.fnn.jp/articles/-/1161323"
+        }
+      ]
+    },
+    {
+      "id": "20261128-003",
+      "news_date": "2026-11-28",
+      "category": "international",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "ガザ地区の復興（ふっこう）に向け日本が協力",
+      "news_summary": "日本とガザ行政国民委員会が協力覚書を交わした。",
+      "question": "日本は、パレスチナのガザ地区をめぐる話し合いに参加し、現地の行政（ぎょうせい）を担（にな）う委員会と、協力を進める覚書（おぼえがき）を交わしました。\n\nガザ地区が面している海はどれですか。",
+      "choices": [
+        "地中海",
+        "日本海",
+        "黒海",
+        "紅海（こうかい）"
+      ],
+      "correct_index": 0,
+      "explanation": "ガザ地区は、西アジアにあるパレスチナの地域で、地中海の東側に面しています。日本は、現地の行政を担う委員会との協力を進めています。地図でガザ地区や周辺の国々の位置を確かめましょう。",
+      "keywords": [
+        "パレスチナ",
+        "ガザ地区",
+        "国際協力",
+        "復興"
+      ],
+      "sources": [
+        {
+          "name": "テレビ朝日",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000551189.html"
+        },
+        {
+          "name": "外務省",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/data/zyoukyou/ngo_m/middle_e/palestine/pdfs/120227_01.pdf"
         }
       ]
     }
