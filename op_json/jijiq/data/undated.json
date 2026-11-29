@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 659,
+  "count": 661,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -6767,6 +6767,37 @@
       "first_collected_at": "2026-11-27T15:40:24+09:00"
     },
     {
+      "id": "4c24ae0831ed8dc5527ae4e1b328a6f8ce30f16b0a301f8d4a651f19a2004c6a",
+      "source_id": "utokyo",
+      "publisher_id": "utokyo",
+      "source_name": "東京大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "Articles | The University of Tokyo",
+      "discovery_title": "English",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.u-tokyo.ac.jp/focus/en/articles/",
+      "discovered_url": "https://www.u-tokyo.ac.jp/focus/en/articles/",
+      "summary": null,
+      "body": null,
+      "body_chars": 33,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown",
+        "body_not_confirmed"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:25:02+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:25:02+09:00"
+    },
+    {
       "id": "4c80881403fd205420a46cf020011a78e549ecc5a428dd5acff619caf3532e0c",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -7257,6 +7288,37 @@
       "collected_at": "2026-11-29T12:33:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:20+09:00"
+    },
+    {
+      "id": "5488f7b1b0cc239554629db9b7c585b48cc36dbdd7ff0145c5145fe1bf086a4e",
+      "source_id": "utokyo",
+      "publisher_id": "utokyo",
+      "source_name": "東京大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "Articles",
+      "discovery_title": "別ウィンドウで開く",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/feed.rdf",
+      "discovered_url": "https://www.u-tokyo.ac.jp/focus/ja/articles/feed.rdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown",
+        "body_not_confirmed"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:25:04+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:25:04+09:00"
     },
     {
       "id": "54cb0a91de2a643e410b4aea7d4630642e349fa37419be55883ea1ecbdd52772",

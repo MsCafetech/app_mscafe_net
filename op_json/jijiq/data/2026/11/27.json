@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-11-27",
-  "count": 1634,
+  "count": 1639,
   "articles": [
     {
       "id": "003277948e3796b95cf16e5930a03f9ee92d1ff2a4f78a3c6bfd038e488a8998",
@@ -7070,6 +7070,36 @@
       "first_collected_at": "2026-11-27T18:10:28+09:00"
     },
     {
+      "id": "2963420f63500912228dcb9f7dd436971691d63eb0914073e1091c19bb0b14e2",
+      "source_id": "kyotou",
+      "publisher_id": "kyotou",
+      "source_name": "京都大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "機械学習によりオンチップ血管網の形成と遺伝子発現の変化を対応付け ―血管網の形態の変化と細胞機能の相関を解明―",
+      "discovery_title": "研究成果 公開日 2026年11月27日 機械学習によりオンチップ血管網の形成と遺伝子発現の変化を対応付け―血管網の形態の変化と細胞機能の相関を解明―",
+      "published_at": "2026-11-27",
+      "publication_day": "2026-11-27",
+      "updated_at": null,
+      "url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261127",
+      "discovered_url": "https://www.t.kyoto-u.ac.jp/ja/research/topics/20261127",
+      "summary": null,
+      "body": null,
+      "body_chars": 815,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:24:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:24:53+09:00"
+    },
+    {
       "id": "29a551512b260a2e12adebe91629ca73d81b57c0f779c9dc820f4d6ac5774c2f",
       "source_id": "tokyo_np",
       "publisher_id": "tokyo_np",
@@ -8509,6 +8539,34 @@
       "collected_at": "2026-11-27T15:22:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:22:19+09:00"
+    },
+    {
+      "id": "32cadd7d646553418ea8011defd33008b5d5cd6ccae600a233fdec07a8126e4a",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "岩石の結晶方位から粒子境界まで、顕微鏡動画で一括解析 ―高価な分析装置に頼らない新しい岩石組織解析法―",
+      "discovery_title": "岩石の結晶方位から粒子境界まで、顕微鏡動画で一括解析 ―高価な分析装置に頼らない新しい岩石組織解析法―",
+      "published_at": "2026-11-27",
+      "publication_day": "2026-11-27",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261127-01-petrography.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/11/press20261127-01-petrography.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 1745,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:24:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:24:48+09:00"
     },
     {
       "id": "32dfaebb2ee8a8c263cae29df3e400ef4aee7fe3c35fc3b27ee70952580ad113",
@@ -16837,6 +16895,34 @@
       "collected_at": "2026-11-27T18:12:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T18:10:35+09:00"
+    },
+    {
+      "id": "61839461a616dc01818c17cab96523e6ab01a942b0713950db547f1495e703c5",
+      "source_id": "isct",
+      "publisher_id": "isct",
+      "source_name": "東京科学大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "高尿酸血症治療薬の種類によって腎機能の経過に違いがある可能性 | Science Tokyo - 東京科学大学",
+      "discovery_title": "2026年11月27日 高尿酸血症治療薬の種類によって腎機能の経過に違いがある可能性 プレスリリース 研究 臨床医学 Total Health Design",
+      "published_at": "2026-11-27",
+      "publication_day": "2026-11-27",
+      "updated_at": null,
+      "url": "https://www.isct.ac.jp/ja/news/pmlks2wo6ggu",
+      "discovered_url": "https://www.isct.ac.jp/ja/news/pmlks2wo6ggu",
+      "summary": null,
+      "body": null,
+      "body_chars": 4636,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:24:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:24:55+09:00"
     },
     {
       "id": "61b56185562f887dd2499448d2293215d60aa7434d86bac50cf8186e6ca4963d",
@@ -33736,6 +33822,34 @@
       "first_collected_at": "2026-11-27T15:31:29+09:00"
     },
     {
+      "id": "c440c0ae5af6a737f1baed5d11ef051850342e254c15e5c12b51808cfbba5065",
+      "source_id": "isct",
+      "publisher_id": "isct",
+      "source_name": "東京科学大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "STED型超解像顕微鏡に適した蛍光タンパク質を事前に見極める手法を開発 | Science Tokyo - 東京科学大学",
+      "discovery_title": "2026年11月27日 STED型超解像顕微鏡に適した蛍光タンパク質を事前に見極める手法を開発 プレスリリース 研究 生命理工学 基礎医学 Future Intelligence",
+      "published_at": "2026-11-27",
+      "publication_day": "2026-11-27",
+      "updated_at": null,
+      "url": "https://www.isct.ac.jp/ja/news/3hqqq7p1rnak",
+      "discovered_url": "https://www.isct.ac.jp/ja/news/3hqqq7p1rnak",
+      "summary": null,
+      "body": null,
+      "body_chars": 6458,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:24:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:24:52+09:00"
+    },
+    {
       "id": "c4ab310bbf43871af93f1aa612234a3437cf3226fbcca469130166c8c7ded59c",
       "source_id": "tvtokyo",
       "publisher_id": "tvtokyo",
@@ -37105,6 +37219,34 @@
       "collected_at": "2026-11-29T12:28:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:12+09:00"
+    },
+    {
+      "id": "d839bf82d701016d5ce287b7a50b70d06e22002b483907dfe65b84447fff19db",
+      "source_id": "isct",
+      "publisher_id": "isct",
+      "source_name": "東京科学大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "AIとロボットだけで研究が進む生命科学の研究室へ | Science Tokyo - 東京科学大学",
+      "discovery_title": "AIとロボットだけで研究が進む生命科学の研究室へ 2026年 11月27日 ニュース 研究 システム制御 情報工学 生命理工学",
+      "published_at": "2026-11-27",
+      "publication_day": "2026-11-27",
+      "updated_at": null,
+      "url": "https://www.isct.ac.jp/ja/news/d58ed279ldvz",
+      "discovered_url": "https://www.isct.ac.jp/ja/news/d58ed279ldvz",
+      "summary": null,
+      "body": null,
+      "body_chars": 2132,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:24:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:24:50+09:00"
     },
     {
       "id": "d845557d0597cb80a343042d9220c1011f0fd5edcf97ac2bf78e850f99c6eaef",
