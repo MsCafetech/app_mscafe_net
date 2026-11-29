@@ -3,8 +3,8 @@
   "date": "2026-11-28",
   "language": "ja",
   "question_count": 6,
-  "related_count": 10,
-  "image_count": 15,
+  "related_count": 11,
+  "image_count": 17,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -211,7 +211,21 @@
     },
     {
       "question_id": "20261128-004",
-      "images": [],
+      "images": [
+        {
+          "id": "20261128-004-I01",
+          "type": "photo",
+          "title": "投票箱の例",
+          "caption": "資料写真：選挙などで投票用紙を入れる箱の例。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tiobox_transparent_plastic_ballot_box.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tiobox_transparent_plastic_ballot_box.jpg",
+          "credit": "Topjur01",
+          "license": "Public domain",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Tiobox_transparent_plastic_ballot_box.jpg",
+          "usage_notes": "作者がパブリックドメインとして公開。出典と作者を表示。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261128-004-R02",
@@ -284,6 +298,24 @@
               "credit": "W. P. Hay / NOAA; Luis Fernández García による再配置",
               "license": "Public domain",
               "license_url": "https://commons.wikimedia.org/wiki/File:Callinectes_sapidus.jpg",
+              "usage_notes": "パブリックドメイン。出典と作者を表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261128-006-R03",
+          "images": [
+            {
+              "id": "20261128-006-R03-I01",
+              "type": "photo",
+              "title": "サンゴ礁の海",
+              "caption": "資料写真：サンゴ礁は海の生き物のすみかになります。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Underwater_photo_of_coral_reef.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Underwater_photo_of_coral_reef.jpg",
+              "credit": "Jerry Reid / U.S. Fish and Wildlife Service",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Underwater_photo_of_coral_reef.jpg",
               "usage_notes": "パブリックドメイン。出典と作者を表示。"
             }
           ]
