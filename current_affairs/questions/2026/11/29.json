@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 6,
+  "question_count": 7,
   "questions": [
     {
       "id": "20261129-001",
@@ -181,6 +181,40 @@
         {
           "name": "中央通訊社",
           "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx"
+        }
+      ]
+    },
+    {
+      "id": "20261129-007",
+      "news_date": "2026-11-29",
+      "category": "society",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "高齢者（こうれいしゃ）の運転技能検査に課題を追加",
+      "news_summary": "一定の違反歴がある75歳以上の運転免許更新時の技能検査に、方向変換が追加されることが決まった。",
+      "question": "警察庁（けいさつちょう）は、一定の違反歴（いはんれき）がある75歳以上の人が運転免許（うんてんめんきょ）を更新するときの実車試験に、「方向変換」という課題を追加すると決めました。\n\nこの実車試験では、主に何を確認しますか。",
+      "choices": [
+        "実際に車を運転する技能",
+        "自動車の販売価格",
+        "道路工事にかかる費用",
+        "自動車工場の生産台数"
+      ],
+      "correct_index": 0,
+      "explanation": "実車試験は、実際に車を運転して技能を確認する検査です。追加される方向変換では、ハンドルを切りながら後退し、停止後に逆方向へハンドルを切って発進する操作を行い、ペダル操作などを確認します。",
+      "keywords": [
+        "高齢化",
+        "運転免許更新",
+        "実車試験",
+        "交通安全"
+      ],
+      "sources": [
+        {
+          "name": "朝日新聞",
+          "url": "https://smart.asahi.com/v/article/ASVCV331XVCVUTIL021M.php"
+        },
+        {
+          "name": "共同通信（熊本日日新聞）",
+          "url": "https://kumanichi.com/articles/2058458"
         }
       ]
     }
