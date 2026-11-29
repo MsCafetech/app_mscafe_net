@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 657,
+  "count": 659,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -206,6 +206,35 @@
       "collected_at": "2026-11-29T12:28:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:32+09:00"
+    },
+    {
+      "id": "02d338d881c54d08190d1160dfc261000344b486edf37fd4ffb6617bdba8e1d0",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "職も地位も失った女性に、野沢直子さん「私は60歳過ぎてバイトを」",
+      "discovery_title": "職も地位も失った女性に、野沢直子さん「私は60歳過ぎてバイトを」",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVCS2T0KVCSUCVL03KM.html?iref=comtop_Topic_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVCS2T0KVCSUCVL03KM.html?iref=comtop_Topic_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-11-29T13:09:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:09:48+09:00"
     },
     {
       "id": "02fdc395e92caba7ee80d2bed22294d53bce2956512671d5063e8658251db000",
@@ -1374,6 +1403,37 @@
       "collected_at": "2026-11-29T12:37:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:41+09:00"
+    },
+    {
+      "id": "0f2a5e976277366296b6c4038088e4a7844560a0f1cd447b92e8104ab2f8f0a5",
+      "source_id": "utokyo",
+      "publisher_id": "utokyo",
+      "source_name": "東京大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "Articles | 東京大学",
+      "discovery_title": "Articles",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/",
+      "discovered_url": "https://www.u-tokyo.ac.jp/focus/ja/articles/",
+      "summary": null,
+      "body": null,
+      "body_chars": 52,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown",
+        "body_not_confirmed"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-29T13:07:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-29T13:07:49+09:00"
     },
     {
       "id": "0f68b3ec1de3692bfa5804ece4cc0ca7bb2c3b00f9e458122deaa0123a080e30",
