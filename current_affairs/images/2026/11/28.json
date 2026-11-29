@@ -4,11 +4,25 @@
   "language": "ja",
   "question_count": 4,
   "related_count": 8,
-  "image_count": 8,
+  "image_count": 10,
   "questions": [
     {
       "question_id": "20261128-001",
-      "images": [],
+      "images": [
+        {
+          "id": "20261128-001-I01",
+          "type": "photo",
+          "title": "平和を願う折り鶴",
+          "caption": "資料写真：平和を願って折られた千羽鶴。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Origami_%28AM_1996.22.1-2%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Origami_(AM_1996.22.1-2).jpg",
+          "credit": "Auckland Museum",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "usage_notes": "Auckland Museum、出典、ライセンスを表示し、変更時は明記。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261128-001-R01",
@@ -68,7 +82,21 @@
     },
     {
       "question_id": "20261128-003",
-      "images": [],
+      "images": [
+        {
+          "id": "20261128-003-I01",
+          "type": "photo",
+          "title": "ガザの人々に向けた支援物資",
+          "caption": "資料写真：2025年、ガザの人々への支援物資を運ぶトラック。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Humanitarian_aid_at_the_Kissufim_Crossing_Point_%289434243%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Humanitarian_aid_at_the_Kissufim_Crossing_Point_(9434243).jpg",
+          "credit": "U.S. Army / Staff Sgt. Michael Ito",
+          "license": "Public domain (U.S. Government)",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Army",
+          "usage_notes": "米陸軍の職務上の写真。出典・撮影者を表示し、米政府による推薦を示唆しない。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261128-003-R02",
