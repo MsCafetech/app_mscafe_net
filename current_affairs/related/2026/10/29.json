@@ -128,8 +128,107 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20261029-004",
+      "related": [
+        {
+          "id": "20261029-004-R01",
+          "relation_type": "answer",
+          "title": "植物と菌の共生",
+          "description": "異なる種類の生き物が密接（みっせつ）に関わって生活することを共生といいます。植物の根と共生する菌根菌（きんこんきん）の中には、土から養分を取りこむのを助け、代わりに植物が作った物質を受け取るものがいます。",
+          "relationship": "森林の地下で見つかった、植物と菌のつながりを学びます。",
+          "keywords": [
+            "共生",
+            "菌根菌",
+            "植物",
+            "養分"
+          ],
+          "sources": [
+            {
+              "name": "理化学研究所",
+              "url": "https://www.riken.jp/research/labs/csrs/riken_cambridge_join_crop_symbiosis/index.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-004-R02",
+          "relation_type": "question",
+          "title": "菌類（きんるい）と分解者",
+          "description": "森に落ちた葉や枯（か）れた枝（えだ）は、菌類などによって分解されます。分解された物質は土に戻り、植物の成長にも役立ちます。菌類は植物との共生だけでなく、森林の物質のめぐりを支える役割も担（にな）っています。",
+          "relationship": "森林にすむ菌の、共生とは別の働きを学びます。",
+          "keywords": [
+            "菌類",
+            "分解者",
+            "落ち葉",
+            "森林"
+          ],
+          "sources": [
+            {
+              "name": "森林総合研究所",
+              "url": "https://www.ffpri.go.jp/research/saizensen/2021/20210804-01.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-004-R03",
+          "relation_type": "question",
+          "title": "DNAを使った生き物の調査",
+          "description": "DNAは生き物の遺伝情報（いでんじょうほう）を含（ふく）む物質です。土や植物の根の周りにあるDNAを調べると、そこにどのような微生物（びせいぶつ）がいるかを調べる手がかりになります。森林の地下の生き物のつながりを知る研究にも利用されています。",
+          "relationship": "森林地下の微生物を調べるために使われたDNAの役割を学びます。",
+          "keywords": [
+            "DNA",
+            "微生物",
+            "土壌",
+            "調査"
+          ],
+          "sources": [
+            {
+              "name": "理化学研究所",
+              "url": "https://www.riken.jp/press/2026/20260520_4/index.html"
+            }
+          ]
+        },
+        {
+          "id": "20261029-004-R04",
+          "relation_type": "question",
+          "title": "食物連鎖（しょくもつれんさ）と生態系",
+          "description": "森では植物が光を使って養分を作り、それを動物が食べ、さらに別の動物が食べるなどのつながりがあります。この食べる・食べられる関係を食物連鎖といいます。生物どうしは、周りの水や空気などとも関わりながら、生態系（せいたいけい）を形作っています。",
+          "relationship": "森林の生き物どうしのつながりを、食べ物の面から考えます。",
+          "keywords": [
+            "食物連鎖",
+            "生産者",
+            "消費者",
+            "森林"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://kyushu.env.go.jp/earth/mat/data/m_2_1_5/m_2_1_5e.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261029-004-R05",
+          "relation_type": "question",
+          "title": "生物多様性とすみか",
+          "description": "森林や川、干潟（ひがた）などには、それぞれ異なる環境（かんきょう）があります。さまざまな環境に多くの種類の生き物がくらすことは、生物多様性（せいぶつたようせい）の一面です。森林の生き物を守るには、すみかとなる環境を保つことが大切です。",
+          "relationship": "森林の生物のつながりから、生き物のすみかを守る意味を考えます。",
+          "keywords": [
+            "生物多様性",
+            "森林",
+            "生息環境"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/policy/hakusyo/h22/html/hj10010301.html"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 2,
-  "related_count": 6
+  "question_count": 3,
+  "related_count": 11
 }
