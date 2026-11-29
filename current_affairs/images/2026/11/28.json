@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-28",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 4,
-  "image_count": 4,
+  "question_count": 4,
+  "related_count": 8,
+  "image_count": 8,
   "questions": [
     {
       "question_id": "20261128-001",
@@ -85,6 +85,90 @@
               "license": "Public domain (NASA)",
               "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
               "usage_notes": "NASAによる画像。出典とNASAのクレジットを表示し、NASAの推薦を示唆しない。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261128-003-R03",
+          "images": [
+            {
+              "id": "20261128-003-R03-I01",
+              "type": "photo",
+              "title": "ユニセフによる人道支援",
+              "caption": "資料写真：ウクライナのドネツクで、ユニセフが子どものいる家族に水や衛生用品を届ける様子。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Humanitarian_Aid_in_Donetsk_%2816704002875%29.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Humanitarian_Aid_in_Donetsk_(16704002875).jpg",
+              "credit": "UNICEF Ukraine / Aleksey Filippov",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0/",
+              "usage_notes": "作者・出典・ライセンスを表示し、変更時は明記。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-002",
+      "images": [],
+      "related": [
+        {
+          "related_id": "20261128-002-R01",
+          "images": [
+            {
+              "id": "20261128-002-R01-I01",
+              "type": "diagram",
+              "title": "日本付近のプレート",
+              "caption": "資料図：日本付近のプレートとその境界。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Tectonic_plates_under_Japan.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Tectonic_plates_under_Japan.png",
+              "credit": "Moberg",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+              "usage_notes": "作者がパブリックドメインに提供。出典を表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261128-002-R02",
+          "images": [
+            {
+              "id": "20261128-002-R02-I01",
+              "type": "satellite",
+              "title": "能登半島の衛星画像",
+              "caption": "資料画像：2024年の地震後、人工衛星から見た能登半島。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Japaneq_oli_20240117_lrg_noto_peninsula.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Japaneq_oli_20240117_lrg_noto_peninsula.jpg",
+              "credit": "Lauren Dauphin / NASA Earth Observatory / USGS",
+              "license": "Public domain (NASA)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+              "usage_notes": "出典・制作者を表示し、NASAの推薦を示唆しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261128-004",
+      "images": [],
+      "related": [
+        {
+          "related_id": "20261128-004-R02",
+          "images": [
+            {
+              "id": "20261128-004-R02-I01",
+              "type": "photo",
+              "title": "地方選挙の投票箱",
+              "caption": "資料写真：2005年の大阪市長選挙で使われた投票箱。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Osaka_Mayoral_Election_ballot_box_20051127.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_Mayoral_Election_ballot_box_20051127.jpg",
+              "credit": "MASA",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。変更時は明示し、改変物は同一または互換ライセンスで公開。"
             }
           ]
         }
