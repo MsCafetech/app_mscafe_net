@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 10,
+  "question_count": 4,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -183,6 +183,55 @@
             {
               "name": "大阪大学",
               "url": "https://www.fbs.osaka-u.ac.jp/ja/research_results/papers/detail/174"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-004",
+      "related": [
+        {
+          "id": "20261130-004-R01",
+          "relation_type": "question",
+          "title": "３Ｒと資源循環",
+          "description": "３Ｒ（スリーアール）は、ごみや資源の使用を減らすリデュース、物をくり返し使うリユース、使い終えた物を資源として再び利用するリサイクルの３つです。資源を大切に使い、環境への負担（ふたん）を減らすことにつながります。",
+          "relationship": "化学物質を使う製品の再利用や廃棄（はいき）を考える際に、資源を循環（じゅんかん）させる方法を学びます。",
+          "keywords": [
+            "3R",
+            "資源循環",
+            "リデュース",
+            "リユース",
+            "リサイクル"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/guide/info/ecojin/scope/20210421.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-005",
+      "related": [
+        {
+          "id": "20261130-005-R01",
+          "relation_type": "question",
+          "title": "マグマと火山噴火",
+          "description": "マグマは、高い温度で岩石がとけたもので、主に地下にあります。火山の噴火（ふんか）で地表に流れ出たものや、それが冷えて固まったものを溶岩（ようがん）といいます。噴火で出る細かい固形物は火山灰（かざんばい）と呼ばれます。",
+          "relationship": "小笠原（おがさわら）の火山を作るマグマが、地表に出た後の姿を学びます。",
+          "keywords": [
+            "マグマ",
+            "噴火",
+            "溶岩",
+            "火山灰"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/funshutsubutsu.html"
             }
           ]
         }
