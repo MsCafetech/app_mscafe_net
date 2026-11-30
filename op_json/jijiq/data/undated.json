@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 662,
+  "count": 663,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -15187,6 +15187,37 @@
       "collected_at": "2026-11-29T12:35:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:08+09:00"
+    },
+    {
+      "id": "bf7042c1399eb5cf85efbd22800a3b1b8e6f2a1dddc0cc101c4d5b20f4c686d8",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "400年企業が挑む　長野発「食べるサボテン」（LBS）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6408801958112",
+      "discovered_url": "https://www.nikkei.com/video/6408801958112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown",
+        "body_not_confirmed"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-11-30T12:02:07+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-30T12:02:07+09:00"
     },
     {
       "id": "bfa5274c54a83d9296bd9feea03e327a3f306c6e341cbf806412494bc309d97b",
