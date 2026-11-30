@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 16,
+  "question_count": 9,
+  "related_count": 18,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -303,6 +303,48 @@
             {
               "name": "スイス連邦外務省",
               "url": "https://www.aboutswitzerland.eda.admin.ch/ja/chokusetsu-minshu-sei"
+            }
+          ]
+        },
+        {
+          "id": "20261130-009-R02",
+          "relation_type": "question",
+          "title": "スイスの多言語社会",
+          "description": "スイスではドイツ語、フランス語、イタリア語、ロマンシュ語の４つが公用語として使われています。地域によって主に使われる言葉が異なり、複数（ふくすう）の言語が使われる州もあります。",
+          "relationship": "国民投票を行うスイスの社会の特徴を学ぶ。",
+          "keywords": [
+            "スイス",
+            "公用語",
+            "ヨーロッパ"
+          ],
+          "sources": [
+            {
+              "name": "スイス連邦外務省",
+              "url": "https://www.aboutswitzerland.eda.admin.ch/ja/gengo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-010",
+      "related": [
+        {
+          "id": "20261130-010-R01",
+          "relation_type": "question",
+          "title": "大気汚染物質と発生源",
+          "description": "大気汚染（おせん）の原因となる物質には、二酸化窒素（ちっそ）や細かな粒子（りゅうし）などがあります。自動車や工場から出るものがあり、空気中で濃度（のうど）が高くなると人の健康や植物などに被害を与えることがあります。",
+          "relationship": "大気汚染と呼吸器への影響を調べる研究の背景を学ぶ。",
+          "keywords": [
+            "大気汚染",
+            "自動車",
+            "工場",
+            "二酸化窒素"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/policy/keizai_portal/A_basic/a13.html"
             }
           ]
         }
