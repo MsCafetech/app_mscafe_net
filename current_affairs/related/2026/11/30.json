@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 24,
+  "related_count": 26,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -298,6 +298,23 @@
               "url": "https://www.jamstec.go.jp/godac/j/godac/kaiyou/deepsea.html"
             }
           ]
+        },
+        {
+          "id": "20261130-006-R02",
+          "relation_type": "question",
+          "title": "アミノ酸とたんぱく質",
+          "description": "たんぱく質は、アミノ酸（さん）が鎖（くさり）のようにつながってできています。体の筋肉（きんにく）や内臓（ないぞう）を作る成分の一つです。",
+          "relationship": "深海の鉱物と生命の起源の理解をアミノ酸とたんぱく質に広げる",
+          "keywords": [
+            "アミノ酸とたんぱく質",
+            "アミノ酸がつながってたんぱく質を作る関係"
+          ],
+          "sources": [
+            {
+              "name": "国立健康・栄養研究所",
+              "url": "https://kennet.mhlw.go.jp/information/information/dictionary/food/ye-044"
+            }
+          ]
         }
       ]
     },
@@ -362,6 +379,23 @@
             {
               "name": "国土交通省",
               "url": "https://www.mlit.go.jp/toshi/toshi_tobou_tk_000059.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-008-R03",
+          "relation_type": "question",
+          "title": "地震の揺れと防災",
+          "description": "震度（しんど）は、ある場所での地震（じしん）のゆれの強さを表します。マグニチュードは地震そのものの規模（きぼ）を表します。同じ地震でも、場所によって震度は変わります。",
+          "relationship": "盛り土の宅地と液状化の理解を地震の揺れと防災に広げる",
+          "keywords": [
+            "地震の揺れと防災",
+            "震度とマグニチュードの違いと備え"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq27.html"
             }
           ]
         }
