@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 42,
+  "related_count": 45,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -247,6 +247,23 @@
               "url": "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html"
             }
           ]
+        },
+        {
+          "id": "20261130-003-R04",
+          "relation_type": "question",
+          "title": "魚類と四肢動物の進化",
+          "description": "肺魚（はいぎょ）は、肺を使って呼吸（こきゅう）する魚の仲間です。肺魚は、ほかの多くの魚よりも、手足を持つ四肢動物（ししどうぶつ）に近い系統（けいとう）だと考えられています。",
+          "relationship": "肺魚のあくびと進化の理解を魚類と四肢動物の進化に広げる",
+          "keywords": [
+            "魚類と四肢動物の進化",
+            "肺魚と四肢動物の系統関係"
+          ],
+          "sources": [
+            {
+              "name": "JT生命誌研究館",
+              "url": "https://www.brh.co.jp/about_seimeishi/history/pdf/annual_2023.pdf"
+            }
+          ]
         }
       ]
     },
@@ -304,6 +321,23 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/chemi/tmms/tobira/kyokyu.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-004-R04",
+          "relation_type": "question",
+          "title": "化学物質のライフサイクル管理",
+          "description": "化学物質（かがくぶっしつ）は、作るときだけでなく、製品（せいひん）として使うときや、使い終えて捨（す）てるときにも管理が必要です。国際的な枠組みでは、政府だけでなく企業（きぎょう）や研究者なども協力して取り組みます。",
+          "relationship": "化学物質の管理で国際会議の理解を化学物質のライフサイクル管理に広げる",
+          "keywords": [
+            "化学物質のライフサイクル管理",
+            "製造・使用・廃棄の各段階の対策"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/chemi/gfc.html"
             }
           ]
         }
@@ -801,6 +835,23 @@
             {
               "name": "神奈川県警察",
               "url": "https://www.police.pref.kanagawa.jp/kurashi/cyber_hanzai/mesd7023.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-012-R04",
+          "relation_type": "question",
+          "title": "人身取引と子どもの権利",
+          "description": "人身取引（じんしんとりひき）は、人をだましたり弱い立場につけ込んだりして、働くことを無理に強いるなど、不当に利用する目的で人を集めたり運んだりする行為（こうい）です。子どもを被害（ひがい）から守ることが大切です。",
+          "relationship": "国連、人身取引の被害を報告の理解を人身取引と子どもの権利に広げる",
+          "keywords": [
+            "人身取引と子どもの権利",
+            "搾取の意味と被害を受ける子どもの権利"
+          ],
+          "sources": [
+            {
+              "name": "日本ユニセフ協会",
+              "url": "https://www.unicef.or.jp/about_unicef/about_act04_06.html"
             }
           ]
         }
