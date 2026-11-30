@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 6,
+  "question_count": 7,
   "questions": [
     {
       "id": "20261130-001",
@@ -189,6 +189,36 @@
         {
           "name": "東京科学大学",
           "url": "https://www.isct.ac.jp/ja/news/npr1kn36akno"
+        }
+      ]
+    },
+    {
+      "id": "20261130-007",
+      "news_date": "2026-11-30",
+      "category": "economy",
+      "difficulty": 3,
+      "question_type": "current_affairs",
+      "news_title": "日本とUAE、原油の共同備蓄（びちく）を拡大",
+      "news_summary": "日本とUAEは日本国内にUAEの原油を保管するための設備を増やすことで合意した。",
+      "question": "日本とアラブ首長国連邦（れんぽう・UAE）は、日本国内でUAEの原油を保管するための設備（せつび）を増やすことで合意しました。日本は、原油の多くを海外から運んでいます。\n\n原油を国内にたくわえておくことは、どのような場合に特に役立ちますか。",
+      "choices": [
+        "海外からの原油の輸入（ゆにゅう）が一時的にとどこおった場合",
+        "国内の原油の使用が完全になくなった場合",
+        "海外からの原油を運ぶ必要が永久になくなった場合",
+        "日本で使う全てのエネルギーが電気だけになった場合"
+      ],
+      "correct_index": 0,
+      "explanation": "原油を海外からの輸入に多く頼る日本では、戦争や災害（さいがい）などで運べなくなると、暮らしや産業に影響が出ます。国内に原油をたくわえておけば、輸入が一時的にとどこおった場合にも供給を支えることができます。",
+      "keywords": [
+        "中東",
+        "エネルギー安全保障",
+        "輸入",
+        "国際協力"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/energy/japan-uae-agree-triple-joint-oil-stockpiling-capacity-japan-2026-11-30/"
         }
       ]
     }
