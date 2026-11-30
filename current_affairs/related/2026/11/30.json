@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 22,
+  "related_count": 24,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -258,6 +258,23 @@
               "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/funshutsubutsu.html"
             }
           ]
+        },
+        {
+          "id": "20261130-005-R02",
+          "relation_type": "question",
+          "title": "地球内部の構造",
+          "description": "地球の内部は、外側から地殻（ちかく）、マントル、核（かく）という層（そう）に分けられます。地殻の下には岩石からなるマントルがあり、さらにその内側に核があります。",
+          "relationship": "小笠原の火山とマグマの研究の理解を地球内部の構造に広げる",
+          "keywords": [
+            "地球内部の構造",
+            "地殻・マントル・核の位置関係"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/know/svd/text/chapter_1.html"
+            }
+          ]
         }
       ]
     },
@@ -457,6 +474,23 @@
             {
               "name": "日本ユニセフ協会",
               "url": "https://www.unicef.or.jp/about_unicef/about_rig_all.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-012-R02",
+          "relation_type": "question",
+          "title": "ネット上の個人情報",
+          "description": "住所や名前、学校などの情報や写真から、その人がだれか分かることがあります。ネットで知り合った人には、住所や名前を教えたり、本人が分かる写真を送ったりしないようにします。",
+          "relationship": "国連、人身取引の被害を報告の理解をネット上の個人情報に広げる",
+          "keywords": [
+            "ネット上の個人情報",
+            "住所や学校名を知らない相手に伝える危険"
+          ],
+          "sources": [
+            {
+              "name": "神奈川県警察",
+              "url": "https://www.police.pref.kanagawa.jp/kurashi/cyber_hanzai/mesd7023.html"
             }
           ]
         }
