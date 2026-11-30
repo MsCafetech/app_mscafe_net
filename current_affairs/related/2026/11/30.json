@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 29,
+  "related_count": 32,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -209,6 +209,27 @@
               "url": "https://scienceportal.jst.go.jp/newsflash/20261130_n01/"
             }
           ]
+        },
+        {
+          "id": "20261130-003-R02",
+          "relation_type": "question",
+          "title": "肺魚の特徴と分布",
+          "description": "肺魚（はいぎょ）は、肺（はい）を持つ魚の仲間です。現在の肺魚は、アフリカ、南アメリカ、オーストラリアの淡水（たんすい）の水辺にすんでいます。種類によって、えらと肺へのたより方が異（こと）なります。",
+          "relationship": "肺魚のあくびと進化の理解を肺魚の特徴と分布に広げる",
+          "keywords": [
+            "肺魚の特徴と分布",
+            "肺魚の生息地と肺・えらの使い方"
+          ],
+          "sources": [
+            {
+              "name": "東京大学総合研究博物館",
+              "url": "https://umdb.um.u-tokyo.ac.jp/dkankoub/publish_db/1995collection2/tenji_gyorui_29.html"
+            },
+            {
+              "name": "科学技術振興機構",
+              "url": "https://scienceportal.jst.go.jp/newsflash/20261130_n01/"
+            }
+          ]
         }
       ]
     },
@@ -232,6 +253,23 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/guide/info/ecojin/scope/20210421.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-004-R02",
+          "relation_type": "question",
+          "title": "化学物質の有害性と曝露",
+          "description": "化学物質（かがくぶっしつ）の影響（えいきょう）を考えるときは、物質が持つ有害性（ゆうがいせい）だけでなく、人が呼吸（こきゅう）や飲食などを通じてどれだけ取り込むかも大切です。取り込む量を減らすことは、悪い影響を受けるおそれを小さくする方法の一つです。",
+          "relationship": "化学物質の管理で国際会議の理解を化学物質の有害性と曝露に広げる",
+          "keywords": [
+            "化学物質の有害性と曝露",
+            "物質の性質と体内に入る量の違い"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/chemi/communication/yougo/11.html"
             }
           ]
         }
@@ -496,6 +534,23 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/policy/keizai_portal/A_basic/a13.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-010-R02",
+          "relation_type": "question",
+          "title": "追跡調査の仕組み",
+          "description": "追跡調査（ついせきちょうさ）は、同じ集団を長い期間にわたって調べる方法です。環境省（かんきょうしょう）のエコチル調査では、子どもの健康状態（けんこうじょうたい）などを定期的に調べ、成長にともなう変化を研究しています。",
+          "relationship": "大気汚染と子どもの健康を調査の理解を追跡調査の仕組みに広げる",
+          "keywords": [
+            "追跡調査の仕組み",
+            "同じ人を長期間調べる方法と利点"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/chemi/ceh/about/outline.html"
             }
           ]
         }
