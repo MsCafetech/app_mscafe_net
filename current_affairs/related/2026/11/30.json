@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "language": "ja",
+  "question_count": 2,
+  "related_count": 2,
+  "questions": [
+    {
+      "question_id": "20261130-001",
+      "related": [
+        {
+          "id": "20261130-001-R01",
+          "relation_type": "question",
+          "title": "温室効果と主な温室効果ガス",
+          "description": "地表があたたまると熱が赤外線（せきがいせん）として出ます。二酸化炭素やメタンなどの温室効果ガスは、その一部を吸収（きゅうしゅう）して大気をあたためます。ガスが増えすぎると、地球温暖化（おんだんか）につながります。",
+          "relationship": "温室効果ガスを減らす国際協力の背景として、ガスの働きを知る。",
+          "keywords": [
+            "温室効果",
+            "二酸化炭素",
+            "メタン"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/guide/info/ecojin/feature1/20250226.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-002",
+      "related": [
+        {
+          "id": "20261130-002-R01",
+          "relation_type": "question",
+          "title": "心臓の構造と血液の循環",
+          "description": "心臓（しんぞう）は血液を送り出すポンプです。心臓と肺（はい）の間を血液がめぐり、酸素（さんそ）と二酸化炭素を交換（こうかん）する流れを肺循環（はいじゅんかん）といいます。心臓から全身に血液を送り、心臓にもどる流れは体循環（たいじゅんかん）です。",
+          "relationship": "薬の研究対象である心臓の役割を学ぶ。",
+          "keywords": [
+            "心臓",
+            "血液",
+            "肺循環",
+            "体循環"
+          ],
+          "sources": [
+            {
+              "name": "国立循環器病研究センター",
+              "url": "https://www.ncvc.go.jp/hospital/section/cvm/pulmonary/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
