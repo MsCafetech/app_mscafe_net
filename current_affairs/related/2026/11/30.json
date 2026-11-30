@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 11,
-  "related_count": 20,
+  "question_count": 12,
+  "related_count": 22,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -329,6 +329,24 @@
               "url": "https://www.jishin.go.jp/resource/terms/tm_liquefaction"
             }
           ]
+        },
+        {
+          "id": "20261130-008-R02",
+          "relation_type": "question",
+          "title": "ハザードマップと土地の履歴",
+          "description": "液状化（えきじょうか）を調べるときは、今の地形だけでなく、土地の成り立ちや昔の地図、地下の地盤情報なども役立ちます。ハザードマップのサイトでは、地形の区分に基づく液状化の発生傾向（けいこう）などを見ることができます。",
+          "relationship": "宅地の液状化を考える際に、土地の成り立ちを調べる方法を学ぶ。",
+          "keywords": [
+            "ハザードマップ",
+            "液状化",
+            "土地の成り立ち"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/toshi/toshi_tobou_tk_000059.html"
+            }
+          ]
         }
       ]
     },
@@ -393,6 +411,29 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/policy/keizai_portal/A_basic/a13.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-011",
+      "related": [
+        {
+          "id": "20261130-011-R01",
+          "relation_type": "question",
+          "title": "輸出管理と安全保障",
+          "description": "安全保障（ほしょう）のための輸出管理（ゆしゅつかんり）は、武器や軍事に使われるおそれのある技術などが、平和や安全をおびやかす活動に使われないよう、海外への輸出や技術の提供（ていきょう）を管理する仕組みです。",
+          "relationship": "ロボットなどの輸出に関わる安全保障上の考え方を学ぶ。",
+          "keywords": [
+            "輸出管理",
+            "安全保障",
+            "技術"
+          ],
+          "sources": [
+            {
+              "name": "放送大学",
+              "url": "https://www.ouj.ac.jp/about/kenkyu-sangaku/anpokanri/"
             }
           ]
         }
