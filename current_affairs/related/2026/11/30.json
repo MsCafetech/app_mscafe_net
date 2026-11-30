@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 18,
+  "question_count": 11,
+  "related_count": 20,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -189,6 +189,30 @@
       ]
     },
     {
+      "question_id": "20261130-003",
+      "related": [
+        {
+          "id": "20261130-003-R01",
+          "relation_type": "question",
+          "title": "えら呼吸と肺呼吸",
+          "description": "えら呼吸では、水にとけた酸素をえらから取りこみます。肺呼吸では、空気中の酸素を肺（はい）から取りこみます。肺を持つ肺魚の仲間にも、主にえらで呼吸する種類と、主に肺で呼吸する種類がいます。",
+          "relationship": "肺魚の行動を比較する研究で、種類によって呼吸の仕方が異なることを学ぶ。",
+          "keywords": [
+            "肺魚",
+            "えら呼吸",
+            "肺呼吸",
+            "酸素"
+          ],
+          "sources": [
+            {
+              "name": "科学技術振興機構 サイエンスポータル",
+              "url": "https://scienceportal.jst.go.jp/newsflash/20261130_n01/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "question_id": "20261130-004",
       "related": [
         {
@@ -255,6 +279,30 @@
             {
               "name": "海洋研究開発機構",
               "url": "https://www.jamstec.go.jp/godac/j/godac/kaiyou/deepsea.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-007",
+      "related": [
+        {
+          "id": "20261130-007-R01",
+          "relation_type": "question",
+          "title": "日本の石油備蓄制度",
+          "description": "日本の石油備蓄（びちく）には、国が持つ国家備蓄、民間企業が持つ民間備蓄、産油国と協力する共同備蓄があります。備蓄は全国に分けて保管し、供給が不足する場合などに役立てられます。",
+          "relationship": "日本とUAEの共同備蓄を、日本の石油備蓄全体の中で考える。",
+          "keywords": [
+            "石油",
+            "備蓄",
+            "国家備蓄",
+            "共同備蓄"
+          ],
+          "sources": [
+            {
+              "name": "エネルギー・金属鉱物資源機構",
+              "url": "https://www.jogmec.go.jp/about/publish/jogmec-news-plus/plus_vol35.html"
             }
           ]
         }
