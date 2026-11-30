@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 666,
+  "count": 667,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -3742,7 +3742,7 @@
       "role": "discovery",
       "category": "news",
       "title": "インフレに克つ「○○流」消費　ヒット商品番付速報 - 日本経済新聞",
-      "discovery_title": "インフレに克つ「○○流」消費、ヒット商品番付速報　あす午前11時半から生配信",
+      "discovery_title": "インフレに克つ「○○流」消費、ヒット商品番付速報　午前11時半から生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -3761,7 +3761,7 @@
         "body_not_confirmed"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-30T00:02:09+09:00",
+      "collected_at": "2026-12-01T06:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T18:12:04+09:00"
     },
@@ -16180,6 +16180,37 @@
       "collected_at": "2026-11-29T12:28:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:59:54+09:00"
+    },
+    {
+      "id": "cec09c626277bca980494704771c828802da764ec4cb0daf46d4b4b11491f7dd",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "核融合入門　130兆円市場を狙え、業界地図から勝ち筋まで - 日本経済新聞",
+      "discovery_title": "核融合入門　130兆円市場を狙え、業界地図から勝ち筋まで",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261016001/live",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00002_Q6A021C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown",
+        "body_not_confirmed"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T06:01:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T06:01:55+09:00"
     },
     {
       "id": "d04ea4f1cef60351853a41643288fc4610c56f18b0c8ab7deaa06d317537e1b7",
