@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 14,
+  "question_count": 8,
+  "related_count": 16,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -255,6 +255,54 @@
             {
               "name": "海洋研究開発機構",
               "url": "https://www.jamstec.go.jp/godac/j/godac/kaiyou/deepsea.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-008",
+      "related": [
+        {
+          "id": "20261130-008-R01",
+          "relation_type": "question",
+          "title": "液状化による被害",
+          "description": "液状化（えきじょうか）が起こると、地面から水や砂がふき出し、建物を支える力が弱まります。建物や橋がしずむ一方、地中のマンホールや管が浮き上がることもあります。道路や水道などにも被害が及ぶことがあります。",
+          "relationship": "盛り土の宅地でも起こる液状化について、建物や生活への影響（えいきょう）を学ぶ。",
+          "keywords": [
+            "液状化",
+            "地震",
+            "地盤",
+            "防災"
+          ],
+          "sources": [
+            {
+              "name": "地震調査研究推進本部",
+              "url": "https://www.jishin.go.jp/resource/terms/tm_liquefaction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-009",
+      "related": [
+        {
+          "id": "20261130-009-R01",
+          "relation_type": "question",
+          "title": "スイスの国民投票制度",
+          "description": "スイスでは、国民が政治の決定に直接関わる仕組みがあります。国民が憲法（けんぽう）の改正を提案する制度や、議会が決めた法律について国民投票で賛否（さんぴ）を問う制度があります。憲法改正には国民投票が必要です。",
+          "relationship": "法律の改正をめぐるスイスの国民投票の背景となる制度を学ぶ。",
+          "keywords": [
+            "スイス",
+            "国民投票",
+            "直接民主制",
+            "憲法"
+          ],
+          "sources": [
+            {
+              "name": "スイス連邦外務省",
+              "url": "https://www.aboutswitzerland.eda.admin.ch/ja/chokusetsu-minshu-sei"
             }
           ]
         }
