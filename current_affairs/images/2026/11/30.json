@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 10,
-  "related_count": 10,
-  "image_count": 19,
+  "question_count": 11,
+  "related_count": 13,
+  "image_count": 23,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -131,6 +131,24 @@
               "license": "Public domain",
               "license_url": "https://commons.wikimedia.org/wiki/File:Channels.png",
               "usage_notes": "作者と出典を表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261130-002-R04",
+          "images": [
+            {
+              "id": "20261130-002-R04-I01",
+              "type": "diagram",
+              "title": "不整脈の心電図の例",
+              "caption": "資料図：心臓の電気の動きを記録した心電図の例。波の間隔が変化する洞性不整脈を示しています。",
+              "is_reference": true,
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sinus_Arrhythmia.svg/960px-Sinus_Arrhythmia.svg.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Sinus_Arrhythmia.svg",
+              "credit": "Rocuronium Bromide",
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。作者と出典を表示。"
             }
           ]
         }
@@ -267,7 +285,26 @@
           "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261130-008-R01",
+          "images": [
+            {
+              "id": "20261130-008-R01-I01",
+              "type": "photo",
+              "title": "液状化で浮き上がったマンホール",
+              "caption": "資料写真：2024年の能登半島地震による液状化で浮き上がったマンホール。石川県珠洲市で撮影。",
+              "is_reference": true,
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Uplifted_manhole_caused_by_the_2024_Noto_Peninsula_Earthquake_in_Suzu%2C_Ishikawa%2C_Japan.jpg/960px-Uplifted_manhole_caused_by_the_2024_Noto_Peninsula_Earthquake_in_Suzu%2C_Ishikawa%2C_Japan.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Uplifted_manhole_caused_by_the_2024_Noto_Peninsula_Earthquake_in_Suzu,_Ishikawa,_Japan.jpg",
+              "credit": "Yasu",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261130-004",
@@ -364,6 +401,44 @@
               "license": "CC0 1.0",
               "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "usage_notes": "作者不明。出典とライセンスを表示。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-009",
+      "images": [
+        {
+          "id": "20261130-009-I01",
+          "type": "photo",
+          "title": "スイスの国民投票の投票用紙",
+          "caption": "資料画像：2006年にスイスの国民投票で使われた投票用紙。今回の投票とは異なります。",
+          "is_reference": true,
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Swiss_federal_referendum_ballot_2006-11.png/960px-Swiss_federal_referendum_ballot_2006-11.png",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Swiss_federal_referendum_ballot_2006-11.png",
+          "credit": "スイス連邦政府、スキャン：Keimzelle",
+          "license": "Public domain (Swiss official document)",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Swiss_federal_referendum_ballot_2006-11.png",
+          "usage_notes": "スイスの公文書。出典とスキャン者を表示。"
+        }
+      ],
+      "related": [
+        {
+          "related_id": "20261130-009-R01",
+          "images": [
+            {
+              "id": "20261130-009-R01-I01",
+              "type": "photo",
+              "title": "スイスの国民投票の投票用紙",
+              "caption": "資料画像：2006年にスイスの国民投票で使われた投票用紙。今回の投票とは異なります。",
+              "is_reference": true,
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Swiss_federal_referendum_ballot_2006-11.png/960px-Swiss_federal_referendum_ballot_2006-11.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Swiss_federal_referendum_ballot_2006-11.png",
+              "credit": "スイス連邦政府、スキャン：Keimzelle",
+              "license": "Public domain (Swiss official document)",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Swiss_federal_referendum_ballot_2006-11.png",
+              "usage_notes": "スイスの公文書。出典とスキャン者を表示。"
             }
           ]
         }
