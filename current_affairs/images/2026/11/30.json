@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 5,
-  "image_count": 7,
+  "question_count": 5,
+  "related_count": 7,
+  "image_count": 12,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -131,6 +131,101 @@
               "license": "Public domain",
               "license_url": "https://commons.wikimedia.org/wiki/File:Channels.png",
               "usage_notes": "作者と出典を表示。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-003",
+      "images": [
+        {
+          "id": "20261130-003-I01",
+          "type": "photo",
+          "title": "水族館のアフリカハイギョ",
+          "caption": "資料写真：水族館で撮影されたアフリカハイギョ。研究で観察した個体とは限りません。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Protopterus_annectens_Aquarium_Li%C3%A8ge_30012016_1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Protopterus_annectens_Aquarium_Li%C3%A8ge_30012016_1.jpg",
+          "credit": "Vassil",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "usage_notes": "CC0 1.0。作者と出典を表示。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261130-005",
+      "images": [
+        {
+          "id": "20261130-005-I01",
+          "type": "photo",
+          "title": "火山から流れ出た溶岩",
+          "caption": "資料写真：2022年にハワイのマウナロア火山から流れ出た溶岩。研究対象の火山ではありません。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lava_flow_front_of_the_2022_Mauna_Loa_eruption.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lava_flow_front_of_the_2022_Mauna_Loa_eruption.jpg",
+          "credit": "F. Trusdell / USGS",
+          "license": "Public domain (US government)",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Lava_flow_front_of_the_2022_Mauna_Loa_eruption.jpg",
+          "usage_notes": "出典を表示し、USGSによる推薦を示唆しない。"
+        }
+      ],
+      "related": [
+        {
+          "related_id": "20261130-005-R01",
+          "images": [
+            {
+              "id": "20261130-005-R01-I01",
+              "type": "photo",
+              "title": "火山から流れ出た溶岩",
+              "caption": "資料写真：2022年にハワイのマウナロア火山から流れ出た溶岩。研究対象の火山ではありません。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lava_flow_front_of_the_2022_Mauna_Loa_eruption.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Lava_flow_front_of_the_2022_Mauna_Loa_eruption.jpg",
+              "credit": "F. Trusdell / USGS",
+              "license": "Public domain (US government)",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Lava_flow_front_of_the_2022_Mauna_Loa_eruption.jpg",
+              "usage_notes": "出典を表示し、USGSによる推薦を示唆しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-006",
+      "images": [
+        {
+          "id": "20261130-006-I01",
+          "type": "photo",
+          "title": "深海の熱水噴出孔",
+          "caption": "資料写真：北東太平洋の海底にある熱水噴出孔と、その周りのチューブワーム。今回の試料を採取した場所とは限りません。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Main_Endeavour_black_smoker.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Main_Endeavour_black_smoker.jpg",
+          "credit": "NOAA",
+          "license": "Public domain (US government)",
+          "license_url": "https://commons.wikimedia.org/wiki/File:Main_Endeavour_black_smoker.jpg",
+          "usage_notes": "出典を表示し、NOAAによる推薦を示唆しない。"
+        }
+      ],
+      "related": [
+        {
+          "related_id": "20261130-006-R01",
+          "images": [
+            {
+              "id": "20261130-006-R01-I01",
+              "type": "photo",
+              "title": "深海の熱水噴出孔",
+              "caption": "資料写真：北東太平洋の海底にある熱水噴出孔と、その周りのチューブワーム。今回の試料を採取した場所とは限りません。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Main_Endeavour_black_smoker.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Main_Endeavour_black_smoker.jpg",
+              "credit": "NOAA",
+              "license": "Public domain (US government)",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Main_Endeavour_black_smoker.jpg",
+              "usage_notes": "出典を表示し、NOAAによる推薦を示唆しない。"
             }
           ]
         }
