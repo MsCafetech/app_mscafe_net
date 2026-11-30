@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 2,
-  "related_count": 6,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -57,6 +57,40 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/policy/hakusyo/r06/html/hj24020101.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-001-R04",
+          "relation_type": "answer",
+          "title": "省エネルギーと排出量",
+          "description": "工場では、同じ量の製品を作るときに使う電気や燃料（ねんりょう）を減らすことを省エネルギーといいます。効率（こうりつ）のよい設備（せつび）を使うと、二酸化炭素の排出（はいしゅつ）を減らせる場合があります。",
+          "relationship": "工場の省エネ設備が排出削減につながる仕組み",
+          "keywords": [
+            "省エネルギーと排出量",
+            "化石燃料の消費と二酸化炭素、設備の効率と使用エネルギー"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://shift.env.go.jp/files/navi/guideline/2016potential_guideline.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261130-001-R05",
+          "relation_type": "answer",
+          "title": "再生可能エネルギーの種類",
+          "description": "太陽光、風力、水力は、自然の力を利用する再生可能（さいせいかのう）エネルギーの例です。太陽光発電や風力発電の量は、日差しや風などの条件によって変わります。水力発電は水の流れで水車を回して電気を作ります。",
+          "relationship": "省エネとともに排出削減を考える",
+          "keywords": [
+            "再生可能エネルギーの種類",
+            "太陽光・風力・水力の特徴と天候による発電量の変化"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/earth/ondanka/shg/page02.html"
             }
           ]
         }
@@ -115,6 +149,40 @@
             {
               "name": "医薬品医療機器総合機構",
               "url": "https://www.pmda.go.jp/files/000280950.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261130-002-R04",
+          "relation_type": "question",
+          "title": "不整脈とは何か",
+          "description": "不整脈（ふせいみゃく）は、脈（みゃく）が遅（おそ）くなったり、速くなったり、不規則（ふきそく）になったりする状態です。心臓（しんぞう）の電気の信号がうまく伝わらないことなどが原因になる場合があります。",
+          "relationship": "研究が対象とする心臓のリズムの異常を学ぶ",
+          "keywords": [
+            "不整脈とは何か",
+            "脈が速い・遅い・不規則になる例と心臓の電気信号の関係"
+          ],
+          "sources": [
+            {
+              "name": "国立循環器病研究センター",
+              "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/arrhythmia/"
+            }
+          ]
+        },
+        {
+          "id": "20261130-002-R05",
+          "relation_type": "answer",
+          "title": "筋肉が縮む仕組みとカルシウム",
+          "description": "心臓（しんぞう）の筋肉（きんにく）が縮（ちぢ）むときには、細胞（さいぼう）の中のカルシウムイオンが大切な役割を果たします。カルシウムの量が変化すると、筋肉の中のたんぱく質の働きが切り替わり、縮む動きが起こります。",
+          "relationship": "心筋の働きと細胞内のカルシウムの関係を考える",
+          "keywords": [
+            "筋肉が縮む仕組みとカルシウム",
+            "筋細胞内のカルシウム濃度の変化と筋収縮、心筋の特徴"
+          ],
+          "sources": [
+            {
+              "name": "大阪大学",
+              "url": "https://www.fbs.osaka-u.ac.jp/ja/research_results/papers/detail/174"
             }
           ]
         }
