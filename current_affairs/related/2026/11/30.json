@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 2,
-  "related_count": 2,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -23,6 +23,40 @@
             {
               "name": "環境省",
               "url": "https://www.env.go.jp/guide/info/ecojin/feature1/20250226.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-001-R02",
+          "relation_type": "question",
+          "title": "二国間クレジット制度の仕組み",
+          "description": "二国間クレジット制度（せいど・JCM）は、日本と相手国が技術や資金で協力し、温室効果ガスを減らす取り組みです。削減（さくげん）の効果を確認し、両国の貢献（こうけん）に応じて分け合います。",
+          "relationship": "協力による削減量を測定し両国で活用する制度の背景",
+          "keywords": [
+            "二国間クレジット制度の仕組み",
+            "制度の対象、基準となる排出量と実際の排出量の比較、第三者による検証"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/earth/jcm/"
+            }
+          ]
+        },
+        {
+          "id": "20261130-001-R03",
+          "relation_type": "question",
+          "title": "パリ協定と各国の目標",
+          "description": "パリ協定（きょうてい）は、地球の気温上昇をおさえるための国際的な取り決めです。各国は温室効果ガスの削減（さくげん）目標を５年ごとに提出し、更新します。",
+          "relationship": "国際協力による削減を世界共通の枠組みにつなげる",
+          "keywords": [
+            "パリ協定と各国の目標",
+            "パリ協定の目的、各国が提出する削減目標と定期的な見直し"
+          ],
+          "sources": [
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/policy/hakusyo/r06/html/hj24020101.html"
             }
           ]
         }
@@ -47,6 +81,40 @@
             {
               "name": "国立循環器病研究センター",
               "url": "https://www.ncvc.go.jp/hospital/section/cvm/pulmonary/"
+            }
+          ]
+        },
+        {
+          "id": "20261130-002-R02",
+          "relation_type": "question",
+          "title": "細胞膜と物質の出入り",
+          "description": "細胞（さいぼう）の内側と外側は膜（まく）で区切られています。膜にあるイオンチャネルは、特定のイオンを選んで通すたんぱく質です。物質の出入りや電気のバランスは、神経や筋肉（きんにく）の働きに関わります。",
+          "relationship": "カルシウムの通り道から細胞の仕組みに広げる",
+          "keywords": [
+            "細胞膜と物質の出入り",
+            "細胞膜の役割、イオンの通り道と物質の移動"
+          ],
+          "sources": [
+            {
+              "name": "生理学研究所",
+              "url": "https://www.nips.ac.jp/release/2026/04/post_575.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-002-R03",
+          "relation_type": "question",
+          "title": "新薬が使えるようになるまで",
+          "description": "新しい薬は研究の後、非臨床試験（ひりんしょうしけん）や、人で効果と副作用を調べる治験（ちけん）などを行います。その結果をもとに承認（しょうにん）が申請（しんせい）され、審査（しんさ）を経て承認されると販売できます。",
+          "relationship": "研究段階の薬の候補と実際の治療の違いを学ぶ",
+          "keywords": [
+            "新薬が使えるようになるまで",
+            "基礎研究、非臨床試験、治験、承認による安全性と有効性の確認"
+          ],
+          "sources": [
+            {
+              "name": "医薬品医療機器総合機構",
+              "url": "https://www.pmda.go.jp/files/000280950.pdf"
             }
           ]
         }
