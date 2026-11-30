@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 664,
+  "count": 666,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -1434,6 +1434,36 @@
       "collected_at": "2026-11-29T12:34:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:31+09:00"
+    },
+    {
+      "id": "0f6ce271a6a747cc2af1356d9cb1dbf7ae9df1d0e78c1fe039a18ae1e750deca",
+      "source_id": "cas",
+      "publisher_id": "cas",
+      "source_name": "内閣官房",
+      "role": "discovery",
+      "category": "government",
+      "title": "「国土強靱化シンポジウム in 静岡」を開催します。 （Ｒ９.１.１９ハイブリッド開催）（PDF／3.6MB）",
+      "discovery_title": "「国土強靱化シンポジウム in 静岡」を開催します。 （Ｒ９.１.１９ハイブリッド開催）（PDF／3.6MB）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/pdf/261130_symposium_shizuoka.pdf",
+      "discovered_url": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/pdf/261130_symposium_shizuoka.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "truncated",
+      "collected_at": "2026-12-01T00:01:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T00:01:52+09:00"
     },
     {
       "id": "0f7439085cc98bad76a1331266d61eed106e9f34dac96dfd6c26b35e86f03afb",
@@ -17166,6 +17196,37 @@
       "collected_at": "2026-11-29T12:32:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:28+09:00"
+    },
+    {
+      "id": "e21dc51ca0057562a08a7e3976bbef5bf8dfb42e34655f0864ad1dfc46ebc5bf",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "スズキ、「ロボットの足」を事業化　電動台車を27年2月から出荷",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409031723112",
+      "discovered_url": "https://www.nikkei.com/video/6409031723112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown",
+        "body_not_confirmed"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T00:03:04+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T00:03:04+09:00"
     },
     {
       "id": "e245f269a433da37dcfd14a1382e99b888174b9d98efab8130eedac49dd6487e",
