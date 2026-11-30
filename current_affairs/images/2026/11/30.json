@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
-  "image_count": 17,
+  "question_count": 10,
+  "related_count": 10,
+  "image_count": 19,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -330,6 +330,44 @@
         }
       ],
       "related": []
+    },
+    {
+      "question_id": "20261130-010",
+      "images": [
+        {
+          "id": "20261130-010-I01",
+          "type": "photo",
+          "title": "工場の煙突から出る煙",
+          "caption": "資料写真：スウェーデンの工場の煙突。日本の今回の調査地点ではありません。",
+          "is_reference": true,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Swedish_Factory_Pollution.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Swedish_Factory_Pollution.jpg",
+          "credit": "作者不明 / Pixabay",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "usage_notes": "作者不明。出典とライセンスを表示。"
+        }
+      ],
+      "related": [
+        {
+          "related_id": "20261130-010-R01",
+          "images": [
+            {
+              "id": "20261130-010-R01-I01",
+              "type": "photo",
+              "title": "工場の煙突から出る煙",
+              "caption": "資料写真：スウェーデンの工場の煙突。日本の今回の調査地点ではありません。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Swedish_Factory_Pollution.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Swedish_Factory_Pollution.jpg",
+              "credit": "作者不明 / Pixabay",
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "作者不明。出典とライセンスを表示。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
