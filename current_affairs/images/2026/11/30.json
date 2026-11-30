@@ -3,8 +3,8 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 14,
-  "image_count": 26,
+  "related_count": 16,
+  "image_count": 28,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -227,6 +227,24 @@
               "usage_notes": "出典を表示し、USGSによる推薦を示唆しない。"
             }
           ]
+        },
+        {
+          "related_id": "20261130-005-R02",
+          "images": [
+            {
+              "id": "20261130-005-R02-I01",
+              "type": "diagram",
+              "title": "地球の内部のつくり",
+              "caption": "資料図：地球の断面。1は地殻、2はマントル、3は核を表します。",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Earth-cutaway-schematic-numbered.svg/960px-Earth-cutaway-schematic-numbered.svg.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Earth-cutaway-schematic-numbered.svg",
+              "credit": "USGS（原図）、Anasofiapaixao（ベクター化）",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Earth-cutaway-schematic-numbered.svg",
+              "usage_notes": "権利者がパブリックドメインに提供。作者と出典を表示。",
+              "is_reference": true
+            }
+          ]
         }
       ]
     },
@@ -263,6 +281,24 @@
               "license": "Public domain (US government)",
               "license_url": "https://commons.wikimedia.org/wiki/File:Main_Endeavour_black_smoker.jpg",
               "usage_notes": "出典を表示し、NOAAによる推薦を示唆しない。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261130-006-R03",
+          "images": [
+            {
+              "id": "20261130-006-R03-I01",
+              "type": "photo",
+              "title": "深海の熱水噴出域にすむチューブワーム",
+              "caption": "資料写真：太平洋の熱水噴出域にすむチューブワーム。細菌との共生によって栄養を得ます。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nur04507.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Nur04507.jpg",
+              "credit": "NOAA OAR/National Undersea Research Program (NURP)",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Nur04507.jpg",
+              "usage_notes": "米国海洋大気庁職員の公務上の作品としてパブリックドメイン。出典を表示。",
+              "is_reference": true
             }
           ]
         }
