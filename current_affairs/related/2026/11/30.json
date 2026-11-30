@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 12,
+  "question_count": 6,
+  "related_count": 14,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -232,6 +232,52 @@
             {
               "name": "気象庁",
               "url": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/funshutsubutsu.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-006",
+      "related": [
+        {
+          "id": "20261130-006-R01",
+          "relation_type": "question",
+          "title": "深海の熱水噴出孔",
+          "description": "深い海の底には、熱い水がふき出す熱水噴出孔（ねっすいふんしゅつこう）があります。熱水にふくまれる成分の一部が海底に積もり、煙突（えんとつ）のような形を作ることもあります。",
+          "relationship": "実験（じっけん）に使われた鉱物（こうぶつ）がとれた、熱水噴出孔の特徴を知ります。",
+          "keywords": [
+            "深海",
+            "熱水噴出孔",
+            "チムニー"
+          ],
+          "sources": [
+            {
+              "name": "海洋研究開発機構",
+              "url": "https://www.jamstec.go.jp/godac/j/godac/kaiyou/deepsea.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261130-012",
+      "related": [
+        {
+          "id": "20261130-012-R01",
+          "relation_type": "question",
+          "title": "子どもの権利条約",
+          "description": "子どもの権利条約（けんりじょうやく）は、子どもが持つ権利を守るための国際的な約束です。子どもが暴力（ぼうりょく）などから守られることや、自分に関係することについて意見を表し、その意見を考慮（こうりょ）されることなどが定められています。",
+          "relationship": "子どもが不当な扱いを受ける被害（ひがい）を防ぐために、子どもの権利を学びます。",
+          "keywords": [
+            "子どもの権利条約",
+            "保護",
+            "意見"
+          ],
+          "sources": [
+            {
+              "name": "日本ユニセフ協会",
+              "url": "https://www.unicef.or.jp/about_unicef/about_rig_all.html"
             }
           ]
         }
