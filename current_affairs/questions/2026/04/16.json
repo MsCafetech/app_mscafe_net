@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-04-16",
   "language": "ja",
-  "question_count": 3,
+  "question_count": 4,
   "questions": [
     {
       "id": "20260416-001",
@@ -92,6 +92,43 @@
           "url": "https://www.riken.jp/press/2026/20260416_3/index.html"
         }
       ]
+    },
+    {
+      "news_date": "2026-04-16",
+      "category": "international",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "日本がウクライナ支援（しえん）の国際会議に参加",
+      "news_summary": "4月15日、イギリスとドイツが共同で進行したウクライナ支援の会議に、日本の防衛省の担当者がオンラインで参加した。参加国は今後の支援について情報を共有し、複数の分野で新たな支援が発表された。",
+      "question": "4月15日、ウクライナを支援する国々の会議に、日本の防衛省の担当者がオンラインで参加しました。各国は今後の支援について情報を出し合い、いくつかの国は新たな支援を発表しました。\n\n学校新聞でこの会議のその後を調べます。①発表された支援が予定どおりに行われても足りない分野と、②発表された支援のうち実際に届いたものを確かめるには、どの資料の組み合わせが最も適切ですか。",
+      "choices": [
+        "① 必要な支援と発表された支援の分野別の内訳　② 各国が支援を発表したときの記録",
+        "① 必要な支援と発表された支援の全体の合計金額　② ウクライナが受け取った支援の記録",
+        "① 必要な支援と発表された支援の分野別の内訳　② ウクライナが受け取った支援の記録",
+        "① 必要な支援と発表された支援の全体の合計金額　② 各国が支援を発表したときの記録"
+      ],
+      "correct_index": 2,
+      "explanation": "全体の金額が足りていても、ある分野に支援が集まれば、別の分野では足りないことがあります。そこで、必要な支援と発表された支援を分野ごとに比べます。また、発表の記録で分かるのは何を支援する予定かです。実際に届いたものは、ウクライナが受け取った支援の記録で確かめます。",
+      "keywords": [
+        "ウクライナ",
+        "防衛省",
+        "ウクライナ防衛コンタクトグループ"
+      ],
+      "sources": [
+        {
+          "name": "防衛省",
+          "url": "https://www.mod.go.jp/j/press/news/2026/04/16c.html"
+        },
+        {
+          "name": "ウクライナ国防省",
+          "url": "https://mod.gov.ua/en/news/contributions-to-purl-air-defence-support-and-deep-strike-capabilities-outcomes-of-the-34th-ramstein-format-meeting"
+        },
+        {
+          "name": "イギリス国防省",
+          "url": "https://www.gov.uk/government/news/uk-announces-biggest-ever-drone-package-for-ukraine-to-push-back-putin"
+        }
+      ],
+      "id": "20260416-004"
     }
   ]
 }
