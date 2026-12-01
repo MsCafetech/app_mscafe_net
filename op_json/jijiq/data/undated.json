@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 667,
+  "count": 668,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -6997,6 +6997,36 @@
       "collected_at": "2026-11-29T12:33:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:31+09:00"
+    },
+    {
+      "id": "4faa5bc3a0a4c749eeaa8c8d48a231828c7825a0e03820aa5b9adeae69328d55",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国債 新型窓口販売方式による2年利付国債（第491回）の発行条件等",
+      "discovery_title": "国債 新型窓口販売方式による2年利付国債（第491回）の発行条件等",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261201.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261201.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "network_error",
+      "collected_at": "2026-12-01T09:22:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T09:22:34+09:00"
     },
     {
       "id": "4fd9c8b171b95c762ba9120e34cbfde67b5aa9ec8e53bf7483ddf3f5d536d181",
