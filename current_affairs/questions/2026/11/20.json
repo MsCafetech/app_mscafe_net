@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-20",
   "language": "ja",
-  "question_count": 9,
+  "question_count": 10,
   "questions": [
     {
       "id": "20261120-001",
@@ -280,6 +280,40 @@
           "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/index.html"
         }
       ]
+    },
+    {
+      "news_date": "2026-11-20",
+      "category": "international",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "日本とインドの「2＋2」会合、インド太平洋の平和に向け協力",
+      "news_summary": "11月19日、日本とインドの外務・防衛担当の大臣が東京で第4回「2＋2」会合を開いた。会合後の共同声明で、法に基づく国際社会の決まりを守り、武力や武力によるおどしを使わずに争いを解決する方針を改めて確認した。",
+      "question": "日本とインドは東京で、両国の外務と防衛を担当する大臣が集まる「2＋2」会合を開きました。会合後に共同声明を出し、インド太平洋の平和と安定を重視する考えを示しました。\n\nある海域で、船の通り方を変えるかどうかをめぐって二つの国の意見が分かれました。日印の共同声明が示した、国同士の争いを解決する考え方に最も合う対応はどれですか。",
+      "choices": [
+        "一方の国が自国の決まりで船の通り方を変え、その通り方を前提に話し合う。",
+        "両国に当てはまる国際的な決まりを確かめ、それに基づいて通り方を話し合う。",
+        "一方の国が、意見が通らなければ武力を使うと相手国に伝えてから話し合う。",
+        "一方の国が別の国に通り方を決めてもらい、相手国と話し合う前に実行する。"
+      ],
+      "correct_index": 1,
+      "explanation": "共同声明は、国際的な決まりを重んじ、武力や武力によるおどしを使わずに争いを解決する考え方を示しました。船の通り方に意見の違いがあっても、どちらかの国が先に通り方を変えるのではなく、両国に当てはまる決まりをもとに話し合うのが、この考え方に合います。",
+      "keywords": [
+        "日印関係",
+        "外務・防衛大臣",
+        "2＋2会合",
+        "インド太平洋"
+      ],
+      "sources": [
+        {
+          "name": "The Indian EYE",
+          "url": "https://theindianeye.com/2026/11/20/india-and-japan-explore-joint-naval-shipbuilding/"
+        },
+        {
+          "name": "防衛省（日印共同声明）",
+          "url": "https://www.mod.go.jp/j/approach/exchange/area/2026/20261119_ind-j_b.html"
+        }
+      ],
+      "id": "20261120-105"
     }
   ]
 }
