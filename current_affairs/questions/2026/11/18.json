@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-18",
   "language": "ja",
-  "question_count": 4,
+  "question_count": 5,
   "questions": [
     {
       "id": "20261118-001",
@@ -124,6 +124,43 @@
         }
       ],
       "id": "20261118-102"
+    },
+    {
+      "news_date": "2026-11-18",
+      "category": "international",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "日本がウクライナ支援会議に参加",
+      "news_summary": "日本の防衛省の担当者が、NATO本部で開かれたウクライナ支援会議にオンラインで参加した。参加国が今後の支援について情報を共有し、追加支援も表明された。",
+      "question": "日本の防衛省の担当者は、NATO（ナトー）の本部で開かれたウクライナ支援会議にオンラインで参加しました。この会議では、今後の支援について情報が交わされ、追加の支援も表明されました。\n\nこのニュースを学校新聞にまとめます。「日本とNATOの関係」と「日本が加わった話し合いの形」の組み合わせとして正しいものはどれですか。",
+      "choices": [
+        "NATOの加盟国 ― 日本とウクライナだけの話し合い",
+        "NATOの協力相手 ― 日本とウクライナだけの話し合い",
+        "NATOの加盟国 ― いくつもの国が加わる話し合い",
+        "NATOの協力相手 ― いくつもの国が加わる話し合い"
+      ],
+      "correct_index": 3,
+      "explanation": "日本はNATOの加盟国ではなく、協力相手です。会場がNATOの本部でも、参加する国がすべて加盟国とは限りません。また、オンラインは参加の方法です。日本とウクライナだけで話し合ったのではなく、いくつもの国が同じ会議で支援について情報を交わしました。",
+      "keywords": [
+        "ウクライナ支援",
+        "防衛省",
+        "オンライン参加"
+      ],
+      "sources": [
+        {
+          "name": "防衛省",
+          "url": "https://www.mod.go.jp/j/press/news/2026/11/18a.html"
+        },
+        {
+          "name": "NATO・会合報告",
+          "url": "https://nato.int/en/news-and-events/articles/news/2026/11/18/nato-secretary-general-welcomes-strong-allied-support-at-ukraine-defence-contact-group-meeting"
+        },
+        {
+          "name": "NATO・日本との関係",
+          "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-japan"
+        }
+      ],
+      "id": "20261118-103"
     }
   ]
 }
