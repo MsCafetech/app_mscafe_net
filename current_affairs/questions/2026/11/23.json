@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-23",
   "language": "ja",
-  "question_count": 13,
+  "question_count": 14,
   "questions": [
     {
       "id": "20261123-001",
@@ -382,6 +382,40 @@
         }
       ],
       "id": "20261123-019"
+    },
+    {
+      "news_date": "2026-11-23",
+      "category": "history_culture",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "アメリカで日系人の強制収容を伝える記念碑（きねんひ）の着工式",
+      "news_summary": "アメリカのトーランス市で、第二次世界大戦中に強制収容された日系人約12万6000人の名前を刻む記念碑の着工式が行われた。",
+      "question": "アメリカのトーランス市で、第二次世界大戦中の日系人強制収容を伝える記念碑の着工式が行われました。記念碑には、収容された約12万6000人の名前が刻まれます。\n\n当時の強制収容について、対象になった人と裁判の有無の組み合わせとして正しいものはどれですか。",
+      "choices": [
+        "アメリカ国籍（こくせき）のない人だけが対象で、収容前に裁判があった。",
+        "アメリカ国籍のある人も対象で、収容前に裁判があった。",
+        "アメリカ国籍のない人だけが対象で、収容前に裁判はなかった。",
+        "アメリカ国籍のある人も対象で、収容前に裁判はなかった。"
+      ],
+      "correct_index": 3,
+      "explanation": "収容された日系人には、アメリカ国籍を持つ人も大勢いました。政府は一人ひとりの罪を裁判で問うことなく、人々を住みなれた家から収容先へ移しました。この出来事は、戦争中に人々の自由がどのように制限されたかを考える手がかりになります。",
+      "keywords": [
+        "トーランス市",
+        "日系人",
+        "第二次世界大戦",
+        "記念碑"
+      ],
+      "sources": [
+        {
+          "name": "トーランス市（着工式の発表）",
+          "url": "https://www.torranceca.gov/Government/Newsroom/Torrance-Breaks-Ground-on-WWII-Japanese-American-Incarceration-Monument"
+        },
+        {
+          "name": "米国国立公園局（歴史解説）",
+          "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm"
+        }
+      ],
+      "id": "20261123-020"
     }
   ]
 }
