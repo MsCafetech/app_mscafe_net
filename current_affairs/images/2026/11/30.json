@@ -3,8 +3,8 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 16,
-  "image_count": 28,
+  "related_count": 19,
+  "image_count": 31,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -187,6 +187,24 @@
               "license": "CC0 1.0",
               "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "usage_notes": "CC0 1.0。作者と出典を表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261130-003-R02",
+          "images": [
+            {
+              "id": "20261130-003-R02-I01",
+              "type": "photo",
+              "title": "アフリカハイギョの仲間",
+              "caption": "資料写真：ベルギーの水族館にいるアフリカハイギョの仲間。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Protopterus_annectens_Aquarium_Li%C3%A8ge_30012016_2.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Protopterus_annectens_Aquarium_Li%C3%A8ge_30012016_2.jpg",
+              "credit": "Vassil",
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。商用利用・改変可能。",
+              "is_reference": true
             }
           ]
         }
@@ -397,7 +415,26 @@
           "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261130-007-R01",
+          "images": [
+            {
+              "id": "20261130-007-R01-I01",
+              "type": "photo",
+              "title": "上五島の石油備蓄施設",
+              "caption": "資料写真：長崎県上五島の海に浮かぶ石油備蓄用のタンク船。2009年撮影。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kamigoto_Oil_Storage_Company_Oil_Tank.JPG",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Kamigoto_Oil_Storage_Company_Oil_Tank.JPG",
+              "credit": "まも",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Kamigoto_Oil_Storage_Company_Oil_Tank.JPG",
+              "usage_notes": "作者が世界的にパブリックドメインに提供。",
+              "is_reference": true
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261130-011",
@@ -451,6 +488,24 @@
               "license": "CC0 1.0",
               "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
               "usage_notes": "作者不明。出典とライセンスを表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261130-010-R03",
+          "images": [
+            {
+              "id": "20261130-010-R03-I01",
+              "type": "diagram",
+              "title": "ぜん息と気道の変化",
+              "caption": "資料図：Aは肺と気道、Bは通常の気道の断面、Cはぜん息の症状があるときの気道の断面を示します。",
+              "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Asthma_attack-illustration_NIH.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Asthma_attack-illustration_NIH.jpg",
+              "credit": "米国国立心肺血液研究所（NHLBI）",
+              "license": "Public domain",
+              "license_url": "https://commons.wikimedia.org/wiki/File:Asthma_attack-illustration_NIH.jpg",
+              "usage_notes": "米国連邦政府職員による公務上の作品。",
+              "is_reference": true
             }
           ]
         }
