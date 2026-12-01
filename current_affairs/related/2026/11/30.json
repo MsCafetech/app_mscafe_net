@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 53,
+  "related_count": 55,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -526,6 +526,25 @@
               "url": "https://www.jst.go.jp/pr/announce/20150330-2/"
             }
           ]
+        },
+        {
+          "id": "20261130-006-R05",
+          "relation_type": "question",
+          "title": "生命の起源を調べる実験",
+          "description": "生命の起源（きげん）を調べる実験では、初期の地球を想定した気体に電気火花を当て、有機物（ゆうきぶつ）の一部であるアミノ酸（さん）ができるかなどを確かめます。ミラーとユーリーの実験は、アミノ酸が無生物の物質から生じうることを示しましたが、生命そのものを作ったわけではありません。生命がどのように始まったかは、今も研究が続いています。",
+          "relationship": "深海の鉱物と生命の起源に関する研究を、実験で確かめられることと未解明の点に広げる。",
+          "keywords": [
+            "生命の起源",
+            "ミラー・ユーリーの実験",
+            "アミノ酸",
+            "科学的仮説"
+          ],
+          "sources": [
+            {
+              "name": "NASA Science",
+              "url": "https://science.nasa.gov/missions/cassini/a-perspective-on-life-on-enceladus-a-world-of-possibilities/"
+            }
+          ]
         }
       ]
     },
@@ -674,6 +693,25 @@
             {
               "name": "国土交通省",
               "url": "https://www.mlit.go.jp/toshi/toshi_fr1_000010.html"
+            }
+          ]
+        },
+        {
+          "id": "20261130-008-R05",
+          "relation_type": "question",
+          "title": "盛り土と切り土の違い",
+          "description": "宅地を造るとき、切土（きりど）は斜面の土を削って土地を平らにし、盛土（もりど）は低い場所や谷などに土を盛って平らにします。国土交通省によると、谷を埋めた盛土や、斜面に土を足した盛土などがあります。地震のときに盛土全体が斜面の下へ動く「滑動崩落（かつどうほうらく）」が起きた事例もあり、土地の成り立ちを知ることは宅地防災に役立ちます。",
+          "relationship": "盛り土造成地で液状化が起こる仕組みから、宅地造成で切土と盛土を使う理由や防災上の特徴に広げる。",
+          "keywords": [
+            "盛り土",
+            "切り土",
+            "宅地造成",
+            "滑動崩落"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/toshi/toshi_tobou_fr_000004.html"
             }
           ]
         }
