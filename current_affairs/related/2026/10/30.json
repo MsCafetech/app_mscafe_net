@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-30",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261030-001",
@@ -55,6 +55,32 @@
             {
               "name": "日本銀行 教えて！にちぎん",
               "url": "https://www.boj.or.jp/about/education/oshiete/seisaku/b29.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261030-003",
+      "related": [
+        {
+          "id": "20261030-003-R01",
+          "relation_type": "answer",
+          "title": "投資信託（とうししんたく）と分散投資",
+          "description": "投資信託は、多くの人から集めたお金をひとまとめにし、株式などに投資する商品です。たとえば、1社の株式だけを買うと、その会社の株式の値下がりが全体にひびきます。値動きのちがうものにお金を分けて投資すると、一部が値下がりしても、全体への影響（えいきょう）を小さくできることがあります。このように投資先を分けることを分散投資といいます。ただし、分けて投資しても、出したお金より少なくなることはあります。",
+          "relationship": "ETFが投資信託の一種だと分かったら、集めたお金を何に投資するのかに注目してみましょう。投資先を分ける理由を学ぶと、上場しているかどうかだけでなく、商品の中身にも目を向けられます。",
+          "keywords": [
+            "投資信託",
+            "分散投資",
+            "ETF",
+            "株式",
+            "値動き",
+            "元本割れ"
+          ],
+          "sources": [
+            {
+              "name": "金融庁「資産形成の基本」",
+              "url": "https://www.fsa.go.jp/policy/nisa2/invest/"
             }
           ]
         }
