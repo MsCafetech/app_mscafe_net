@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-24",
   "language": "ja",
-  "question_count": 8,
+  "question_count": 9,
   "questions": [
     {
       "id": "20261124-011",
@@ -258,6 +258,44 @@
         }
       ],
       "id": "20261124-019"
+    },
+    {
+      "news_date": "2026-11-24",
+      "category": "medicine",
+      "difficulty": 3,
+      "question_type": "current_affairs",
+      "news_title": "ブタの腎臓（じんぞう）、アメリカの患者（かんじゃ）の体内で1年働く",
+      "news_summary": "アメリカでブタの腎臓の移植を受けた58歳の女性について、移植した腎臓が働き、透析が不要な状態が1年間続いたと発表された。",
+      "question": "アメリカでブタの腎臓の移植を受けた女性は、移植した腎臓が働き、透析（とうせき）という治療（ちりょう）を受けずに1年間過ごしました。\n\n移植の直前まで透析を受けていた人を対象に、今回の女性と同じように、移植後に一度も透析を再開せずに1年間過ごせた人の割合を調べます。どの記録が最も役立ちますか。",
+      "choices": [
+        "移植を受けた人全員の、手術前と手術1か月後の透析の回数を比べた記録。",
+        "移植を受けた人全員の、手術後1年間に透析を再開したかどうかをまとめた記録。",
+        "透析を再開せずに1年を過ごせた人の、手術後1年間の体調をまとめた記録。",
+        "移植を受けた人全員の、手術からちょうど1年後に透析を受けていたかを調べた記録。"
+      ],
+      "correct_index": 1,
+      "explanation": "割合を出すには、うまくいった人だけでなく、移植を受けた人全員の経過が必要です。1か月後の記録ではその先が分からず、1年後の時点だけの記録では、途中で透析を再開し、その後やめた人を区別できません。",
+      "keywords": [
+        "ブタ",
+        "アメリカ",
+        "異種移植",
+        "マサチューセッツ総合病院"
+      ],
+      "sources": [
+        {
+          "name": "NHK NEWS WEB",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261124de80500"
+        },
+        {
+          "name": "eGenesis・Mass General Brigham共同発表",
+          "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
+        },
+        {
+          "name": "米国食品医薬品局（FDA）：臨床研究の設計",
+          "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research"
+        }
+      ],
+      "id": "20261124-020"
     }
   ]
 }
