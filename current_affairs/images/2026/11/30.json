@@ -3,8 +3,8 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 31,
-  "image_count": 43,
+  "related_count": 32,
+  "image_count": 44,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -615,7 +615,26 @@
           "usage_notes": "作者・出典・ライセンスを表示。改変時は明示し、同一または互換ライセンスで公開。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261130-011-R04",
+          "images": [
+            {
+              "id": "20261130-011-R04-I01",
+              "type": "photo",
+              "title": "二足歩行ロボットASIMO",
+              "caption": "資料写真：二足歩行ロボットASIMO。歩く仕組みの説明図ではなく、人のように二本足で歩くロボットの例です。",
+              "is_reference": true,
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/HONDA_ASIMO.jpg/500px-HONDA_ASIMO.jpg",
+              "source_url": "https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg",
+              "credit": "Gnsin",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "usage_notes": "作者・出典・ライセンスを表示し、改変を示す。改変した場合は同一または互換ライセンスで公開。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261130-010",
