@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-30",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261030-001",
@@ -176,6 +176,46 @@
             {
               "name": "環境省「放射性物質汚染対処特別措置法に基づく汚染状況重点調査地域の指定の解除について」",
               "url": "https://www.env.go.jp/press/press_05770.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261030-005",
+      "related": [
+        {
+          "id": "20261030-005-R01",
+          "relation_type": "question",
+          "title": "つり橋の仕組み",
+          "description": "つり橋では、車が通る道路を下から支える橋げたを、上からつり下げています。橋げたと車の重さは、ハンガーロープを通って、上にある太いメインケーブルに伝わります。主塔（しゅとう）はメインケーブルを高い位置で支えます。明石海峡大橋（あかしかいきょうおおはし）では、ケーブルの両はしを大きなコンクリートのかたまりに固定し、ケーブルが内側へ引っ張られる力を受け止めています。",
+          "relationship": "メッシーナ海峡（メッシーナかいきょう）に長い橋を造る計画をきっかけに、明石海峡大橋を例として、車や橋の重さがどこに伝わるのかを考えられます。",
+          "keywords": [
+            "つり橋",
+            "吊橋",
+            "主塔",
+            "橋げた",
+            "メインケーブル",
+            "ハンガーロープ",
+            "アンカレイジ",
+            "明石海峡大橋"
+          ],
+          "sources": [
+            {
+              "name": "橋の科学館「橋の建設（補剛桁）」",
+              "url": "https://www.hashinokagakukan.jp/exhibition/build/bridge-museum-5"
+            },
+            {
+              "name": "JB本四高速「ケーブルの架設」",
+              "url": "https://www.jb-honshi.co.jp/seto-ohashi/shoukai/kakeru7.html"
+            },
+            {
+              "name": "橋の科学館「橋の建設（主塔）」",
+              "url": "https://www.hashinokagakukan.jp/exhibition/build/bridge-museum-3"
+            },
+            {
+              "name": "橋の科学館「橋の建設（下部工）」",
+              "url": "https://www.hashinokagakukan.jp/exhibition/build/bridge-museum-2"
             }
           ]
         }
