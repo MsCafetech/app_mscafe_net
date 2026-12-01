@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 56,
+  "related_count": 57,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -862,6 +862,29 @@
             {
               "name": "総務省統計局",
               "url": "https://www.stat.go.jp/rikatsuyou/pdf/2026seminar_k.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261130-010-R05",
+          "relation_type": "question",
+          "title": "相関関係と因果関係",
+          "description": "相関関係（そうかんかんけい）は、二つの事柄がいっしょに変化する関係です。しかし、関係が見つかっても、一方がもう一方の原因とは限りません。たまたま同時に起きた場合や、別の要因（よういん）が両方に影響している場合もあります。大気汚染と健康の調査でも、観察された関係だけで原因を決めず、調査方法やほかの要因を確かめます。",
+          "relationship": "大気汚染と子どもの健康を調べた研究を読み解くため、データ上の関係と原因の判断の違いを学ぶ。",
+          "keywords": [
+            "相関関係",
+            "因果関係",
+            "交絡要因",
+            "疫学"
+          ],
+          "sources": [
+            {
+              "name": "米国疾病予防管理センター（CDC）",
+              "url": "https://www.cdc.gov/field-epi-manual/php/chapters/analyze-interpret-data.html"
+            },
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/chemi/survey/"
             }
           ]
         }
