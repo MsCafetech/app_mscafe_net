@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 670,
+  "count": 673,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -7760,6 +7760,35 @@
       "collected_at": "2026-11-29T12:28:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:10+09:00"
+    },
+    {
+      "id": "587b7b9a16d1ae59b055a7e6b11886c3a187cb9d3b9232f70fe650d3df60aea6",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "【解説人語】実は「身を守る改革」? 比例だけ31議席減に異議あり 動画：朝日新聞",
+      "discovery_title": "【解説人語】実は「身を守る改革」? 比例だけ31議席減に異議あり",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVCK1VNXVCKUEFT002M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVCK1VNXVCKUEFT002M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 122,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": null,
+      "quality_flags": [
+        "short_body",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T18:04:27+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T18:04:27+09:00"
     },
     {
       "id": "58e5805dbe50a4870cdaf903c85677187d65f43e2b1d49f4819f167e6d59b9bc",
@@ -16130,7 +16159,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Amazon「AWS」開発者会議　ラスベガスから速報解説 - 日本経済新聞",
-      "discovery_title": "Amazon「AWS」開発者会議　ラスベガスから12月2日速報解説",
+      "discovery_title": "Amazon「AWS」開発者会議　ラスベガスからあす正午速報解説",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -16149,7 +16178,7 @@
         "body_not_confirmed"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-27T18:26:19+09:00",
+      "collected_at": "2026-12-01T18:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:24:54+09:00"
     },
@@ -17579,6 +17608,36 @@
       "first_collected_at": "2026-11-27T15:36:27+09:00"
     },
     {
+      "id": "e4679ce0218ca61fb50b2e7184af74f728493a6068ec243a3ac43182ad73d9ab",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "税制 令和8年度　10月末租税及び印紙収入、収入額調(PDF:68KB)",
+      "discovery_title": "税制 令和8年度　10月末租税及び印紙収入、収入額調(PDF:68KB)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf",
+      "discovered_url": "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 2945,
+      "body_url": null,
+      "body_method": "pypdf_first_3_pages",
+      "date_method": null,
+      "quality_flags": [
+        "pdf_encryption_present",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T18:01:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T18:01:32+09:00"
+    },
+    {
       "id": "e4fb1a13c52c4073213d433e605b446f9063b24ed5981e5340cb904bb197419f",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -18479,6 +18538,36 @@
       "collected_at": "2026-11-29T12:36:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:32+09:00"
+    },
+    {
+      "id": "efac37ceb589bf8323a2f36aba56ca2ce9d77407c2e024a5d193373fca545575",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費生活用製品の重大製品事故:電気温水ボイラで火災等(12月1日)",
+      "discovery_title": "消費生活用製品の重大製品事故:電気温水ボイラで火災等(12月1日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048353/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048353/",
+      "summary": null,
+      "body": null,
+      "body_chars": 402,
+      "body_url": null,
+      "body_method": "trafilatura",
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T18:01:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T18:01:33+09:00"
     },
     {
       "id": "efc00803e1581312d5788145aff2748b892d4c9dbe7d56323d0f7f224d41ce36",
