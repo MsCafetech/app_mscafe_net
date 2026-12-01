@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 673,
+  "count": 634,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -441,35 +441,6 @@
       "first_collected_at": "2026-11-27T15:34:26+09:00"
     },
     {
-      "id": "0547f7dde035de98363df1ea3a782321833bfb5494c273ee6192a406aec6bf0d",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】令和８年度の米軍再編に係る訓練移転（回転翼機及びティルト・ローター機の沖縄県外への訓練移転）の年間計画について",
-      "discovery_title": "令和８年度の米軍再編に係る訓練移転（回転翼機及びティルト・ローター機の沖縄県外への訓練移転）の年間計画について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/08a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 291,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:11+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:35+09:00"
-    },
-    {
       "id": "0555f060a65287047facdfef54df255d6f1ac5d4ead25f36e2f7a3bd9d0614d2",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -899,12 +870,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:27:32+09:00",
+      "collected_at": "2026-12-01T21:34:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:29+09:00"
     },
@@ -1084,64 +1055,6 @@
       "first_collected_at": "2026-11-27T15:35:41+09:00"
     },
     {
-      "id": "0b0119bb1ac170fedaa15a05709a4e8acd36210d49588feb8352f4c0b6daa598",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】「防衛力変革推進本部会議」の開催について",
-      "discovery_title": "「防衛力変革推進本部会議」の開催について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/17d.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/17d.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 137,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:53+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:17+09:00"
-    },
-    {
-      "id": "0b949fdfb3bf46251e279f30cf974d676ddc51c0ca6790d63a96dcfa8181a2aa",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【北朝鮮のミサイル等関連情報（速報）】",
-      "discovery_title": "北朝鮮のミサイル等関連情報（速報）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/19a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/19a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 74,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:31+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:55+09:00"
-    },
-    {
       "id": "0c202923d3cc8f3f82d76b4a3bbe8ca211bf542214ffd84a6d1e665e51894e72",
       "source_id": "mof",
       "publisher_id": "mof",
@@ -1315,6 +1228,35 @@
       "collected_at": "2026-11-29T12:29:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:23+09:00"
+    },
+    {
+      "id": "0eabaa88be586f201560e01af183d06bcf171dceb707645a908723b484820bc4",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "今年の新語・流行語大賞は「りくりゅう」　トップ10にナフサなど 動画：朝日新聞",
+      "discovery_title": "今年の新語・流行語大賞は「りくりゅう」　トップ10にナフサなど",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD10FCCVD1UCVL046M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD10FCCVD1UCVL046M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:12+09:00"
     },
     {
       "id": "0eec05fd67d41aaf10177b98e4e073e02f828d593dcc51121ba6910e2b8855bb",
@@ -2018,34 +1960,6 @@
       "collected_at": "2026-11-29T12:37:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:51+09:00"
-    },
-    {
-      "id": "14e2548854ebd7e3da23f4b91fc2435bf1f5eafa8eea5aec2326182301db6621",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
-      "discovery_title": "北朝鮮のミサイル等関連情報（続報）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/19b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/19b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 753,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:29+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:53+09:00"
     },
     {
       "id": "1586298326d8eecf029db43e48165567fdf406c78749c673ef402afcad79d7f7",
@@ -3092,35 +3006,6 @@
       "first_collected_at": "2026-11-27T15:40:54+09:00"
     },
     {
-      "id": "240fc4324b5966d6743f8919ea92b9e428dcf7d304639927adc8b5722e3ff4e0",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "日米合同委員会合意について",
-      "discovery_title": "日米合同委員会合意について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/16b.pdf",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/16b.pdf",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "article_fetch_failed"
-      ],
-      "article_status": "truncated",
-      "collected_at": "2026-11-29T12:36:35+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:59+09:00"
-    },
-    {
       "id": "243795bd80b9131d07fbc93361581a8f5d57ba76526a70fee35292affa7539ce",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -3177,35 +3062,6 @@
       "collected_at": "2026-11-29T12:34:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:55+09:00"
-    },
-    {
-      "id": "258f4341f415e6308d12602d5ffce15caffd6cd774faf9d22e951cef5256726b",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】小泉防衛大臣の海外出張予定について",
-      "discovery_title": "小泉防衛大臣の海外出張予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/17a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/17a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 189,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:33+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:57+09:00"
     },
     {
       "id": "25d20ce1db5964f7cafff15a41f8da4abfd29ce4a37d54aec8d052aba1a6474c",
@@ -4091,35 +3947,6 @@
       "first_collected_at": "2026-11-27T15:41:14+09:00"
     },
     {
-      "id": "2f397891b17838dbfe973b7d307dbb8b2542ac26887a2e4ad762ac32b97354db",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】吉田防衛大臣政務官の出張の予定について",
-      "discovery_title": "吉田防衛大臣政務官の出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/03f.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/03f.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 125,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:51+09:00"
-    },
-    {
       "id": "2f923b7ee7424e1f6e54b2b712d7821585cac9d1733d6123c795eeebcdb4c1f1",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -4238,34 +4065,6 @@
       "first_collected_at": "2026-11-27T15:30:21+09:00"
     },
     {
-      "id": "302288c2f506bbbb11597cc1b50ee0b289ce229c84b7017ad5729b75c6f018ec",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】オーストラリア連邦副首相兼国防大臣の当省訪問について",
-      "discovery_title": "オーストラリア連邦副首相兼国防大臣の当省訪問について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/07a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/07a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 303,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:15+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:39+09:00"
-    },
-    {
       "id": "309bd234aab85fbff5395c79f767326a0dff1b61ac2c419a43d0bd0b3386d5b4",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -4353,35 +4152,6 @@
       "collected_at": "2026-11-29T12:17:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-29T12:17:03+09:00"
-    },
-    {
-      "id": "31414c46ce8fbc50c49e627c6830a3082b467a9ab00a5a22ecb45e49327421ec",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【北朝鮮のミサイル等関連情報（速報）】",
-      "discovery_title": "北朝鮮のミサイル等関連情報（速報）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/08c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 73,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:41+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:42:05+09:00"
     },
     {
       "id": "324486ca57b8d782490a8bbc3d0808a817c020bf6d7f4d3ce5b987de2c5defaa",
@@ -4643,34 +4413,6 @@
       "first_collected_at": "2026-11-27T15:39:08+09:00"
     },
     {
-      "id": "3430f8e9f5043335ab857fb096eff53c0947210b07d756b64d12ba16abc2db0c",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】第５空母航空団による艦載機着陸訓練（ＦＣＬＰ）について",
-      "discovery_title": "第５空母航空団による艦載機着陸訓練（ＦＣＬＰ）について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/30a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/30a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 636,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:30+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:36:54+09:00"
-    },
-    {
       "id": "343c4ee5493c48006eff9fadcc5d8974c685de9605ea1c8accff199fc870adf3",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -4848,34 +4590,6 @@
       "first_collected_at": "2026-11-27T15:36:34+09:00"
     },
     {
-      "id": "361944fe0f7a45d4d4ad35db2d34035017c2377dec6be93a2f779e74a15fc537",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "日米合同委員会合意について",
-      "discovery_title": "日米合同委員会合意について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/24a.pdf",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24a.pdf",
-      "summary": null,
-      "body": null,
-      "body_chars": 696,
-      "body_url": null,
-      "body_method": "pypdf_first_3_pages",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:25+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:49+09:00"
-    },
-    {
       "id": "366c9b018034d9cfee4092008a38583f07aa10bfe3e5c61c8e53783da37ed857",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -4986,12 +4700,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:28:51+09:00",
+      "collected_at": "2026-12-01T21:34:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:07+09:00"
     },
@@ -5313,35 +5027,6 @@
       "first_collected_at": "2026-11-27T15:35:58+09:00"
     },
     {
-      "id": "3a3d2d86445a72b6e190b06f4daef2fbdb20e581acf50b37301b57f8d9ba6e91",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】宮﨑防衛副大臣及び若林防衛大臣政務官の部隊視察の予定について",
-      "discovery_title": "宮﨑防衛副大臣及び若林防衛大臣政務官の部隊視察の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/10c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/10c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 96,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:07+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:31+09:00"
-    },
-    {
       "id": "3a71551395c29b32f027bf8fe1630c8fbf2cacddc9335fd46e74c24a6788ebd6",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -5428,35 +5113,6 @@
       "collected_at": "2026-11-29T12:24:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:30:25+09:00"
-    },
-    {
-      "id": "3ad22167e5ce7c921e0969b4c1523eb757fc5c7219cb8ee9e6d21de607e1e9ca",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】宮﨑防衛副大臣の出張の予定について",
-      "discovery_title": "宮﨑防衛副大臣の出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/03e.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/03e.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 130,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:43+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:42:07+09:00"
     },
     {
       "id": "3b12086b79b561ca7808f4a0841f13d1e0453bbe220dd145ddedb8754d1b645d",
@@ -6420,35 +6076,6 @@
       "first_collected_at": "2026-11-27T15:40:25+09:00"
     },
     {
-      "id": "463802788666ae95e22fff378bd5fc17b3519c27bea034c96ca4d8ca66b3ce83",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】防衛人事審議会公正審査分科会の持ち回り開催について",
-      "discovery_title": "防衛人事審議会公正審査分科会の持ち回り開催について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/27a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/27a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 122,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:34+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:36:58+09:00"
-    },
-    {
       "id": "4675e7cd7a7041081cc41a224dd00f9f4f3bc24d838131bdad3bbc6695917be9",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -6857,64 +6484,6 @@
       "first_collected_at": "2026-11-27T15:37:53+09:00"
     },
     {
-      "id": "4cc333544d8b1f393cdd5e5da255a1af95045a62eca5157b841c2e70c9cadde4",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】豪国防省職員の当省への受け入れについて",
-      "discovery_title": "豪国防省職員の当省への受け入れについて",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/01a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/01a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 271,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:31+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:55+09:00"
-    },
-    {
-      "id": "4cddf26c7b5da829b4c8fd744cd3b1c8d68f40be0b1e307ee9ec9e042380370b",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【北朝鮮のミサイル等関連情報（ミサイル落下推定情報）】",
-      "discovery_title": "北朝鮮のミサイル等関連情報（ミサイル落下推定情報）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/08d.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08d.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 71,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:13+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:37+09:00"
-    },
-    {
       "id": "4d4f2701d365a132646f168900b6d6991a4bfc3a688b40395d11c4c1d173ca88",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -7148,35 +6717,6 @@
       "collected_at": "2026-11-29T12:33:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:12+09:00"
-    },
-    {
-      "id": "51776d571ab1a698ddde041cc7465d9bdbb8595ea1bb4444d91a35137bce4dfa",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】吉田防衛大臣政務官の山口県への出張の予定について",
-      "discovery_title": "吉田防衛大臣政務官の山口県への出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/20c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/20c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 132,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:45+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:09+09:00"
     },
     {
       "id": "5212e410e72ae2f5c7f02ca68c96381b2c72d76e1688b1bcbd5fbe25fa0f0bc9",
@@ -7413,35 +6953,6 @@
       "first_collected_at": "2026-11-27T15:34:51+09:00"
     },
     {
-      "id": "54f79a9456450c1bf4abb1ef1555cd3ded5d7ff85c44a10b510a975f9bb64653",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】防衛人事審議会公正審査分科会の開催について",
-      "discovery_title": "防衛人事審議会公正審査分科会の開催について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/22b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/22b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 141,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:38+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:02+09:00"
-    },
-    {
       "id": "55c952e32c776c7fb2e74ddfd9ab69f7a80f1a7bf240f0e8633388e0096883b0",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -7549,12 +7060,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:39:03+09:00",
+      "collected_at": "2026-12-01T21:35:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:58+09:00"
     },
@@ -8636,35 +8147,6 @@
       "first_collected_at": "2026-11-27T15:42:25+09:00"
     },
     {
-      "id": "618fc34a471792fb728bb3bc8279ab06ce64c98eccb04dcad4897b4adfe7c1f7",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】若林防衛大臣政務官の出張の予定について",
-      "discovery_title": "若林防衛大臣政務官の出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/03a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/03a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 122,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:29+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:53+09:00"
-    },
-    {
       "id": "62ce6812c91e7a41f5aeb26dff6ac0dad2cfb1c473f37b13e445312630aa837a",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -9040,35 +8522,6 @@
       "collected_at": "2026-11-29T12:32:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:06+09:00"
-    },
-    {
-      "id": "6715d04ecf1780241ee908ff90126daee1490f58ee38a00a3d09a76216575316",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】「防衛装備移転三原則」等の一部改正について",
-      "discovery_title": "「防衛装備移転三原則」等の一部改正について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/21a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/21a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 147,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:43+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:07+09:00"
     },
     {
       "id": "67893e293d14f19f74ea696ac9c60f4524821c8bf90fc25975c7039f684fc7e1",
@@ -9475,35 +8928,6 @@
       "first_collected_at": "2026-11-27T15:39:40+09:00"
     },
     {
-      "id": "6b6260a2587a9081b3f8ea08f98af06432cbf785e9e5fa49ab73c98b3954a097",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】小泉防衛大臣及び若林防衛大臣政務官の出張の予定について",
-      "discovery_title": "小泉防衛大臣及び若林防衛大臣政務官の出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/10a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/10a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 97,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:09+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:33+09:00"
-    },
-    {
       "id": "6b668c1e341613d3dbcd91a2679277ac9a28b4272735b230fd5b18e65a3c6b28",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -9562,64 +8986,6 @@
       "first_collected_at": "2026-11-27T15:37:41+09:00"
     },
     {
-      "id": "6ba7981140c05be2770efbe6132a7d74143546f1f3ff19a5850ab36f93e9e16f",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】小泉防衛大臣の出張の予定について",
-      "discovery_title": "小泉防衛大臣の出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/24c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 90,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:21+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:44+09:00"
-    },
-    {
-      "id": "6d2170a3cbc993da0fcb1131426636cf35f99f54f7b087cd5ab60294d67ef8d5",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】令和８年度防衛医科大学校医学科・看護学科入校式について",
-      "discovery_title": "令和８年度防衛医科大学校医学科・看護学科入校式について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/06b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/06b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 136,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:17+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:41+09:00"
-    },
-    {
       "id": "6e25d3d2a5b050a96145a4ebe8bd91f071a9a7e444006f5b5798e5f4d95a261c",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -9640,11 +9006,11 @@
       "body_method": "trafilatura",
       "date_method": null,
       "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-30T18:04:28+09:00",
+      "collected_at": "2026-12-01T21:35:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-30T18:04:28+09:00"
     },
@@ -9738,35 +9104,6 @@
       "first_collected_at": "2026-11-27T15:41:00+09:00"
     },
     {
-      "id": "7096a380abab3b2e1e988db3e516812984247c154a99b1947d5c7799297954dd",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】防衛副大臣の部隊視察等について",
-      "discovery_title": "防衛副大臣の部隊視察等について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/10b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/10b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 83,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:37+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:42:01+09:00"
-    },
-    {
       "id": "70c926910137ad88716ba8d85b6e2f2778678e804bd7e3948f625f77db267389",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -9852,34 +9189,6 @@
       "collected_at": "2026-11-30T06:02:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-30T06:02:08+09:00"
-    },
-    {
-      "id": "71612fc590ee0cf9721eb03d021f4aa36dee8c8ab5d75dd8273c20ad3c7b3dbb",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】国際連合南スーダン共和国ミッション（ＵＮＭＩＳＳ）への自衛官の派遣について",
-      "discovery_title": "国際連合南スーダン共和国ミッション（ＵＮＭＩＳＳ）への自衛官の派遣について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/17b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/17b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 608,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:59+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:23+09:00"
     },
     {
       "id": "71e3e3cb5f6d7deb003e95b62a6a7f43042eb9ffda23d8c5928433a426c655b8",
@@ -10526,35 +9835,6 @@
       "first_collected_at": "2026-11-27T15:38:39+09:00"
     },
     {
-      "id": "7c023968486791f81d6ae1a4de8500ea29576945bfb9a2a17124ef4372b85459",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】陸上自衛隊高等工科学校入校式への出席について",
-      "discovery_title": "陸上自衛隊高等工科学校入校式への出席について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/06a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/06a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 145,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:19+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:43+09:00"
-    },
-    {
       "id": "7c1d83b31a12cbdbd998957744245ac8a1a8e233453cf5d86e127fe86af96037",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -10697,6 +9977,37 @@
       "collected_at": "2026-11-29T12:33:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:11+09:00"
+    },
+    {
+      "id": "7d66c74cd6055c56af6ce42eed25929eb682e7e1c4db26ab93b99efab88d3050",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "フィンランドで核ごみ処分場稼働へ、他国は難航　動画でクイック解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6408575428112",
+      "discovered_url": "https://www.nikkei.com/video/6408575428112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:36+09:00"
     },
     {
       "id": "7d76095d8a1fa0cd672daa52a2333cd2aaaccab421ea0fb110719874294514bc",
@@ -11246,12 +10557,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:38:23+09:00",
+      "collected_at": "2026-12-01T21:34:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:18+09:00"
     },
@@ -11423,12 +10734,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:28:22+09:00",
+      "collected_at": "2026-12-01T21:34:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:42+09:00"
     },
@@ -11665,35 +10976,6 @@
       "first_collected_at": "2026-11-27T15:35:37+09:00"
     },
     {
-      "id": "88d397ff5ec1ae9446b0ae76174f5507535db80a5a448f85e1354b4760fdac3e",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】自衛隊法第９５条の２に基づく合衆国軍隊等の部隊の武器等の防護に係る警護実績（令和７年）について",
-      "discovery_title": "自衛隊法第９５条の２に基づく合衆国軍隊等の部隊の武器等の防護に係る警護実績（令和７年）について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/03b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/03b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 89,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:21+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:45+09:00"
-    },
-    {
       "id": "88fd7c0711d58d48fc4e920262d92dc775b4255ce640fbe182577a6e2222209a",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -11752,34 +11034,6 @@
       "collected_at": "2026-11-29T12:32:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:51+09:00"
-    },
-    {
-      "id": "89764b24c7b90a39afe7c59a7aafa4948b93b1469c3ca6674f64ed267104e4d6",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "日米合同委員会合意について",
-      "discovery_title": "日米合同委員会合意について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/21b.pdf",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/21b.pdf",
-      "summary": null,
-      "body": null,
-      "body_chars": 595,
-      "body_url": null,
-      "body_method": "pypdf_first_3_pages",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:51+09:00"
     },
     {
       "id": "89ca3058c59d366af948651a90f8fb597fa00cd9f05165676fc12e0c43ec84eb",
@@ -12186,35 +11440,6 @@
       "first_collected_at": "2026-11-27T15:38:58+09:00"
     },
     {
-      "id": "9144aeebb5efba7fc1d3bf6c4595f67fcd0fadc360e1d8727674b7a0bd94f04b",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】宮﨑防衛副大臣の部隊視察の予定について",
-      "discovery_title": "宮﨑防衛副大臣の部隊視察の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/17e.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/17e.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 98,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:55+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:19+09:00"
-    },
-    {
       "id": "91bc77dd3bb3423cf6ac1a0e6d0554cc81d26d9ce7e4aeedd0855f8d42fc03fd",
       "source_id": "fdma",
       "publisher_id": "fdma",
@@ -12508,6 +11733,37 @@
       "collected_at": "2026-11-29T12:32:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:13+09:00"
+    },
+    {
+      "id": "948c2b3bc8f01bdce8d468bc971391c3cb5deff0df799737e438ed738730649a",
+      "source_id": "naro",
+      "publisher_id": "naro",
+      "source_name": "農研機構",
+      "role": "discovery",
+      "category": "science",
+      "title": "刊行物",
+      "discovery_title": "令和7年度種苗管理センター年報を掲載しました。",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.naro.go.jp/publicity_report/publication/laboratory/ncss/annual_report/178318.html",
+      "discovered_url": "https://www.naro.go.jp/publicity_report/publication/laboratory/ncss/annual_report/178318.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:50+09:00"
     },
     {
       "id": "949a04ad8441b46e50fd83aacc92868710e174d8e54a90d2b92dbe7786268ba9",
@@ -12863,35 +12119,6 @@
       "first_collected_at": "2026-11-27T15:37:20+09:00"
     },
     {
-      "id": "9a5cd6a87a1671d36f05302606aab714eaf969049b906b067e22913e306871bc",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】防衛人事審議会再就職等監視分科会の開催について",
-      "discovery_title": "防衛人事審議会再就職等監視分科会の開催について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/22a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/22a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 178,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:41+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:04+09:00"
-    },
-    {
       "id": "9afdc66170f692754196a3c47d6cdf6ae0b76f5f6e474d94ff2bee60865c9c9a",
       "source_id": "naro",
       "publisher_id": "naro",
@@ -12913,12 +12140,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:38:51+09:00",
+      "collected_at": "2026-12-01T21:35:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:46+09:00"
     },
@@ -13006,34 +12233,6 @@
       "collected_at": "2026-11-29T12:31:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:32+09:00"
-    },
-    {
-      "id": "9c02da6eb3a7de713690b4e8f63177b6c68bb7d92a30e6a006f362630581dd1c",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】ＮＡＴＯサイバー防衛協力センターによるサイバー防衛演習「ロックド・シールズ２０２６」への参加について",
-      "discovery_title": "ＮＡＴＯサイバー防衛協力センターによるサイバー防衛演習「ロックド・シールズ２０２６」への参加について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/20b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/20b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 517,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:47+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:11+09:00"
     },
     {
       "id": "9c402cd01031671fda769bcf257e279abc9f8b37d6634b2582b89ae600c65880",
@@ -13346,11 +12545,11 @@
       "body_method": "trafilatura",
       "date_method": null,
       "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:24:20+09:00",
+      "collected_at": "2026-12-01T21:34:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:30:34+09:00"
     },
@@ -13471,35 +12670,6 @@
       "first_collected_at": "2026-11-27T15:40:23+09:00"
     },
     {
-      "id": "a00855e83da07158f39b13bfd78f52b90e3af63cd09df9633b807ef889803468",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】若林政務官の部隊視察等の予定について",
-      "discovery_title": "若林政務官の部隊視察等の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/24d.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24d.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 87,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:36+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:00+09:00"
-    },
-    {
       "id": "a05eabc08dc501d1b66f01926446ef6658252010adfbd63d9406d7c3e293a62e",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -13527,93 +12697,6 @@
       "collected_at": "2026-11-29T12:28:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:56+09:00"
-    },
-    {
-      "id": "a0b2a30e0ed24ddd77fc9d77f10d6a8af8f599647394ac45ec520fd86af1016d",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】沖縄県道１０４号線越え１５５ミリ榴弾砲実弾射撃訓練の分散・実施について（北富士演習場関連）",
-      "discovery_title": "沖縄県道１０４号線越え１５５ミリ榴弾砲実弾射撃訓練の分散・実施について（北富士演習場関連）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/17c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/17c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 268,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:57+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:21+09:00"
-    },
-    {
-      "id": "a1165a27c100a9e340670ad3697c36456f57355b715621b85168c8719221ee84",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【北朝鮮のミサイル等関連情報（ミサイル落下推定情報）】",
-      "discovery_title": "北朝鮮のミサイル等関連情報（ミサイル落下推定情報）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/19c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/19c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 79,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:51+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:15+09:00"
-    },
-    {
-      "id": "a12849d9c510a0b7d8b1e4a4b978ba602e5907d2bb64d4103ef72ef2c4c48494",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】政府専用機の運航について",
-      "discovery_title": "政府専用機の運航について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/28b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/28b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 109,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:16+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:40+09:00"
     },
     {
       "id": "a14565d9d8ecee8316f67d25532d04ba4fa864a0eebbb2e4fc4ac0bca70609bc",
@@ -14194,34 +13277,6 @@
       "first_collected_at": "2026-11-27T15:39:55+09:00"
     },
     {
-      "id": "a9fab3f0b213db22b0225e8e8bb10beaf361d691432861a3f372b32b4ba813fa",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】宇宙領域の活用に必要な共通キー技術の先行実証の進捗状況について",
-      "discovery_title": "宇宙領域の活用に必要な共通キー技術の先行実証の進捗状況について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/03c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/03c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 402,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:23+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:47+09:00"
-    },
-    {
       "id": "aaf16dc20def4671d655f556c3a0e2a9a74b29bc297a6d37e69de96fd5f06244",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -14340,35 +13395,6 @@
       "collected_at": "2026-11-29T12:35:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:34+09:00"
-    },
-    {
-      "id": "ae2f7bb290966bfcf73d1080deb7bb0c1e8bae908b0648d51606cdba1b3b93b8",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】米太平洋空軍司令官の当省訪問について",
-      "discovery_title": "米太平洋空軍司令官の当省訪問について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/27b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/27b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 193,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:32+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:36:56+09:00"
     },
     {
       "id": "ae3f6b063b7982a11da477647bfb47a72b2bebcde559a890ca54eef91ca1eda8",
@@ -15572,34 +14598,6 @@
       "first_collected_at": "2026-11-27T15:37:57+09:00"
     },
     {
-      "id": "c21a383f49fa2d920b75814d82c86e79b94c10a7287d9625c646f98062a7a896",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】北大西洋条約機構（ＮＡＴＯ）常駐代表大使及び駐日ルーマニア特命全権大使及び駐日ノルウェー特命全権大使の当省訪問について",
-      "discovery_title": "北大西洋条約機構（ＮＡＴＯ）常駐代表大使及び駐日ルーマニア特命全権大使及び駐日ノルウェー特命全権大使の当省訪問について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/16a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/16a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 512,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:01+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:25+09:00"
-    },
-    {
       "id": "c33d064c257bdbb5ba61f028e080d77cc430a8e472ad99082d73178fae160945",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -15686,35 +14684,6 @@
       "collected_at": "2026-11-28T14:29:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-28T14:29:26+09:00"
-    },
-    {
-      "id": "c45e9f744ef1c7079ebc614d44b2a00b27f4e1cbe504e67ae0b73642912a7fea",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】宮﨑防衛副大臣の部隊視察等の予定について",
-      "discovery_title": "宮﨑防衛副大臣の部隊視察等の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/03d.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/03d.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 84,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:25+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:49+09:00"
     },
     {
       "id": "c4630c1705e30192a7b7b399fca5d7fb7be27b78a4f2ba4c1eee03570bb016fa",
@@ -15889,35 +14858,6 @@
       "first_collected_at": "2026-11-27T15:22:39+09:00"
     },
     {
-      "id": "c61d91e264f61f29ce1e1dabcc69ff00afa0c52b69312c50d961f12734a9a7a0",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】宮﨑防衛副大臣の出張の予定について",
-      "discovery_title": "宮﨑防衛副大臣の出張の予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/24b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 170,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:23+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:47+09:00"
-    },
-    {
       "id": "c6c8134bfe21ab1aac413e48ca447d36053f581d2c38fbcf9099218859cf48d2",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -15938,11 +14878,11 @@
       "body_method": "trafilatura",
       "date_method": null,
       "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:55+09:00",
+      "collected_at": "2026-12-01T21:35:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:12+09:00"
     },
@@ -16063,6 +15003,67 @@
       "collected_at": "2026-11-29T12:38:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:20+09:00"
+    },
+    {
+      "id": "c974c9540cb2ecd9ca37afe74f40d53e5ec3a7cf666122157391a3afae57ef4d",
+      "source_id": "naro",
+      "publisher_id": "naro",
+      "source_name": "農研機構",
+      "role": "discovery",
+      "category": "science",
+      "title": "農村工学研究部門",
+      "discovery_title": "農村工学研究部門メールマガジン第198号(2026年11月号) を掲載しました。",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.naro.go.jp/laboratory/nire/mail_magazine/back_number/178511.html",
+      "discovered_url": "https://www.naro.go.jp/laboratory/nire/mail_magazine/back_number/178511.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:48+09:00"
+    },
+    {
+      "id": "ca3bb0045264a4d76e471386e7b2a0ddd2e6ebbe3f361fcf217ef19cbf999f87",
+      "source_id": "boj",
+      "publisher_id": "boj",
+      "source_name": "日本銀行",
+      "role": "discovery",
+      "category": "government",
+      "title": "PAYMENT AND SETTLEMENT STATISTICS (October 2026)",
+      "discovery_title": "決済動向（10月）[PDF 346KB]",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+      "discovered_url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:29+09:00"
     },
     {
       "id": "ca7fbec333010426f875bfadc24251af0c918d996f4ee1c62ffb49f884af81cc",
@@ -16648,35 +15649,6 @@
       "collected_at": "2026-11-29T12:33:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:44+09:00"
-    },
-    {
-      "id": "d5d7d51d8dbc82bbeea299dd4c538518dc2f0970590f62e644c263485c500f41",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】𠮷野審議官のウクライナ支援に関する多国間会議への参加",
-      "discovery_title": "𠮷野審議官のウクライナ支援に関する多国間会議への参加",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/16c.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/16c.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 26,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "body_not_confirmed"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:03+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:27+09:00"
     },
     {
       "id": "d691f966f0b02883de06e390441196274ea2f4bd95c57bff88410b02acb0a0d4",
@@ -17493,34 +16465,6 @@
       "first_collected_at": "2026-11-27T15:40:21+09:00"
     },
     {
-      "id": "e3731e5cb21257b7cee11202d05b5cf4ad6cf92c2f8d5ca2b54fc6dfd051c185",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】英国外務・英連邦・開発大臣の当省訪問について",
-      "discovery_title": "英国外務・英連邦・開発大臣の当省訪問について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/20a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/20a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 308,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:31:49+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:13+09:00"
-    },
-    {
       "id": "e3cbbab1959fd75fc0483179f9a75f758e612c05b45cfe11471c4bd96cad8fbf",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -17725,35 +16669,6 @@
       "first_collected_at": "2026-11-27T15:36:14+09:00"
     },
     {
-      "id": "e5e8b985811cc6f9d71db289d1c3c002d16080920f4d61e481662041aab14a0b",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】駐日英国特命全権大使の当省訪問について",
-      "discovery_title": "駐日英国特命全権大使の当省訪問について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/14a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/14a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 254,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:32:05+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:37:29+09:00"
-    },
-    {
       "id": "e6519788920217d4f7ab3d049cbc024273f008a98c8bcc6a658c7bc703af1b49",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -17812,6 +16727,35 @@
       "collected_at": "2026-11-29T12:34:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:44+09:00"
+    },
+    {
+      "id": "e7338d40fe138528a89b6feefaedcf9d363913d60f3a1655377716675ace1698",
+      "source_id": "cao",
+      "publisher_id": "cao",
+      "source_name": "内閣府",
+      "role": "discovery",
+      "category": "government",
+      "title": "あなたの声が施策に！食品安全モニター募集中 - 内閣府",
+      "discovery_title": "あなたの声が施策に！食品安全モニター募集中 食品の安全について、あなたの声を国に届けてみませんか？ 食品安全委員会では、令和９年度「食品安全モニター」を100名程度募集中です。これまでもモニターの声がきっかけとなり、リスク評価や学校給食の衛生管理基準の見直しにつながりました。専用オンライン研修も無料で受講できます。締切は１月29日（金）。ご応募をお待ちしています！",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.cao.go.jp/press/new_wave/20261201.html",
+      "discovered_url": "https://www.cao.go.jp/press/new_wave/20261201.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:07+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:07+09:00"
     },
     {
       "id": "e74f03a2cc9ad74b516135ce866206581f64813c816e286fc769e8b2234decd6",
@@ -18278,35 +17222,6 @@
       "first_collected_at": "2026-11-27T15:35:51+09:00"
     },
     {
-      "id": "ec9f482ee32b4ad06dbf1e52f1de398728c29c4f2a38f0c7c9d4375d3fd70017",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ】小泉防衛大臣の海外出張予定について",
-      "discovery_title": "小泉防衛大臣の海外出張予定について",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/28a.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/28a.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 147,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "short_body",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:19+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:41:42+09:00"
-    },
-    {
       "id": "ecef1090a38fd3772cbd6b1faea80eac99000dbf228ed23fad278c908ac90b4c",
       "source_id": "sankei",
       "publisher_id": "sankei",
@@ -18328,12 +17243,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "short_body",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "short_body"
       ],
       "article_status": "ok",
-      "collected_at": "2026-11-29T12:17:03+09:00",
+      "collected_at": "2026-12-01T21:34:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:23:47+09:00"
     },
@@ -19207,34 +18122,6 @@
       "collected_at": "2026-11-29T12:37:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:43:16+09:00"
-    },
-    {
-      "id": "f88ab6977e0f0376604f8eed77eb79009d8bd7d214145a3fd069affa62a5d0f6",
-      "source_id": "mod",
-      "publisher_id": "mod",
-      "source_name": "防衛省",
-      "role": "discovery",
-      "category": "government",
-      "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
-      "discovery_title": "北朝鮮のミサイル等関連情報（続報）",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.mod.go.jp/j/press/news/2026/04/08b.html",
-      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08b.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 841,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-29T12:36:39+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:42:03+09:00"
     },
     {
       "id": "f8db602b4416c21b9634953ff71ecb984625d478ef1d820a73154285616a4895",

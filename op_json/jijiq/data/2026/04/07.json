@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-07",
-  "count": 11,
+  "count": 15,
   "articles": [
     {
       "id": "196322c88b0d2102bd5d646d321357ddb01993b622b6d39b318446552070c1b5",
@@ -32,6 +32,35 @@
       "first_collected_at": "2026-11-27T17:30:40+09:00"
     },
     {
+      "id": "302288c2f506bbbb11597cc1b50ee0b289ce229c84b7017ad5729b75c6f018ec",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】オーストラリア連邦副首相兼国防大臣の当省訪問について",
+      "discovery_title": "オーストラリア連邦副首相兼国防大臣の当省訪問について",
+      "published_at": "2026-04-07",
+      "publication_day": "2026-04-07",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/07a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/07a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:05+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:39+09:00"
+    },
+    {
       "id": "4d965ab765ea80104a62b29bb34a813103d97377324b5cdcdc6e2c3a63de4a94",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -58,6 +87,35 @@
       "collected_at": "2026-11-27T17:29:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:14+09:00"
+    },
+    {
+      "id": "5281c22a059a5bcda7ee0d977d52f7252a92658cbb357c5d44907f8b3f15e481",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "留学生の健康状態はヘルスリテラシーに左右される可能性 －日本の大学生を対象とした調査で明らかに－",
+      "discovery_title": "留学生の健康状態はヘルスリテラシーに左右される可能性 －日本の大学生を対象とした調査で明らかに－",
+      "published_at": "2026-04-07",
+      "publication_day": "2026-04-07",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260407-02-health.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260407-02-health.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:56+09:00"
     },
     {
       "id": "77f3f0d227c39e8b508d964a2218b4623be1b03a3f462475706983d04d85f298",
@@ -287,6 +345,35 @@
       "first_collected_at": "2026-11-27T17:49:05+09:00"
     },
     {
+      "id": "f43a80138c61b0bcc78b128a14379cad942f2ac4ae5afaf997cb5ea686d2ebde",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "ガラスにならない酸化アルミニウムを透明な非晶質の塊に 〜5配位ピラミッドと6配位八面体からなる超高密度構造と結晶を超える誘電率を高圧力で実現〜",
+      "discovery_title": "ガラスにならない酸化アルミニウムを透明な非晶質の塊に 〜5配位ピラミッドと6配位八面体からなる超高密度構造と結晶を超える誘電率を高圧力で実現〜",
+      "published_at": "2026-04-07",
+      "publication_day": "2026-04-07",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260407-03-aluminium.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260407-03-aluminium.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:54+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:54+09:00"
+    },
+    {
       "id": "f6e3aeb1c91aa1d25f29c6e7e03d4615b0883b26aba0d3ab5b1dde3239135b07",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -313,6 +400,35 @@
       "collected_at": "2026-11-27T17:29:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:20+09:00"
+    },
+    {
+      "id": "fe6aa45edc11ca942910e5bc945a1b14466f1d6ab24ef4ec2a0c8edfd2f40f89",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "スーパーコンピューターによるシミュレーションで 鋳巣発生部位の時系列予測に成功 －高圧ダイカスト鋳造における巻込み空気と鋳巣形成を可視化－",
+      "discovery_title": "スーパーコンピューターによるシミュレーションで 鋳巣発生部位の時系列予測に成功 －高圧ダイカスト鋳造における巻込み空気と鋳巣形成を可視化－",
+      "published_at": "2026-04-07",
+      "publication_day": "2026-04-07",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260407-01-Porosity.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260407-01-Porosity.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:58+09:00"
     }
   ]
 }

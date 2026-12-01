@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-30",
-  "count": 15,
+  "count": 19,
   "articles": [
     {
       "id": "04a634b692bb81689752ae36a64bab1840ed316381c9d1a940e97b33f630a3ba",
@@ -120,6 +120,35 @@
       "first_collected_at": "2026-11-27T17:24:29+09:00"
     },
     {
+      "id": "3430f8e9f5043335ab857fb096eff53c0947210b07d756b64d12ba16abc2db0c",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】第５空母航空団による艦載機着陸訓練（ＦＣＬＰ）について",
+      "discovery_title": "第５空母航空団による艦載機着陸訓練（ＦＣＬＰ）について",
+      "published_at": "2026-04-30",
+      "publication_day": "2026-04-30",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/30a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/30a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:36:54+09:00"
+    },
+    {
       "id": "344f19e79720d306e82f104a2cc11cea3afd1241cf2134afedc8fed0c8accde9",
       "source_id": "bunka",
       "publisher_id": "bunka",
@@ -149,6 +178,35 @@
       "first_collected_at": "2026-11-27T17:33:29+09:00"
     },
     {
+      "id": "34f01ec45eb9ab3ee50991230e0bfac715713bb9bf3b85b4a2b8a90a3cd152c3",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "メタノールを効率よくエネルギー変換する酵素の立体構造を解明",
+      "discovery_title": "メタノールを効率よくエネルギー変換する酵素の立体構造を解明",
+      "published_at": "2026-04-30",
+      "publication_day": "2026-04-30",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260430-02-methanol.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260430-02-methanol.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:54+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:54+09:00"
+    },
+    {
       "id": "55dea5b5e71a91dcb045fc48b33b5f754654299171f6727d83ce5e2c2069b823",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -176,6 +234,35 @@
       "collected_at": "2026-11-27T17:24:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:24:33+09:00"
+    },
+    {
+      "id": "5e8b7a2a669cb79abfb9120917f27112efb4ffb180f6c0f0966958eb85227521",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "広い温度域で動作する次世代固体冷媒を開発－従来の理論スケーリングを超える弾性熱量効果を発見－",
+      "discovery_title": "広い温度域で動作する次世代固体冷媒を開発－従来の理論スケーリングを超える弾性熱量効果を発見－",
+      "published_at": "2026-04-30",
+      "publication_day": "2026-04-30",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260430-03web-Ti.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260430-03web-Ti.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:52+09:00"
     },
     {
       "id": "7534b8a60e626389c99baa01970a63718ad26d1b8572b7d988e429a7895a17b7",
@@ -403,6 +490,35 @@
       "collected_at": "2026-11-27T17:24:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:24:37+09:00"
+    },
+    {
+      "id": "e766bad14d94eb8f7133035bc8dfaf2cd67201ab79c48ac854e49cf16d1e1374",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "フラットバンドが生む世界最大の横磁気熱電伝導率 ―磁気秩序下での遍歴フラットバンドを初めて実証―",
+      "discovery_title": "フラットバンドが生む世界最大の横磁気熱電伝導率 ―磁気秩序下での遍歴フラットバンドを初めて実証―",
+      "published_at": "2026-04-30",
+      "publication_day": "2026-04-30",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260430-01-flat.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260430-01-flat.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:56+09:00"
     },
     {
       "id": "fc52633f457581455db758c3356d7a3e41340e1af480f7328d1d184848f9172b",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-23",
-  "count": 19,
+  "count": 22,
   "articles": [
     {
       "id": "1224bab515f43fda570122cd06477560ca1efde65cbaa489a581ebf29a67303a",
@@ -313,6 +313,35 @@
       "first_collected_at": "2026-11-27T17:26:06+09:00"
     },
     {
+      "id": "7cb5e5e6a39dd17214dab194c0a6bfd4d58e497107b3a846d7504978788e2d85",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "酸化物イオン伝導体60年分の実験データを体系化 ― 高信頼データで次世代酸化物イオン伝導体探索を加速 ―",
+      "discovery_title": "酸化物イオン伝導体60年分の実験データを体系化 ― 高信頼データで次世代酸化物イオン伝導体探索を加速 ―",
+      "published_at": "2026-04-23",
+      "publication_day": "2026-04-23",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260423-03-ion.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260423-03-ion.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:13+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:13+09:00"
+    },
+    {
       "id": "8f641c613fbd04c42e36b772644675bd2aa15dd0f006a20a647e7c32c7eafc32",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -397,6 +426,35 @@
       "first_collected_at": "2026-11-27T17:28:09+09:00"
     },
     {
+      "id": "bfb66a7a4135b9c3990b5a69f892a8b746686849f54ecabce080693153d976ce",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "次世代絶縁性量子材料から電気信号の抽出に成功 ― トポロジカル量子コンピューターの核心「量子スピン液体」の制御へ前進 ―",
+      "discovery_title": "次世代絶縁性量子材料から電気信号の抽出に成功 ― トポロジカル量子コンピューターの核心「量子スピン液体」の制御へ前進 ―",
+      "published_at": "2026-04-23",
+      "publication_day": "2026-04-23",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260423-02-spin.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260423-02-spin.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:15+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:15+09:00"
+    },
+    {
       "id": "d02021ee3beebe121002fae9ca4705bdef6c367ed3d9b59de723145debf9b0dc",
       "source_id": "jaxa",
       "publisher_id": "jaxa",
@@ -423,6 +481,35 @@
       "collected_at": "2026-11-27T17:43:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:43:38+09:00"
+    },
+    {
+      "id": "d0ca5551a1b5225fe4d30c7a2bd07c7230e1185ff861d6b9643d9b6b86ed0e41",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "石灰化筋壊死症を再現する新規マウスモデルを確立",
+      "discovery_title": "石灰化筋壊死症を再現する新規マウスモデルを確立",
+      "published_at": "2026-04-23",
+      "publication_day": "2026-04-23",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260423-01-calcific.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260423-01-calcific.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:17+09:00"
     },
     {
       "id": "d71a24898df61b1192e2e0403ca6d4b58fa9202be9d612cade85ceae18f0aa91",

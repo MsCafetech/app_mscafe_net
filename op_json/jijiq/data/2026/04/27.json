@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-27",
-  "count": 13,
+  "count": 17,
   "articles": [
     {
       "id": "071857a22abca2dfd895aef374b91e3776b5fb16f9e351a9799bce28e7547cef",
@@ -59,6 +59,35 @@
       "collected_at": "2026-11-27T17:25:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:25:19+09:00"
+    },
+    {
+      "id": "1a64216cd5fe3d82c55169a3ebaa36c2ae4b09061217b9d1ec300a53eb45225c",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "局所的な電気化学反応とラマン分光情報の同時計測が可能なオペランド顕微鏡の開発に成功 －リチウムイオン電池の長寿命化などに必要な固液界面の理解を後押しする新手法－",
+      "discovery_title": "局所的な電気化学反応とラマン分光情報の同時計測が可能なオペランド顕微鏡の開発に成功 －リチウムイオン電池の長寿命化などに必要な固液界面の理解を後押しする新手法－",
+      "published_at": "2026-04-27",
+      "publication_day": "2026-04-27",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260427-02-raman.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260427-02-raman.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:02+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:02+09:00"
     },
     {
       "id": "20a655e5abbb99dac8f1b844a09bb8ece1ac914df882780cbe31bde6cd877b01",
@@ -145,6 +174,35 @@
       "first_collected_at": "2026-11-27T17:27:32+09:00"
     },
     {
+      "id": "463802788666ae95e22fff378bd5fc17b3519c27bea034c96ca4d8ca66b3ce83",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】防衛人事審議会公正審査分科会の持ち回り開催について",
+      "discovery_title": "防衛人事審議会公正審査分科会の持ち回り開催について",
+      "published_at": "2026-04-27",
+      "publication_day": "2026-04-27",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/27a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/27a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:24+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:36:58+09:00"
+    },
+    {
       "id": "59265c5c6493e68e7724836ae9c669a634a059d22b47d7a9f4b2319a529aaf3c",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -229,6 +287,35 @@
       "first_collected_at": "2026-11-27T17:27:28+09:00"
     },
     {
+      "id": "7de493dd27ece4ae02a3f252af41c11d168632b08a0fabbc3a2d941d9177e62d",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "頭頸部がん治療で「どの薬が効きやすいか」を予測する新指標を発見－一人ひとりにあった「精密医療」の実現へ－",
+      "discovery_title": "頭頸部がん治療で「どの薬が効きやすいか」を予測する新指標を発見－一人ひとりにあった「精密医療」の実現へ－",
+      "published_at": "2026-04-27",
+      "publication_day": "2026-04-27",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260427-01-cancer.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260427-01-cancer.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:04+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:04+09:00"
+    },
+    {
       "id": "8e1c6345b7c8e4446ce005d62e60732daa9632c6c6e9805a66e441037001e649",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -311,6 +398,35 @@
       "collected_at": "2026-11-27T17:27:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:27:30+09:00"
+    },
+    {
+      "id": "ae2f7bb290966bfcf73d1080deb7bb0c1e8bae908b0648d51606cdba1b3b93b8",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】米太平洋空軍司令官の当省訪問について",
+      "discovery_title": "米太平洋空軍司令官の当省訪問について",
+      "published_at": "2026-04-27",
+      "publication_day": "2026-04-27",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/27b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/27b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:22+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:36:56+09:00"
     },
     {
       "id": "cdad987088d8809a9007856dcff5e1c2c2f62c4f3ddfbd0aef302d15157d088a",

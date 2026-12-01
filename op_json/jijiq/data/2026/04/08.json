@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-08",
-  "count": 13,
+  "count": 19,
   "articles": [
     {
       "id": "0289e0871804bd06652f70af300429da4621bf82b66a7a115e2863115ec8adaf",
@@ -30,6 +30,35 @@
       "collected_at": "2026-11-27T17:28:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:28:53+09:00"
+    },
+    {
+      "id": "0547f7dde035de98363df1ea3a782321833bfb5494c273ee6192a406aec6bf0d",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】令和８年度の米軍再編に係る訓練移転（回転翼機及びティルト・ローター機の沖縄県外への訓練移転）の年間計画について",
+      "discovery_title": "令和８年度の米軍再編に係る訓練移転（回転翼機及びティルト・ローター機の沖縄県外への訓練移転）の年間計画について",
+      "published_at": "2026-04-08",
+      "publication_day": "2026-04-08",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/08a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:01+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:35+09:00"
     },
     {
       "id": "0ecfbe8ecb65f0e2e33b34b2c0ce52fd7850f3185a3dff0b7647af25adfb16a5",
@@ -87,6 +116,35 @@
       "collected_at": "2026-11-27T17:28:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:28:51+09:00"
+    },
+    {
+      "id": "190e4a93a146477680ade80d3314fcbcfc29ffb37fe6c549410b91da1e1c4c54",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "東北大学による健康寿命延伸への挑戦 ヘルススパン研究センター（HeSReC）が始動 ―健康寿命を延ばし、元気で長生きする社会の実現へ―",
+      "discovery_title": "東北大学による健康寿命延伸への挑戦 ヘルススパン研究センター（HeSReC）が始動 ―健康寿命を延ばし、元気で長生きする社会の実現へ―",
+      "published_at": "2026-04-08",
+      "publication_day": "2026-04-08",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260408-01-HeSReC.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260408-01-HeSReC.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:52+09:00"
     },
     {
       "id": "1e485c045a5a506d83448a5c52c2ec4e956c33c4f4b2c211dbf75f0570a9e4ce",
@@ -175,6 +233,64 @@
       "first_collected_at": "2026-11-27T17:29:06+09:00"
     },
     {
+      "id": "31414c46ce8fbc50c49e627c6830a3082b467a9ab00a5a22ecb45e49327421ec",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【北朝鮮のミサイル等関連情報（速報）】",
+      "discovery_title": "北朝鮮のミサイル等関連情報（速報）",
+      "published_at": "2026-04-08",
+      "publication_day": "2026-04-08",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/08c.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08c.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:51+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:42:05+09:00"
+    },
+    {
+      "id": "4cddf26c7b5da829b4c8fd744cd3b1c8d68f40be0b1e307ee9ec9e042380370b",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【北朝鮮のミサイル等関連情報（ミサイル落下推定情報）】",
+      "discovery_title": "北朝鮮のミサイル等関連情報（ミサイル落下推定情報）",
+      "published_at": "2026-04-08",
+      "publication_day": "2026-04-08",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/08d.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08d.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:03+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:37+09:00"
+    },
+    {
       "id": "51e6bf4043a906c9ffeeefd9acb50f2ab8d9305431609d927191a20dd4bbf36e",
       "source_id": "riken",
       "publisher_id": "riken",
@@ -258,6 +374,35 @@
       "collected_at": "2026-11-27T17:28:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:28:57+09:00"
+    },
+    {
+      "id": "bd68046f36140a66d0fd013d7019528974d548d153df3d3afb6fd7deb1045326",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "高誘電体を高精度に予測・発見するAI手法を開発 ― 分解統合型AIが切り拓く高誘電体探索 ―",
+      "discovery_title": "高誘電体を高精度に予測・発見するAI手法を開発 ― 分解統合型AIが切り拓く高誘電体探索 ―",
+      "published_at": "2026-04-08",
+      "publication_day": "2026-04-08",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260408-02-AI.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260408-02-AI.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:50+09:00"
     },
     {
       "id": "d23718b50493176d5c3d5cef283c69fd9907f76049a24a2a58dc099f76970383",
@@ -370,6 +515,35 @@
       "collected_at": "2026-11-27T17:29:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:08+09:00"
+    },
+    {
+      "id": "f88ab6977e0f0376604f8eed77eb79009d8bd7d214145a3fd069affa62a5d0f6",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ：北朝鮮のミサイル等関連情報】",
+      "discovery_title": "北朝鮮のミサイル等関連情報（続報）",
+      "published_at": "2026-04-08",
+      "publication_day": "2026-04-08",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/08b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/08b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:42:03+09:00"
     }
   ]
 }

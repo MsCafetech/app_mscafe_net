@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-01",
-  "count": 14,
+  "count": 19,
   "articles": [
     {
       "id": "16e6803314ca520aa04c72d57d0608c9e48a8551602f26e823282349593de89a",
@@ -116,6 +116,64 @@
       "first_collected_at": "2026-11-27T17:29:57+09:00"
     },
     {
+      "id": "4cc333544d8b1f393cdd5e5da255a1af95045a62eca5157b841c2e70c9cadde4",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】豪国防省職員の当省への受け入れについて",
+      "discovery_title": "豪国防省職員の当省への受け入れについて",
+      "published_at": "2026-04-01",
+      "publication_day": "2026-04-01",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/01a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/01a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:55+09:00"
+    },
+    {
+      "id": "66aa0ceded41005de7dca436a5bf772f360982a7ec46322e0ce25adeca21aff2",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "金属粒子の扁平化工程のスケールアップ方法を開発 ―量産化コスト削減に期待―",
+      "discovery_title": "金属粒子の扁平化工程のスケールアップ方法を開発 ―量産化コスト削減に期待―",
+      "published_at": "2026-04-01",
+      "publication_day": "2026-04-01",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-03-scalingup.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-03-scalingup.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:19+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:19+09:00"
+    },
+    {
       "id": "674b264c020a3b81e7ab5b37ce64bb10c2dc7ace2053dfb9eb9baff857caaaf9",
       "source_id": "bunka",
       "publisher_id": "bunka",
@@ -203,6 +261,35 @@
       "first_collected_at": "2026-11-27T17:30:05+09:00"
     },
     {
+      "id": "9034caf74b1bca3379f94100513b1df3ed46f6ad563217a99e8e885fa11826bd",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "AI搭載のポータブル眼科検査システムを開発― 場所を選ばない眼科スクリーニングにより白内障などの早期発見へ ―",
+      "discovery_title": "AI搭載のポータブル眼科検査システムを開発― 場所を選ばない眼科スクリーニングにより白内障などの早期発見へ ―",
+      "published_at": "2026-04-01",
+      "publication_day": "2026-04-01",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-04-eye.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-04-eye.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:17+09:00"
+    },
+    {
       "id": "9a9313c2f8d4ea03541b3b10d7376d1fa905ae5094daadc23624ea252079c83f",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -229,6 +316,35 @@
       "collected_at": "2026-11-27T17:29:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:53+09:00"
+    },
+    {
+      "id": "9fbf6fecebbc6ffb9d2a7bea02804f38546251b640363034172e0eb103b3741c",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "後期高齢者の外来医療費における 自己負担割合の引き上げによる 外来医療利用の減少は一時的なものに留まった ―数ヶ月で制度変更前の水準に回復―",
+      "discovery_title": "後期高齢者の外来医療費における 自己負担割合の引き上げによる 外来医療利用の減少は一時的なものに留まった ―数ヶ月で制度変更前の水準に回復―",
+      "published_at": "2026-04-01",
+      "publication_day": "2026-04-01",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-02-cost.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-02-cost.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:21+09:00"
     },
     {
       "id": "be1974fe904f793c4f39975be2ff05558d954263c0ff25a66b2b94fe6d9cb4d5",
@@ -398,6 +514,35 @@
       "collected_at": "2026-11-27T17:30:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:30:03+09:00"
+    },
+    {
+      "id": "fa57da6d5371cf3cc0f9cb55945f34e59b4857df98bc0ae18c82771ea4be23e2",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "抗マラリア性をもつ新規天然物 ストラセリオリドAの効率的な合成に成功",
+      "discovery_title": "抗マラリア性をもつ新規天然物 ストラセリオリドAの効率的な合成に成功",
+      "published_at": "2026-04-01",
+      "publication_day": "2026-04-01",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-01-Antimalarial.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260401-01-Antimalarial.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:23+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:23+09:00"
     }
   ]
 }

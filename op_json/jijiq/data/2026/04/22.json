@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-22",
-  "count": 12,
+  "count": 15,
   "articles": [
     {
       "id": "0fb685b34b29a40f65b667d5b7da293a7980536838f5ac44cb1586e03ab404f7",
@@ -32,6 +32,35 @@
       "first_collected_at": "2026-11-27T17:26:23+09:00"
     },
     {
+      "id": "204a555c34fd7744a28d1eb893ac85ddcba7d106eb6d17e1780d15ef96eada8d",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "70年間測定できなかった磁石の「反転試行時間」を初めて決定 ― 次世代磁気デバイス設計に新指針 ―",
+      "discovery_title": "70年間測定できなかった磁石の「反転試行時間」を初めて決定 ― 次世代磁気デバイス設計に新指針 ―",
+      "published_at": "2026-04-22",
+      "publication_day": "2026-04-22",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260422-01-magnet.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260422-01-magnet.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:19+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:19+09:00"
+    },
+    {
       "id": "46f113f3b78816764280a30cfe105342c12aef658018a005d9e4d8a822ed7976",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -58,6 +87,35 @@
       "collected_at": "2026-11-27T17:26:29+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:26:29+09:00"
+    },
+    {
+      "id": "54f79a9456450c1bf4abb1ef1555cd3ded5d7ff85c44a10b510a975f9bb64653",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】防衛人事審議会公正審査分科会の開催について",
+      "discovery_title": "防衛人事審議会公正審査分科会の開催について",
+      "published_at": "2026-04-22",
+      "publication_day": "2026-04-22",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/22b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/22b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:02+09:00"
     },
     {
       "id": "5ac9de4c51f3016a726654aa80cb2d1a3a0c1d8f87a152e44b038d4d5294bd3d",
@@ -144,6 +202,35 @@
       "collected_at": "2026-11-27T17:26:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:26:17+09:00"
+    },
+    {
+      "id": "9a5cd6a87a1671d36f05302606aab714eaf969049b906b067e22913e306871bc",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】防衛人事審議会再就職等監視分科会の開催について",
+      "discovery_title": "防衛人事審議会再就職等監視分科会の開催について",
+      "published_at": "2026-04-22",
+      "publication_day": "2026-04-22",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/22a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/22a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:04+09:00"
     },
     {
       "id": "a208b4c134ce498f28f702181c07a36f971ab228ef3288deea12e4d0a1a8b245",

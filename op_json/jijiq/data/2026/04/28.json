@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-28",
-  "count": 28,
+  "count": 32,
   "articles": [
     {
       "id": "0ef8a9d436d77179f48a22784ef32c48dbca0f2d0c25225c73168386041ffccc",
@@ -87,6 +87,35 @@
       "collected_at": "2026-11-27T17:27:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:27:15+09:00"
+    },
+    {
+      "id": "2623fdac59501ec78c74d14f79c6aeab994465745d0729ef1605c9cf66446002",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "核の中のDNAの詰まり具合は脂質が決める ～ヘテロクロマチンの新しい制御機構の提案～",
+      "discovery_title": "核の中のDNAの詰まり具合は脂質が決める ～ヘテロクロマチンの新しい制御機構の提案～",
+      "published_at": "2026-04-28",
+      "publication_day": "2026-04-28",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260428-01-DNA.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260428-01-DNA.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:00+09:00"
     },
     {
       "id": "2e0e380bcacb4831000c12568a8212c9725188b15c5d1fa43ddff7b26e8629ae",
@@ -227,6 +256,35 @@
       "collected_at": "2026-11-27T17:27:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:27:19+09:00"
+    },
+    {
+      "id": "634521b5e1dab0ec000920188dee9876d06e3b6b90d024afe47b88f6249bb6f1",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "小胞体における亜鉛とレドックスのクロストークを発見 〜亜鉛の制御破綻による疾患発症機構の理解に新たな視点〜",
+      "discovery_title": "小胞体における亜鉛とレドックスのクロストークを発見 〜亜鉛の制御破綻による疾患発症機構の理解に新たな視点〜",
+      "published_at": "2026-04-28",
+      "publication_day": "2026-04-28",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260428-02-zinc.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260428-02-zinc.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:34:58+09:00"
     },
     {
       "id": "65faf11b86db583e52ece1f1c3743fd8e633477cf649a5c637ab5eec91393ae5",
@@ -510,6 +568,35 @@
       "first_collected_at": "2026-11-27T17:28:55+09:00"
     },
     {
+      "id": "a12849d9c510a0b7d8b1e4a4b978ba602e5907d2bb64d4103ef72ef2c4c48494",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】政府専用機の運航について",
+      "discovery_title": "政府専用機の運航について",
+      "published_at": "2026-04-28",
+      "publication_day": "2026-04-28",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/28b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/28b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:27+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:41:40+09:00"
+    },
+    {
       "id": "ba77654a6973b62d9384c281b03e4ba9568c661e7602ac9eecbb6e683e256217",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -761,6 +848,35 @@
       "collected_at": "2026-11-27T17:24:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:24:54+09:00"
+    },
+    {
+      "id": "ec9f482ee32b4ad06dbf1e52f1de398728c29c4f2a38f0c7c9d4375d3fd70017",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】小泉防衛大臣の海外出張予定について",
+      "discovery_title": "小泉防衛大臣の海外出張予定について",
+      "published_at": "2026-04-28",
+      "publication_day": "2026-04-28",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/28a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/28a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:41:42+09:00"
     },
     {
       "id": "f11d031ecb58d9b47d7b68c593cb0e72eca1372119223f3f5aaa63b3781d9821",

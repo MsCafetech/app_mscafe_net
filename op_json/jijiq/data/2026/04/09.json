@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-09",
-  "count": 12,
+  "count": 13,
   "articles": [
     {
       "id": "0475e17ebc0cee1cf357863496f9dc27411f1d6076df5f1ad3cf712305cddefe",
@@ -171,6 +171,35 @@
       "collected_at": "2026-11-27T17:51:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:51:59+09:00"
+    },
+    {
+      "id": "9d2e88f9bd8291fb30d2a372bd5a475ac161de9e1bd9af185bc26b10b6e6e9cc",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "リラクサー強誘電体の長年の謎を解明 ―ナノ極性領域の成長と相互作用を初めて直接観測―",
+      "discovery_title": "リラクサー強誘電体の長年の謎を解明 ―ナノ極性領域の成長と相互作用を初めて直接観測―",
+      "published_at": "2026-04-09",
+      "publication_day": "2026-04-09",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260409-01-nano.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260409-01-nano.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:48+09:00"
     },
     {
       "id": "a5489b6e4c2fb72893c7b41099de1c32b7722aa1b388bb76411487056a9e91a2",

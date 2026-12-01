@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-21",
-  "count": 24,
+  "count": 28,
   "articles": [
     {
       "id": "1573df979a608720c8504479de2fddaaa80b9813549bceca57448878f149372c",
@@ -58,6 +58,35 @@
       "collected_at": "2026-11-27T17:26:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:26:31+09:00"
+    },
+    {
+      "id": "270d8902161b713278282fe7b7a6977fc15d2127abdd021c655b3c010e916538",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "バイオマス炭素材料を使った高耐久な全有機電池を開発 －大面積パウチ電池直列モジュールの実証：全有機電池実用化へ向けて－",
+      "discovery_title": "バイオマス炭素材料を使った高耐久な全有機電池を開発 －大面積パウチ電池直列モジュールの実証：全有機電池実用化へ向けて－",
+      "published_at": "2026-04-21",
+      "publication_day": "2026-04-21",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260421-02-biomass.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260421-02-biomass.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:23+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:23+09:00"
     },
     {
       "id": "297ce1de2a1d95d71736dccfaf8dbe1bd56f14a1f2a59d326003adb734a628ce",
@@ -142,6 +171,35 @@
       "collected_at": "2026-11-27T17:26:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:26:41+09:00"
+    },
+    {
+      "id": "6715d04ecf1780241ee908ff90126daee1490f58ee38a00a3d09a76216575316",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】「防衛装備移転三原則」等の一部改正について",
+      "discovery_title": "「防衛装備移転三原則」等の一部改正について",
+      "published_at": "2026-04-21",
+      "publication_day": "2026-04-21",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/21a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/21a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:07+09:00"
     },
     {
       "id": "7127d76a9c496dd636ccaf5d782458d0e6ca7780fe064d5b0b66151c3f14ce95",
@@ -284,6 +342,35 @@
       "collected_at": "2026-11-27T17:26:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:26:54+09:00"
+    },
+    {
+      "id": "89764b24c7b90a39afe7c59a7aafa4948b93b1469c3ca6674f64ed267104e4d6",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "日米合同委員会合意について",
+      "discovery_title": "日米合同委員会合意について",
+      "published_at": "2026-04-21",
+      "publication_day": "2026-04-21",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/21b.pdf",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/21b.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:41:51+09:00"
     },
     {
       "id": "9e850bb0a5bc0f6ed3f3f90cfe0fab54b3bbd67a5168213d91d6e1e1b92215c4",
@@ -595,6 +682,35 @@
       "collected_at": "2026-11-27T17:26:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:26:56+09:00"
+    },
+    {
+      "id": "dedcb4f2150380576408f32e6870255b96d42e6e45c62695a55efad3cc149310",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "1枚の眼底写真から体の年齢を示す「網膜年齢」を推定するAIを開発",
+      "discovery_title": "1枚の眼底写真から体の年齢を示す「網膜年齢」を推定するAIを開発",
+      "published_at": "2026-04-21",
+      "publication_day": "2026-04-21",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260421-01-fundus.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260421-01-fundus.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:21+09:00"
     },
     {
       "id": "f887581a7e1a4aaff350c041a6415ed95a3f619bf1285d38bf1006433e26e94e",

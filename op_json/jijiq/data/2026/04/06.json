@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-06",
-  "count": 24,
+  "count": 28,
   "articles": [
     {
       "id": "05d9e72a94811cb6ef2dc4935610f7f4031c6d80dc2f194d5e79abdd0a98b1ef",
@@ -58,6 +58,35 @@
       "collected_at": "2026-11-27T17:29:49+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:49+09:00"
+    },
+    {
+      "id": "08d6064cf24fc65633e8527ca49e12f9da100f57d04e43db19abd68fc2aa479d",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "エンベロープウイルス粒子を検出するサンドイッチELISAを実現 ―脂質膜結合性リガンドの利用により「タンパク質」検出を「ウイルス粒子」検出に変換―",
+      "discovery_title": "エンベロープウイルス粒子を検出するサンドイッチELISAを実現 ―脂質膜結合性リガンドの利用により「タンパク質」検出を「ウイルス粒子」検出に変換―",
+      "published_at": "2026-04-06",
+      "publication_day": "2026-04-06",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260406-02-virus.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260406-02-virus.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:00+09:00"
     },
     {
       "id": "11331be885c2666b83f1df82a660af2abee13f66039f984248d1c351f56a6f24",
@@ -338,6 +367,35 @@
       "first_collected_at": "2026-11-27T17:30:02+09:00"
     },
     {
+      "id": "6d2170a3cbc993da0fcb1131426636cf35f99f54f7b087cd5ab60294d67ef8d5",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】令和８年度防衛医科大学校医学科・看護学科入校式について",
+      "discovery_title": "令和８年度防衛医科大学校医学科・看護学科入校式について",
+      "published_at": "2026-04-06",
+      "publication_day": "2026-04-06",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/06b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/06b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:07+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:41+09:00"
+    },
+    {
       "id": "6d5cea087ea9d7ef3d6db50ac5924c30a0d61d0efb02f8df184923a51c2f9e05",
       "source_id": "env",
       "publisher_id": "env",
@@ -392,6 +450,35 @@
       "collected_at": "2026-11-27T17:29:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:53+09:00"
+    },
+    {
+      "id": "7c023968486791f81d6ae1a4de8500ea29576945bfb9a2a17124ef4372b85459",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】陸上自衛隊高等工科学校入校式への出席について",
+      "discovery_title": "陸上自衛隊高等工科学校入校式への出席について",
+      "published_at": "2026-04-06",
+      "publication_day": "2026-04-06",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/06a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/06a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:43+09:00"
     },
     {
       "id": "82c12a9f4c3b0c66bd69c8978e10c253f6e374e432f7bf802037cf35488a73fe",
@@ -504,6 +591,35 @@
       "collected_at": "2026-11-27T17:29:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:58+09:00"
+    },
+    {
+      "id": "9e4f99f489f4f22947a908abafb20cd5f539793942e658cd453fa62b38faac32",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "「食」の変化が認知症のサイン？ －前頭側頭型認知症の行動障害型だけでなく言語障害型でも高頻度に出現－",
+      "discovery_title": "「食」の変化が認知症のサイン？ －前頭側頭型認知症の行動障害型だけでなく言語障害型でも高頻度に出現－",
+      "published_at": "2026-04-06",
+      "publication_day": "2026-04-06",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260406-01-eating.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260406-01-eating.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:02+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:02+09:00"
     },
     {
       "id": "9fba09eab6382f7adfd218ab75f6969ab1a4aa38e6593e10285cd235c2420ff1",

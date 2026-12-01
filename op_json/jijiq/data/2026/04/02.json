@@ -1,8 +1,37 @@
 {
   "schema_version": 1,
   "date": "2026-04-02",
-  "count": 8,
+  "count": 11,
   "articles": [
+    {
+      "id": "252fdd8f25ea21c271a06f028e2ed0fe2106c1aa04e05cf4b6c8518616e9ade5",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "「盗んだタンパク質」で光る魚、全ゲノム解読に成功 －消化されないタンパク質の謎解明へ－",
+      "discovery_title": "「盗んだタンパク質」で光る魚、全ゲノム解読に成功 －消化されないタンパク質の謎解明へ－",
+      "published_at": "2026-04-02",
+      "publication_day": "2026-04-02",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260402-02-genome.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260402-02-genome.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:13+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:13+09:00"
+    },
     {
       "id": "2603c83759945607b6c651f666b5e396345e88a080fd77ecbc064e9921ec02aa",
       "source_id": "mlit",
@@ -116,6 +145,35 @@
       "first_collected_at": "2026-11-27T17:30:19+09:00"
     },
     {
+      "id": "a12a509866117688c0d27652b40b79bf7cc3fe9a47b7b9be5853500ec70e620e",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "竹シートで高強度化した生分解性複合材料を開発 ―海水環境における分解挙動を力学特性に基づいて予測―",
+      "discovery_title": "竹シートで高強度化した生分解性複合材料を開発 ―海水環境における分解挙動を力学特性に基づいて予測―",
+      "published_at": "2026-04-02",
+      "publication_day": "2026-04-02",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260402-03-phbh.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260402-03-phbh.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:11+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:11+09:00"
+    },
+    {
       "id": "afc886cb76b524cb3a8fbe8721af473bd68ee60f1f61cc769a25ec43d45e4f40",
       "source_id": "env",
       "publisher_id": "env",
@@ -170,6 +228,35 @@
       "collected_at": "2026-11-27T17:29:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:29:47+09:00"
+    },
+    {
+      "id": "b4dd252c8f470ea5eedcddf968abbd5d1e887992960060bd7d3e4f516d339042",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "細胞内カルシウム濃度の変化を検出する新たなバイオセンサーを開発 血中生理活性物質の測定や創薬開発の迅速化に貢献",
+      "discovery_title": "細胞内カルシウム濃度の変化を検出する新たなバイオセンサーを開発 血中生理活性物質の測定や創薬開発の迅速化に貢献",
+      "published_at": "2026-04-02",
+      "publication_day": "2026-04-02",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260402-01-GPCR.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260402-01-GPCR.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:36:15+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:36:15+09:00"
     },
     {
       "id": "c11c9f1a53570b024802360a4249aeb05186b0d1227d0accf9b012426bfa0c35",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-11",
-  "count": 1,
+  "count": 2,
   "articles": [
     {
       "id": "055df0c1a1f0f6a76ad5e9ade35341713d4eec064c6902c3926ed38804576461",
@@ -30,6 +30,34 @@
       "collected_at": "2026-11-27T17:28:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:28:30+09:00"
+    },
+    {
+      "id": "94ab569771d8d40cae97551bc3834e6623a50927ef288206ffeba6880b002bc4",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "親ものめり込むシール交換、高額転売も　「シル活」過熱の背景は - 毎日新聞",
+      "discovery_title": "親ものめり込むシール交換、高額転売も　「シル活」過熱の背景は 4/11 10:00 深掘り",
+      "published_at": "2026-04-11T10:00:00+09:00",
+      "publication_day": "2026-04-11",
+      "updated_at": "2026-04-11T10:00:20+09:00",
+      "url": "https://mainichi.jp/articles/20260408/k00/00m/040/375000c",
+      "discovered_url": "https://mainichi.jp/articles/20260408/k00/00m/040/375000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:07+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:07+09:00"
     }
   ]
 }

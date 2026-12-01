@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-15",
-  "count": 13,
+  "count": 15,
   "articles": [
     {
       "id": "01122d4a45b94710437a923d9b578c42a5700b03646231e02f7117d48810294b",
@@ -370,6 +370,64 @@
       "collected_at": "2026-11-27T17:51:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:51:48+09:00"
+    },
+    {
+      "id": "dd3dd2e1bf06eaac3347f7010e55d8a9b69d3e22e662670fe00252e59a8940ce",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "電子を操って原子核の半減期を大きく変える －「電子架橋遷移」の存在を示す重要な証拠を発見－",
+      "discovery_title": "電子を操って原子核の半減期を大きく変える －「電子架橋遷移」の存在を示す重要な証拠を発見－",
+      "published_at": "2026-04-15",
+      "publication_day": "2026-04-15",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260414-01-thorium.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260414-01-thorium.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:38+09:00"
+    },
+    {
+      "id": "e64d781a90fe3ed34dc5d9522aee0aec760434f996fa86d4207a8fb4d0e13c42",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "免疫細胞が血管をつくり骨再生を促進 ―新規生体活性ガラスによる再生医療の新戦略―",
+      "discovery_title": "免疫細胞が血管をつくり骨再生を促進 ―新規生体活性ガラスによる再生医療の新戦略―",
+      "published_at": "2026-04-15",
+      "publication_day": "2026-04-15",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260415-02-bone.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260415-02-bone.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:36+09:00"
     }
   ]
 }

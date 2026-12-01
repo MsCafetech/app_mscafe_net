@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-10",
-  "count": 13,
+  "count": 16,
   "articles": [
     {
       "id": "028cfe9e773f412960134ca00f5f0f5da467423b3ca009bff463fb7232f755f1",
@@ -145,6 +145,35 @@
       "first_collected_at": "2026-11-27T17:28:37+09:00"
     },
     {
+      "id": "3a3d2d86445a72b6e190b06f4daef2fbdb20e581acf50b37301b57f8d9ba6e91",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】宮﨑防衛副大臣及び若林防衛大臣政務官の部隊視察の予定について",
+      "discovery_title": "宮﨑防衛副大臣及び若林防衛大臣政務官の部隊視察の予定について",
+      "published_at": "2026-04-10",
+      "publication_day": "2026-04-10",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/10c.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/10c.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:31+09:00"
+    },
+    {
       "id": "3e18bb6fc476f428d8e6f5707333246d13c55b7362235126cec77d41f913e72c",
       "source_id": "env",
       "publisher_id": "env",
@@ -227,6 +256,64 @@
       "collected_at": "2026-11-27T17:28:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:28:43+09:00"
+    },
+    {
+      "id": "6b6260a2587a9081b3f8ea08f98af06432cbf785e9e5fa49ab73c98b3954a097",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】小泉防衛大臣及び若林防衛大臣政務官の出張の予定について",
+      "discovery_title": "小泉防衛大臣及び若林防衛大臣政務官の出張の予定について",
+      "published_at": "2026-04-10",
+      "publication_day": "2026-04-10",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/10a.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/10a.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:33+09:00"
+    },
+    {
+      "id": "7096a380abab3b2e1e988db3e516812984247c154a99b1947d5c7799297954dd",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】防衛副大臣の部隊視察等について",
+      "discovery_title": "防衛副大臣の部隊視察等について",
+      "published_at": "2026-04-10",
+      "publication_day": "2026-04-10",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/10b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/10b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:42:01+09:00"
     },
     {
       "id": "72b1e5979845793fed5417f7ca792eca9b12b972f21b6e7be3d7292ab46d8292",

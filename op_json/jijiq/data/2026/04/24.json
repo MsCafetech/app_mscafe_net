@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-04-24",
-  "count": 33,
+  "count": 40,
   "articles": [
     {
       "id": "05d0a199516daa281323f9b1b7d87ea92824546368b97f04afd731b13a0cdefb",
@@ -30,6 +30,35 @@
       "collected_at": "2026-11-27T17:27:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:27:34+09:00"
+    },
+    {
+      "id": "10e20a1e49ff4eb4fc08dad846d0fed1041b538024da9b8028c07aba3f500e12",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "6.9万人分の全ゲノム解析情報を含む大規模データを分譲 ― 集積されたデータベースの活用で個別化医療・予防を推進 ―",
+      "discovery_title": "6.9万人分の全ゲノム解析情報を含む大規模データを分譲 ― 集積されたデータベースの活用で個別化医療・予防を推進 ―",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260424-02-genome.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260424-02-genome.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:09+09:00"
     },
     {
       "id": "1f4a75bc40f8fcdb4f14f492e711665b66ae86928ee78ced754c3501558f8ee1",
@@ -170,6 +199,35 @@
       "collected_at": "2026-11-27T17:28:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:28:01+09:00"
+    },
+    {
+      "id": "361944fe0f7a45d4d4ad35db2d34035017c2377dec6be93a2f779e74a15fc537",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "日米合同委員会合意について",
+      "discovery_title": "日米合同委員会合意について",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/24a.pdf",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24a.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:35+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:41:49+09:00"
     },
     {
       "id": "369235502fb3ba90676eeef41f2aed4f1a04c8b1169c781e481fd86588f059f0",
@@ -370,6 +428,35 @@
       "first_collected_at": "2026-11-27T17:25:33+09:00"
     },
     {
+      "id": "6ba7981140c05be2770efbe6132a7d74143546f1f3ff19a5850ab36f93e9e16f",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】小泉防衛大臣の出張の予定について",
+      "discovery_title": "小泉防衛大臣の出張の予定について",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/24c.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24c.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:31+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:41:44+09:00"
+    },
+    {
       "id": "6e6ab6e6651f7aa27a61d042a4f44fc63037e7f93ae186b11b61045136604af9",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -538,6 +625,64 @@
       "first_collected_at": "2026-11-27T17:27:53+09:00"
     },
     {
+      "id": "a00855e83da07158f39b13bfd78f52b90e3af63cd09df9633b807ef889803468",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】若林政務官の部隊視察等の予定について",
+      "discovery_title": "若林政務官の部隊視察等の予定について",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/24d.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24d.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:34:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:37:00+09:00"
+    },
+    {
+      "id": "a3a3754bee669d2fbae380447fb9c41aa0f2c4d8db83631dcac8020d61179394",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "水完全分解光触媒における初めてのオールインワン助触媒を実現 ―サステイナブルな水素社会の実現に向けて―",
+      "discovery_title": "水完全分解光触媒における初めてのオールインワン助触媒を実現 ―サステイナブルな水素社会の実現に向けて―",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260424-03-water.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260424-03-water.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:07+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:07+09:00"
+    },
+    {
       "id": "a5f20498f04e350321140e4d827bef438125c2e183ab4a8de3009e4c8daca2be",
       "source_id": "env",
       "publisher_id": "env",
@@ -648,6 +793,35 @@
       "collected_at": "2026-11-27T17:27:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:27:40+09:00"
+    },
+    {
+      "id": "c61d91e264f61f29ce1e1dabcc69ff00afa0c52b69312c50d961f12734a9a7a0",
+      "source_id": "mod",
+      "publisher_id": "mod",
+      "source_name": "防衛省",
+      "role": "discovery",
+      "category": "government",
+      "title": "【お知らせ】宮﨑防衛副大臣の出張の予定について",
+      "discovery_title": "宮﨑防衛副大臣の出張の予定について",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.mod.go.jp/j/press/news/2026/04/24b.html",
+      "discovered_url": "https://www.mod.go.jp/j/press/news/2026/04/24b.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "url_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:41:47+09:00"
     },
     {
       "id": "c71aa12ce6de552cbceeffbfe1f5789c2309002e744adfdfdddebcdaade1292d",
@@ -873,6 +1047,35 @@
       "collected_at": "2026-11-27T17:27:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:27:44+09:00"
+    },
+    {
+      "id": "f5e2bbb903fd8a62ac144940a5da296b9b67265720538a8963ae10934fa37501",
+      "source_id": "tohoku",
+      "publisher_id": "tohoku",
+      "source_name": "東北大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "ドーパミン不足がアルツハイマー病の記憶障害を引き起こすことを発見－ドーパミンを用いた新たな治療法の開発を目指す－",
+      "discovery_title": "ドーパミン不足がアルツハイマー病の記憶障害を引き起こすことを発見－ドーパミンを用いた新たな治療法の開発を目指す－",
+      "published_at": "2026-04-24",
+      "publication_day": "2026-04-24",
+      "updated_at": null,
+      "url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260424-01-dopamine.html",
+      "discovered_url": "https://www.tohoku.ac.jp/japanese/2026/04/press20260424-01-dopamine.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-01T21:35:11+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-01T21:35:11+09:00"
     },
     {
       "id": "f660a8bc2c1922e3bd2078d6deb48f429263056cfe9c7b2476bd0b1e80bd55d1",
