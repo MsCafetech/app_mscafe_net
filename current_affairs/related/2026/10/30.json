@@ -3,7 +3,7 @@
   "date": "2026-10-30",
   "language": "ja",
   "question_count": 7,
-  "related_count": 15,
+  "related_count": 16,
   "questions": [
     {
       "question_id": "20261030-001",
@@ -251,6 +251,32 @@
             {
               "name": "森林総合研究所の研究成果（農林水産省 アグリサーチャー）",
               "url": "https://agresearcher.maff.go.jp/seika/show/237481"
+            }
+          ]
+        },
+        {
+          "id": "20261030-004-R03",
+          "relation_type": "question",
+          "title": "野生動物の個体数調査",
+          "description": "個体数とは、ある場所にいる同じ種類の生き物の数です。野生のシカを直接数えようとしても、地形などによって調べにくい場所があるため、全体を調べるのはむずかしいことがあります。そこで、観察の記録を手がかりにして、どのくらいいるかを見積もります。たとえば、自動撮影（じどうさつえい）カメラの写真を使って、一定の広さにシカが何頭くらいいるかを計算する方法があります。",
+          "relationship": "問題に出てくる全国のニホンジカとイノシシの数も、すべての動物を直接数えた結果ではありません。環境省は、つかまえた頭数などの記録を使って、全国に何頭くらいいるかを見積もりました。",
+          "keywords": [
+            "野生動物",
+            "個体数調査",
+            "個体数推定",
+            "自動撮影カメラ",
+            "生息密度",
+            "ニホンジカ",
+            "イノシシ"
+          ],
+          "sources": [
+            {
+              "name": "知床財団（環境省委託業務報告書）",
+              "url": "https://shiretokodata-center.env.go.jp/data/research/report/r06/R05_ezoshika_count.pdf"
+            },
+            {
+              "name": "環境省",
+              "url": "https://www.env.go.jp/press/press_05772.html"
             }
           ]
         }
