@@ -3,8 +3,8 @@
   "date": "2026-11-30",
   "language": "ja",
   "question_count": 12,
-  "related_count": 36,
-  "image_count": 49,
+  "related_count": 38,
+  "image_count": 51,
   "questions": [
     {
       "question_id": "20261130-001",
@@ -438,6 +438,24 @@
               "license": "Public domain (U.S. federal government work)",
               "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
               "usage_notes": "米国連邦政府の職務上の著作物として米国内パブリックドメイン。出典と作者を表示。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261130-006-R04",
+          "images": [
+            {
+              "id": "20261130-006-R04-I01",
+              "type": "diagram",
+              "title": "触媒が反応を進みやすくするしくみ",
+              "caption": "資料図：触媒を使うと、反応が進むためにこえる山（必要なエネルギー）が低くなる例です。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Catalysis-_Reaction_progress.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Catalysis-_Reaction_progress.png",
+              "credit": "Smokefoot",
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。商用利用・改変可能。作者・出典の表示は任意ですが、出典として表示。"
             }
           ]
         }
@@ -904,7 +922,26 @@
           "is_reference": true
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261130-012-R05",
+          "images": [
+            {
+              "id": "20261130-012-R05-I01",
+              "type": "illustration",
+              "title": "人身取引への反対を示す青いリボン",
+              "caption": "資料画像：手の上の青いリボンは、人身取引や奴隷制への反対を示す啓発シンボルです。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Humantraffickingawareness.png",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Humantraffickingawareness.png",
+              "credit": "Secondhanddealer",
+              "license": "CC0 1.0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。商用利用・改変可能。作者・出典を表示。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
