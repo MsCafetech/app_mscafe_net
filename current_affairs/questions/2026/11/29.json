@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-29",
   "language": "ja",
-  "question_count": 8,
+  "question_count": 9,
   "questions": [
     {
       "id": "20261129-001",
@@ -251,6 +251,47 @@
           "url": "https://www.ipa.go.jp/security/guide/vuln/forconsumer.html"
         }
       ]
+    },
+    {
+      "news_date": "2026-11-29",
+      "category": "environment",
+      "difficulty": 3,
+      "question_type": "current_affairs",
+      "news_title": "牛の放牧でクマ対策、見通しに変化",
+      "news_summary": "北海道当別町で、牛の放牧をクマ対策に生かす実証実験が行われた。放牧を始めると、ササにさえぎられていた見通しが改善した。",
+      "question": "北海道当別町（ほっかいどうとうべつちょう）では、クマが人里に近づくのを防ぐ対策として、荒れた（あれた）土地に牛を放す実験をしています。牛を放して3日後には、ササで見えなかった50メートル先のポールが見えるようになりました。一方、その土地にシカが現れる回数は、人が出入りし始めた放牧の約1か月前から減っていました。\n\nこれらの観察をもとに、実験の結果をどう考えるのが最も適切ですか。",
+      "choices": [
+        "シカが減り始めた時期を見れば、牛を放したことでシカが遠ざかり始めたと判断できる。",
+        "ポールが見えるようになったことから、クマが人里に現れる回数も減ったと判断できる。",
+        "クマが人里に現れる回数が減ったかどうかは、見通しの変化とは別に調べる必要がある。",
+        "シカが放牧前から減っていたことから、放牧後も牛はシカの行動に関わらなかったと判断できる。"
+      ],
+      "correct_index": 2,
+      "explanation": "ポールが見えるようになったことから分かるのは、見通しがよくなったことです。クマが人里に現れる回数が減ったかは、クマについての記録を比べて確かめます。シカが減り始めたのは牛を放す前なので、放牧が減少のきっかけではありません。ただし、放牧後に牛がシカの行動に関わった可能性は残ります。",
+      "keywords": [
+        "当別町",
+        "アンガス牛",
+        "SUMIWAKEプロジェクト"
+      ],
+      "sources": [
+        {
+          "name": "TBS NEWS DIG（北海道放送）",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3108816"
+        },
+        {
+          "name": "TBS NEWS DIG（北海道放送、5ページ）",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3108816?page=5"
+        },
+        {
+          "name": "TBS NEWS DIG（北海道放送、6ページ）",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3108816?page=6"
+        },
+        {
+          "name": "TBS NEWS DIG（北海道放送、7ページ）",
+          "url": "https://newsdig.tbs.co.jp/articles/-/3108816?page=7"
+        }
+      ],
+      "id": "20261129-009"
     }
   ]
 }
