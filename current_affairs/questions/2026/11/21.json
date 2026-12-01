@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-21",
   "language": "ja",
-  "question_count": 3,
+  "question_count": 4,
   "questions": [
     {
       "id": "20261121-001",
@@ -108,6 +108,45 @@
           "url": "https://www.jurist.org/news/2026/11/un-arms-conference-falls-short-of-treaty-mandate-on-autonomous-weapons-due-to-us-and-russia-opposition/"
         }
       ]
+    },
+    {
+      "news_date": "2026-11-21",
+      "category": "international",
+      "difficulty": 3,
+      "question_type": "current_affairs",
+      "news_title": "イギリスとEU、食品の貿易で新たな合意",
+      "news_summary": "イギリスとヨーロッパ連合（EU）は11月20日にブリュッセルで首脳会談を開き、食品や農産物の貿易手続きを簡単にすることで合意した。",
+      "question": "イギリスとヨーロッパ連合（EU）は、食品や農産物の貿易について新たに合意しました。イギリスがEUをぬけた後は、関税がかからない食品でも、安全に関する書類の準備や国境での検査が必要な場合がありました。\n\nイギリスからEUに食品を売る会社があります。この食品は今回の合意の対象で、今も関税はかかっていません。合意が実施されると、この会社の負担はどのような仕組みで軽くなりますか。",
+      "choices": [
+        "食品の安全を守るルールをそろえ、必要な書類や国境での検査を減らす。",
+        "食品の安全を守るルールは別々のまま、必要な書類や国境での検査を減らす。",
+        "必要な書類や国境での検査はそのままにし、食品にかかる関税を引き下げる。",
+        "食品の安全を守るルールをなくし、必要な書類や国境での検査を減らす。"
+      ],
+      "correct_index": 0,
+      "explanation": "関税がかからなくても、食品の安全を示す書類を用意する費用や、国境で検査を待つ時間はかかります。今回の合意では、安全を守るルールをなくすのではなく、両者でそろえます。そうすることで、多くの食品で必要な書類や検査が減り、会社の負担が軽くなります。",
+      "keywords": [
+        "イギリス",
+        "ヨーロッパ連合",
+        "ブレグジット",
+        "ブリュッセル",
+        "農産物"
+      ],
+      "sources": [
+        {
+          "name": "NHK NEWS WEB",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261121de79488"
+        },
+        {
+          "name": "読売新聞",
+          "url": "https://www.yomiuri.co.jp/world/20261121-GYT1T00011/"
+        },
+        {
+          "name": "イギリス環境・食料・農村地域省",
+          "url": "https://defrafarming.blog.gov.uk/2026/11/20/uk-eu-sps-agreement-what-farmers-and-growers-need-to-know"
+        }
+      ],
+      "id": "20261121-101"
     }
   ]
 }
