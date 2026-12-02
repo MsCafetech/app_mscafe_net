@@ -3,8 +3,8 @@
   "date": "2026-11-26",
   "language": "ja",
   "question_count": 20,
-  "related_count": 67,
-  "image_count": 88,
+  "related_count": 68,
+  "image_count": 89,
   "questions": [
     {
       "question_id": "20261126-001",
@@ -1192,6 +1192,24 @@
               "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
               "usage_notes": "作者・出典・ライセンスを表示。改変時は変更を明示し同一または互換ライセンスで公開。",
               "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261126-013-R04",
+          "images": [
+            {
+              "id": "20261126-013-R04-I01",
+              "type": "diagram",
+              "title": "写真に含まれる個人情報の手がかり",
+              "caption": "スマートフォンの写真に写る顔や名札、写真に伴うことがある位置情報を示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/11/20261126-013-R04-1368ce30932334c359cb.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/11/20261126-013-R04-1368ce30932334c359cb.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
             }
           ]
         }
