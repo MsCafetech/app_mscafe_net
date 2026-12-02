@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "language": "ja",
-  "question_count": 13,
+  "question_count": 14,
   "questions": [
     {
       "id": "20261130-001",
@@ -413,6 +413,39 @@
         }
       ],
       "id": "20261130-013"
+    },
+    {
+      "news_date": "2026-11-30",
+      "category": "economy",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "会社の早めの立て直しを助ける新しい法律",
+      "news_summary": "借金などを早いうちに整理し、事業を立て直すことを後押しする早期事業再生法が、12月11日に施行される。",
+      "question": "借金などの支払いがむずかしくなった会社の立て直しを助ける「早期事業再生法」が、12月11日に施行（しこう）されます。\n\n会社が破産手続きに入ったとき、原則として会社の財産はどう扱（あつか）われますか。",
+      "choices": [
+        "会社に残し、事業を続けるために使う",
+        "国が引き取り、国の財産にする",
+        "お金にして、支払いを求める権利がある人に分ける",
+        "出資した株主への分配を先に行う"
+      ],
+      "correct_index": 2,
+      "explanation": "破産手続きでは、会社の財産をお金にし、支払いを求める権利がある人に、法律で決まった順番にしたがって分けるのが原則です。一方、早期事業再生法は、借金などを整理して、早いうちに事業を立て直せるようにする法律です。",
+      "keywords": [
+        "早期事業再生法",
+        "事業の立て直し",
+        "企業倒産"
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOCD112SK0R11C26A1000000/"
+        },
+        {
+          "name": "東京地方裁判所「よくある質問」",
+          "url": "https://www.courts.go.jp/tokyo/saiban/minzi_section20/situmonn_tousannbu/index.html"
+        }
+      ],
+      "id": "20261130-014"
     }
   ]
 }
