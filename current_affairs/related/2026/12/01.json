@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-01",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261201-002",
@@ -58,6 +58,35 @@
             {
               "name": "文部科学省「6．教科書採択の方法」",
               "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235091.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261201-004",
+      "related": [
+        {
+          "id": "20261201-004-R01",
+          "relation_type": "question",
+          "title": "国際刑事裁判所（こくさいけいじさいばんしょ）が裁くのはだれか",
+          "description": "国際刑事裁判所（ICC）は、国どうしの争いに決着をつける裁判所ではありません。国際社会にとって重大な犯罪について、罪に問われた人がその罪を犯したかどうかを一人ひとりについて判断します。これに対し、国から持ちこまれた国どうしの法律上の争いを取りあつかうのは、名前のよく似た国際司法裁判所（こくさいしほうさいばんしょ、ICJ）です。",
+          "relationship": "元の問題で罪に問われているのは、フィリピンという国ではなく、ドゥテルテ前大統領本人です。このちがいに注目すると、ICCがだれを裁くのかが分かります。",
+          "keywords": [
+            "国際刑事裁判所",
+            "ICC",
+            "個人の刑事責任",
+            "国際司法裁判所",
+            "ICJ"
+          ],
+          "sources": [
+            {
+              "name": "国際刑事裁判所「About the Court」",
+              "url": "https://www.icc-cpi.int/about/the-court"
+            },
+            {
+              "name": "国際司法裁判所「The Court」",
+              "url": "https://icj-cij.org/court"
             }
           ]
         }
