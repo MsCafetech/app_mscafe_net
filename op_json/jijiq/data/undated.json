@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 634,
+  "count": 635,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -13395,6 +13395,37 @@
       "collected_at": "2026-11-29T12:35:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:34+09:00"
+    },
+    {
+      "id": "ad112147e20e5a80c8bdc65f9ff2e13cc76a7f6f85a509a5881eb3592a63d231",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "3回目の住民投票実施へ、大阪都構想の焦点は　動画でクイック解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6408911287112",
+      "discovered_url": "https://www.nikkei.com/video/6408911287112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-02T12:02:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-02T12:02:26+09:00"
     },
     {
       "id": "ae3f6b063b7982a11da477647bfb47a72b2bebcde559a890ca54eef91ca1eda8",
