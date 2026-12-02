@@ -3,8 +3,8 @@
   "date": "2026-11-26",
   "language": "ja",
   "question_count": 20,
-  "related_count": 68,
-  "image_count": 89,
+  "related_count": 69,
+  "image_count": 90,
   "questions": [
     {
       "question_id": "20261126-001",
@@ -1248,6 +1248,24 @@
               "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "usage_notes": "作者・出典・ライセンスを表示。改変時は変更を明示し同一または互換ライセンスで公開。",
               "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261126-014-R01",
+          "images": [
+            {
+              "id": "20261126-014-R01-I01",
+              "type": "diagram",
+              "title": "廃炉の工程と廃棄物の管理",
+              "caption": "容器の搬出、設備の測定と解体、廃棄物の分別管理を示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/11/20261126-014-R01-b3028b8078b74b51481e.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/11/20261126-014-R01-b3028b8078b74b51481e.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
             }
           ]
         }
