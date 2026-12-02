@@ -3,8 +3,8 @@
   "date": "2026-12-01",
   "language": "ja",
   "question_count": 4,
-  "related_count": 7,
-  "image_count": 11,
+  "related_count": 8,
+  "image_count": 12,
   "questions": [
     {
       "question_id": "20261201-002",
@@ -189,7 +189,26 @@
           "usage_notes": "撮影：OSeveno。トリミング：SVTCobra。出典：Wikimedia Commons https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01_(cropped).jpg 。CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0）により商用利用可。著作者名、出典、ライセンスリンク、既存のトリミングを明記し、追加で改変した場合はその内容を示し、改変版は同じか互換性のあるライセンスで配布する。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261201-004-R04",
+          "images": [
+            {
+              "id": "20261201-004-R04-I01",
+              "type": "diagram",
+              "title": "裁判員と裁判官がいっしょに決めることと、裁判官だけが判断すること",
+              "caption": "裁判員と裁判官がいっしょに決める三つのことと、裁判官だけが判断する法律の読み取りを上下に分けた、AI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261201-004-R04-333e109a7d8643aadae7.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261201-004-R04-333e109a7d8643aadae7.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・縮小済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261201-005",
