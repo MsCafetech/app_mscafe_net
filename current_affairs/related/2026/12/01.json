@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-01",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261201-002",
@@ -30,6 +30,34 @@
             {
               "name": "ユネスコ「無形文化遺産の保護に関する条約」第2条",
               "url": "https://ich.unesco.org/en/convention"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261201-003",
+      "related": [
+        {
+          "id": "20261201-003-R01",
+          "relation_type": "question",
+          "title": "教科書検定と採択（さいたく）はどう違（ちが）うか",
+          "description": "教科書会社が作った本は、まず文部科学大臣の検定を受けます。検定では、内容が学校の教科書としてふさわしいかを確かめます。検定に合格しても、その本をどの学校で使うかはまだ決まりません。合格した教科書の中から、学校で実際に使うものを選ぶのが採択です。市町村立の小学校で使う教科書は、市町村の教育委員会が選びます。",
+          "relationship": "問題で取り上げたのは、教科書会社が本を作るときの方針です。検定と採択を知ると、会社が本を作ることと、学校で使う本が決まることを分けて考えられます。",
+          "keywords": [
+            "教科書検定",
+            "教科書採択",
+            "文部科学大臣",
+            "市町村教育委員会"
+          ],
+          "sources": [
+            {
+              "name": "文部科学省「教科書」",
+              "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/main3_a2.htm"
+            },
+            {
+              "name": "文部科学省「6．教科書採択の方法」",
+              "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/1235091.htm"
             }
           ]
         }
