@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 543,045 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 545,203 バイト）。</pre>';
   }
 });
 </script>
@@ -134,7 +134,7 @@ const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   'BSoRQhKhFKFGajNFOSAgKURAERMkAREQBERAEQIgGaIiAIiIAiIgCZoiAKETJCBTmijJATmoUqEBOahMkVB//9k=',
 ].join('');
 const LEGAL_DATE = '2026年10月11日';
-const LEGAL_UPDATED = '2026年11月28日';
+const LEGAL_UPDATED = '2026年12月3日';
 const MAIL_R = '==QbvNmLslWYtdGQ5JXZ25SeuFWbukncyVWb';
 const TEAM = [
   { cls: 'pm',     role: 'PM',      name: 'M.A.C.Y', kind: 'human', desc: L('企画と優先順位を決める', 'Plans the menu and sets priorities') },
@@ -1603,16 +1603,18 @@ const APPS = [
     os: L('対応OS　Android 8.0 以上 ／ iOS 15.0 以上（予定）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS 15.0 or later (planned)　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
     demo: jqDemo, init: initJq,
     features: [
-      [ILL.jqNews, L('毎日のニュースから出題', 'Questions from each day’s news'), L('ニュースから作った問題が毎日届きます（1日10問まで）。政治・国際・経済・社会・環境・科学・宇宙・地理・歴史と文化・スポーツの10分野で、直近1年分を収録します。',
-          'New questions made from the news arrive every day (up to 10 a day), across 10 subjects: politics, international affairs, economy, society, environment, science, space, geography, history and culture, and sports. The last year of questions is kept.')],
+      [ILL.jqNews, L('毎日のニュースから出題', 'Questions from each day’s news'), L('ニュースから作った問題が毎日届きます（1日10問まで）。政治・国際・経済・社会・環境・科学・生物・医学と医療・宇宙・地理・歴史と文化・スポーツの12分野で、直近1年分を収録します。',
+          'New questions made from the news arrive every day (up to 10 a day), across 12 subjects: politics, international affairs, economy, society, environment, science, biology, medicine and health care, space, geography, history and culture, and sports. The last year of questions is kept.')],
       [ILL.jqChoice, L('背景を読んでから4択', 'Read the background, then answer'), L('ニュースの見出しと背景の説明を読んでから、4つの選択肢で答えます。難しい言葉には読みがなを付けています。',
           'Read the headline and the background of the news, then answer from four choices. Difficult words come with their readings.')],
       [ILL.jqRelated, L('解説と関連知識で広げる', 'Grow with explanations and related knowledge'), L('答えたら、正解の理由と補足の解説。さらに、その問題や正解につながる関連知識で、ひとつの暗記をまわりの知識へ広げます。',
           'After you answer, you get the reason for the right answer and extra notes. Related knowledge linked to the question and its answer then turns one memorized fact into a web of knowledge.')],
-      [ILL.jqPhoto, L('写真で覚える', 'Learn with photos'), L('問題や関連知識には、利用の条件を確かめた写真（Wikimedia Commons など）が付くことがあります。写真を長押しすると、説明・撮影者・ライセンスを見られます。',
-          'Questions and related knowledge may come with photos whose terms of use have been checked (from Wikimedia Commons and others). Long-press a photo to see its caption, author and license.')],
-      [ILL.jqFilter, L('日付・分野で絞り込み', 'Filter by date and subject'), L('日付（今日・昨日・今週・先週・日付指定・すべて）、分野、回答状況で絞り込めます。問題の一覧はタイルとリストを切り替えられ、写真にはニュースの日付が付きます。',
-          'Filter by date (today, yesterday, this week, last week, a date range or all), subject and whether you have answered. Switch the question list between tiles and a list; each photo shows the date of the news.')],
+      [ILL.jqPhoto, L('写真とイラストで覚える', 'Learn with photos and illustrations'), L('問題や関連知識には、利用の条件を確かめた写真（Wikimedia Commons など）や、生成AIで作った資料イラストが付くことがあります。'
+          + 'AI で作ったイラストには赤い「AI」の印が付きます。写真を長押しすると、説明・撮影者・ライセンスを見られます。',
+          'Questions and related knowledge may come with photos whose terms of use have been checked (from Wikimedia Commons and others) or with illustrations made with generative AI. '
+          + 'Illustrations made with AI carry a red “AI” mark. Long-press a photo to see its caption, author and license.')],
+      [ILL.jqFilter, L('日付・分野で絞り込み', 'Filter by date and subject'), L('日付（今日・昨日・今週・先週・過去30日・日付指定・すべて）、分野、回答状況で絞り込めます。問題の一覧はタイルとリストを切り替えられ、写真にはニュースの日付が付きます。',
+          'Filter by date (today, yesterday, this week, last week, the past 30 days, a date range or all), subject and whether you have answered. Switch the question list between tiles and a list; each photo shows the date of the news.')],
       [ILL.jqStats, L('成績で復習', 'Review with your results'), L('問題ごとの回答数と正答率（直近10回分）、直近20回の成績を見て、苦手な問題を復習できます。気になる問題はお気に入りに。',
           'See how many times you answered each question and your accuracy (last 10 tries), and your last 20 results, so you can review weak spots. Save questions you like as favorites.')],
       [ILL.jqReport, L('間違い連絡', 'Report a mistake'), L('問題や解説の誤りに気づいたら、「間違い連絡」で、正しい答え・問題文・解説・その他から理由を選んで送るだけ。名前やメールアドレスは要りません。',
@@ -1621,7 +1623,7 @@ const APPS = [
           'Choose a theme color from red, pink, yellow, green, blue and purple. Light or dark follows your device setting. Works on phones in portrait or landscape, and on tablets.')],
     ],
     steps: [
-      [L('問題を選ぶ', 'Pick a question'), L('HOME の問題一覧から、気になるニュースの問題を選びます。初めは「昨日」の問題が並んでいます。', 'Pick a news question from the list on HOME. At first, it shows yesterday’s questions.')],
+      [L('問題を選ぶ', 'Pick a question'), L('HOME の問題一覧から、気になるニュースの問題を選びます。初めは「過去30日」の問題が並んでいます。', 'Pick a news question from the list on HOME. At first, it shows questions from the past 30 days.')],
       [L('読んで答える', 'Read and answer'), L('ニュースの背景を読んで、4つの選択肢から答えを選び、「回答する」。', 'Read the background of the news, choose one of four answers and press “Answer”.')],
       [L('関連知識で広げる', 'Go further'), L('正解と解説を読んだら「関連知識を学ぶ」。終わったら「次の問題へ」。', 'After the answer and explanation, press “Learn related knowledge”. Then go on to the next question.')],
     ],
@@ -1630,8 +1632,8 @@ const APPS = [
         [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play・App Store（準備中）', 'Google Play and the App Store (in preparation)')],
         [L('問題', 'Questions'), L('毎日更新（1日10問まで、直近1年分）', 'Updated daily (up to 10 a day; the last year is kept)')],
         [L('記録', 'Records'), L('回答の記録・お気に入り・設定は、端末の中だけに保存します。', 'Your answers, favorites and settings are saved on the device only.')],
-        [L('外部との通信', 'External connections'), L('問題データの取得（本サイトのサーバー）、写真の表示（掲載元）、広告の表示（Google AdMob）、不具合の調査・利用状況の分析（Firebase）、間違い連絡の送信（送るときだけ）。',
-        'Downloading question data (this website’s server), showing photos (from their sources), showing ads (Google AdMob), bug reports and usage analytics (Firebase), and sending mistake reports (only when you send one).')],
+        [L('外部との通信', 'External connections'), L('問題データと AI イラストの取得（本サイトの配信用サーバー）、写真の表示（掲載元）、広告の表示（Google AdMob）、不具合の調査・利用状況の分析（Firebase）、間違い連絡の送信（送るときだけ）。',
+        'Downloading question data and AI illustrations (this website’s delivery servers), showing photos (from their sources), showing ads (Google AdMob), bug reports and usage analytics (Firebase), and sending mistake reports (only when you send one).')],
         [L('言語', 'Languages'), L('日本語', 'Japanese')]],
     note: L('開発中のため、内容は変わることがあります。問題はニュースや資料をもとに作っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。気づいたときは、アプリの「間違い連絡」からお知らせください。',
         'The app is in development, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
@@ -2370,10 +2372,11 @@ const LEGAL = [
     'RAY の通信は、広告の表示と広告の同意の確認（Google AdMob、Google の User Messaging Platform）と、不具合の調査・利用状況の分析（Firebase Crashlytics / Analytics）だけです。',
     '時事Q の回答の記録（回答履歴、正答率、お気に入り）と設定（テーマカラーなど）は、端末内に保存し、店長には送信しません。回答履歴（回答数・正答率・学習履歴）は、アプリのオプションの「回答データの初期化」で消せます（お気に入りと設定は残ります）。'
       + 'Android 版では、端末の Android のバックアップ機能（Google のバックアップ）が有効な場合、これらの記録と設定が利用者の Google アカウントのバックアップに含まれます。バックアップは Google が利用者のアカウントで管理するもので、店長は見ることも受け取ることもできません。',
-    '時事Q は、問題・関連知識・写真の情報（教材データ）を、本サイト（app.mscafe.net）のサーバーから取得します。初めて起動したとき、利用者が「教材データ更新」で「更新する」を押したとき、「回答データの初期化」のあと、端末の仕組みによる1日1回ほどの自動更新（Android の WorkManager、iOS のバックグラウンド更新）で取得します。'
-      + 'また、起動時と、起動している間の1時間ごとに、更新データがあるかどうかだけを確かめます（教材データの一覧だけを見る軽い通信です）。'
-      + 'このとき、IP アドレスと、アプリの通信に必要な情報（アプリの版を含みます）が本サイトのサーバーに送られ、本サイトのアクセスログと同じく、ホスティング側で記録されて約90日間保存されます。',
-    '時事Q の写真は、掲載元（Wikimedia Commons など）のサーバーから直接読み込んで表示し、端末内に一時的に保存（キャッシュ）します。読み込むとき、IP アドレスとアプリの通信に必要な情報が掲載元に送られます。',
+    '時事Q は、問題・関連知識・写真の情報（教材データ）と、店長が生成AIで作った資料イラストを、店長の配信用サーバー（本サイトの app.mscafe.net と app-data.mscafe.net。同じ内容を置いた2か所）から取得します。'
+      + '初めて起動したとき、起動時に更新があったとき、問題の一覧を見ていて画面に戻ったときに更新があったとき（前回の確認から1時間以上たっているとき）、利用者が「教材データ更新」で「更新する」を押したとき、「回答データの初期化」のあと、端末の仕組みによる1日1回ほどの自動更新（Android の WorkManager、iOS のバックグラウンド更新）で取得します。'
+      + 'また、起動している間は1時間ごとに、更新データがあるかどうかだけを確かめます（教材データの一覧だけを見る軽い通信です）。'
+      + 'このとき、IP アドレスと、アプリの通信に必要な情報（アプリの版を含みます）が配信用サーバーに送られ、本サイトのアクセスログと同じく、ホスティング側で記録されて約90日間保存されます。',
+    '時事Q のそのほかの写真（資料写真など）は、掲載元（Wikimedia Commons など）のサーバーから直接読み込んで表示します。写真とイラストは、端末内に一時的に保存（キャッシュ）します。掲載元から読み込むとき、IP アドレスとアプリの通信に必要な情報が掲載元に送られます。',
     '時事Q の「間違い連絡」は、利用者が理由を選んで「送信」を押したときだけ、問題の番号、問題データの版、選んだ理由（正しい答え・問題文・解説・その他）の3つを、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。名前・メールアドレス・自由記述・端末の識別子は送りません。'
       + '受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、問題の確認と修正のために店長が管理します。自動で送り直すことはありません。',
     '時事Q は、不具合の調査とアプリの改善のため、Firebase（Crashlytics / Analytics）を利用します。ユーザー ID は設定せず、広告 ID などの端末の識別子も集めません。送るのは、クラッシュ情報と、画面の表示、回答（問題の番号・分野・正誤・難易度）、絞り込みの条件、間違い連絡やデータ更新の結果などの利用状況です。',
@@ -2468,10 +2471,11 @@ const LEGAL = [
     'RAY connects to the network only to show ads and check ad consent (Google AdMob and Google’s User Messaging Platform) and for bug reports and usage analytics (Firebase Crashlytics / Analytics).',
     'JijiQ’s records (answer history, accuracy and favorites) and settings (such as the theme color) are stored on your device and are not sent to the Manager. You can erase your answer history (answers, accuracy and learning history) with “Reset answer data” in the app’s options (favorites and settings are kept). '
       + 'On Android, if the device’s Android backup (Google backup) is turned on, these records and settings are included in the backup of your Google account. The backup is managed by Google under your account, and the Manager can neither see nor receive it.',
-    'JijiQ downloads question, related-knowledge and photo information (learning data) from the server of this website (app.mscafe.net): at first launch, when you choose “Update” under “Update learning data”, after “Reset answer data”, and in automatic updates about once a day run by the device (WorkManager on Android, background refresh on iOS). '
-      + 'It also checks only whether new data is available at startup and every hour while the app is running (a light request that reads only the list of learning data). '
-      + 'At that time, your IP address and the information needed for the connection (including the app version) are sent to this website’s server and, like this website’s access logs, are recorded by the hosting provider and kept for about 90 days.',
-    'JijiQ loads photos directly from their sources’ servers (such as Wikimedia Commons) and keeps them temporarily on your device (cache). When loading them, your IP address and the information needed for the connection are sent to those sources.',
+    'JijiQ downloads question, related-knowledge and photo information (learning data), and reference illustrations the Manager made with generative AI, from the Manager’s delivery servers (app.mscafe.net, this website, and app-data.mscafe.net, which hold the same content). '
+      + 'It downloads them at first launch, at startup when updates are available, when you return to the app while viewing the question list and updates are available (if an hour or more has passed since the last check), when you choose “Update” under “Update learning data”, after “Reset answer data”, and in automatic updates about once a day run by the device (WorkManager on Android, background refresh on iOS). '
+      + 'While the app is running, it also checks every hour only whether new data is available (a light request that reads only the list of learning data). '
+      + 'At that time, your IP address and the information needed for the connection (including the app version) are sent to the delivery servers and, like this website’s access logs, are recorded by the hosting provider and kept for about 90 days.',
+    'JijiQ loads its other photos (such as reference photos) directly from their sources’ servers (such as Wikimedia Commons). Photos and illustrations are kept temporarily on your device (cache). When loading from a source, your IP address and the information needed for the connection are sent to that source.',
     'JijiQ’s “Report a mistake” sends three items, the question number, the version of the question data and the reason you chose (answer, question, explanation or other), to the Manager’s reception service (which runs on services of Cloudflare, Inc.), only when you choose a reason and press “Send”. No name, email address, free text or device identifier is sent. '
       + 'To prevent excessive sending, the reception service uses the sender’s IP address to check how many reports are sent. The Manager handles the reports to check and fix questions. Reports are never re-sent automatically.',
     'JijiQ uses Firebase (Crashlytics / Analytics) to investigate bugs and improve the app. No user ID is set, and device identifiers such as the advertising ID are not collected. What is sent is crash information and usage such as screens viewed, answers (question number, subject, right or wrong, and difficulty), filter settings, and the results of mistake reports and data updates.',
@@ -2564,6 +2568,7 @@ const LEGAL = [
     '時事Q の問題・解説・関連知識は、報道や公的機関などの資料をもとに、店長が独自の文章で作成したもので（作成には生成AIを活用しています）、参考にした資料はアプリ内に出典として表示します。'
       + '問題づくりで話題さがしや内容の確認に使う報道機関・官公庁・研究機関・国際機関などは、アプリのオプションの「時事情報収集先」に一覧で載せています。ニュースの記事や各資料の内容・著作権は、それぞれの報道機関・運営者に帰属します。',
     '時事Q の写真は、Wikimedia Commons など、利用の条件を確かめた掲載元のものを、それぞれのライセンス（CC BY-SA など）の条件に従って表示しています。写真を長押しすると、撮影者・出典・ライセンスを確認できます。写真の著作権は、それぞれの撮影者・権利者に帰属します。',
+    '時事Q の資料イラストの一部は、店長が生成AI（OpenAI の画像生成）で作成し、本サイトから配信しているもので、実際の写真ではありません。アプリでは赤い「AI」の印を付けています。生成したイラストは、OpenAI の利用規約に従って利用しています。',
     `MP3変換は、音声の変換に ${A(L_FFMPEG, 'FFmpeg')}（LGPL 2.1 以降）と ${A(L_FFMPEGKIT, 'FFmpegKit')}（LGPL 3.0。アプリに組み込んでいるのは、その後継として公開されている com.antonkarpenko:ffmpeg-kit-audio 2.2.3 で、FFmpeg 8.1 を含みます）を、MP3 の作成に ${A(L_LAME, 'LAME')}（LGPL）を利用しています。` +
     `これらは店長が改変せず、LGPL の条件に従って、置き換えのできるライブラリとして組み込んでいます。ソースコードは各プロジェクトの公開ページから入手でき、ライセンスの全文は ${A(L_LGPL21, 'GNU LGPL 2.1')}・${A(L_LGPL3, 'GNU LGPL 3.0')} でご覧いただけます。FFmpegKit の audio 版に含まれるそのほかの音声ライブラリも、それぞれのライセンスに従って利用しています。アプリのメニューの「アプリについて」にも、使用しているソフトウェアを表示しています。`,
     'アプリの出題データは、店長が用意したものです。第三者の権利を侵害しないよう配慮します。',
@@ -2598,6 +2603,7 @@ const LEGAL = [
     'JijiQ’s questions, explanations and related knowledge are written by the Manager in original wording based on news reports and materials from public bodies and others (with the help of generative AI), and the materials used are shown as sources in the app. '
       + 'The news organizations, government offices, research institutes, international organizations and others used to find topics and check facts are listed under “News sources” in the app’s options. The content and copyright of news articles and other materials belong to their news organizations and operators.',
     'JijiQ’s photos come from sources whose terms of use have been checked, such as Wikimedia Commons, and are shown under the terms of their licenses (such as CC BY-SA). Long-press a photo to see its author, source and license. The copyright of each photo belongs to its author or owner.',
+    'Some of JijiQ’s reference illustrations were made by the Manager with generative AI (OpenAI’s image generation) and are delivered from this website; they are not real photos and carry a red “AI” mark in the app. The generated illustrations are used in accordance with OpenAI’s Terms of Use.',
     `MP3 Converter uses ${A(L_FFMPEG, 'FFmpeg')} (LGPL 2.1 or later) and ${A(L_FFMPEGKIT, 'FFmpegKit')} (LGPL 3.0; the app includes com.antonkarpenko:ffmpeg-kit-audio 2.2.3, a successor release that contains FFmpeg 8.1) for audio conversion, and ${A(L_LAME, 'LAME')} (LGPL) for creating MP3 files.` +
     ` The Manager has not modified them, and they are included as replaceable libraries under the terms of the LGPL. Their source code is available from each project’s website, and the full license texts are at ${A(L_LGPL21, 'GNU LGPL 2.1')} and ${A(L_LGPL3, 'GNU LGPL 3.0')}. The other audio libraries included in the audio edition of FFmpegKit are also used under their respective licenses. The software used is also listed under “About” in the app’s menu.`,
     'The question data in the apps is prepared by the Manager, with care not to infringe the rights of others.',
@@ -2661,7 +2667,7 @@ const LEGAL = [
     'アプリ見守りが表示する運営会社と回線の持ち主は、内蔵の一覧とインターネットの登録機関（RDAP）の登録情報による参考情報です。登録情報は古いことがあり、回線の持ち主とサービスの運営者が別のこともあります（クラウドや CDN など）。「個人向け回線」などの種類は名前からの推定です。店長はこれらの正確さと、これをもとに行った操作の結果について責任を負いません。照会の結果を、特定の人や会社への嫌がらせなど不正な目的に使わないでください。',
     'タップる？の計測結果・分析・称号は、遊びとして楽しむためのもので、医学的・科学的な評価ではありません。計測値は、端末の性能やタッチパネルによって変わることがあります。連打による指や手首の痛み、端末の故障・破損について、店長は責任を負いません。適度に休憩しながらお楽しみください。',
     'BOMBOM はクローズドテスト中のゲームで、ステージ・得点・アイテムの内容は予告なく変わることがあります。進み具合やアイテムは端末の中に保存しているため、店長は復元できません。',
-    '時事Q の問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。',
+    '時事Q の問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。AI で作ったイラストは、内容を分かりやすく示すためのもので、実際の様子と細かな点が異なることがあります。',
     'RAY は開発中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
     'MP3変換は、端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。',
     '外部のサービス（広告、ストアなど）や第三者のサイトの内容・動作について、店長は責任を負いません。',
@@ -2730,7 +2736,7 @@ const LEGAL = [
     'The operators and network owners shown in App Monitor are reference information from a built-in list and from internet registry (RDAP) records. Records may be out of date, and the network owner may differ from the service operator (for example, cloud and CDN providers). Types such as “home line” are guesses from names. The Manager is not responsible for their accuracy or for the results of actions taken based on them. Do not use lookup results for improper purposes such as harassing a person or company.',
     'TaPru’s measurements, analyses and titles are for fun and are not medical or scientific evaluations. Measured values may vary depending on device performance and touch screen. The Manager is not responsible for finger or wrist pain from rapid tapping, or for device failure or damage. Please take breaks as you play.',
     'BOMBOM is a game in closed testing, and its stages, scores and items may change without notice. Progress and items are saved on your device, and the Manager cannot restore them.',
-    'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news.',
+    'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news. Illustrations made with AI are meant to make the content easier to understand, and details may differ from the real thing.',
     'RAY is a game in development, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.',
     'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use.',
     'The Manager is not responsible for the content or operation of external services (ads, app stores, etc.) or third-party websites.',
