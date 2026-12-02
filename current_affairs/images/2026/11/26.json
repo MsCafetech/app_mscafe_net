@@ -3,8 +3,8 @@
   "date": "2026-11-26",
   "language": "ja",
   "question_count": 20,
-  "related_count": 60,
-  "image_count": 81,
+  "related_count": 61,
+  "image_count": 82,
   "questions": [
     {
       "question_id": "20261126-001",
@@ -1196,6 +1196,24 @@
               "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
               "usage_notes": "作者・出典・ライセンスを表示。改変時は変更を明示し同一または互換ライセンスで公開。",
               "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261126-015-R04",
+          "images": [
+            {
+              "id": "20261126-015-R04-I01",
+              "type": "diagram",
+              "title": "食品ごみの焼却・埋め立てと再利用",
+              "caption": "家庭の食品ごみを焼却して灰を埋め立てる流れと、調理場から出る食品廃棄物の再利用を示すAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/11/20261126-015-R04-e7b5abed4e1e24991b9f.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/11/20261126-015-R04-e7b5abed4e1e24991b9f.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
             }
           ]
         }
