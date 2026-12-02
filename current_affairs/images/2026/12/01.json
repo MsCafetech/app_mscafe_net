@@ -3,8 +3,8 @@
   "date": "2026-12-01",
   "language": "ja",
   "question_count": 3,
-  "related_count": 0,
-  "image_count": 3,
+  "related_count": 1,
+  "image_count": 4,
   "questions": [
     {
       "question_id": "20261201-002",
@@ -23,7 +23,26 @@
           "usage_notes": "撮影：Kanko*（Wikimedia Commons経由）。出典：https://commons.wikimedia.org/wiki/File:Inkstone_and_brush_-_%E7%A1%AF%E3%81%A8%E7%AD%86_-_Flickr.jpg 。CC BY 2.0（https://creativecommons.org/licenses/by/2.0）。商用利用・改変可。掲載時は作者名・出典・ライセンスリンクを表示し、切り抜きなどの改変をした場合はその旨を明記する。作者が利用を推奨しているかのような表示はしない。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261201-002-R04",
+          "images": [
+            {
+              "id": "20261201-002-R04-I01",
+              "type": "illustration",
+              "title": "紀貫之の肖像画",
+              "caption": "紀貫之が模様のある衣をまとって座る姿を描いた参考資料。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Ki_no_Tsurayuki_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Ki_no_Tsurayuki_2.jpg",
+              "credit": "Unknown author Unknown author / Musée Guimet",
+              "license": "Public domain (PD-old-100-expired)",
+              "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-100-expired",
+              "usage_notes": "個別ファイルのPD-old-100-expired表示と著作権なしのメタデータを確認。作者・出典を表示。肖像・商標等の別個の権利に留意。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261201-003",
