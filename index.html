@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 552,037 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 551,314 バイト）。</pre>';
   }
 });
 </script>
@@ -56,6 +56,8 @@ const SITE = {
   lead: L('アプリを紹介する喫茶店です。気になるアプリを開いて、ゆっくりご覧ください。', 'Welcome to a caf\u00E9 that serves apps. Open any app that catches your eye and take your time.'),
 };
 const NEWS = [
+  { date: '2026/12/03', tag: L('時事Q', 'JijiQ'), text: L('Android 版のクローズドテストを始めました。毎日のニュースから、1日20問まで出題します。紹介に「時事Q のしくみ」の図を加えました。',
+      'Closed testing of the Android version has started, with up to 20 questions a day from the news. We have added a diagram of how JijiQ is made to its introduction.') },
   { date: '2026/11/28', tag: 'RAY', text: L('アイコンが、さびた鉄板の「RAY」に変わりました。ボスは5体になり、画面を汚すのはスライムゾンビだけ（スワイプで拭き取り）に。紹介を更新しました。',
       'RAY has a new icon: a rusty metal “RAY” plate. There are now 5 bosses, and only slime zombies dirty the screen (swipe to wipe it). We have updated its introduction.') },
   { date: '2026/11/25', tag: L('タップる？', 'TaPru'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
@@ -965,7 +967,7 @@ const ILL = {
   jqNews: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('毎日のニュースから問題が届く', 'Questions made from each day’s news')}"><rect x="10" y="8" width="220" height="134" rx="14" fill="#EAF6FF"/>
     <rect x="40" y="26" width="120" height="86" rx="8" fill="#fff" stroke="#9CCBEF"/><rect x="50" y="36" width="44" height="30" rx="4" fill="#BFE3FF"/>${[38, 48, 58].map(y => `<rect x="102" y="${y}" width="48" height="5" rx="2.5" fill="#C9D8E6"/>`).join('')}
     ${[74, 84, 94].map(y => `<rect x="50" y="${y}" width="100" height="5" rx="2.5" fill="#C9D8E6"/>`).join('')}<circle cx="178" cy="56" r="24" fill="#FFD23F"/><text x="178" y="66" text-anchor="middle" style="font:900 28px sans-serif;fill:#1B4A7A">Q</text>
-    <text x="120" y="132" text-anchor="middle" style="font:700 11px sans-serif;fill:#1B4A7A">${L('1日10問まで・10分野', 'Up to 10 a day, 10 subjects')}</text></svg>`,
+    <text x="120" y="132" text-anchor="middle" style="font:700 11px sans-serif;fill:#1B4A7A">${L('1日20問まで・12分野', 'Up to 20 a day, 12 subjects')}</text></svg>`,
   jqChoice: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('背景を読んで4択で答える', 'Read the background, then pick one of four')}"><rect x="10" y="8" width="220" height="134" rx="14" fill="#EAF6FF"/>
     ${[0, 1, 2, 3].map(i => `<rect x="44" y="${22 + i * 22}" width="152" height="17" rx="8.5" fill="${i === 1 ? '#2B8FE8' : '#fff'}" stroke="#9CCBEF"/><text x="58" y="${34 + i * 22}" style="font:700 10px sans-serif;fill:${i === 1 ? '#fff' : '#1B4A7A'}">${'ABCD'[i]}</text>`).join('')}
     <text x="120" y="132" text-anchor="middle" style="font:700 11px sans-serif;fill:#1B4A7A">${L('ニュースの背景を読んで4択', 'Read the background, choose 1 of 4')}</text></svg>`,
@@ -1402,11 +1404,11 @@ const rayDemo = () => `<div class="demo">
       'Press START, then swipe to fire the beam. The more its trails overlap, the stronger they get (cyan → blue-violet → magenta → pink). Firing drains energy, so lift your finger to recharge. Switch beams with the buttons below (all six are available in the demo). This demo is a simplified version up to wave 3.')}</p>
 </div>`;
 const jqArch = () => {
-  const box = (h, sm, cls = '') => `<div class="arc-b ${cls}"><b>${h}</b><small>${sm}</small></div>`;
+  const box = (h, sm, cls = '') => `<div class="arc-b ${cls}"><b>${h}</b>${sm ? `<small>${sm}</small>` : ''}</div>`;
   const ar = (lb = '', cls = '') => `<div class="arc-st ${cls}"><span class="arc-ar" aria-hidden="true"></span>${lb ? `<em>${lb}</em>` : ''}</div>`;
   const col = (c, h, items) => `<div class="arc-col" style="--c:${c}"><h5>${h}</h5>${items.map(([t, d]) => `<p>${t}<small>${d}</small></p>`).join('')}</div>`;
-  return `<p class="arc-lead">${L('毎朝の一問が届くまでの流れです。ニュースを集め、AI が問題・解説・関連知識と画像を作り、結果を評価して完了条件を満たすまでくり返してから、アプリへ配信します。',
-      'Here is how each morning’s question reaches you. We collect the news, AI makes the questions, explanations, related knowledge and images, and the results are evaluated and reworked until they meet the completion criteria before being delivered to the app.')}</p>
+  return `<p class="arc-lead">${L('毎朝の問題が届くまでの流れです。ニュースを集め、AI が問題・解説・関連知識と画像を作り、結果を評価して完了条件を満たすまでくり返してから、アプリへ配信します。',
+      'Here is how each morning’s questions reach you. We collect the news, AI makes the questions, explanations, related knowledge and images, and the results are evaluated and reworked until they meet the completion criteria before being delivered to the app.')}</p>
   <div class="arc" role="img" aria-label="${L('時事Q のしくみの図', 'Diagram of how JijiQ works')}">
     ${box(L('外部の情報源', 'External sources'), L('報道機関・官公庁・研究機関', 'News organizations, government offices and research institutes'))}${ar()}
     <div class="arc-all"><p class="arc-all-h">${L('全自動の教材づくり・配信のしくみ', 'Fully automated content creation and delivery')}</p>
@@ -1426,7 +1428,7 @@ const jqArch = () => {
       ${box(L('非公開リポジトリ', 'Private repository'), L('候補・進み具合・差分の管理', 'Candidates, progress and changes'))}
       ${box(L('公開リポジトリ', 'Public repository'), L('教材コンテンツ', 'Learning content'), 'arc-pub')}
     </div></div>${ar('', 'gr')}
-    ${box(L('教材コンテンツの配信', 'Content delivery'), L('app.mscafe.net などから配信', 'Delivered from app.mscafe.net and others'), 'arc-out')}
+    ${box(L('教材コンテンツの配信', 'Content delivery'), '', 'arc-out')}
     </div>${ar('', 'gr')}
     ${box(L('時事Q Android アプリ', 'The JijiQ Android app'), L('毎日の問題が届きます', 'Daily questions arrive'), 'arc-out')}
   </div>`;
@@ -1539,7 +1541,7 @@ const APPS = [
     note: L('エフェクトなどの内容は、アップデートで変わることがあります。計測結果は遊びとして楽しむためのもので、医学的・科学的な評価ではありません。連打のしすぎにご注意いただき、適度に休憩しながらお楽しみください。', 'Effects and other details may change with updates. The results are just for fun and are not a medical or scientific assessment. Please do not overdo the tapping, and take breaks as you play.'),
   },
   {
-    id: 'bombom', name: 'BOMBOM', genre: L('ゲーム', 'Game'), icon: bbIcon, status: L('クローズドテスト中 ／ テスター募集中', 'In closed testing / Testers wanted'), tester: TESTER_FORM_URL, test: TEST_URL_BB,
+    id: 'bombom', name: 'BOMBOM', genre: L('ゲーム', 'Game'), icon: bbIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_BB,
     one: L('カラフルなボムに着火して、誘爆の連鎖でハイスコアを狙う爆発パズルゲーム。', 'An explosive puzzle game: light a colorful bomb and chain the blasts for a high score.'),
     headline: L('<span class="nb">ひとつの火で、</span><span class="nb"><span class="hl">大連鎖</span>。</span>', '<span class="nb">One spark,</span> <span class="nb">a <span class="hl">huge chain</span>.</span>'),
     lead: L('マッチ一本で、テーブルいっぱいの大騒ぎ。盤面のボムをひとつタップして着火すると、爆炎がとなりのボムへ燃え移り、次々に誘爆します。'
@@ -1648,20 +1650,20 @@ const APPS = [
         'The game is in development, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
   },
   {
-    id: 'jijiq', name: L('時事Q', 'JijiQ'), icon: jqIcon, status: L('開発中', 'In development'),
+    id: 'jijiq', name: L('時事Q', 'JijiQ'), icon: jqIcon, status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
     one: L('毎日のニュースから出題する4択クイズ。背景と関連知識まで学べる、学生の日々の学習向け時事問題アプリ。', 'A four-choice quiz made from each day’s news. A current-affairs app for students’ everyday learning, with background and related knowledge.'),
     headline: L('<span class="nb">今朝のニュースで、</span><span class="nb"><span class="hl">一問</span>。</span>', '<span class="nb">This morning’s news,</span> <span class="nb">in <span class="hl">one question</span>.</span>'),
     lead: L('モーニングのお供に、今日の一問はいかがですか。時事Q は、学生の日々の学習向けの時事問題アプリです。毎日のニュースから作った問題を、ニュースの背景を読んでから4択で解き、'
         + '解説と関連知識で、ひとつの答えをまわりの知識へとつなげていきます。朝、登校前の数分で取り組めます。Android と iOS に対応予定で、スマホにもタブレットにも合わせた画面です。'
-        + 'ただいま仕込み中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
+        + 'ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
         'How about a question of the day with your morning set? JijiQ is a current-affairs quiz app for students’ everyday learning. Read the background of a news story, answer a four-choice question made from it, '
         + 'and then connect that one answer to the knowledge around it through the explanation and related knowledge. It takes just a few minutes before school. Android and iOS versions are planned, with screens made for both phones and tablets. '
-        + 'The app is in Japanese and is now in the works. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 8.0 以上 ／ iOS 15.0 以上（予定）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS 15.0 or later (planned)　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
+        + 'The app is in Japanese, and the Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 8.0 以上 ／ iOS 15.0 以上（予定）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS 15.0 or later (planned)　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
     demo: jqDemo, init: initJq,
     features: [
-      [ILL.jqNews, L('毎日のニュースから出題', 'Questions from each day’s news'), L('ニュースから作った問題が毎日届きます（1日10問まで）。政治・国際・経済・社会・環境・科学・生物・医学と医療・宇宙・地理・歴史と文化・スポーツの12分野で、直近1年分を収録します。',
-          'New questions made from the news arrive every day (up to 10 a day), across 12 subjects: politics, international affairs, economy, society, environment, science, biology, medicine and health care, space, geography, history and culture, and sports. The last year of questions is kept.')],
+      [ILL.jqNews, L('毎日のニュースから出題', 'Questions from each day’s news'), L('ニュースから作った問題が毎日届きます（1日20問まで）。政治・国際・経済・社会・環境・科学・生物・医学と医療・宇宙・地理・歴史と文化・スポーツの12分野で、直近1年分を収録します。',
+          'New questions made from the news arrive every day (up to 20 a day), across 12 subjects: politics, international affairs, economy, society, environment, science, biology, medicine and health care, space, geography, history and culture, and sports. The last year of questions is kept.')],
       [ILL.jqChoice, L('背景を読んでから4択', 'Read the background, then answer'), L('ニュースの見出しと背景の説明を読んでから、4つの選択肢で答えます。難しい言葉には読みがなを付けています。',
           'Read the headline and the background of the news, then answer from four choices. Difficult words come with their readings.')],
       [ILL.jqRelated, L('解説と関連知識で広げる', 'Grow with explanations and related knowledge'), L('答えたら、正解の理由と補足の解説。さらに、その問題や正解につながる関連知識で、ひとつの暗記をまわりの知識へ広げます。',
@@ -1686,18 +1688,18 @@ const APPS = [
     ],
     info: [[L('アプリ名', 'App name'), L('時事Q', '時事Q (JijiQ)')], [L('対象', 'For'), L('学生（日々の学習向け）', 'Students (for everyday learning)')],
         [L('対応OS', 'OS'), L('Android 8.0 以上 ／ iOS 15.0 以上（予定）。スマホ・タブレット、縦・横', 'Android 8.0 or later / iOS 15.0 or later (planned). Phones and tablets, portrait or landscape')],
-        [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play・App Store（準備中）', 'Google Play and the App Store (in preparation)')],
-        [L('問題', 'Questions'), L('毎日更新（1日10問まで、直近1年分）', 'Updated daily (up to 10 a day; the last year is kept)')],
+        [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）・App Store（準備中）', 'Google Play (in closed testing) and the App Store (in preparation)')],
+        [L('問題', 'Questions'), L('毎日更新（1日20問まで、直近1年分）', 'Updated daily (up to 20 a day; the last year is kept)')],
         [L('記録', 'Records'), L('回答の記録・お気に入り・設定は、端末の中だけに保存します。', 'Your answers, favorites and settings are saved on the device only.')],
         [L('外部との通信', 'External connections'), L('問題データと AI イラストの取得（本サイトの配信用サーバー）、写真の表示（掲載元）、広告の表示（Google AdMob）、不具合の調査・利用状況の分析（Firebase）、間違い連絡の送信（送るときだけ）。',
         'Downloading question data and AI illustrations (this website’s delivery servers), showing photos (from their sources), showing ads (Google AdMob), bug reports and usage analytics (Firebase), and sending mistake reports (only when you send one).')],
         [L('言語', 'Languages'), L('日本語', 'Japanese')]],
     arch: jqArch,
-    note: L('開発中のため、内容は変わることがあります。問題はニュースや資料をもとに作っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。気づいたときは、アプリの「間違い連絡」からお知らせください。',
-        'The app is in development, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
+    note: L('テスト中のため、内容は変わることがあります。問題はニュースや資料をもとに作っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。気づいたときは、アプリの「間違い連絡」からお知らせください。',
+        'The app is in testing, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
   },
   {
-    id: 'furush', name: 'FuRUSH', icon: frIcon, status: L('クローズドテスト中 ／ テスター募集中', 'In closed testing / Testers wanted'), tester: TESTER_FORM_URL, test: TEST_URL_FR,
+    id: 'furush', name: 'FuRUSH', icon: frIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_FR,
     one: L('答えが一瞬だけ出るフラッシュカードで、年号や化学式を考える前に答えが出るまで刻む暗記アプリ。', 'A memorization app with flashcards that show the answer for just an instant, drilling dates and chemical formulas until the answer comes before you think.'),
     headline: L('<span class="nb">脳に刻め。</span><span class="nb"><span class="hl">脊髄</span>に刻め。</span>', '<span class="nb">Carve it into your brain.</span> <span class="nb">Into your <span class="hl">spine</span>.</span>'),
     lead: L('こんなレベルは、知識じゃない。年号・化学式・山手線・国旗・地図などを、答えが一瞬だけ出るフラッシュカードで、考える前に答えが出るまで繰り返します。THINK LESS. KNOW INSTANTLY. ただいま Android 版のクローズドテスト中です。モードは全部で14、いまは社会の略語・日本地図・日本の地形・化学式の4つが使えます（ほかは仕込み中）。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1753,7 +1755,7 @@ const APPS = [
         'Masks, checks, highlights, doodles and bookmarks are saved for each PDF. No copies of PDF files are made.')], [L('操作説明', 'How-to'), L('初回に動く絵で説明します。PDFを開いた画面のメニュー（\u2630）から、いつでも見直せます。', 'Animated guides are shown the first time. You can see them again any time from the menu (\u2630) on the PDF screen.')]],
   },
   {
-    id: 'mp3-convert', name: L('MP3変換', 'MP3 Converter'), icon: m2aIcon, status: L('クローズドテスト中 ／ テスター募集中', 'In closed testing / Testers wanted'), tester: TESTER_FORM_URL, test: TEST_URL_M2A,
+    id: 'mp3-convert', name: L('MP3変換', 'MP3 Converter'), icon: m2aIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_M2A,
     one: L('動画から音声だけを取り出して、MP3・AAC(M4A)・WAV に変換する Android アプリ。広告はあっても邪魔にならず、広告を見ながら手軽に変換。', 'An Android app that takes just the audio from a video and converts it to MP3, AAC (M4A) or WAV. The ads stay out of your way, so you can convert with ease while they sit quietly on screen.'),
     headline: L('<span class="nb">動画の音だけ、</span><span class="nb"><span class="hl">手軽に</span>MP3に。</span>', '<span class="nb">Just the sound,</span> <span class="nb"><span class="hl">easily</span> to MP3.</span>'),
     lead: L('コーヒーを一杯淹れるくらいの手軽さで、動画から音声だけを取り出します。動画を選んで、形式と音質を決めて、ボタンをひとつ押すだけ。MP3・AAC(M4A)・WAV に変換できます。広告は画面の上の決まった枠にだけ出して、操作の邪魔をしません。広告を眺めながら、手軽に変換できます。変換は端末の中だけで行い、動画や音声をサーバーへ送りません。ただいまクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1782,7 +1784,7 @@ const APPS = [
         'The app is in closed testing, so details may change. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original.'),
   },
   {
-    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, status: L('クローズドテスト中 ／ テスター募集中', 'In closed testing / Testers wanted'), tester: TESTER_FORM_URL, test: TEST_URL_AM,
+    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_AM,
     one: L('不正な通信をするアプリを見つけて、アンインストールをすすめる Android の警告アプリ。', 'An Android alert app that finds apps with suspicious network traffic and recommends uninstalling them.'),
     headline: L('<span class="nb">怪しいアプリに、</span><span class="nb"><span class="hl">気づける</span>。</span>', '<span class="nb">Spot the</span> <span class="nb"><span class="hl">suspicious</span> apps.</span>'),
     lead: L('スマホのアプリが、知らないうちに怪しい通信をしていないか。店長が店内を見回るように、アプリごとの通信を端末の中で記録して、Bot 化や不正利用の兆候を見つけたら警告します。不正な通信をするアプリは、アンインストールを検討してください。記録は端末の中だけに保存し、外部へは送りません。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -2969,7 +2971,7 @@ const render = () => {
   <div class="wrap">
     <nav class="nav" aria-label="${L('サイト内メニュー', 'Site menu')}">
       <a class="brand" href="#top"><img class="brand-ico" src="${ADMIN_ICON}" alt="" width="40" height="40"><span>${SITE.name}</span><span class="tld">${SITE.tld}</span></a>
-      <div class="nav-r"><ul><li><a href="#apps">${L('アプリ', 'Apps')}</a></li><li><a href="#recruit">${L('テスター募集', 'Testers wanted')}</a></li><li><a href="#team">${L('開発体制', 'Our team')}</a></li><li><a href="#admin">${L('店長', 'Caf\u00E9 Manager')}</a></li><li><a href="#legal">${L('ポリシー・お問い合わせ', 'Policies & contact')}</a></li></ul>${langSw('hd')}</div>
+      <div class="nav-r"><ul><li><a href="#apps">${L('アプリ', 'Apps')}</a></li><li><a href="#team">${L('開発体制', 'Our team')}</a></li><li><a href="#admin">${L('店長', 'Caf\u00E9 Manager')}</a></li><li><a href="#legal">${L('ポリシー・お問い合わせ', 'Policies & contact')}</a></li></ul>${langSw('hd')}</div>
     </nav>
     <div class="hero-copy">
       <p class="tag">App Caf\u00E9 by ${SITE.admin}</p>
@@ -2986,13 +2988,6 @@ const render = () => {
   <section class="sec wrap" id="apps">
     <div class="sec-head"><h2>${L('アプリ', 'Apps')}</h2><p class="sec-lead app-links"><span>${L('本日のメニュー', 'Today’s menu')}</span>${APPS.map(a => `<a href="#${a.id}" data-open="${a.id}">${a.name}</a>`).join('')}</p></div>
     <div class="accs" data-default="${APPS[0].id}">${APPS.map(accItem).join('')}</div>
-  </section>
-  <section class="sec wrap" id="recruit">
-    <div class="sec-head"><h2>${L('テスター募集', 'Testers wanted')}</h2><p class="sec-lead">${L('お店のアプリづくりに協力してくださる方を、全アプリで募集しています。', 'We are looking for people to help us make the caf\u00E9’s apps. All apps are open for testers.')}</p></div>
-    <div class="recruit-apps">${RECRUIT().map(a => `<a class="ra" href="#${a.id}" data-open="${a.id}">${a.icon(36)}<span><b>${a.name}</b><small>${a.status}</small></span></a>`).join('')}</div>
-    <div class="accs boxes">
-      ${boxItem('closed-test', 'test', L('クローズドテストの募集', 'Join closed testing'), L('参加のしかたと条件、アプリごとのクローズドテストのリンク', 'How to join, conditions, and closed testing links for each app'), testerEl(TESTER_FORM_URL) + testEl())}
-    </div>
   </section>
   <section class="sec wrap" id="team">
     <div class="sec-head"><h2>${L('開発体制', 'Our team')}</h2><p class="sec-lead">${L('人とAIのスタッフで役割を分けて、アプリを作っています。', 'Our staff of people and AI share the work of making the apps.')}</p></div>
