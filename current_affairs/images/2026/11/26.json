@@ -3,8 +3,8 @@
   "date": "2026-11-26",
   "language": "ja",
   "question_count": 20,
-  "related_count": 70,
-  "image_count": 91,
+  "related_count": 71,
+  "image_count": 92,
   "questions": [
     {
       "question_id": "20261126-001",
@@ -1432,6 +1432,24 @@
               "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
               "usage_notes": "著作権保護期間が満了した資料の複製。出典を表示。",
               "is_reference": true
+            }
+          ]
+        },
+        {
+          "related_id": "20261126-016-R04",
+          "images": [
+            {
+              "id": "20261126-016-R04-I01",
+              "type": "diagram",
+              "title": "朱雀大路と南北の門",
+              "caption": "朱雀門と羅城門を結び、平安京を左右に分ける朱雀大路を示したAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/11/20261126-016-R04-649029c0d6025d533ad7.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/11/20261126-016-R04-649029c0d6025d533ad7.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
             }
           ]
         }
