@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 545,203 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 550,514 バイト）。</pre>';
   }
 });
 </script>
@@ -418,6 +418,25 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .jqd-foot{padding:8px 12px 12px}
 .jqd-go{appearance:none;width:100%;border:0;border-radius:999px;padding:12px 0;background:#2B8FE8;color:#fff;font:700 14px/1 var(--f-body);cursor:pointer}.jqd-go:disabled{opacity:.45;cursor:default}
 .jqd-card[hidden],.jqd-rel[hidden]{display:none}
+.arc{display:grid;gap:0;justify-items:center;padding:22px 18px;border-radius:22px;background:var(--tint)}
+.arc-lead{color:var(--muted);font-size:14.5px;margin:-6px 0 16px;max-width:40em}
+.arc-b{width:min(560px,100%);display:grid;gap:2px;text-align:center;padding:12px 16px;border-radius:14px;background:var(--surface);border:1.5px solid var(--line)}
+.arc-b b{font:900 16px/1.4 var(--f-display)}.arc-b small{color:var(--muted);font-size:13px;line-height:1.5}
+.arc-n{display:block;font:700 11px/1 var(--f-mono);letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.arc-ar{width:2px;height:22px;background:var(--muted);position:relative}
+.arc-ar::after{content:'';position:absolute;left:-5px;bottom:-2px;border:6px solid transparent;border-top:7px solid var(--muted);border-bottom:0}
+.arc-ai{width:min(720px,100%);display:grid;gap:12px;padding:14px;border-radius:18px;border:2px solid #8B6FE0;background:color-mix(in srgb,#8B6FE0 8%,var(--surface))}
+.arc-ai>.arc-b{width:100%;border-color:#8B6FE0}
+.arc-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.arc-2{grid-template-columns:minmax(0,1fr)}}
+.arc-col{display:grid;gap:8px;align-content:start;padding:12px;border-radius:14px;border:1.5px solid var(--c);background:var(--surface)}
+.arc-col h5{margin:0;text-align:center;font:900 15px/1.4 var(--f-display);color:var(--c)}
+.arc-col p{display:grid;gap:1px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--c) 10%,var(--surface));text-align:center;font-size:13.5px;line-height:1.45}
+.arc-col p small{color:var(--muted);font-size:12px}
+.arc-gh{width:min(720px,100%);padding:12px;border-radius:18px;border:1.5px solid var(--line);background:var(--surface);display:grid;gap:10px}
+.arc-gh>b{text-align:center;font:900 15px/1.4 var(--f-display)}
+.arc-gh .arc-b{width:100%;background:var(--bg)}.arc-gh .arc-pub{border-color:#1E9E6A}
+.arc-out{border-color:#1E9E6A}
 .phone{position:relative;overflow:hidden;width:min(340px,100%);background:#0A1513;border-radius:34px;padding:9px;box-shadow:0 26px 50px -22px rgba(0,0,0,.5)}
 .af{position:absolute;left:0;top:0;width:80px;height:90px;pointer-events:none;z-index:5;opacity:0;transition:transform .8s cubic-bezier(.4,0,.2,1),opacity .3s;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3))}
 .af svg{display:block;overflow:visible}
@@ -1374,6 +1393,32 @@ const rayDemo = () => `<div class="demo">
   <p class="demo-note">${L('START を押したら、画面をなぞってビームを照射。軌跡を重ねるほど強くなります（水色 → 青紫 → 赤紫 → 桃色）。撃ち続けるとエネルギーが切れるので、指を離して充電を。下のボタンでビームを切り替えられます（デモでは6種類すべて使えます）。デモは WAVE 3 までの簡略版です。',
       'Press START, then swipe to fire the beam. The more its trails overlap, the stronger they get (cyan → blue-violet → magenta → pink). Firing drains energy, so lift your finger to recharge. Switch beams with the buttons below (all six are available in the demo). This demo is a simplified version up to wave 3.')}</p>
 </div>`;
+const jqArch = () => {
+  const box = (n, h, sm, cls = '') => `<div class="arc-b ${cls}">${n ? `<span class="arc-n">${n}</span>` : ''}<b>${h}</b><small>${sm}</small></div>`;
+  const ar = '<span class="arc-ar" aria-hidden="true"></span>';
+  const col = (c, h, items) => `<div class="arc-col" style="--c:${c}"><h5>${h}</h5>${items.map(([t, d]) => `<p>${t}<small>${d}</small></p>`).join('')}</div>`;
+  return `<p class="arc-lead">${L('毎朝の一問が届くまでの流れです。ニュースを集め、AI が問題・解説・関連知識と画像を作って確かめ、店長のサーバーからアプリへ配信します。',
+      'Here is how each morning’s question reaches you. We collect the news, AI writes and checks the questions, explanations, related knowledge and images, and the Manager’s server delivers them to the app.')}</p>
+  <div class="arc" role="img" aria-label="${L('時事Q のしくみの図', 'Diagram of how JijiQ works')}">
+    ${box('1', L('情報源', 'Sources'), L('報道機関・官公庁・研究機関', 'News organizations, government offices and research institutes'))}${ar}
+    ${box('2', L('ニュースの収集', 'News collection'), L('自動で収集・差分を管理', 'Automatic collection, tracking what is new'))}${ar}
+    <div class="arc-ai">
+      ${box('3', 'Hermes Agent', L('AI のとりまとめ役。作業を割り振り、くり返し確かめる', 'Orchestrates the AI, assigning work and checking it again and again'))}
+      <div class="arc-2">
+        ${col('#3B82F6', L('言語・推論 AI', 'Language and reasoning AI'), [[L('ニュースの一次選考', 'First screening of news'), L('重要度の判定・分類', 'Importance and subject')],
+          [L('作問・裏取り', 'Questions and fact-checking'), L('問題と解説の作成', 'Writing questions and explanations')], [L('関連知識', 'Related knowledge'), L('作成・検証・登録', 'Writing, checking and registering')]])}
+        ${col('#E08A1E', L('画像 AI', 'Image AI'), [[L('写真さがし', 'Photo search'), L('画像の検索・出典の確認', 'Finding images and checking sources')],
+          [L('画像生成', 'Image generation'), L('学習用のイラストを作成', 'Making illustrations for learning')], [L('画像の確認', 'Image review'), L('画像の認識・内容の検証', 'Recognizing images and checking content')]])}
+      </div>
+    </div>${ar}
+    <div class="arc-gh"><b>${L('4　GitHub でデータを管理', '4　Data managed on GitHub')}</b><div class="arc-2">
+      ${box('', L('非公開リポジトリ', 'Private repository'), L('候補・進み具合・差分の管理', 'Candidates, progress and changes'))}
+      ${box('', L('公開リポジトリ', 'Public repository'), L('問題・関連知識・画像の情報', 'Questions, related knowledge and image information'), 'arc-pub')}
+    </div></div>${ar}
+    ${box('5', L('Web サーバーで配信', 'Delivery from our web servers'), L('app.mscafe.net から教材データと画像を配信', 'Learning data and images delivered from app.mscafe.net'), 'arc-out')}${ar}
+    ${box('', L('時事Q アプリ', 'The JijiQ app'), L('毎日の問題が届きます', 'Daily questions arrive'), 'arc-out')}
+  </div>`;
+};
 const JQ_Q = {
   choices: [L('内閣', 'The Cabinet'), L('国会', 'The National Diet'), L('最高裁判所', 'The Supreme Court'), L('日本銀行', 'The Bank of Japan')], ok: 1,
   ex: L('日本国憲法は、国会を「国の唯一の立法機関」と定めています。法律案は、衆議院と参議院の両方で可決されると法律になります。内閣は法律にもとづいて国の仕事を行い（行政）、裁判所は法律にもとづいて争いを裁きます（司法）。',
@@ -1635,6 +1680,7 @@ const APPS = [
         [L('外部との通信', 'External connections'), L('問題データと AI イラストの取得（本サイトの配信用サーバー）、写真の表示（掲載元）、広告の表示（Google AdMob）、不具合の調査・利用状況の分析（Firebase）、間違い連絡の送信（送るときだけ）。',
         'Downloading question data and AI illustrations (this website’s delivery servers), showing photos (from their sources), showing ads (Google AdMob), bug reports and usage analytics (Firebase), and sending mistake reports (only when you send one).')],
         [L('言語', 'Languages'), L('日本語', 'Japanese')]],
+    arch: jqArch,
     note: L('開発中のため、内容は変わることがあります。問題はニュースや資料をもとに作っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。気づいたときは、アプリの「間違い連絡」からお知らせください。',
         'The app is in development, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
   },
@@ -2887,6 +2933,7 @@ const panel = a => `<div class="pn">
   ${a.modes ? `<div><h4 class="sub">${L('学習モード', 'Study modes')}</h4><div class="grid g3">${a.modes.map(([ill, h, p]) => `<article class="card">${ill()}<div class="card-body"><h5>${h}</h5><p>${p}</p></div></article>`).join('')}</div></div>` : ''}
   <div><h4 class="sub">${a.featuresTitle || L('できること', 'What it does')}</h4><div class="grid ${a.features.length % 4 === 0 ? 'g4' : 'g3'}">${a.features.map(([ill, h, p]) => `<article class="card">${ill()}<div class="card-body"><h5>${h}</h5><p>${p}</p></div></article>`).join('')}</div></div>
   ${a.steps ? `<div><h4 class="sub">${L('使い方', 'How to use')}</h4><ol class="steps">${a.steps.map(([h, p, extra], i) => `<li><span class="num">${i + 1}</span><h5>${h}</h5><p>${p}</p>${extra || ''}</li>`).join('')}</ol></div>` : ''}
+  ${a.arch ? `<div><h4 class="sub">${L('時事Q のしくみ', 'How JijiQ is made')}</h4>${a.arch()}</div>` : ''}
   <div><h4 class="sub">${L('アプリ情報', 'App info')}</h4><div class="info"><dl class="dl">${a.info.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>${a.note ? `<p class="note">${a.note}</p>` : ''}</div>
 </div>`;
 const accItem = a => `<section class="acc" id="${a.id}" data-id="${a.id}">
