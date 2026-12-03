@@ -203,7 +203,40 @@
         }
       ],
       "id": "20261202-006"
+    },
+    {
+      "news_date": "2026-12-02",
+      "category": "economy",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "北朝鮮（きたちょうせん）の市場物価が大きく上がる",
+      "news_summary": "韓国銀行の報告によると、北朝鮮の2025年の市場物価は前年より63.1％上がった。",
+      "question": "韓国銀行（かんこくぎんこう）は、北朝鮮の2025年の市場物価が、前の年より63.1％上がったと報告しました。\n\n物価が全体として上がると、同じ金額で買える物やサービスの量は、一般にどうなりますか。",
+      "choices": [
+        "多くなる",
+        "変わらない",
+        "少なくなる",
+        "外国のお金にかえたときだけ減る"
+      ],
+      "correct_index": 2,
+      "explanation": "物価が上がると、前と同じ量の物やサービスを買うのに、より多くのお金が必要です。そのため、手元のお金の金額が変わらなくても、買える量は少なくなります。これは、物やサービスに対するお金の価値が下がるということです。",
+      "keywords": [
+        "北朝鮮",
+        "韓国銀行",
+        "市場物価"
+      ],
+      "sources": [
+        {
+          "name": "テレ朝news",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552173.html"
+        },
+        {
+          "name": "金融経済教育推進機構（J-FLEC）金融経済ナビ",
+          "url": "https://www.j-flec.go.jp/links/kinyu-navi/learning/kouza1/kouza1-2/index12.html"
+        }
+      ],
+      "id": "20261202-007"
     }
   ],
-  "question_count": 6
+  "question_count": 7
 }
