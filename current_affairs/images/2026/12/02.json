@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 10,
+  "question_count": 11,
   "related_count": 0,
-  "image_count": 10,
+  "image_count": 11,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -188,6 +188,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261202-012-d9407b08c4863740a8c3.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261202-012-d9407b08c4863740a8c3.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261202-013",
+      "images": [
+        {
+          "id": "20261202-013-I01",
+          "type": "illustration",
+          "title": "赤ちゃんの肺とへその緒",
+          "caption": "赤ちゃんの胸に肺の位置を重ね、へその緒を描いたAI生成の資料イラスト。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261202-013-1d6d93f6f01d960c9b0a.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261202-013-1d6d93f6f01d960c9b0a.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
