@@ -3,8 +3,8 @@
   "date": "2026-04-03",
   "language": "ja",
   "question_count": 1,
-  "related_count": 0,
-  "image_count": 1,
+  "related_count": 1,
+  "image_count": 2,
   "questions": [
     {
       "question_id": "20260403-001",
@@ -23,7 +23,26 @@
           "usage_notes": "撮影者・出典・ライセンスへのリンクを表示し、変更があれば明記。提供元の推奨を示唆しない。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20260403-001-R01",
+          "images": [
+            {
+              "id": "20260403-001-R01-I01",
+              "type": "illustration",
+              "title": "米の不足に備える備蓄",
+              "caption": "米の不足に備えて米をたくわえることを、稲穂、盾、米袋を積んだ倉庫で表したAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260403-001-R01-eb037a44ce062167f678.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260403-001-R01-eb037a44ce062167f678.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
