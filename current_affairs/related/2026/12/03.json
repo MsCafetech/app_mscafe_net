@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -78,6 +78,30 @@
             {
               "name": "国立水俣病総合研究センター「水俣病とは」",
               "url": "https://nimd.env.go.jp/archives/minamata_disease_in_depth/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-006",
+      "related": [
+        {
+          "id": "20261203-006-R01",
+          "relation_type": "question",
+          "title": "日本の最東端（さいとうたん）にある南鳥島",
+          "description": "南鳥島は、日本でいちばん東にある島です。本州と南鳥島が入る地図で、まず本州にある東京を見つけましょう。北を上にした地図では、東京の右下が南東です。その方向に東京都心から約1,950キロメートル進んだところに南鳥島があります。",
+          "relationship": "レアアースの開発が検討されている海底は、南鳥島の沖（おき）にあります。地図で島を見つけると、その海が本州からどの方向にあるかがわかります。",
+          "keywords": [
+            "南鳥島",
+            "日本の最東端",
+            "本州",
+            "地図"
+          ],
+          "sources": [
+            {
+              "name": "東京都「南鳥島はこんな島」",
+              "url": "https://www.t-borderislands.metro.tokyo.lg.jp/minamitorishima"
             }
           ]
         }
