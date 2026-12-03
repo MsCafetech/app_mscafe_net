@@ -4,7 +4,7 @@
   "language": "ja",
   "question_count": 2,
   "related_count": 2,
-  "image_count": 3,
+  "image_count": 4,
   "questions": [
     {
       "question_id": "20260402-001",
@@ -46,7 +46,21 @@
     },
     {
       "question_id": "20260402-003",
-      "images": [],
+      "images": [
+        {
+          "id": "20260402-003-I01",
+          "type": "diagram",
+          "title": "温室効果ガスの排出に価格をつけるしくみ",
+          "caption": "工場からの排出と価格の関係を、気体と硬貨の記号で表したAI生成の資料イラスト。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260402-003-c011cc6f4721a9770164.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260402-003-c011cc6f4721a9770164.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
       "related": [
         {
           "related_id": "20260402-003-R01",
