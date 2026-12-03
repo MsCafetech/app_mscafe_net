@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-28",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 4,
+  "question_count": 3,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261028-001",
@@ -90,6 +90,30 @@
             {
               "name": "外務省 ドイツ基礎データ",
               "url": "https://www.mofa.go.jp/mofaj/area/germany/data.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261028-003",
+      "related": [
+        {
+          "id": "20261028-003-R01",
+          "relation_type": "answer",
+          "title": "昭和基地と南極観測",
+          "description": "昭和基地は南極大陸の上ではなく、大陸から約4キロメートル離れた（はなれた）東オングル島にあります。気象を受け持つ隊員は昼も夜も観測を続けます。集めた記録や天気図を調べ、観測隊が活動するときに必要な気象情報を伝えます。",
+          "relationship": "第68次南極地域観測隊の行動計画のニュースから、昭和基地がどこにあり、気象観測が隊の活動にどう役立つかを学びます。",
+          "keywords": [
+            "昭和基地",
+            "東オングル島",
+            "南極観測",
+            "気象観測"
+          ],
+          "sources": [
+            {
+              "name": "気象庁「南極・昭和基地の紹介」",
+              "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/syowabase/syowa.html"
             }
           ]
         }
