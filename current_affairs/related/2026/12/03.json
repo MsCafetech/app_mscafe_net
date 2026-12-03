@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -25,6 +25,30 @@
             {
               "name": "気象庁「エルニーニョ/ラニーニャ現象とは」",
               "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-003",
+      "related": [
+        {
+          "id": "20261203-003-R01",
+          "relation_type": "question",
+          "title": "世界平均気温はどう求めるか",
+          "description": "陸では温度計で空気の温度を測ります。海では空気の温度の代わりに、船などで測った海面近くの水温を使います。世界全体でどれだけ気温が変わったかを調べるには、地球をいくつもの区画に分け、それぞれの区画でふだんの値との差をまとめます。最後に、広い区画ほど地球の表面にしめる割合が大きいので、全体の平均により大きく反映させます。",
+          "relationship": "ニュースで報じられた世界平均気温は、一つの町で測った気温ではありません。陸と海で測ったデータを、地球全体を表す一つの値にまとめる方法を学びます。",
+          "keywords": [
+            "世界平均気温",
+            "陸上気温",
+            "海面水温",
+            "面積重み付き平均"
+          ],
+          "sources": [
+            {
+              "name": "国立環境研究所「地球全体の平均気温の求め方」",
+              "url": "https://cger.nies.go.jp/ja/library/qa/2/2-1/qa_2-1-j.html"
             }
           ]
         }
