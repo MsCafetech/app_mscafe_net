@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-28",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 7,
+  "question_count": 6,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261028-001",
@@ -164,6 +164,37 @@
             {
               "name": "環境省「よくわかる低周波音」",
               "url": "https://www.env.go.jp/air/teishuuhaon1zenntai.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261028-004",
+      "related": [
+        {
+          "id": "20261028-004-R01",
+          "relation_type": "question",
+          "title": "海上輸送と国際貿易",
+          "description": "国どうしの貿易では、貨物船が荷物を運びます。たとえば、原油はタンカーが運び、コンテナはコンテナ船が運びます。コンテナを取り扱（とりあつか）う港では、大きなクレーンで船にコンテナを積んだり、船から下ろしたりします。港は、船で運ぶ海の輸送と、トラックなどで運ぶ陸の輸送をつなぐ場所です。",
+          "relationship": "日本とデンマークが船の環境（かんきょう）対策や造船で協力するニュースを入り口に、船と港が国どうしの貿易をどう支えているかを学びます。",
+          "keywords": [
+            "海上輸送",
+            "国際貿易",
+            "貨物船",
+            "タンカー",
+            "コンテナ船",
+            "港",
+            "積み下ろし"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省 中部運輸局「船の種類とその特徴」",
+              "url": "https://wwwtb.mlit.go.jp/chubu/sennin/syurui1.htm"
+            },
+            {
+              "name": "国土交通省 中国地方整備局「コンテナターミナルでの仕事」",
+              "url": "https://www.pa.cgr.mlit.go.jp/kokusai/support/koun/"
             }
           ]
         }
