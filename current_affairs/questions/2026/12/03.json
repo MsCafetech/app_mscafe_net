@@ -32,7 +32,42 @@
         }
       ],
       "id": "20261203-001"
+    },
+    {
+      "news_date": "2026-12-03",
+      "category": "environment",
+      "difficulty": 3,
+      "question_type": "current_affairs",
+      "news_title": "強いエルニーニョ、12月から1月にかけて最も強まる見通し",
+      "news_summary": "国連は、発生中の強いエルニーニョ現象が2026年12月から2027年1月にかけてピークを迎えるとの見通しを示した。",
+      "question": "国連は、強いエルニーニョ現象が12月から翌年1月にかけて最も強まると予測しました。この現象には、赤道近くの太平洋をふく風の強さが関係しています。\n\nエルニーニョ現象のとき、西側の海面近くに集まっていた暖かい海水は、主にどう動きますか。",
+      "choices": [
+        "東へ広がる",
+        "さらに西へ集まる",
+        "北へ広がる",
+        "海の深い所へしずむ"
+      ],
+      "correct_index": 0,
+      "explanation": "ふだんは、太平洋の赤道近くで東からふく貿易風が、海面近くの暖かい海水を西側にふき寄せています。エルニーニョ現象のときはこの風が弱まり、西側に集まっていた暖かい海水が東へ広がります。",
+      "keywords": [
+        "エルニーニョ現象",
+        "国連",
+        "太平洋赤道域",
+        "貿易風",
+        "海面水温"
+      ],
+      "sources": [
+        {
+          "name": "AFPBB News",
+          "url": "https://www.afpbb.com/articles/-/3665529"
+        },
+        {
+          "name": "気象庁「エルニーニョ/ラニーニャ現象とは」",
+          "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
+        }
+      ],
+      "id": "20261203-002"
     }
   ],
-  "question_count": 1
+  "question_count": 2
 }
