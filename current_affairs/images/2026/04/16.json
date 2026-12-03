@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-04-16",
   "language": "ja",
-  "question_count": 2,
+  "question_count": 3,
   "related_count": 0,
-  "image_count": 2,
+  "image_count": 3,
   "questions": [
     {
       "question_id": "20260416-001",
@@ -36,6 +36,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260416-002-aac02d68af2677356714.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260416-002-aac02d68af2677356714.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20260416-003",
+      "images": [
+        {
+          "id": "20260416-003-I01",
+          "type": "diagram",
+          "title": "粒子の観測イメージ",
+          "caption": "粒子の観測を模式的に表したAI生成の資料イラスト。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260416-003-198fd62876ee11036043.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260416-003-198fd62876ee11036043.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
