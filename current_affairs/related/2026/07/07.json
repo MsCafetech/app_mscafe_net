@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-07",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20260707-001",
@@ -26,6 +26,32 @@
             {
               "name": "静岡県「水資源にかかる対話経緯」",
               "url": "https://www.pref.shizuoka.jp/kurashikankyo/kankyo/1040554/1002001/1083632/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260707-002",
+      "related": [
+        {
+          "id": "20260707-002-R01",
+          "relation_type": "answer",
+          "title": "磁石と磁力",
+          "description": "二つの磁石を近づけると、向かい合わせる極の組み合わせによって、力の向きが変わります。N極とS極を向かい合わせると、たがいに引き合います。N極どうしやS極どうしでは、反対に、たがいを押（お）し返します。引き合う力を引力、しりぞけ合う力を斥力（せきりょく）といいます。",
+          "relationship": "リニア中央新幹線の問題に出てくる磁力について、磁石の極をどう向かい合わせると引き合い、どう向かい合わせるとしりぞけ合うのかを学びます。",
+          "keywords": [
+            "磁石",
+            "磁力",
+            "N極",
+            "S極",
+            "引力",
+            "斥力"
+          ],
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2012/01/12/1304649_5_1.pdf"
             }
           ]
         }
