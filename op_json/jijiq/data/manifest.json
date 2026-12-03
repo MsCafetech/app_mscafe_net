@@ -1,9 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T18:04:02+09:00",
+  "updated_at": "2026-12-04T00:06:50+09:00",
   "changed_dates": [
+    "2026-11-19",
+    "2026-11-27",
+    "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "removed_dates": [],
   "files": {
@@ -999,8 +1003,8 @@
     },
     "2026-11-19": {
       "path": "2026/11/19.json",
-      "count": 42,
-      "sha256": "3cab02fddc925a995c2b402313fec42eac7c773b4872f7720db505b1c033f544"
+      "count": 41,
+      "sha256": "3139a48a806a2344045cfbf6e8b8f2b3e1cfeee4eba1059e7e80351ecfc2e2be"
     },
     "2026-11-20": {
       "path": "2026/11/20.json",
@@ -1039,8 +1043,8 @@
     },
     "2026-11-27": {
       "path": "2026/11/27.json",
-      "count": 1636,
-      "sha256": "51dc966d0070d715bb808fbb638047ec4e29e55d6fa601a184e1faa0dd75bf4c"
+      "count": 1635,
+      "sha256": "62e49aaf971751b24de5083833ad0e41c50b0fd5a67c5ca673ebb4b547bdfe97"
     },
     "2026-11-28": {
       "path": "2026/11/28.json",
@@ -1054,18 +1058,23 @@
     },
     "2026-11-30": {
       "path": "2026/11/30.json",
-      "count": 908,
-      "sha256": "ad2d863f82c54a3b70d1d707f18077e21a17603c4df2ef77a959791ef45d5353"
+      "count": 907,
+      "sha256": "af4719865593fb86a709fbea5dc243ab3b602127000b45150acc9d967194b662"
     },
     "2026-12-01": {
       "path": "2026/12/01.json",
-      "count": 964,
-      "sha256": "888776660fcc8b5d96e295cc0885fe26ad71f0603e628a0cbfddbd07c02d736d"
+      "count": 963,
+      "sha256": "dbff26749a68d208c644d36bcaced88a2def724a5d2c934280eb174623b86e0c"
     },
     "2026-12-02": {
       "path": "2026/12/02.json",
-      "count": 924,
-      "sha256": "b83701dfe9efdd984494fdebdf5b482f7f8d7d92aa233a984c7f9cf493fd2370"
+      "count": 922,
+      "sha256": "d09bd4abfa9404ab686f452302e86ca21e5ac95869eedc69c425e380a63d1a06"
+    },
+    "2026-12-03": {
+      "path": "2026/12/03.json",
+      "count": 864,
+      "sha256": "766e502c54897b10f7e91a601bd2d47c9c2aafa13c8b80cbd0d8b0e46a202ac0"
     }
   }
 }

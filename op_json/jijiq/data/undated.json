@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 644,
+  "count": 645,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -4019,7 +4019,7 @@
       "role": "discovery",
       "category": "news",
       "title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？ - 日本経済新聞",
-      "discovery_title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？　4日生配信",
+      "discovery_title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？　あす午後4時から生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -4033,12 +4033,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-02T18:02:02+09:00",
+      "collected_at": "2026-12-04T00:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T18:02:02+09:00"
     },
@@ -6810,6 +6810,37 @@
       "collected_at": "2026-11-29T12:34:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:09+09:00"
+    },
+    {
+      "id": "501febc83baafaae0d824ef24614608700691871cdfb8ebc0b8d658322772bec",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "第74期囲碁王座戦第4局、一力遼王座vs福岡航太朗本因坊 - 日本経済新聞",
+      "discovery_title": "第74期囲碁王座戦第4局、一力遼王座vs福岡航太朗本因坊 あす生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261106002",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00004_Y6A111C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T00:02:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T00:02:29+09:00"
     },
     {
       "id": "507ff0000d1d2158a3794e1a390f70a274d534b739bc8cb222b4326b55525a12",
@@ -9900,35 +9931,6 @@
       "first_collected_at": "2026-11-27T15:38:05+09:00"
     },
     {
-      "id": "7a7ba8f3106f4da1107f5424d22f5c06c6c758cf4a7924eaddddef5ae3400c61",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "収縮力は「世界最強」培養筋肉を開発　100円玉をくいっと持ち上げ 動画：朝日新聞",
-      "discovery_title": "収縮力は「世界最強」培養筋肉を開発　100円玉をくいっと持ち上げ",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVD17X26VD1UTFL024M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVD17X26VD1UTFL024M.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-03T12:04:30+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-03T12:04:30+09:00"
-    },
-    {
       "id": "7ae90b10fbf68145d28d8e539f6c74bd45fd9fe2180055816b9f6f1532c489df",
       "source_id": "caa",
       "publisher_id": "caa",
@@ -12066,6 +12068,37 @@
       "collected_at": "2026-11-29T12:35:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:30+09:00"
+    },
+    {
+      "id": "95d4ca92c82cbd7a3379487123fcc5d707e5b6ec15e95a5538f0bd4e18dbbb4c",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "「失敗したくない」から確実性重視　2026年ヒット商品番付を動画解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409027181112",
+      "discovered_url": "https://www.nikkei.com/video/6409027181112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T00:03:10+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T00:03:10+09:00"
     },
     {
       "id": "9608363c0dbc70f98aa972374875407be6a5e102bac78fa89f13a2b36f041ef7",
@@ -16003,12 +16036,12 @@
       "date_method": null,
       "quality_flags": [
         "pdf_encryption_present",
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-02T18:01:30+09:00",
+      "collected_at": "2026-12-04T00:02:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T18:01:30+09:00"
     },
