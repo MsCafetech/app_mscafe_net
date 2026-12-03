@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -153,6 +153,30 @@
             {
               "name": "国際連合広報センター",
               "url": "https://www.unic.or.jp/activities/humanrights/hr_bodies/high_commissioner/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-007",
+      "related": [
+        {
+          "id": "20261202-007-R01",
+          "relation_type": "question",
+          "title": "売られる量が少ないと値段が上がりやすいわけ",
+          "description": "野菜がいつもより少ししかとれず、店に並ぶ量が減ったとします。買いたい量がいつもと同じなら、前と同じ値段では、買いたい人みんなに行きわたりません。値段が少し高くても買う人がいるため、野菜の値段は上がりやすくなります。",
+          "relationship": "市場全体の物価が上がったというニュースをきっかけに、一つの品物の値段が動く仕組みを学びます。この仕組みだけで、ニュースで報告された物価上昇（ぶっかじょうしょう）の原因が分かるわけではありません。",
+          "keywords": [
+            "需要と供給",
+            "野菜の値段",
+            "不作",
+            "市場価格"
+          ],
+          "sources": [
+            {
+              "name": "man@bow「値段はどうやって決まる？ ～需要と供給のバランス」（野村ホールディングス監修）",
+              "url": "https://manabow.com/money/nedan1-3.html"
             }
           ]
         }
