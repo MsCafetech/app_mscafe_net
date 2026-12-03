@@ -3,8 +3,8 @@
   "date": "2026-04-01",
   "language": "ja",
   "question_count": 15,
-  "related_count": 1,
-  "image_count": 16,
+  "related_count": 2,
+  "image_count": 17,
   "questions": [
     {
       "question_id": "20260401-005",
@@ -137,7 +137,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20260401-003-R01",
+          "images": [
+            {
+              "id": "20260401-003-R01-I01",
+              "type": "illustration",
+              "title": "自転車の左側通行と赤信号での停止",
+              "caption": "車道の左側を走る自転車と、赤信号で止まり、横断する歩行者を待つ自転車を描いたAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260401-003-R01-d8bbc763048e05b9e0bf.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260401-003-R01-d8bbc763048e05b9e0bf.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20260401-004",
