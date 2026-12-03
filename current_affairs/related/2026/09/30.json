@@ -110,8 +110,38 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20260930-005",
+      "related": [
+        {
+          "id": "20260930-005-R01",
+          "relation_type": "question",
+          "title": "道路トンネルで煙（けむり）から人を守るしくみ",
+          "description": "道路トンネルには、火災のときにジェットファンという大きな送風機で風の速さを調節し、煙の流れをコントロールするものがあります。また、車が走るトンネルとは別に避難通路（ひなんつうろ）があると、車道を離れて逃げることができます。",
+          "relationship": "日本とタイの協力分野に挙げられた道路トンネルを例に、火災のときに利用する人を守る設備を学びます。",
+          "keywords": [
+            "道路トンネル",
+            "火災",
+            "煙",
+            "ジェットファン",
+            "換気設備",
+            "避難通路"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省「道路トンネル非常用施設設置基準について」",
+              "url": "https://www.mlit.go.jp/common/001176829.pdf"
+            },
+            {
+              "name": "NEXCO東日本「緊急施設」の技術と設備の用語集",
+              "url": "https://www.e-nexco.co.jp/activity/word_data/wording/emergency_facility"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 4,
-  "related_count": 4
+  "question_count": 5,
+  "related_count": 5
 }
