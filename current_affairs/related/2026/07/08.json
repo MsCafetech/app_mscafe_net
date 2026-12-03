@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "date": "2026-07-08",
+  "language": "ja",
+  "question_count": 1,
+  "related_count": 1,
+  "questions": [
+    {
+      "question_id": "20260708-001",
+      "related": [
+        {
+          "id": "20260708-001-R01",
+          "relation_type": "answer",
+          "title": "データ圧縮の目的",
+          "description": "データ圧縮とは、保存したり送ったりするデータの量を減らす工夫です。たとえば「AAAAAA」を「Aが6回」という意味の「A6」で表すと、6文字分を2文字分にまとめられます。この決まりを知っていれば、「A6」から元の文字のならびを作り直せます。",
+          "relationship": "AIが学んだ情報を少ないデータにまとめるニュースをきっかけに、データを小さく表す身近な工夫を学べます。",
+          "keywords": [
+            "データ圧縮",
+            "ファイル圧縮",
+            "保存",
+            "通信",
+            "ランレングス法"
+          ],
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/content/20200928-mxt_jogai01-100013300_001.pdf"
+            },
+            {
+              "name": "情報処理推進機構",
+              "url": "https://www.ipa.go.jp/shiken/syllabus/omgdg50000005kpe-att/syllabus_fe_ver9_2.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
