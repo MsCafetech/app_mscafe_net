@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-03",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20260703-001",
@@ -75,6 +75,31 @@
             {
               "name": "2025年日本国際博覧会協会（大阪・関西万博の教育旅行説明会資料）",
               "url": "https://www.expo2025.or.jp/wp/wp-content/uploads/siryou_kyoikuryokou_setumeikai.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260703-004",
+      "related": [
+        {
+          "id": "20260703-004-R01",
+          "relation_type": "answer",
+          "title": "パナマ運河と世界の海上輸送（ゆそう）",
+          "description": "東アジアからアメリカへ船で荷物を運ぶ道すじの一つに、パナマ運河を通って、ニューヨークなど東海岸の港に向かう航路（こうろ）があります。港に着いたコンテナは、鉄道やトラックに積みかえられ、港から先の地域（ちいき）へ運ばれます。海の航路と陸の交通を組み合わせて、荷物を運ぶ道すじができています。",
+          "relationship": "元の問題に出てくるパナマ運河が、東アジアからアメリカ東海岸へ荷物を運ぶ道すじの中で、どのように使われているかを学びます。",
+          "keywords": [
+            "パナマ運河",
+            "海上輸送",
+            "東アジア",
+            "アメリカ東海岸",
+            "コンテナ"
+          ],
+          "sources": [
+            {
+              "name": "運輸政策研究 第21巻（2019年）報告論文",
+              "url": "https://www.jstage.jst.go.jp/article/tpsr/21/0/21_TPSR_21R_06/_pdf/-char/ja"
             }
           ]
         }
