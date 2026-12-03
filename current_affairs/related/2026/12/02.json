@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -24,6 +24,33 @@
             {
               "name": "えいぷら「政党と世論・政治参加」",
               "url": "https://www.eigo-duke.com/shakai/koumin/seitou-yotou-yatou-yoron-media-literacy-seiji-sanka.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-002",
+      "related": [
+        {
+          "id": "20261202-002-R01",
+          "relation_type": "question",
+          "title": "法律ができるまで―衆議院（しゅうぎいん）と参議院",
+          "description": "法律案とは、法律のもとになる案です。国会では、まず一方の院が案について話し合い、可決（かけつ）、つまり案を認める決定をすると、もう一方の院に送ります。そこで改めて話し合い、原則（げんそく）として、衆議院と参議院の両方が同じ内容の案を可決すると、法律が成立します。",
+          "relationship": "対策の法律案が参議院の本会議で可決されたというニュースから、法律を作るときに国会の二つの院がどのように関わるかを学べます。",
+          "keywords": [
+            "国会",
+            "衆議院",
+            "参議院",
+            "法律案",
+            "可決",
+            "法律の成立",
+            "二院制"
+          ],
+          "sources": [
+            {
+              "name": "参議院キッズページ「法律ができるまで」",
+              "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/houritsu.html"
             }
           ]
         }
