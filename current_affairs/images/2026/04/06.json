@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-04-06",
   "language": "ja",
-  "question_count": 1,
+  "question_count": 2,
   "related_count": 0,
-  "image_count": 1,
+  "image_count": 2,
   "questions": [
     {
       "question_id": "20260406-001",
@@ -21,6 +21,25 @@
           "license": "CC BY-SA 4.0",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
           "usage_notes": "商用利用可。作者・作品・出典・ライセンスへのリンクを表示し、改変時はその旨を明示。改変物を配布する場合は同一または互換ライセンスで提供。肖像・商標等の別個の権利に留意。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20260406-002",
+      "images": [
+        {
+          "id": "20260406-002-I01",
+          "type": "illustration",
+          "title": "住宅の近くに現れたクマ",
+          "caption": "林のそばにある住宅の近くにクマが現れた場面を描いた、AI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260406-002-e704d8e9c9decef19dc8.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260406-002-e704d8e9c9decef19dc8.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
       "related": []
