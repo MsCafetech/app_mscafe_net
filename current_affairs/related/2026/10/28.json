@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-28",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 5,
+  "question_count": 4,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261028-001",
@@ -114,6 +114,30 @@
             {
               "name": "気象庁「南極・昭和基地の紹介」",
               "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/syowabase/syowa.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261028-005",
+      "related": [
+        {
+          "id": "20261028-005-R01",
+          "relation_type": "answer",
+          "title": "日米安全保障条約（にちべいあんぜんほしょうじょうやく）の仕組み",
+          "description": "この条約は、日本の安全と、日本をふくむ東アジアの平和を支えるための取り決めです。日本が治める地域で、日本かアメリカのどちらかが武力攻撃（ぶりょくこうげき）を受けた場合、両国はそれぞれの憲法（けんぽう）で定められた手続きにしたがって、その危険に対処します。また、日本はアメリカ軍が日本国内の施設（しせつ）や区域を使うことを認めています。",
+          "relationship": "日米の大臣が会談で話し合った防衛協力の土台には、両国がどのように協力するかを定めたこの条約があります。",
+          "keywords": [
+            "日米安全保障条約",
+            "日米同盟",
+            "防衛協力",
+            "米軍施設"
+          ],
+          "sources": [
+            {
+              "name": "データベース「世界と日本」（政策研究大学院大学・東京大学東洋文化研究所）",
+              "url": "https://worldjpn.net/documents/texts/docs/19600119.T1J.html"
             }
           ]
         }
