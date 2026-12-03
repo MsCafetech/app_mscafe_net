@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-07",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20260707-001",
@@ -52,6 +52,30 @@
             {
               "name": "文部科学省",
               "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2012/01/12/1304649_5_1.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260707-003",
+      "related": [
+        {
+          "id": "20260707-003-R01",
+          "relation_type": "answer",
+          "title": "地域のくらしを支える「やさしい日本語」",
+          "description": "地域で使う言葉が分かりにくいときは、知らせる側も伝え方を工夫できます。鹿児島県の出水市（いずみし）は、ごみや乗り物など、生活に必要な情報を「やさしい日本語」でまとめた案内冊子（あんないさっし）を作りました。引っこしてきた人への説明にも使います。",
+          "relationship": "可児市（かにし）の教室では、子供が学校で使う日本語を学びます。出水市の案内冊子からは、地域の情報を伝える市の側にもできる工夫があると分かります。",
+          "keywords": [
+            "多文化共生",
+            "やさしい日本語",
+            "出水市",
+            "生活情報"
+          ],
+          "sources": [
+            {
+              "name": "自治体国際化協会「多文化共生事業事例集」",
+              "url": "https://www.clair.or.jp/j/multiculture/docs/06.pdf"
             }
           ]
         }
