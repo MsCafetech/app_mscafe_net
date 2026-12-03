@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -129,6 +129,30 @@
             {
               "name": "京都市考古資料館",
               "url": "https://www.kyoto-arc.or.jp/News/s-kouza/kouza312.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-006",
+      "related": [
+        {
+          "id": "20261202-006-R01",
+          "relation_type": "question",
+          "title": "国連の人権を担当する機関の役割",
+          "description": "国連人権高等弁務官事務所は、世界で人権が守られているかを見守り、その様子を報告します。報告は、人権を守るために何を変える必要があるかを考える手がかりになります。この事務所は、人権を守るための国際的な基準を各国が実行できるよう、取り組みを支える仕事もしています。",
+          "relationship": "レバノンでの戦いについて報告書を出したのが、この事務所です。ニュースをきっかけに、人権について報告することが、問題の改善を考える出発点になると学べます。",
+          "keywords": [
+            "国連人権高等弁務官事務所",
+            "OHCHR",
+            "人権状況",
+            "人権報告"
+          ],
+          "sources": [
+            {
+              "name": "国際連合広報センター",
+              "url": "https://www.unic.or.jp/activities/humanrights/hr_bodies/high_commissioner/"
             }
           ]
         }
