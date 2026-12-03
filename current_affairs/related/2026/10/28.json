@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-28",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 6,
+  "question_count": 5,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261028-001",
@@ -138,6 +138,32 @@
             {
               "name": "データベース「世界と日本」（政策研究大学院大学・東京大学東洋文化研究所）",
               "url": "https://worldjpn.net/documents/texts/docs/19600119.T1J.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261028-006",
+      "related": [
+        {
+          "id": "20261028-006-R01",
+          "relation_type": "answer",
+          "title": "周波数とヘルツ：音の高さを比べよう",
+          "description": "ラジオで時刻を知らせる音には、440ヘルツの音と880ヘルツの音があります。空気が1秒間に440回振動（しんどう）すると440ヘルツ、880回なら880ヘルツです。この1秒間あたりの回数を周波数といい、回数が多い880ヘルツの方が高い音に聞こえます。",
+          "relationship": "テラヘルツ波の問題に出てきた周波数の単位は、身近な音の高さを比べるときにも使えます。",
+          "keywords": [
+            "周波数",
+            "振動数",
+            "ヘルツ",
+            "Hz",
+            "音の高さ",
+            "ラジオの時報"
+          ],
+          "sources": [
+            {
+              "name": "環境省「よくわかる低周波音」",
+              "url": "https://www.env.go.jp/air/teishuuhaon1zenntai.pdf"
             }
           ]
         }
