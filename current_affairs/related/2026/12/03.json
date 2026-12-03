@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -127,6 +127,30 @@
             {
               "name": "アジア太平洋無形文化遺産研究センター",
               "url": "https://www.irci.jp/jp/learn/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-004",
+      "related": [
+        {
+          "id": "20261203-004-R01",
+          "relation_type": "answer",
+          "title": "地形図の等高線で斜面（しゃめん）の急さを読む",
+          "description": "等高線は、同じ高さの地点をつないだ線です。となり合う線がどれも同じ高さの差を表すとき、線と線が近い場所ほど斜面は急です。同じ高さだけ上るのに、地図の上で進むきょりが短いからです。",
+          "relationship": "土石流が通る谷に目を向け、谷のまわりの斜面がどれくらい急かを地形図から読み取る方法を学びます。",
+          "keywords": [
+            "地形図",
+            "等高線",
+            "間隔",
+            "斜面"
+          ],
+          "sources": [
+            {
+              "name": "学研キッズネット「地形図」",
+              "url": "https://kids.gakken.co.jp/jiten/dictionary04200090"
             }
           ]
         }
