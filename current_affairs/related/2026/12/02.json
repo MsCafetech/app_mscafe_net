@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -202,6 +202,34 @@
             {
               "name": "経済産業省のエネルギー教育教材",
               "url": "https://energy-kyoiku.meti.go.jp/assets/79/et_energy_p20-21.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-009",
+      "related": [
+        {
+          "id": "20261202-009-R01",
+          "relation_type": "question",
+          "title": "働く人を守る最低賃金（さいていちんぎん）",
+          "description": "最低賃金は、会社などが働く人に仕事の代金として支払うお金の最低ラインです。国が法律に基づいて定めており、会社などはその金額を下回ることはできません。地域別最低賃金（ちいきべつさいていちんぎん）は、働く場所がある都道府県ごとに、１時間当たりの金額で決まっています。",
+          "relationship": "連合が決めた賃上げ（ちんあげ）目標は給料をどれだけ上げたいかを示すものです。それとは別に、最低賃金は、会社などが支払うお金が下回ってはいけない金額を示します。",
+          "keywords": [
+            "最低賃金",
+            "地域別最低賃金",
+            "都道府県",
+            "時間額"
+          ],
+          "sources": [
+            {
+              "name": "厚生労働省「最低賃金制度の概要」",
+              "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/chingin/newpage_43875.html"
+            },
+            {
+              "name": "厚生労働省「地域別最低賃金全国一覧」",
+              "url": "https://saiteichingin.mhlw.go.jp/table/page_list_nationallist.php"
             }
           ]
         }
