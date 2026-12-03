@@ -271,7 +271,41 @@
         }
       ],
       "id": "20261203-008"
+    },
+    {
+      "news_date": "2026-12-03",
+      "category": "international",
+      "difficulty": 3,
+      "question_type": "current_affairs",
+      "news_title": "EU、メタの広告対策に見解",
+      "news_summary": "EUは、メタの詐欺広告対策が不十分で、デジタルサービス法に違反したとの暫定見解を公表した。",
+      "question": "EU（ヨーロッパ連合）では、インスタグラムを運営（うんえい）するメタの詐欺広告（さぎこうこく）対策が不十分で、デジタルサービス法に違反（いはん）しているとの見解が公表されました。まだ最終判断ではありません。\n\n今回のように、EUの法律が守られているかを調べるなど、EUの行政を受け持つ機関はどれですか。",
+      "choices": [
+        "欧州委員会（おうしゅういいんかい）",
+        "欧州議会（おうしゅうぎかい）",
+        "欧州理事会（おうしゅうりじかい）",
+        "EU理事会"
+      ],
+      "correct_index": 0,
+      "explanation": "欧州委員会はEUの行政を受け持ち、EUの法律が正しく使われているかを見守ります。今回、メタの対策について見解を示したのもこの機関です。一方、欧州議会とEU理事会は法律を決める役割を持ち、欧州理事会はEU全体の政治の方向を決めます。",
+      "keywords": [
+        "メタ",
+        "インスタグラム",
+        "詐欺広告",
+        "デジタルサービス法"
+      ],
+      "sources": [
+        {
+          "name": "共同通信・47NEWS",
+          "url": "https://www.47news.jp/15326331.html"
+        },
+        {
+          "name": "欧州連合公式サイト「Types of institutions and bodies」",
+          "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_en"
+        }
+      ],
+      "id": "20261203-009"
     }
   ],
-  "question_count": 8
+  "question_count": 9
 }
