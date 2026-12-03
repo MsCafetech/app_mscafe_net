@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-01",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20260701-001",
@@ -95,6 +95,32 @@
             {
               "name": "日立市「パスポート（旅券）とは何でしょうか？」",
               "url": "https://www-source.city.hitachi.lg.jp/faq/kurashi_tetsuzuki/1005805/1005901/1005902.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260701-005",
+      "related": [
+        {
+          "id": "20260701-005-R01",
+          "relation_type": "answer",
+          "title": "査証と旅券（りょけん）の違（ちが）い",
+          "description": "日本の旅券（パスポート）は、日本政府が、外国へ行く人の国籍（こくせき）や身分を証明するために発行します。一方、査証（ビザ）は、行き先の国などが、入国の許可（きょか）に関わる書類として発行します。旅券と査証は、発行する側も役割も異（こと）なります。",
+          "relationship": "ニュースで発行手数料が変わったのは査証です。旅券と比べると、だれが何のために発行する書類なのかが分かります。",
+          "keywords": [
+            "査証",
+            "ビザ",
+            "旅券",
+            "パスポート",
+            "国籍",
+            "入国"
+          ],
+          "sources": [
+            {
+              "name": "奈良県「ビザ（査証）」",
+              "url": "https://www.pref.nara.lg.jp/n013/49260.html"
             }
           ]
         }
