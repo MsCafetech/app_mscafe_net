@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 639,
+  "count": 642,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -441,6 +441,37 @@
       "collected_at": "2026-11-29T12:37:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:43:12+09:00"
+    },
+    {
+      "id": "0486080f0ac78ba3433b523115a48a5a3bb37934e10f9e0548ae1ebe94015f92",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者機構日本と株式会社アルファ・アンド・カンパニーとの間の差止請求に関する協議が調ったことについて",
+      "discovery_title": "消費者機構日本と株式会社アルファ・アンド・カンパニーとの間の差止請求に関する協議が調ったことについて",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048303/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048303/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T12:01:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T12:01:37+09:00"
     },
     {
       "id": "04884db99c1a935485058c5750ab7e2868415537fea5360a268933e673467965",
@@ -9869,6 +9900,35 @@
       "first_collected_at": "2026-11-27T15:38:05+09:00"
     },
     {
+      "id": "7a7ba8f3106f4da1107f5424d22f5c06c6c758cf4a7924eaddddef5ae3400c61",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "収縮力は「世界最強」培養筋肉を開発　100円玉をくいっと持ち上げ 動画：朝日新聞",
+      "discovery_title": "収縮力は「世界最強」培養筋肉を開発　100円玉をくいっと持ち上げ",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD17X26VD1UTFL024M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD17X26VD1UTFL024M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T12:04:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T12:04:30+09:00"
+    },
+    {
       "id": "7ae90b10fbf68145d28d8e539f6c74bd45fd9fe2180055816b9f6f1532c489df",
       "source_id": "caa",
       "publisher_id": "caa",
@@ -16356,6 +16416,35 @@
       "collected_at": "2026-11-29T12:34:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:31+09:00"
+    },
+    {
+      "id": "dfa90fa1e76686190e2c6c8aae4043c96ff4f175c493ef3caa79b14b38cc95dd",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "充電1回で台湾縦断の鴻海EV　テスラより安い秘訣はスマホに共通点 動画：朝日新聞",
+      "discovery_title": "充電1回で台湾縦断の鴻海EV　テスラより安い秘訣はスマホに共通点",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVCV3HBKVCVULFA02PM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVCV3HBKVCVULFA02PM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T12:04:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T12:04:28+09:00"
     },
     {
       "id": "e02eab8ed0697470cf263d18523b7294e9c123aa3881ac8bfb0062ded302c592",
