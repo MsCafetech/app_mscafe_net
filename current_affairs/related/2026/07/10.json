@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-10",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20260710-001",
@@ -49,6 +49,33 @@
             {
               "name": "中学校編 生成AI活用ガイド",
               "url": "https://scienceteam.jst.go.jp/app/uploads/2024/03/ai_guide_2024_2_c1_0003_r.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260710-004",
+      "related": [
+        {
+          "id": "20260710-004-R01",
+          "relation_type": "answer",
+          "title": "生物多様性と生息地",
+          "description": "同じ山でも、標高によって気温が変わり、生える木の種類も変わります。たとえば、山の下の方では秋に葉を落とす広葉樹の林が見られ、山頂に近づくと寒い地域に見られる針葉樹の林になる山があります。",
+          "relationship": "土地の使い方が生き物に与える影響を考える手がかりとして、同じ山でも場所の条件によって生える植物が異なることを学びます。",
+          "keywords": [
+            "生物多様性",
+            "生息地",
+            "標高",
+            "気温",
+            "植生の垂直分布",
+            "落葉広葉樹林",
+            "針葉樹林"
+          ],
+          "sources": [
+            {
+              "name": "林野庁「令和6年度 森林・林業白書」",
+              "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r6hakusyo_h/all/tokusyu2_1.html"
             }
           ]
         }
