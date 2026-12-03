@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-26",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 3,
+  "question_count": 3,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261026-001",
@@ -68,6 +68,36 @@
             {
               "name": "国土交通省・海上保安庁",
               "url": "https://www.mlit.go.jp/kisha/kisha02/10/100830_.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261026-003",
+      "related": [
+        {
+          "id": "20261026-003-R01",
+          "relation_type": "answer",
+          "title": "在留資格と日本での仕事",
+          "description": "外国人が日本にいる間にどんな活動ができるかは、在留資格の種類によってちがいます。たとえば「留学」は学校などで学ぶための資格で、「特定技能」は日本で働くための資格の一つです。特定技能で試験を受ける場合は、仕事の技能と日本語の試験に合格します。合格しただけでは働けず、会社と契約（けいやく）し、国に在留資格を申し込んで許可を受けます。",
+          "relationship": "物流倉庫分野で始まった評価試験の受け付けをきっかけに、試験の合格と、働くための在留資格を得ることのちがいを学びます。",
+          "keywords": [
+            "在留資格",
+            "外国人の就労",
+            "留学",
+            "特定技能",
+            "技能試験",
+            "日本語試験"
+          ],
+          "sources": [
+            {
+              "name": "出入国在留管理庁「在留資格一覧表」",
+              "url": "https://www.moj.go.jp/isa/applications/status/qaq5.html?lang=ja"
+            },
+            {
+              "name": "出入国在留管理庁「外国人の方」",
+              "url": "https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri06_00064.html"
             }
           ]
         }
