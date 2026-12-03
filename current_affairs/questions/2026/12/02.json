@@ -407,7 +407,40 @@
         }
       ],
       "id": "20261202-012"
+    },
+    {
+      "news_date": "2026-12-02",
+      "category": "medicine",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "へその緒（へそのお）をつないだまま赤ちゃんの肺を手術",
+      "news_summary": "大阪大学は、帝王切開で赤ちゃんが生まれる途中に、へその緒をつないだまま肺の病変を取り除く手術に国内で初めて成功したと発表した。",
+      "question": "大阪大学は、帝王切開（ていおうせっかい）で赤ちゃんが生まれる途中に、へその緒をつないだまま肺の悪い部分を取りのぞく手術に国内で初めて成功したと発表しました。\n\n生まれる前の赤ちゃんの血液は、母親の血液からどこで酸素を受け取りますか。",
+      "choices": [
+        "肺",
+        "心臓",
+        "胎盤（たいばん）",
+        "へその緒"
+      ],
+      "correct_index": 2,
+      "explanation": "生まれる前、赤ちゃんの血液は胎盤で母親の血液から酸素を受け取ります。酸素を受け取った血液は、へその緒の中の血管を通って赤ちゃんの心臓に届きます。生まれた後は、自分の肺で空気から酸素を取り入れます。",
+      "keywords": [
+        "大阪大学",
+        "帝王切開",
+        "肺の手術"
+      ],
+      "sources": [
+        {
+          "name": "朝日新聞",
+          "url": "https://www.asahi.com/articles/ASVD21CQCVD2UTFL02BM.html"
+        },
+        {
+          "name": "MSDマニュアル家庭版",
+          "url": "https://www.msdmanuals.com/ja-jp/home/multimedia/image/%E8%83%8E%E5%85%90%E3%81%A7%E3%81%AE%E6%AD%A3%E5%B8%B8%E3%81%AA%E5%BE%AA%E7%92%B0"
+        }
+      ],
+      "id": "20261202-013"
     }
   ],
-  "question_count": 12
+  "question_count": 13
 }
