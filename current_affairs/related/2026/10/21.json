@@ -30,8 +30,37 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20261021-002",
+      "related": [
+        {
+          "id": "20261021-002-R01",
+          "relation_type": "answer",
+          "title": "水の電気分解でできる気体の見分け方",
+          "description": "水を電気分解してできる水素と酸素は、燃え方への関わりがちがいます。水素は気体そのものが燃えますが、酸素はほかのものが燃えるのを助けます。集まる気体の体積も見分ける手がかりです。たとえば、同じ温度と圧力で酸素が10 mLなら、水素は理論上20 mLです。",
+          "relationship": "水の電気分解に使う触媒（しょくばい）の研究をきっかけに、発生した気体を性質と体積から見分ける考え方を学びます。",
+          "keywords": [
+            "水の電気分解",
+            "水素",
+            "酸素",
+            "気体の性質",
+            "体積比"
+          ],
+          "sources": [
+            {
+              "name": "水の電気分解の実験条件に関する再提案",
+              "url": "https://www.shotoku.ac.jp/data/facilities/library/publication/kyoiku54-6.pdf"
+            },
+            {
+              "name": "第２学年 理科学習指導案「物質の成り立ち」",
+              "url": "https://kanazawa.schoolweb.ne.jp/1720009/download/document/1753194"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 1,
-  "related_count": 1
+  "question_count": 2,
+  "related_count": 2
 }
