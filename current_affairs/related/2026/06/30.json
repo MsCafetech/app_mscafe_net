@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-06-30",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20260630-001",
@@ -70,6 +70,32 @@
             {
               "name": "財務省・税関",
               "url": "https://www.customs.go.jp/toukei/sankou/howto/gaiyou.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260630-005",
+      "related": [
+        {
+          "id": "20260630-005-R01",
+          "relation_type": "answer",
+          "title": "国会と法律の制定",
+          "description": "国会では、法律案の内容に合った委員会が、まず案をくわしく調べて話し合います。その後、委員会での話し合いの結果をもとに、本会議で議員全員が賛成か反対かを示し、その院としての結論を出します。",
+          "relationship": "改正案が国会に出されたニュースを手がかりに、提出された案を委員会と本会議がどのように分担して取り上げるかを学べます。",
+          "keywords": [
+            "国会",
+            "法律案",
+            "委員会",
+            "本会議",
+            "審査",
+            "採決"
+          ],
+          "sources": [
+            {
+              "name": "参議院キッズページ「法律ができるまで」",
+              "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/houritsu.html"
             }
           ]
         }
