@@ -166,7 +166,45 @@
         }
       ],
       "id": "20261203-005"
+    },
+    {
+      "news_date": "2026-12-03",
+      "category": "economy",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "南鳥島沖（みなみとりしまおき）のレアアース開発に向けた資金を調整",
+      "news_summary": "政府が、南鳥島沖の海底にあるレアアースの開発を進めるため、2027年度からの5年間で3000億円規模の資金を投じる方向で調整していることが分かりました。",
+      "question": "政府は、南鳥島沖の海底にあるレアアースを国内で確保するため、開発を進める費用を調整しています。\n\n領海（りょうかい）の外側で、原則として海岸などを基準に200海里まで広がり、海に面した国が資源を開発する権利を持つ水域を何といいますか。",
+      "choices": [
+        "排他的経済水域（はいたてきけいざいすいいき）",
+        "領海",
+        "接続水域",
+        "公海"
+      ],
+      "correct_index": 0,
+      "explanation": "排他的経済水域では、海に面した国が海の中や海底の資源を調べたり、開発したりする権利を持ちます。南鳥島沖で開発の対象となっているレアアースは、日本の排他的経済水域の海底にある泥（どろ）にふくまれています。",
+      "keywords": [
+        "南鳥島",
+        "レアアース",
+        "海底資源",
+        "資源開発"
+      ],
+      "sources": [
+        {
+          "name": "共同通信・47NEWS",
+          "url": "https://www.47news.jp/15324387.html"
+        },
+        {
+          "name": "エネルギー・金属鉱物資源機構（JOGMEC）",
+          "url": "https://www.jogmec.go.jp/activities/metal/technology-development/marine-resources/overview/rare-earth.html"
+        },
+        {
+          "name": "海上保安庁 海洋情報部",
+          "url": "https://www1.kaiho.mlit.go.jp/ryokai/yougo.html"
+        }
+      ],
+      "id": "20261203-006"
     }
   ],
-  "question_count": 5
+  "question_count": 6
 }
