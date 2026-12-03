@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-02",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20260702-003",
@@ -26,6 +26,33 @@
             {
               "name": "国際連合広報センター「国連憲章」",
               "url": "https://www.unic.or.jp/info/un/charter/text_japanese/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260702-001",
+      "related": [
+        {
+          "id": "20260702-001-R01",
+          "relation_type": "question",
+          "title": "日本とインドの経済交流",
+          "description": "2024年、日本からインドに品物を売る輸出は172億ドル、インドから日本に品物を買い入れる輸入は64億ドルでした。品物を売り買いする貿易だけでなく、日本の会社がインドに工場を作るというつながりもあります。たとえば、2025年には、日本の会社がインドのニムラナ工業団地に三つ目の工場を作りました。",
+          "relationship": "日本とインドの首相が会談したニュースをきっかけに、貿易と海外での工場づくりという二つの経済のつながりを学べます。",
+          "keywords": [
+            "日本",
+            "インド",
+            "貿易",
+            "輸出",
+            "輸入",
+            "海外進出",
+            "ニムラナ工業団地"
+          ],
+          "sources": [
+            {
+              "name": "国際協力銀行『インドの投資環境』第5章 日インド経済関係",
+              "url": "https://www.jbic.go.jp/ja/information/investment/image/inv_india_05.pdf"
             }
           ]
         }
