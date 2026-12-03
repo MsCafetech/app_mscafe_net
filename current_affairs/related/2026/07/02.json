@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-02",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20260702-003",
@@ -53,6 +53,30 @@
             {
               "name": "国際協力銀行『インドの投資環境』第5章 日インド経済関係",
               "url": "https://www.jbic.go.jp/ja/information/investment/image/inv_india_05.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260702-002",
+      "related": [
+        {
+          "id": "20260702-002-R01",
+          "relation_type": "question",
+          "title": "日本の石油の輸入先",
+          "description": "日本は、中東の国々から石油を輸入しています。一つの地域に頼（たよ）りすぎると、そこで石油が手に入りにくくなったときに困ります。そこで、中東以外にも輸入先を持つことが大切です。輸入先を考えるときには、日本からの距離（きょり）にも注目します。",
+          "relationship": "日本とインドの経済協力をきっかけに、石油の輸入先を地域で分けて考える意味を学べます。",
+          "keywords": [
+            "日本の資源輸入",
+            "石油",
+            "中東",
+            "輸入先の分散"
+          ],
+          "sources": [
+            {
+              "name": "エネルギー・金属鉱物資源機構（JOGMEC）",
+              "url": "https://journal.jogmec.go.jp/content/300803907.pdf"
             }
           ]
         }
