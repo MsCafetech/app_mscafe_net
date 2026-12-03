@@ -3,8 +3,8 @@
   "date": "2026-04-02",
   "language": "ja",
   "question_count": 1,
-  "related_count": 0,
-  "image_count": 1,
+  "related_count": 1,
+  "image_count": 2,
   "questions": [
     {
       "question_id": "20260402-001",
@@ -23,7 +23,26 @@
           "usage_notes": "出典と撮影者を表示。 NASAの推奨を示唆しない。ロゴを独立して使用しない。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20260402-001-R01",
+          "images": [
+            {
+              "id": "20260402-001-R01-I01",
+              "type": "diagram",
+              "title": "月の位置と地球から見える月の形",
+              "caption": "地球を回る月に太陽の光が当たる向きと、新月・半月・満月の見え方を描いたAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260402-001-R01-94890b49cea43a016a4b.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260402-001-R01-94890b49cea43a016a4b.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
