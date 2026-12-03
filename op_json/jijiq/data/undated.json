@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 642,
+  "count": 644,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -10017,6 +10017,37 @@
       "first_collected_at": "2026-11-27T15:36:48+09:00"
     },
     {
+      "id": "7c32eee61d9fbcab1681a2c356e9824b3eef5198bc510eaf34bd1aa53fd8ffb4",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者安全法の重大事故等に係る公表について(12月3日)",
+      "discovery_title": "消費者安全法の重大事故等に係る公表について(12月3日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048385/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048385/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T17:11:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T17:11:18+09:00"
+    },
+    {
       "id": "7cd2067166d33ad3bb2144b96d8daecd08d80522ea3fbe59625b6f766f6ef101",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -15542,6 +15573,37 @@
       "collected_at": "2026-11-29T12:35:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:11+09:00"
+    },
+    {
+      "id": "d2077c9c522c9e94abc8e12fe15639683c38e1a56fde3593353fbaf60ab84a68",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "特別用途食品の表示許可について(12月3日)",
+      "discovery_title": "特別用途食品の表示許可について(12月3日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048343/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048343/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T17:11:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T17:11:20+09:00"
     },
     {
       "id": "d254e7cf4dbc17df9f2e9dd92c29b3a96a5f269493b3cebb976dd54e231c20c5",

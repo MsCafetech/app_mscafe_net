@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "count": 961,
+  "count": 963,
   "articles": [
     {
       "id": "001f9ef12de2037958a68d44dce9279fbf6aca99be3725358124501319ed5d86",
@@ -4594,7 +4594,7 @@
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-01T07:22:56+09:00",
       "url": "https://www.asahi.com/articles/ASVCY75X4VCYOXIE009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVCY75X4VCYOXIE009M.html?iref=comtop_Rensai3_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVCY75X4VCYOXIE009M.html?iref=comtop_list_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4605,7 +4605,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-02T00:04:52+09:00",
+      "collected_at": "2026-12-03T17:13:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:04:52+09:00"
     },
@@ -11536,7 +11536,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「罪犯せば母に会えると…」容疑者供述　馬喰町駅で19歳死亡 - 毎日新聞",
-      "discovery_title": "3 「罪犯せば母に会えると…」容疑者供述　馬喰町駅で19歳死亡 12/1 20:01",
+      "discovery_title": "4 「罪犯せば母に会えると…」容疑者供述　馬喰町駅で19歳死亡 12/1 20:01",
       "published_at": "2026-12-01T20:01:40+09:00",
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-01T20:17:33+09:00",
@@ -11552,7 +11552,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T12:01:39+09:00",
+      "collected_at": "2026-12-03T17:11:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:01:17+09:00"
     },
@@ -12118,6 +12118,36 @@
       "collected_at": "2026-12-02T00:01:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:01:18+09:00"
+    },
+    {
+      "id": "6fbad86a65cf1621fd580d01a2b608dd5bd94629aa7fb3f0a7d8736e3d3bc118",
+      "source_id": "moj",
+      "publisher_id": "moj",
+      "source_name": "法務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "法務大臣閣議後記者会見の概要",
+      "discovery_title": "12月2日（水） 法務大臣閣議後記者会見の概要－令和８年１２月１日（火）",
+      "published_at": "2026-12-01",
+      "publication_day": "2026-12-01",
+      "updated_at": null,
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01197.html",
+      "discovered_url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01197.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "heading_nearby_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T17:11:14+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T17:11:14+09:00"
     },
     {
       "id": "6ff56e20c43f3ae23cfd76812dee121cb42ace9ed7b7e5b1be7f0726a6e512aa",
@@ -16918,7 +16948,7 @@
       "role": "discovery",
       "category": "news",
       "title": "19歳女性「誰にでも優しい子」　馬喰町駅で死亡、幼なじみ悲痛 - 毎日新聞",
-      "discovery_title": "2 19歳女性「誰にでも優しい子」　馬喰町駅で死亡、幼なじみ悲痛 12/1 20:10",
+      "discovery_title": "1 19歳女性「誰にでも優しい子」　馬喰町駅で死亡、幼なじみ悲痛 12/1 20:10",
       "published_at": "2026-12-01T20:10:06+09:00",
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-02T07:32:00+09:00",
@@ -16934,7 +16964,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T12:01:34+09:00",
+      "collected_at": "2026-12-03T17:11:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:01:46+09:00"
     },
@@ -23216,7 +23246,7 @@
       "role": "discovery",
       "category": "news",
       "title": "さよなら、太田裕美さん　「都会の絵の具」に染まった記者の追想 - 毎日新聞",
-      "discovery_title": "6 さよなら、太田裕美さん　「都会の絵の具」に染まった記者の追想 12/1 11:00",
+      "discovery_title": "8 さよなら、太田裕美さん　「都会の絵の具」に染まった記者の追想 12/1 11:00",
       "published_at": "2026-12-01T11:00:00+09:00",
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-01T11:00:17+09:00",
@@ -23232,7 +23262,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T12:01:43+09:00",
+      "collected_at": "2026-12-03T17:11:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:01:51+09:00"
     },
@@ -23292,6 +23322,36 @@
       "collected_at": "2026-12-02T00:02:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:02:09+09:00"
+    },
+    {
+      "id": "d5ad7d18771c9d1be1f143b0c82502350702addd810f03e0ef5f97beb2a50d9f",
+      "source_id": "unicef_jp",
+      "publisher_id": "unicef_jp",
+      "source_name": "日本ユニセフ協会",
+      "role": "discovery",
+      "category": "international",
+      "title": "イエメンで深刻化する水危機 タイズ市で住民の90％が公共水道を利用できず 脅かされる子どもの命｜日本ユニセフ協会｜プレスリリース",
+      "discovery_title": "イエメンで深刻化する水危機 住民の90％が公共水道を利用できず 脅かされる子どもの命",
+      "published_at": "2026-12-01",
+      "publication_day": "2026-12-01",
+      "updated_at": null,
+      "url": "https://www.unicef.or.jp/news/2026/0205.html",
+      "discovered_url": "https://www.unicef.or.jp/news/2026/0205.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "visible_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T17:11:31+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T17:11:31+09:00"
     },
     {
       "id": "d647bff10568f61afd7b34fca2a2686b1e1f660094c5d5cb4c3b40283fc57fdb",
