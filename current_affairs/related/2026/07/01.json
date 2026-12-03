@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-01",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20260701-001",
@@ -150,6 +150,32 @@
             {
               "name": "日本科学未来館 科学コミュニケーターブログ",
               "url": "https://blog.miraikan.jst.go.jp/articles/201509162015-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260701-008",
+      "related": [
+        {
+          "id": "20260701-008-R01",
+          "relation_type": "answer",
+          "title": "水の循環（じゅんかん）",
+          "description": "海の水が太陽の熱で蒸発（じょうはつ）すると、目に見えない水蒸気（すいじょうき）になります。水蒸気が空の高いところで冷えると、小さな水のつぶや氷になり、それらが集まって雲ができます。雲から地上にふった雨の一部は、川に集まって海へもどります。このように、水が形を変えながら地球上をめぐることを、水の循環といいます。",
+          "relationship": "「水の日」をきっかけに、雨が川に集まり、海へもどる水の通り道を学びます。",
+          "keywords": [
+            "水循環",
+            "蒸発",
+            "水蒸気",
+            "雲",
+            "雨",
+            "河川"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省 関東地方整備局 荒川上流河川事務所",
+              "url": "https://www.ktr.mlit.go.jp/arajo/arajo00593.html"
             }
           ]
         }
