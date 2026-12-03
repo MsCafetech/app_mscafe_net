@@ -305,7 +305,41 @@
         }
       ],
       "id": "20261203-009"
+    },
+    {
+      "news_date": "2026-12-03",
+      "category": "economy",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "かまぼこの原料、スケトウダラの取り合い",
+      "news_summary": "欧州で切り身に使うスケトウダラの調達が増え、かまぼこなどに使うすり身に回る量が減ったと報じられた。",
+      "question": "欧州（おうしゅう）で切り身に使うスケトウダラを買い付ける動きが広がり、かまぼこの原料となるすり身に回る量が減ったと報じられました。\n\nかまぼこと同じように、魚のすり身を主な原料とする食品はどれですか。",
+      "choices": [
+        "焼きちくわ",
+        "かつお節",
+        "しらす干し",
+        "塩ざけ"
+      ],
+      "correct_index": 0,
+      "explanation": "焼きちくわは、魚のすり身を棒の周りにつけて焼く練り製品です。かつお節は切り分けたかつおを煮てから干し、しらす干しは小さな魚を煮てから干します。塩ざけは、さけを塩につけた食品です。",
+      "keywords": [
+        "スケトウダラ",
+        "かまぼこ",
+        "欧州の水産物需要",
+        "原料調達"
+      ],
+      "sources": [
+        {
+          "name": "産経新聞",
+          "url": "https://www.sankei.com/article/20261203-DK7OVHIUK5INPDTGAI3PGDNTCA/"
+        },
+        {
+          "name": "農林水産省「水産加工統計調査 加工種類及び品目」",
+          "url": "https://www.maff.go.jp/j/tokei/kouhyou/suisan_ryutu/suisan_kakou/gaiyou/attach/pdf/index-3.pdf"
+        }
+      ],
+      "id": "20261203-010"
     }
   ],
-  "question_count": 9
+  "question_count": 10
 }
