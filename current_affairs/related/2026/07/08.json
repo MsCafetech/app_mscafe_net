@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-08",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20260708-001",
@@ -29,6 +29,31 @@
             {
               "name": "情報処理推進機構",
               "url": "https://www.ipa.go.jp/shiken/syllabus/omgdg50000005kpe-att/syllabus_fe_ver9_2.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260708-002",
+      "related": [
+        {
+          "id": "20260708-002-R01",
+          "relation_type": "answer",
+          "title": "陰樹（いんじゅ）と陽樹",
+          "description": "日かげでも育ちやすい木を陰樹、日かげでは育ちにくい木を陽樹といいます。筑波大学（つくばだいがく）の樹木園（じゅもくえん）では、ブナの若い木がほかの木の下で育っています。一方、陽樹のシラカンバは、ブナにおおわれた林の中では、種を落としても次の世代が育ちません。",
+          "relationship": "大きさのちがう木が同じ森に生えるというニュースを手がかりに、大きな木の下で若い木が育つかどうかを、木の種類ごとに比べます。",
+          "keywords": [
+            "陰樹",
+            "陽樹",
+            "ブナ",
+            "シラカンバ",
+            "日かげ"
+          ],
+          "sources": [
+            {
+              "name": "筑波大学「樹木園紹介・園内図」",
+              "url": "https://msc.tsukuba.ac.jp/jumoku-intro"
             }
           ]
         }
