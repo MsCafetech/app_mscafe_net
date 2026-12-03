@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-07",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20260707-001",
@@ -76,6 +76,31 @@
             {
               "name": "自治体国際化協会「多文化共生事業事例集」",
               "url": "https://www.clair.or.jp/j/multiculture/docs/06.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260707-004",
+      "related": [
+        {
+          "id": "20260707-004-R01",
+          "relation_type": "question",
+          "title": "持続可能な社会と資源",
+          "description": "地球の資源には限りがあります。物をすぐに買いかえず、長く使えば、新しい物を作るために使う資源を減らせます。今の使い方を見直すことが、未来の人たちも資源を使えるようにすることにつながります。",
+          "relationship": "国連のSDGs報告書をきっかけに、持続可能な社会に向けて、身近な物の使い方を見直す意味を学びます。",
+          "keywords": [
+            "持続可能な社会",
+            "資源利用",
+            "リデュース",
+            "3R",
+            "SDGs"
+          ],
+          "sources": [
+            {
+              "name": "環境省 Re-Style「Re-Styleとは」",
+              "url": "https://re-style.env.go.jp/restyle"
             }
           ]
         }
