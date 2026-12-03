@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-10",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20260710-001",
@@ -102,6 +102,30 @@
             {
               "name": "国土交通省中国運輸局（入出荷情報の事前提供に関する事例資料）",
               "url": "https://wwwtb.mlit.go.jp/chugoku/content/000041331.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260710-003",
+      "related": [
+        {
+          "id": "20260710-003-R01",
+          "relation_type": "question",
+          "title": "国会と内閣（ないかく）",
+          "description": "国会の主な仕事は、国の法律をつくることです。この仕事を立法といいます。一方、内閣は、国会が決めた法律や予算にそって、国の仕事を進めます。これを行政といいます。",
+          "relationship": "交通政策白書を決めたのは内閣で、報告を受けるのは国会です。このニュースを手がかりに、行政を行う内閣と、法律をつくる国会の役割を区別できます。",
+          "keywords": [
+            "国会",
+            "内閣",
+            "立法",
+            "行政"
+          ],
+          "sources": [
+            {
+              "name": "参議院の国会学習資料",
+              "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"
             }
           ]
         }
