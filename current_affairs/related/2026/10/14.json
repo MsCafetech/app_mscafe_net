@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-14",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261014-001",
@@ -28,6 +28,31 @@
             {
               "name": "国土交通省",
               "url": "https://www.mlit.go.jp/sogoseisaku/region/kyojinka/cross-knowledge/hokuriku-tateyamasabo/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261014-002",
+      "related": [
+        {
+          "id": "20261014-002-R01",
+          "relation_type": "answer",
+          "title": "X線とレントゲン検査",
+          "description": "レントゲン検査では、体の反対側まで通りぬけたX線の量を、写真の白黒のちがいで表します。たとえば、むねの写真では、X線が通りにくい骨は白く、空気を多くふくんでX線が通りやすい肺（はい）は黒っぽく写ります。",
+          "relationship": "ニュースの研究では細胞（さいぼう）の中を調べるためにX線を使いました。病院でとる写真では、体の中の何が白く、何が黒っぽく写るのかを学びます。",
+          "keywords": [
+            "X線",
+            "レントゲン検査",
+            "骨",
+            "肺",
+            "透過"
+          ],
+          "sources": [
+            {
+              "name": "北海道大学病院 放射線部「Ｘ線撮影とは」",
+              "url": "https://www2.huhp.hokudai.ac.jp/~houbu-w/x-ray.html"
             }
           ]
         }
