@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -151,6 +151,30 @@
             {
               "name": "学研キッズネット「地形図」",
               "url": "https://kids.gakken.co.jp/jiten/dictionary04200090"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-007",
+      "related": [
+        {
+          "id": "20261203-007-R01",
+          "relation_type": "question",
+          "title": "銀行の普通預金（ふつうよきん）のしくみ",
+          "description": "銀行は、人や会社からお金を預かります。普通預金なら、今すぐには使わないお金を銀行に預けておき、必要になったときに引き出せます。",
+          "relationship": "元の問題では、会社にお金を貸す銀行の仕事を学びました。ここでは、お金を預ける人の側から、銀行のもう一つの仕事を見てみましょう。",
+          "keywords": [
+            "銀行",
+            "預金",
+            "普通預金",
+            "引き出し"
+          ],
+          "sources": [
+            {
+              "name": "金融経済教育推進機構（J-FLEC）「主な金融商品とその性格①：預貯金」",
+              "url": "https://j-flec.go.jp/links/kinyu-navi/learning/kouza4/kouza4-2/index3.html"
             }
           ]
         }
