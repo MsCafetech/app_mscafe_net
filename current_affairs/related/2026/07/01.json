@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-01",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20260701-001",
@@ -70,6 +70,31 @@
             {
               "name": "小樽市「観光基礎調査」",
               "url": "https://www.city.otaru.lg.jp/docs/2021032900036"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260701-004",
+      "related": [
+        {
+          "id": "20260701-004-R01",
+          "relation_type": "answer",
+          "title": "旅券（りょけん）の役割",
+          "description": "旅券（パスポート）は、外国で、自分がどの国の国民か（国籍（こくせき））や、名前、年れいを示すために使う、国の正式な文書です。たとえば、外国に入るときには、入国の手続きで旅券を見せるように求められることがあります。",
+          "relationship": "手数料が変わったパスポートが、外国で自分のことを証明するためにどう使われるかを学びます。",
+          "keywords": [
+            "旅券",
+            "パスポート",
+            "国籍",
+            "身分証明",
+            "入国"
+          ],
+          "sources": [
+            {
+              "name": "日立市「パスポート（旅券）とは何でしょうか？」",
+              "url": "https://www-source.city.hitachi.lg.jp/faq/kurashi_tetsuzuki/1005805/1005901/1005902.html"
             }
           ]
         }
