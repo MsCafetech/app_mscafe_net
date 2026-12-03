@@ -270,7 +270,41 @@
         }
       ],
       "id": "20261202-008"
+    },
+    {
+      "news_date": "2026-12-02",
+      "category": "economy",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "連合が賃金（ちんぎん）の中期目標を初めて決定",
+      "news_summary": "労働組合の全国組織である連合は、2030年の賃金水準を2026年より15％高くする中期目標を初めて決めた。",
+      "question": "労働組合の全国団体「連合」は、2030年の賃金を2026年より15％高くする目標を初めて決めました。\n\n労働組合の主な役割は何ですか。",
+      "choices": [
+        "会社に代わって新入社員を採用する",
+        "働く人の仕事の分担を決める",
+        "働く条件をよくするため会社と話し合う",
+        "職場を調べて法律を守らせる"
+      ],
+      "correct_index": 2,
+      "explanation": "労働組合は、働く人たちが自分たちでつくる団体です。賃金や働く時間などの条件をよくするために、働く人の意見をまとめ、会社と話し合います。連合が決めた15％増は、すでに実現した結果ではなく、これからの目標です。",
+      "keywords": [
+        "連合",
+        "2030年",
+        "中期目標",
+        "賃上げ"
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA014OW0R01C26A2000000/"
+        },
+        {
+          "name": "厚生労働省「労働組合」",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/roudoukumiai/index.html"
+        }
+      ],
+      "id": "20261202-009"
     }
   ],
-  "question_count": 8
+  "question_count": 9
 }
