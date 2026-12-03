@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-01",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20260701-001",
@@ -121,6 +121,35 @@
             {
               "name": "奈良県「ビザ（査証）」",
               "url": "https://www.pref.nara.lg.jp/n013/49260.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260701-007",
+      "related": [
+        {
+          "id": "20260701-007-R01",
+          "relation_type": "answer",
+          "title": "白血球と免疫（めんえき）",
+          "description": "体を病原体から守るとき、白血球の仲間は役割を分けて働きます。たとえば、マクロファージは体に入った異物を取りこみます。T細胞（ティーさいぼう）にも種類があり、ほかの細胞に働くよう合図を送るものや、ウイルスが入りこんだ細胞をこわすものがいます。",
+          "relationship": "アトピー性皮膚炎（アトピーせいひふえん）の研究で注目されたT細胞が、ふだん体を守るときにどんな役割を持つかが分かります。",
+          "keywords": [
+            "白血球",
+            "免疫",
+            "T細胞",
+            "ヘルパーT細胞",
+            "マクロファージ"
+          ],
+          "sources": [
+            {
+              "name": "東京都立小児総合医療センター「免疫のシステムとワクチンの働き」",
+              "url": "https://hosp.ncgm.go.jp/isc/080/FY2020/03.Immunology.pdf"
+            },
+            {
+              "name": "日本科学未来館 科学コミュニケーターブログ",
+              "url": "https://blog.miraikan.jst.go.jp/articles/201509162015-7.html"
             }
           ]
         }
