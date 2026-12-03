@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-10",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20260710-001",
@@ -24,6 +24,31 @@
             {
               "name": "文部科学省",
               "url": "https://www.mext.go.jp/content/20260423-mxt_syoto01-000028144_02.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260710-002",
+      "related": [
+        {
+          "id": "20260710-002-R01",
+          "relation_type": "answer",
+          "title": "人工知能と機械学習",
+          "description": "機械学習は、人工知能（AI）を作る方法の一つです。たとえば、コンピューターにリンゴの写真を見分けさせたいとき、見分け方の決まりを一つずつ教える代わりに、写真と「リンゴ」という答えを例として与えます。コンピューターは、例から見分ける手がかりを学び、初めて見る写真の判断に役立てます。",
+          "relationship": "AIの開発でデータの利用が話題になるのは、機械学習ではデータが見分け方などを学ぶ材料になるからです。",
+          "keywords": [
+            "AI",
+            "人工知能",
+            "機械学習",
+            "学習データ",
+            "画像認識"
+          ],
+          "sources": [
+            {
+              "name": "中学校編 生成AI活用ガイド",
+              "url": "https://scienceteam.jst.go.jp/app/uploads/2024/03/ai_guide_2024_2_c1_0003_r.pdf"
             }
           ]
         }
