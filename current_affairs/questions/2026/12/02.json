@@ -236,7 +236,41 @@
         }
       ],
       "id": "20261202-007"
+    },
+    {
+      "news_date": "2026-12-02",
+      "category": "economy",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "政府、データセンターの建設場所を紹介する方針",
+      "news_summary": "政府は、国内でデータセンターの整備を進めるため、発電所の敷地内など、電力を確保しやすく建設に適した場所を事業者に紹介する方針を正式に表明した。",
+      "question": "政府は、データセンターを建てる事業者に、電力を確保しやすい場所を紹介する方針を示しました。\n\n一定の期間に使った電気の量を表す単位はどれですか。",
+      "choices": [
+        "kW（キロワット）",
+        "V（ボルト）",
+        "kWh（キロワット時）",
+        "A（アンペア）"
+      ],
+      "correct_index": 2,
+      "explanation": "使った電気の量は「電力量」といい、電気料金の明細などではkWhで表します。1kWの電力を1時間使うと、使った電力量は1kWhです。kWは電力、Vは電圧、Aは電流の単位です。",
+      "keywords": [
+        "データセンター",
+        "発電所",
+        "建設場所",
+        "電力確保"
+      ],
+      "sources": [
+        {
+          "name": "NHK NEWS WEB",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de85254"
+        },
+        {
+          "name": "イデックスでんき（新出光）",
+          "url": "https://idexdenki.idex.co.jp/blog/25387"
+        }
+      ],
+      "id": "20261202-008"
     }
   ],
-  "question_count": 7
+  "question_count": 8
 }
