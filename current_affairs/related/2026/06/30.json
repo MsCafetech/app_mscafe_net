@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-06-30",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20260630-001",
@@ -96,6 +96,31 @@
             {
               "name": "参議院キッズページ「法律ができるまで」",
               "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/houritsu.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260630-006",
+      "related": [
+        {
+          "id": "20260630-006-R01",
+          "relation_type": "answer",
+          "title": "蒸発と水の状態変化",
+          "description": "コップに入れた水をふたをせずに置いておくと、水面が下がります。液体の水の一部が気体の水蒸気に変わり、空気中に出ていくからです。この変化を蒸発といいます。ふたをしない同じコップを日なたと日かげに置いて比べると、気温の高い日なたのほうが水は速く減ります。",
+          "relationship": "地球の水循環（みずじゅんかん）で地表の水が空気中に移るしくみを、コップの水の減り方から考えます。",
+          "keywords": [
+            "蒸発",
+            "水蒸気",
+            "状態変化",
+            "気温",
+            "水循環"
+          ],
+          "sources": [
+            {
+              "name": "文部科学省掲載・小学校第4学年理科の指導資料",
+              "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2012/01/12/1304649_15_1.pdf"
             }
           ]
         }
