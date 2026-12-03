@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-01",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20260701-001",
@@ -46,6 +46,30 @@
             {
               "name": "三笠市立博物館",
               "url": "https://www.city.mikasa.hokkaido.jp/museum/detail_sp/00001351.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260701-003",
+      "related": [
+        {
+          "id": "20260701-003-R01",
+          "relation_type": "answer",
+          "title": "観光と地域経済",
+          "description": "旅行者が使ったお金の効果は、支払いを受けた店や会社だけにとどまりません。店や会社が地元の別の会社から材料を買えば、その会社の売り上げにもつながります。北海道の小樽市（おたるし）の調査では、観光で使われたお金の効果はサービス業だけでなく、製造業や商業にも広がり、地域で人が働く機会を支えると見積もられました。",
+          "relationship": "国際観光旅客税のニュースをきっかけに、税金とは別に、旅行者が旅先で使うお金が地域の産業や仕事にどうつながるかを学びます。",
+          "keywords": [
+            "観光消費",
+            "地域経済",
+            "雇用",
+            "小樽市"
+          ],
+          "sources": [
+            {
+              "name": "小樽市「観光基礎調査」",
+              "url": "https://www.city.otaru.lg.jp/docs/2021032900036"
             }
           ]
         }
