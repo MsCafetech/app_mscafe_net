@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -100,6 +100,35 @@
             {
               "name": "宇宙科学研究所「太陽のしくみ」",
               "url": "https://www.kids.isas.jaxa.jp/zukan/solarsystem/sun02.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-005",
+      "related": [
+        {
+          "id": "20261202-005-R01",
+          "relation_type": "question",
+          "title": "本能寺の変",
+          "description": "1582年、明智光秀（あけちみつひで）が京都の本能寺にいた織田信長（おだのぶなが）をおそい、信長は命を落としました。この事件を「本能寺の変」といいます。",
+          "relationship": "山梨県で見つかった制札（せいさつ）は、本能寺の変の後に徳川家康が出したとみられています。この事件を知ると、制札が出されたとみられる時期が分かります。",
+          "keywords": [
+            "本能寺の変",
+            "明智光秀",
+            "織田信長",
+            "京都",
+            "1582年"
+          ],
+          "sources": [
+            {
+              "name": "京都文化博物館",
+              "url": "https://www.bunpaku.or.jp/exhi_sogo_post/nobunagazyouraku450"
+            },
+            {
+              "name": "京都市考古資料館",
+              "url": "https://www.kyoto-arc.or.jp/News/s-kouza/kouza312.pdf"
             }
           ]
         }
