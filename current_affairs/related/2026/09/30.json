@@ -84,8 +84,34 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20260930-004",
+      "related": [
+        {
+          "id": "20260930-004-R01",
+          "relation_type": "question",
+          "title": "車内カメラは運転者のどこを見ている？",
+          "description": "マツダの装置を例にすると、車内カメラがうつすのは運転者の顔です。装置は、まばたきのときのまぶたの動きから、どのくらいねむそうかを見当づけます。わき見の判断には、顔の映像（えいぞう）から分かる目の向きを使います。安全をたしかめるために前から一時的に目をそらすこともあるので、前に注意が向いていない時間も判断の手がかりにします。カメラにうつるのは目の動きなどで、ねむさや注意の向きは、装置が手がかりから判断するものです。",
+          "relationship": "元の問題では警報装置の目的を学びます。この記事では、装置が何を観察し、そこから何を判断するのかを学びます。",
+          "keywords": [
+            "運転者モニタリング",
+            "車内カメラ",
+            "まばたき",
+            "視線",
+            "眠気",
+            "わき見"
+          ],
+          "sources": [
+            {
+              "name": "マツダ技報 No.36（2019）",
+              "url": "https://www.mazda.com/content/dam/mazda/corporate/mazda-com/ja/pdf/innovation/monozukuri/technology/tech-review/2019/2019_no021.pdf"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 3,
-  "related_count": 3
+  "question_count": 4,
+  "related_count": 4
 }
