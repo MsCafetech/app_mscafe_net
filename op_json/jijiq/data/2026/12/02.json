@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-02",
-  "count": 922,
+  "count": 923,
   "articles": [
     {
       "id": "0053bce7e498784fca9a1c5fb9c3951620d8d37595dfd194ee0edaa496d64c93",
@@ -313,7 +313,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
-      "discovery_title": "1 「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+      "discovery_title": "2 「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
       "published_at": "2026-12-02T12:00:00+00:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T12:00:00+00:00",
@@ -329,7 +329,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T12:01:34+09:00",
+      "collected_at": "2026-12-04T06:01:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:51+09:00"
     },
@@ -1537,6 +1537,36 @@
       "first_collected_at": "2026-12-03T00:05:11+09:00"
     },
     {
+      "id": "0b8c805ef7ed69dbf38a90bb90790d1156c0546bac88d099433a1ca941b25bb6",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "演歌の未来は？　「白組演歌歌手ゼロ」の衝撃にNHKの言い分、紅白歌合戦の戦略は：東京新聞デジタル",
+      "discovery_title": "演歌の未来は？　「白組演歌歌手ゼロ」の衝撃にNHKの言い分、紅白歌合戦の戦略は",
+      "published_at": "2026-12-02T05:00:00+09:00",
+      "publication_day": "2026-12-02",
+      "updated_at": "2026-12-02T05:00:15+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/532053",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/532053",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T06:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T06:01:47+09:00"
+    },
+    {
       "id": "0baa60627071d24b9c8efb8ed0524286bfb52368d4f83619903057fe073bb3d6",
       "source_id": "tokyo_np",
       "publisher_id": "tokyo_np",
@@ -1964,7 +1994,7 @@
       "role": "discovery",
       "category": "news",
       "title": "救急車内で傷病者を\"やゆする卑わいな発言\" 電話切っておらず通報者の夫が憤慨…別の救急隊出動し搬送約50分遅れる 30代男性消防職員を減給処分＝静岡市",
-      "discovery_title": "4 救急車内で傷病者を\"やゆする卑わいな発言\" 電話切っておらず通報者の夫が憤慨…別…",
+      "discovery_title": "5 救急車内で傷病者を\"やゆする卑わいな発言\" 電話切っておらず通報者の夫が憤慨…別…",
       "published_at": "2026-12-02T15:00:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T20:02:00+09:00",
@@ -1980,7 +2010,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:01:41+09:00",
+      "collected_at": "2026-12-04T06:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:29+09:00"
     },
@@ -7336,10 +7366,10 @@
       "role": "discovery",
       "category": "news",
       "title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術",
-      "discovery_title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術 樹齢数百年にも及ぶ樹木を小さな鉢の中に凝縮し、自然の情景を映し出す。日本の伝統文化・盆栽が、海外でも「BONSAI」と呼ばれ、愛好家のすそ野を広げている。 JAPAN LIFE  |  2026. 12. 02  |  小林 真名実",
+      "discovery_title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術 JAPAN LIFE  |  2026. 12. 02  |  小林 真名実",
       "published_at": "2026-12-02T06:00:00+09:00",
       "publication_day": "2026-12-02",
-      "updated_at": "2026-12-02T19:38:58+09:00",
+      "updated_at": "2026-12-03T11:10:48+09:00",
       "url": "https://www.nippon.com/ja/articles/-/57789",
       "discovered_url": "https://www.nippon.com/ja/articles/-/57789",
       "summary": null,
@@ -7352,7 +7382,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T00:01:06+09:00",
+      "collected_at": "2026-12-04T06:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:06+09:00"
     },
@@ -10348,7 +10378,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【 花田虎上 】　病院へ向かう妻を送り「銀ブラ」へ　試験を控えた娘たちのためにジャーキーを購入「勉強のお供にもいいかな」",
-      "discovery_title": "3 【 花田虎上 】　病院へ向かう妻を送り「銀ブラ」へ　試験を控えた娘たちのためにジ…",
+      "discovery_title": "4 【 花田虎上 】　病院へ向かう妻を送り「銀ブラ」へ　試験を控えた娘たちのためにジ…",
       "published_at": "2026-12-02T17:00:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T17:00:00+09:00",
@@ -10364,7 +10394,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T17:11:06+09:00",
+      "collected_at": "2026-12-04T06:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T06:01:23+09:00"
     },
@@ -13982,10 +14012,10 @@
       "role": "discovery",
       "category": "news",
       "title": "「オープンチャットに学校生活での悩み」行方不明の男子中学生（12）父親がチャット利用者に情報提供呼びかけ　福島・郡山市",
-      "discovery_title": "1 「オープンチャットに学校生活での悩み」行方不明の男子中学生（12）父親がチャット…",
+      "discovery_title": "2 「オープンチャットに学校生活での悩み」行方不明の男子中学生（12）父親がチャット…",
       "published_at": "2026-12-02T17:31:00+09:00",
       "publication_day": "2026-12-02",
-      "updated_at": "2026-12-02T18:31:00+09:00",
+      "updated_at": "2026-12-03T11:23:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3129554",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3129554?display=1",
       "summary": null,
@@ -13998,7 +14028,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T00:01:27+09:00",
+      "collected_at": "2026-12-04T06:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:27+09:00"
     },
@@ -21925,7 +21955,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-      "discovery_title": "7 Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "discovery_title": "10 Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
       "published_at": "2026-12-02T14:32:51+00:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T14:32:51+00:00",
@@ -21941,7 +21971,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:02:14+09:00",
+      "collected_at": "2026-12-04T06:01:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:47+09:00"
     },

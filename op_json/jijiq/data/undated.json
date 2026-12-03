@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 645,
+  "count": 646,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -10575,6 +10575,35 @@
       "collected_at": "2026-11-29T12:33:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:34+09:00"
+    },
+    {
+      "id": "814ddfae162d8f51b079bbee746d0b0bac95cbdfacd56b4047ff231e7f66857e",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "9時間前 「政府は経済ミッション訪中のフィードバックを」　自民・岩屋前外相",
+      "discovery_title": "9時間前 「政府は経済ミッション訪中のフィードバックを」　自民・岩屋前外相",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD33R4JVD3UTFK00WM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD33R4JVD3UTFK00WM.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-04T06:02:02+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T06:02:02+09:00"
     },
     {
       "id": "818e18c51d88228a604f9621ea23cb391cc88ad03023fede1deb82b6adb0db62",
