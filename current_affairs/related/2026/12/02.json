@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -177,6 +177,31 @@
             {
               "name": "man@bow「値段はどうやって決まる？ ～需要と供給のバランス」（野村ホールディングス監修）",
               "url": "https://manabow.com/money/nedan1-3.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-008",
+      "related": [
+        {
+          "id": "20261202-008-R01",
+          "relation_type": "question",
+          "title": "発電所から家庭まで電気が届く（とどく）仕組み",
+          "description": "発電所で作った電気は、送電線で変電所に運ばれます。変電所では、電気を使う場所に合わせて電圧を下げます。家庭の近くまで電気を運ぶ電線は、配電線といいます。",
+          "relationship": "発電所の敷地（しきち）内などがデータセンターの建設候補（けんせつこうほ）に挙がった（あがった）ニュースをきっかけに、電気を作る場所と使う場所を結ぶ仕組みを学べます。",
+          "keywords": [
+            "発電所",
+            "送電線",
+            "変電所",
+            "配電線",
+            "電気の通り道"
+          ],
+          "sources": [
+            {
+              "name": "経済産業省のエネルギー教育教材",
+              "url": "https://energy-kyoiku.meti.go.jp/assets/79/et_energy_p20-21.pdf"
             }
           ]
         }
