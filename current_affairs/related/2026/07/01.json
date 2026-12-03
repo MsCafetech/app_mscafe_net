@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-01",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20260701-001",
@@ -176,6 +176,30 @@
             {
               "name": "国土交通省 関東地方整備局 荒川上流河川事務所",
               "url": "https://www.ktr.mlit.go.jp/arajo/arajo00593.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260701-006",
+      "related": [
+        {
+          "id": "20260701-006-R01",
+          "relation_type": "question",
+          "title": "直接税と間接税",
+          "description": "税金には、負担する人と納（おさ）める人が同じ「直接税」と、別の「間接税」があります。たとえば、買い物のときに消費税を負担するのは買う人ですが、その税を納めるのは店などの事業者です。このため、消費税は間接税です。",
+          "relationship": "元の問題では、税を受け取る先に注目しました。ここでは、だれが負担し、だれが納めるかという別の見方で税を分けます。",
+          "keywords": [
+            "直接税",
+            "間接税",
+            "消費税",
+            "税の分類"
+          ],
+          "sources": [
+            {
+              "name": "財務省「税金ってなんのためにあるのかな？」",
+              "url": "https://www.mof.go.jp/kids/2018/gakusyu_y/tax_gakusyu.html"
             }
           ]
         }
