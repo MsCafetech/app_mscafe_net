@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -199,6 +199,31 @@
             {
               "name": "大阪府警察「質問3：けいさつのしくみはどうなっていますか？」",
               "url": "https://www.police.pref.osaka.lg.jp/sogo/oshirase/koho/kidscorner/guidance/question/shigoto/2543.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-009",
+      "related": [
+        {
+          "id": "20261203-009-R01",
+          "relation_type": "question",
+          "title": "SNSはなぜ広告を表示するのか",
+          "description": "無料で使えるSNSでも、運営会社に収入がないわけではありません。商品などを知らせたい企業（きぎょう）は、SNSの運営会社にお金を払い、広告を出します。運営会社は利用者の画面に広告を表示し、その代金を収入の一つにします。つまり、SNSを使う人と、広告を出すためにお金を払う人は別です。",
+          "relationship": "インスタグラムの広告対策をめぐるニュースをきっかけに、SNSの運営会社が広告を表示する経済的な理由を学びます。",
+          "keywords": [
+            "SNS",
+            "広告収入",
+            "広告主",
+            "広告掲載料",
+            "無料サービス"
+          ],
+          "sources": [
+            {
+              "name": "ニッセイ基礎研究所（ZUU online転載）「データ利活用」と「プライバシー」",
+              "url": "https://zuuonline.com/archives/199370"
             }
           ]
         }
