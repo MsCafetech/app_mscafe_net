@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-04-06",
   "language": "ja",
-  "question_count": 5,
+  "question_count": 6,
   "related_count": 0,
-  "image_count": 5,
+  "image_count": 6,
   "questions": [
     {
       "question_id": "20260406-001",
@@ -93,6 +93,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260406-005-b3ab0c25838111bb4f90.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260406-005-b3ab0c25838111bb4f90.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20260406-006",
+      "images": [
+        {
+          "id": "20260406-006-I01",
+          "type": "illustration",
+          "title": "書類と虫眼鏡、皿と箸",
+          "caption": "食べ方に関する調査を、書類と虫眼鏡、皿と箸で表したAI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/04/20260406-006-a7ffb95b583b395efa06.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/04/20260406-006-a7ffb95b583b395efa06.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
