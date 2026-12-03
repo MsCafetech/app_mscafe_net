@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-06-30",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20260630-001",
@@ -121,6 +121,31 @@
             {
               "name": "文部科学省掲載・小学校第4学年理科の指導資料",
               "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2012/01/12/1304649_15_1.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260630-007",
+      "related": [
+        {
+          "id": "20260630-007-R01",
+          "relation_type": "answer",
+          "title": "人工衛星と地球観測",
+          "description": "人工衛星は、高いところから地球の広い地域を一度に観測できます。その反面、飛行機などで低いところから観測するときより、画像の細かい部分は見分けにくくなります。人工衛星で何年も定期的に観測すると、地球のようすが長い間にどう変わったかを調べるのに役立ちます。",
+          "relationship": "AMSR3の観測データ公開をきっかけに、宇宙（うちゅう）から広い地域を見わたす強みと、画像の細かさとの関係を学びます。",
+          "keywords": [
+            "人工衛星",
+            "地球観測",
+            "広域観測",
+            "継続観測",
+            "解像度"
+          ],
+          "sources": [
+            {
+              "name": "宇宙航空研究開発機構（JAXA）",
+              "url": "https://www.jaxa.jp/projects/pr/brochure/pdf/08/kids_02.pdf"
             }
           ]
         }
