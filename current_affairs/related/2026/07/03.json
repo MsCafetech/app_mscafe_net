@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-03",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20260703-001",
@@ -26,6 +26,30 @@
             {
               "name": "財務省「予算はどのように賄われているのか」",
               "url": "https://www.mof.go.jp/zaisei/financial-structure/financial-structure-03.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260703-002",
+      "related": [
+        {
+          "id": "20260703-002-R01",
+          "relation_type": "answer",
+          "title": "神経と筋肉の働き",
+          "description": "運動神経の先から、合図を伝える物質が出ます。その合図を筋肉が受け取ると、筋肉がちぢみます。このように、神経からの合図が体の動きにつながります。",
+          "relationship": "ALSで主に影響（えいきょう）を受ける運動神経が、ふだんどのように筋肉に合図を伝えるかを学びます。",
+          "keywords": [
+            "運動神経",
+            "筋肉",
+            "筋肉の収縮",
+            "神経筋接合部"
+          ],
+          "sources": [
+            {
+              "name": "日本臨床麻酔学会誌「神経筋接合部におけるアセチルコリン受容体」",
+              "url": "https://www.jstage.jst.go.jp/article/jjsca/36/1/36_51/_article/-char/ja/"
             }
           ]
         }
