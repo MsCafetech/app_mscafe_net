@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-07-10",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20260710-001",
@@ -76,6 +76,32 @@
             {
               "name": "林野庁「令和6年度 森林・林業白書」",
               "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r6hakusyo_h/all/tokusyu2_1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260710-005",
+      "related": [
+        {
+          "id": "20260710-005-R01",
+          "relation_type": "answer",
+          "title": "物流を支える早めの情報共有",
+          "description": "荷物を運ぶ会社が届け先を早く知ると、出発前の準備を早く始められます。岩手県の事例では、荷物を送る会社が、届け先を知らせる時期を運ぶ当日の朝から前日の午後４時までに早めました。前日の夕方に荷物を積んでおけるようになり、当日はすぐに出発できました。",
+          "relationship": "積み下ろしの時刻を予約するほかに、荷物を送る会社と運ぶ会社が早めに情報を共有し、出発前の待ち時間を減らす工夫もあります。",
+          "keywords": [
+            "物流",
+            "荷待ち時間",
+            "荷主",
+            "運送事業者",
+            "情報共有",
+            "岩手県"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省中国運輸局（入出荷情報の事前提供に関する事例資料）",
+              "url": "https://wwwtb.mlit.go.jp/chugoku/content/000041331.pdf"
             }
           ]
         }
