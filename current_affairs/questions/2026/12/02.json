@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "language": "ja",
+  "questions": [
+    {
+      "news_date": "2026-12-02",
+      "category": "politics",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "イスラエルの野党4党が新政権づくりで合意",
+      "news_summary": "イスラエルで総選挙後、野党4党が新政権づくりに向けて合意した。ほかの政党からも協力を得るための調整が続いている。",
+      "question": "イスラエルでは、総選挙のあと、野党4党が新しい政権をつくるために協力することで合意しました。\n\nイスラエルで、新しい政権を信任するかどうかを決めるのは、次のうちどれですか。",
+      "choices": [
+        "大統領",
+        "国会",
+        "最高裁判所",
+        "選挙管理委員会"
+      ],
+      "correct_index": 1,
+      "explanation": "新しい政権を支持し、政治を任せると認めることを「信任」といいます。イスラエルでは、政党どうしが新政権づくりで合意しただけでは政権は発足せず、国会の信任が必要です。",
+      "keywords": [
+        "イスラエル",
+        "総選挙",
+        "野党4党",
+        "政権づくり"
+      ],
+      "sources": [
+        {
+          "name": "テレ朝news",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000552311.html"
+        }
+      ],
+      "id": "20261202-001"
+    }
+  ],
+  "question_count": 1
+}
