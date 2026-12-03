@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -49,6 +49,35 @@
             {
               "name": "国立環境研究所「地球全体の平均気温の求め方」",
               "url": "https://cger.nies.go.jp/ja/library/qa/2/2-1/qa_2-1-j.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-005",
+      "related": [
+        {
+          "id": "20261203-005-R01",
+          "relation_type": "question",
+          "title": "水俣病（みなまたびょう）と食物連鎖（しょくもつれんさ）",
+          "description": "小さな魚がプランクトンを食べ、その魚を大きな魚が食べる。このように、生き物の「食べる・食べられる」という関係がつながっていることを、食物連鎖といいます。水俣病が起きたときには、工場から出た水にまじってメチル水銀が海に流れこみました。メチル水銀は海の生き物に取りこまれ、食物連鎖を通じて魚などの体にたまりました。メチル水銀がたまった魚や貝を多く食べ続けた人の中には、水俣病になった人がいました。",
+          "relationship": "元の問題は水俣病の患者（かんじゃ）と認めるかどうかをめぐる裁判を取り上げています。この記事では、病気の原因となった物質が海から人の体に入った道すじを、理科の食物連鎖と結びつけて学びます。",
+          "keywords": [
+            "水俣病",
+            "食物連鎖",
+            "メチル水銀",
+            "工場排水",
+            "魚介類"
+          ],
+          "sources": [
+            {
+              "name": "水俣市立水俣病資料館",
+              "url": "https://www.city.minamata.lg.jp/mdmm/kiji0034102/3_4102_21358_up_bjgnklx7.pdf"
+            },
+            {
+              "name": "国立水俣病総合研究センター「水俣病とは」",
+              "url": "https://nimd.env.go.jp/archives/minamata_disease_in_depth/"
             }
           ]
         }
