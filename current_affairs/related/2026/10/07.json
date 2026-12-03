@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-07",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261007-002",
@@ -74,6 +74,32 @@
             {
               "name": "北里大学保健衛生専門学院",
               "url": "https://www.niigata-kitasato-u.ac.jp/blog/2017/05/23/post-ea06/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261007-004",
+      "related": [
+        {
+          "id": "20261007-004-R01",
+          "relation_type": "answer",
+          "title": "毛細血管の働き",
+          "description": "心臓（しんぞう）はポンプのように働き、血液を体の中でめぐらせます。体のすみずみには、毛細血管という細い血管があります。血液がここを通るとき、酸素や養分は血管のうすいかべを通ってまわりに届（とど）き、反対に二酸化炭素などは血液に入ります。",
+          "relationship": "マウスの脳（のう）の血管を観察したニュースをきっかけに、血液と体の各部分が物質をやり取りする場所を学びます。",
+          "keywords": [
+            "血液循環",
+            "心臓",
+            "毛細血管",
+            "酸素",
+            "養分",
+            "二酸化炭素"
+          ],
+          "sources": [
+            {
+              "name": "厚生労働省「試験問題の作成に関する手引き」",
+              "url": "https://www.mhlw.go.jp/bunya/iyakuhin/ippanyou/pdf/shikenb.pdf"
             }
           ]
         }
