@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-06-30",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20260630-001",
@@ -146,6 +146,31 @@
             {
               "name": "宇宙航空研究開発機構（JAXA）",
               "url": "https://www.jaxa.jp/projects/pr/brochure/pdf/08/kids_02.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20260630-009",
+      "related": [
+        {
+          "id": "20260630-009-R01",
+          "relation_type": "answer",
+          "title": "除染と放射性物質",
+          "description": "放射性物質は、放射線を出す物質です。放射性物質がついた土をけずり取ると、その場所に残る放射性物質が減り、放射線量が下がります。一方、取りのぞいた放射性物質を別の土でおおうと、放射線の一部をさえぎることができます。土を取りのぞくときは放射線を出す物質を減らし、土でおおうときは放射線が外に届きにくくなるようにします。",
+          "relationship": "元の問題で出てきた除染を手がかりに、放射線を出す物質を取りのぞくことと、放射線が届くのをさえぎることのちがいを学びます。",
+          "keywords": [
+            "除染",
+            "放射性物質",
+            "放射線量",
+            "土",
+            "遮へい"
+          ],
+          "sources": [
+            {
+              "name": "環境省の除染・放射線学習資料",
+              "url": "https://josen.env.go.jp/plaza/materials_links/pdf/handbook_nattoku_mihiraki_2312.pdf"
             }
           ]
         }
