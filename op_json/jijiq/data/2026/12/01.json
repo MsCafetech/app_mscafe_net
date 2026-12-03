@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "count": 963,
+  "count": 964,
   "articles": [
     {
       "id": "001f9ef12de2037958a68d44dce9279fbf6aca99be3725358124501319ed5d86",
@@ -16424,7 +16424,7 @@
       "publication_day": "2026-12-01",
       "updated_at": "2026-11-30T10:23:30+09:00",
       "url": "https://www.asahi.com/articles/ASVCV22BVVCVTNLL009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVCV22BVVCVTNLL009M.html?iref=comtop_Rensai1_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVCV22BVVCVTNLL009M.html?iref=comtop_Rensai1_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16435,7 +16435,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-02T18:05:02+09:00",
+      "collected_at": "2026-12-03T18:03:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:02:21+09:00"
     },
@@ -17414,6 +17414,34 @@
       "collected_at": "2026-12-02T06:04:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:06:01+09:00"
+    },
+    {
+      "id": "9ea94f034e2e1ad3b122f8da791b7300610e9798364388c4e69ee8e6cbffb82b",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "銀座で建設中の高級ホテルの建材に、山林火災で被災した木の使用検討",
+      "discovery_title": "銀座で建設中の高級ホテルの建材に、山林火災で被災した木の使用検討",
+      "published_at": "2026-12-01T10:30:00+09:00",
+      "publication_day": "2026-12-01",
+      "updated_at": "2026-11-30T22:37:46+09:00",
+      "url": "https://www.asahi.com/articles/ASVCZ42WPVCZUJUB006M.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVCZ42WPVCZUJUB006M.html?iref=comtop_AcsRank_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-03T18:03:35+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-03T18:03:35+09:00"
     },
     {
       "id": "9efdc547d60692eb1ec402c9ef11d184ee8f86bd47d784418ec55e464d07b0a8",
@@ -18836,7 +18864,7 @@
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-01T01:56:36+09:00",
       "url": "https://www.asahi.com/articles/ASVCZ538HVCZUTIL029M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVCZ538HVCZUTIL029M.html?iref=comtop_Obituaries_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVCZ538HVCZUTIL029M.html?iref=comtop_Obituaries_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -18847,7 +18875,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-02T18:03:03+09:00",
+      "collected_at": "2026-12-03T18:02:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:02:58+09:00"
     },
@@ -23246,7 +23274,7 @@
       "role": "discovery",
       "category": "news",
       "title": "さよなら、太田裕美さん　「都会の絵の具」に染まった記者の追想 - 毎日新聞",
-      "discovery_title": "8 さよなら、太田裕美さん　「都会の絵の具」に染まった記者の追想 12/1 11:00",
+      "discovery_title": "さよなら、太田裕美さん　「都会の絵の具」に染まった記者の追想 12/1 11:00",
       "published_at": "2026-12-01T11:00:00+09:00",
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-01T11:00:17+09:00",
@@ -23262,7 +23290,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T17:11:26+09:00",
+      "collected_at": "2026-12-03T18:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:01:51+09:00"
     },
@@ -26208,7 +26236,7 @@
       "publication_day": "2026-12-01",
       "updated_at": "2026-12-01T15:40:32+09:00",
       "url": "https://www.asahi.com/articles/ASVD11GT2VD1UHBI01PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD11GT2VD1UHBI01PM.html?iref=comtop_Obituaries_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD11GT2VD1UHBI01PM.html?iref=comtop_Obituaries_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -26219,7 +26247,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-02T18:03:01+09:00",
+      "collected_at": "2026-12-03T18:02:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:02:56+09:00"
     },
