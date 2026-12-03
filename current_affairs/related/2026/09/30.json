@@ -29,8 +29,37 @@
           ]
         }
       ]
+    },
+    {
+      "question_id": "20260930-002",
+      "related": [
+        {
+          "id": "20260930-002-R01",
+          "relation_type": "question",
+          "title": "高度約35kmは大気のどの層？",
+          "description": "地面に近い大気の層を対流圏（たいりゅうけん）といいます。その上のはしは、高さ約10～16kmです。さらに上には、高度約50kmまで成層圏（せいそうけん）が広がっています。高度約35kmは、この成層圏の中です。",
+          "relationship": "太陽を観測した気球が飛んだ高さを手がかりに、対流圏と成層圏の位置を比べます。",
+          "keywords": [
+            "大気の層",
+            "対流圏",
+            "成層圏",
+            "高度35km",
+            "気球観測"
+          ],
+          "sources": [
+            {
+              "name": "気象庁「大気の構造と流れ」",
+              "url": "https://www.jma.go.jp/jma/kishou/know/whitep/1-1-1.html"
+            },
+            {
+              "name": "JAXA宇宙科学研究所「キッズ★ギャラクシー」",
+              "url": "https://www.isas.jaxa.jp/kids/faq/q_a/012.html"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "question_count": 1,
-  "related_count": 1
+  "question_count": 2,
+  "related_count": 2
 }
