@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -102,6 +102,31 @@
             {
               "name": "東京都「南鳥島はこんな島」",
               "url": "https://www.t-borderislands.metro.tokyo.lg.jp/minamitorishima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-001",
+      "related": [
+        {
+          "id": "20261203-001-R01",
+          "relation_type": "question",
+          "title": "無形文化遺産は人から人へ受けつがれる",
+          "description": "無形文化遺産には、歌やおどりなどの芸能や、昔から伝わるものづくりの技術があります。たとえば、おどりを受けつぐには、舞台（ぶたい）を残すだけでなく、おどり方を知っている人が次の世代に伝えることが大切です。守る中心は、建物そのものではなく、人が続けてきた活動や技術です。",
+          "relationship": "テコンドーの登録のニュースから、建物だけでなく、人が学び、次の世代に伝える技術も文化遺産になることが分かります。",
+          "keywords": [
+            "無形文化遺産",
+            "伝承",
+            "芸能",
+            "伝統工芸",
+            "テコンドー"
+          ],
+          "sources": [
+            {
+              "name": "アジア太平洋無形文化遺産研究センター",
+              "url": "https://www.irci.jp/jp/learn/"
             }
           ]
         }
