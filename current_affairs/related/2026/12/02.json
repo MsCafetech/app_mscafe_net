@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -51,6 +51,30 @@
             {
               "name": "参議院キッズページ「法律ができるまで」",
               "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/houritsu.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-003",
+      "related": [
+        {
+          "id": "20261202-003-R01",
+          "relation_type": "question",
+          "title": "最高裁判所と下級裁判所",
+          "description": "日本の裁判所の中で最も上にあるのが、最高裁判所です。そのほかの裁判所は下級裁判所と呼（よ）ばれ、高等裁判所、地方裁判所、家庭裁判所、簡易裁判所（かんいさいばんしょ）の4種類があります。下級裁判所も、ふだんの裁判で上の裁判所から指図を受けるわけではなく、自分で判断します。",
+          "relationship": "スマートフォンのデータ提出をめぐるニュースに登場した最高裁判所、簡易裁判所、地方裁判所が、日本の裁判所のしくみの中でどこに位置するかを学べます。",
+          "keywords": [
+            "最高裁判所",
+            "下級裁判所",
+            "裁判所の種類",
+            "司法"
+          ],
+          "sources": [
+            {
+              "name": "裁判所「概要」",
+              "url": "https://www.courts.go.jp/about/sosiki/gaiyo/index.html"
             }
           ]
         }
