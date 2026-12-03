@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -75,6 +75,31 @@
             {
               "name": "裁判所「概要」",
               "url": "https://www.courts.go.jp/about/sosiki/gaiyo/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-004",
+      "related": [
+        {
+          "id": "20261202-004-R01",
+          "relation_type": "answer",
+          "title": "太陽が光や熱を出すもと",
+          "description": "太陽の中心部はとても温度が高く、核融合（かくゆうごう）が自然に起きています。そこで生まれたエネルギーが太陽の表面に伝わり、太陽が出す光や熱のもとになります。",
+          "relationship": "発電に利用しようとしている核融合は、身近な太陽の光や熱を生み出すもとでもあります。",
+          "keywords": [
+            "太陽",
+            "核融合",
+            "光",
+            "熱",
+            "エネルギー"
+          ],
+          "sources": [
+            {
+              "name": "宇宙科学研究所「太陽のしくみ」",
+              "url": "https://www.kids.isas.jaxa.jp/zukan/solarsystem/sun02.html"
             }
           ]
         }
