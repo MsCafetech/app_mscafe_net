@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-10-19",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261019-001",
@@ -29,6 +29,31 @@
             {
               "name": "厚生労働省・春闘",
               "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/shuntou/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261019-002",
+      "related": [
+        {
+          "id": "20261019-002-R01",
+          "relation_type": "question",
+          "title": "COPと締約国会議（ていやくこくかいぎ）",
+          "description": "条約に加わった国々が集まり、共通の課題について話し合う場が締約国会議です。COPともよばれ、国々が協力して取り組む目標を決めることもあります。たとえば、生物多様性条約の第15回会議では、さまざまな生き物やそのすみかを守るための新しい世界目標が決まりました。",
+          "relationship": "フィジーの準備会合が目指したのは、気候変動を取り上げるCOP31です。生物多様性条約の例と比べると、COPは気候変動の会議だけを指す名前ではないことが分かります。",
+          "keywords": [
+            "COP",
+            "締約国会議",
+            "国際協力",
+            "生物多様性条約",
+            "COP15"
+          ],
+          "sources": [
+            {
+              "name": "環境省「令和5年版 環境・循環型社会・生物多様性白書」",
+              "url": "https://www.env.go.jp/policy/hakusyo/r05/html/hj23010105.html"
             }
           ]
         }
