@@ -3,8 +3,8 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 25,
-  "image_count": 44,
+  "related_count": 26,
+  "image_count": 45,
   "questions": [
     {
       "question_id": "20261203-001",
@@ -757,7 +757,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261203-018-R01",
+          "images": [
+            {
+              "id": "20261203-018-R01-I01",
+              "type": "diagram",
+              "title": "肥満と肥満症：見た目だけでは区別できない",
+              "caption": "同じ体形の二人のうち、一方のそばに注意マークと医師のアイコンを置き、見た目だけでは肥満症かどうか分からないことを示したAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261203-018-R01-d1fa276efb1f396b4a4a.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261203-018-R01-d1fa276efb1f396b4a4a.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261203-019",
