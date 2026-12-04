@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 21,
+  "related_count": 22,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -25,6 +25,31 @@
             {
               "name": "気象庁「エルニーニョ/ラニーニャ現象とは」",
               "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/faq/whatiselnino.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-002-R02",
+          "relation_type": "question",
+          "title": "世界気象機関と各国の気象観測",
+          "description": "世界気象機関（WMO）は、各国が気象観測のデータを分かち合うための仕組みを整えています。データのやりとりに共通の決まりを使うことで、自分の国で集めたデータをほかの国に届けたり、ほかの国が集めたデータを受け取ったりしやすくなります。",
+          "relationship": "ニュースで取り上げられたエルニーニョの見通しを発表したのは、世界気象機関です。この機関は、各国が気象観測のデータを分かち合う取り組みも支えています。",
+          "keywords": [
+            "世界気象機関",
+            "WMO",
+            "WIS2",
+            "気象観測",
+            "観測データの国際交換",
+            "エルニーニョ"
+          ],
+          "sources": [
+            {
+              "name": "世界気象機関：WMO情報システムの解説",
+              "url": "https://wmo.int/site/knowledge-hub/programmes-and-initiatives/wmo-information-system-wis"
+            },
+            {
+              "name": "世界気象機関：2026年12月3日のエルニーニョ見通し",
+              "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
             }
           ]
         }
