@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -230,6 +230,36 @@
             {
               "name": "厚生労働省「地域別最低賃金全国一覧」",
               "url": "https://saiteichingin.mhlw.go.jp/table/page_list_nationallist.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-010",
+      "related": [
+        {
+          "id": "20261202-010-R01",
+          "relation_type": "answer",
+          "title": "流れ出る川がない湖で塩分が濃く（こく）なるしくみ",
+          "description": "食塩水を熱して水を蒸発（じょうはつ）させると、水は減りますが、食塩は残ります。水が十分に減ると、食塩がつぶになって現れます。死海には、湖から流れ出る川がありません。水が蒸発しても、水にとけていた塩分は湖に残ります。そのため、残った水にしめる塩分の割合が大きくなります。",
+          "relationship": "ヨルダン川が最後に流れこむ死海を例に、理科で学ぶ食塩水の変化と、湖の塩分が濃くなるしくみを結び付けます。",
+          "keywords": [
+            "死海",
+            "ヨルダン川",
+            "流出河川",
+            "塩分",
+            "蒸発",
+            "食塩水"
+          ],
+          "sources": [
+            {
+              "name": "米国地質調査所（USGS）EROSセンター",
+              "url": "https://eros.usgs.gov/earthshots/industry-the-dead-sea"
+            },
+            {
+              "name": "EDUPEDIA「物の溶け方（理科 指導案）」",
+              "url": "https://edupedia.jp/archives/15536"
             }
           ]
         }
