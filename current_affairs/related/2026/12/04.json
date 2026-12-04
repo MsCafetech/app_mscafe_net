@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -233,6 +233,31 @@
             {
               "name": "水産庁・水産研究・教育機構「令和7年度 国際漁業資源の現況 82 サンマ 北太平洋」",
               "url": "https://kokushi.fra.go.jp/R07/R07_82_SAP.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-006",
+      "related": [
+        {
+          "id": "20261204-006-R01",
+          "relation_type": "answer",
+          "title": "写真から読み取る町の変化",
+          "description": "昔の写真を比べるときは、まず、どこでいつ写したものかを確かめます。広島の本通（ほんどおり）商店街では、原爆（げんばく）が落とされた1945年の写真に、つぶれた時計店が写っています。1949年の写真では、同じ商店街に店が立ち並んでいます。同じ場所の写真を年代順に比べると、町がどのように変わったかを読み取れます。",
+          "relationship": "被爆者（ひばくしゃ）の話はその人が見聞きしたことを伝え、写真は建物や通りの様子を目で確かめる手がかりになります。",
+          "keywords": [
+            "広島",
+            "本通商店街",
+            "戦後復興",
+            "写真資料",
+            "町並みの変化"
+          ],
+          "sources": [
+            {
+              "name": "広島平和記念資料館「ヒロシマの残像」",
+              "url": "https://hpmmuseum.jp/virtual/VirtualMuseum_j/exhibit/exh0907/exh090712.html"
             }
           ]
         }
