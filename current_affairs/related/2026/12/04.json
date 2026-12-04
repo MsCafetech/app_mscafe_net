@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -150,6 +150,31 @@
             {
               "name": "国土交通省「自動運転車の安全性能確保策に関する現行制度等について」",
               "url": "https://www.mlit.go.jp/jidosha/content/001851520.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-008",
+      "related": [
+        {
+          "id": "20261204-008-R01",
+          "relation_type": "question",
+          "title": "IDとパスワードの役割",
+          "description": "IDとパスワードでログインするとき、サービスはまずIDを使って、どの利用者として入りたいのかを見分けます。次に、入力されたパスワードが、そのIDに登録されたものと合っているかを調べます。IDは利用者を見分けるため、パスワードは本人かどうかを確かめるために使います。",
+          "relationship": "ポイントの送付を任された会社への不正アクセスをきっかけに、デジタルサービスが利用者を見分け、本人かどうかを確かめる基本の仕組みを学びます。",
+          "keywords": [
+            "ID",
+            "パスワード",
+            "ログイン",
+            "本人確認",
+            "情報モラル"
+          ],
+          "sources": [
+            {
+              "name": "総務省（本人認証に関する資料）",
+              "url": "https://www.soumu.go.jp/main_content/000560859.pdf"
             }
           ]
         }
