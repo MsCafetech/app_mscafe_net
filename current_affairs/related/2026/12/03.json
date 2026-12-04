@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 12,
-  "related_count": 12,
+  "question_count": 13,
+  "related_count": 13,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -299,6 +299,36 @@
             {
               "name": "国土技術政策総合研究所「動物の生息地の分断対策」",
               "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0721pdf/ks072104.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-013",
+      "related": [
+        {
+          "id": "20261203-013-R01",
+          "relation_type": "question",
+          "title": "自動運転の車は周りの様子をどう知るか",
+          "description": "自動運転の車は、人が目で周りを見るように、カメラなどを使って周りの様子を知ります。車の運転を助ける技術では、カメラに写った道路の白線から、車が走る道すじを見分けます。また、レーダーを使うと、前を走る車までの距離（きょり）を知ることができます。",
+          "relationship": "安全対策が話し合われた自動運転について、リコールの決まりとは別に、車が周りの様子を知る仕組みを学びます。",
+          "keywords": [
+            "自動運転",
+            "センサー",
+            "カメラ",
+            "レーダー",
+            "車線",
+            "車間距離"
+          ],
+          "sources": [
+            {
+              "name": "産業技術総合研究所の自動運転解説",
+              "url": "https://www.aist.go.jp/science_town/reading/12/"
+            },
+            {
+              "name": "国土交通省「現在実現している運転支援システムの概要」",
+              "url": "https://www.mlit.go.jp/road/ir/ir-council/autopilot/pdf/9.pdf"
             }
           ]
         }
