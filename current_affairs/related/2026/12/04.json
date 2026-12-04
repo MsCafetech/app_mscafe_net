@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -175,6 +175,35 @@
             {
               "name": "総務省（本人認証に関する資料）",
               "url": "https://www.soumu.go.jp/main_content/000560859.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-009",
+      "related": [
+        {
+          "id": "20261204-009-R01",
+          "relation_type": "question",
+          "title": "学校の保健室は何をするところ？",
+          "description": "休み時間に転んですり傷ができたとき、保健室では応急手当てを受けられます。けがをしたときだけでなく、頭が痛い日が続くなど、体の調子で気になることがあるときにも、保健室で相談できます。",
+          "relationship": "学校のどこで病気のケアをしているかを調べたニュースから、学校で健康のことを相談できる身近な場所として保健室の役割を学びます。",
+          "keywords": [
+            "保健室",
+            "学校保健",
+            "応急手当て",
+            "健康相談",
+            "養護教諭"
+          ],
+          "sources": [
+            {
+              "name": "日本学校保健会「保健室利用状況に関する調査報告書 令和４年度調査結果」",
+              "url": "https://www.gakkohoken.jp/book/ebook/ebook_R050070/data/663/src/R050070.pdf"
+            },
+            {
+              "name": "学校保健ポータルサイト掲載資料「健康相談及び保健指導事例」",
+              "url": "https://www.gakkohoken.jp/book/ebook/ebook_R030120/data/578/src/578.pdf?d=1649381093832"
             }
           ]
         }
