@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 30,
+  "related_count": 31,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -544,6 +544,24 @@
             {
               "name": "国土交通省「現在実現している運転支援システムの概要」",
               "url": "https://www.mlit.go.jp/road/ir/ir-council/autopilot/pdf/9.pdf"
+            }
+          ]
+        },
+        {
+          "id": "20261203-013-R02",
+          "relation_type": "question",
+          "title": "国土交通省と自動車の安全基準",
+          "description": "国土交通省の仕事の一つは、自動車の安全を守るための基準を整えることです。たとえば2006年には、車がぶつかったときに乗っている人を守るため、乗用車などの後ろのまん中の席にも、３点式のシートベルトを取り付けるように基準を変えました。",
+          "relationship": "自動運転のリコールについて話し合った国土交通省の仕事を、車にどんな安全設備を付けるかという別の面から学びます。",
+          "keywords": [
+            "国土交通省",
+            "自動車の安全基準",
+            "３点式シートベルト"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省「自動車の衝突時の乗員保護対策を充実するために！」",
+              "url": "https://www.mlit.go.jp/kisha/kisha06/09/090403_3_.html"
             }
           ]
         }
