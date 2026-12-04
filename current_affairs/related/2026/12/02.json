@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 10,
-  "related_count": 10,
+  "question_count": 11,
+  "related_count": 11,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -260,6 +260,31 @@
             {
               "name": "EDUPEDIA「物の溶け方（理科 指導案）」",
               "url": "https://edupedia.jp/archives/15536"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-011",
+      "related": [
+        {
+          "id": "20261202-011-R01",
+          "relation_type": "question",
+          "title": "保険診療（ほけんしんりょう）の費用を決める診療報酬（しんりょうほうしゅう）",
+          "description": "公的医療保険（こうてきいりょうほけん）が使える診察（しんさつ）や検査（けんさ）の費用は、国が定める点数表をもとに計算します。原則（げんそく）として、受けた診察や検査などに当てはまる点数を足し、1点を10円として金額に直します。同じ点数表を使っても、受けた検査などがちがえば、合計の点数や費用も変わります。",
+          "relationship": "出産費用の基本額を全国共通のルールで決める案をきっかけに、今の保険診療では共通の点数表から費用をどう計算するのかを学びます。",
+          "keywords": [
+            "診療報酬",
+            "診療報酬点数表",
+            "保険診療",
+            "公的医療保険",
+            "1点10円"
+          ],
+          "sources": [
+            {
+              "name": "厚生労働省「診療報酬制度について」",
+              "url": "https://www.mhlw.go.jp/bunya/iryouhoken/iryouhoken01/dl/01b.pdf"
             }
           ]
         }
