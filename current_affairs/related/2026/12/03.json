@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 14,
-  "related_count": 14,
+  "question_count": 15,
+  "related_count": 15,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -354,6 +354,30 @@
             {
               "name": "中学校副読本『水循環』",
               "url": "https://www.cas.go.jp/jp/seisaku/mizu_junkan/kyouiku/files/fukudokuhon02_202503.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-015",
+      "related": [
+        {
+          "id": "20261203-015-R01",
+          "relation_type": "question",
+          "title": "株式会社が株式を発行して資金を集めるしくみ",
+          "description": "株式会社が新しい株式を発行するとき、株式を受け取る人は会社にお金を出します。これを出資といいます。会社は、こうして集めたお金を、事業を始めるためなどに使います。",
+          "relationship": "東京電力の新会社の構想では、外部の企業（きぎょう）から出資を受け入れる方向だと報じられました。元の問題が株主の権利を問うのに対し、ここでは会社がお金を集めるしくみを学びます。",
+          "keywords": [
+            "株式会社",
+            "株式の発行",
+            "出資",
+            "資金調達"
+          ],
+          "sources": [
+            {
+              "name": "東証マネ部！「株式会社とは」",
+              "url": "https://money-bu-jpx.com/basic/stock/equities"
             }
           ]
         }
