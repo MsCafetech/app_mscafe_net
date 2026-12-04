@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 13,
-  "related_count": 13,
+  "question_count": 14,
+  "related_count": 14,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -329,6 +329,31 @@
             {
               "name": "国土交通省「現在実現している運転支援システムの概要」",
               "url": "https://www.mlit.go.jp/road/ir/ir-council/autopilot/pdf/9.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-014",
+      "related": [
+        {
+          "id": "20261203-014-R01",
+          "relation_type": "question",
+          "title": "地下水はどこから来るのか",
+          "description": "地面に降った雨の一部は、地面の下へしみこみます。こうして土のつぶとつぶの間の小さなすき間に入った水が、地下水になります。",
+          "relationship": "元の問題では地下水をくみ上げすぎたときに何が起こるかを考えました。ここでは、くみ上げる前の地下水がどこから来るのかを学びます。",
+          "keywords": [
+            "地下水",
+            "雨水",
+            "浸透",
+            "土のすき間",
+            "水の循環"
+          ],
+          "sources": [
+            {
+              "name": "中学校副読本『水循環』",
+              "url": "https://www.cas.go.jp/jp/seisaku/mizu_junkan/kyouiku/files/fukudokuhon02_202503.pdf"
             }
           ]
         }
