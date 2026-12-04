@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 40,
+  "related_count": 41,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -50,6 +50,27 @@
             {
               "name": "世界気象機関：2026年12月3日のエルニーニョ見通し",
               "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027"
+            }
+          ]
+        },
+        {
+          "id": "20261203-002-R03",
+          "relation_type": "question",
+          "title": "エルニーニョ現象と日本の夏の気温",
+          "description": "気象庁（きしょうちょう）が過去の記録を調べると、エルニーニョ現象が起きていた夏（6〜8月）は、西日本では平均気温がふだんの年より低めになりやすく、北日本と東日本ではふだんの年と同じくらいか、低めになりやすいことが分かりました。これはいくつもの年をまとめて見たときの特徴（とくちょう）で、毎年同じ気温になるという意味ではありません。",
+          "relationship": "元の問題では赤道近くの太平洋で起きる海水の動きに注目しました。ここでは、同じ現象が起きているときの日本の夏の気温を、地域ごとに比べます。",
+          "keywords": [
+            "エルニーニョ現象",
+            "日本の夏",
+            "平均気温",
+            "西日本",
+            "北日本",
+            "東日本"
+          ],
+          "sources": [
+            {
+              "name": "気象庁「エルニーニョ現象発生時の日本の天候の特徴」",
+              "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/tenkou/nihon1.html"
             }
           ]
         }
