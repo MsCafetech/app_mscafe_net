@@ -75,7 +75,41 @@
         }
       ],
       "id": "20261204-002"
+    },
+    {
+      "news_date": "2026-12-04",
+      "category": "society",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "Yahoo!メールの件名などを外部に無断で送信",
+      "news_summary": "LINEヤフーは、Yahoo!メールの件名などを利用者に無断で外部の広告効果測定サービスに送っていたと発表した。",
+      "question": "LINEヤフーは、Yahoo!メールの件名などを利用者に無断で外部に送っていたと発表しました。送られた情報は、法律で守られる「通信の秘密」に当たるおそれがあると報じられました。\n\n電子メールの本文のほかに、「通信の秘密」として守られる情報はどれですか。",
+      "choices": [
+        "だれがだれにメールを送ったか",
+        "メールアカウントに設定したパスワード",
+        "メールアプリを入れた日時",
+        "アドレス帳に登録した相手"
+      ],
+      "correct_index": 0,
+      "explanation": "「通信の秘密」が守るのは、メールの本文だけではありません。だれがだれに送ったか、いつ送ったかも守られます。そうした情報から、本文を読まなくても、どのようなやり取りだったのかを推測できることがあるためです。",
+      "keywords": [
+        "LINEヤフー",
+        "Yahoo!メール",
+        "広告効果測定サービス",
+        "外部送信"
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC047A70U6A201C2000000/"
+        },
+        {
+          "name": "NCO「サイバーセキュリティ関係法令Q&Aハンドブック」",
+          "url": "https://security-portal.cyber.go.jp/guidance/law-handbook/v2-07.html"
+        }
+      ],
+      "id": "20261204-003"
     }
   ],
-  "question_count": 2
+  "question_count": 3
 }
