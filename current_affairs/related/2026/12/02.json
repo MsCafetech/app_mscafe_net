@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 12,
-  "related_count": 12,
+  "question_count": 13,
+  "related_count": 13,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -315,6 +315,31 @@
             {
               "name": "岡山大学の研究発表（PR TIMES掲載）",
               "url": "https://prtimes.jp/main/html/rd/p/000000772.000072793.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-013",
+      "related": [
+        {
+          "id": "20261202-013-R01",
+          "relation_type": "question",
+          "title": "肺で行われる酸素と二酸化炭素の交換（こうかん）",
+          "description": "息を吸うと、空気が肺に入ります。肺では、酸素は空気から血液へ、二酸化炭素は血液から空気へと、反対向きに移ります。血液から空気に移った二酸化炭素は、はく息といっしょに体の外へ出ます。",
+          "relationship": "赤ちゃんの肺を手術したニュースをきっかけに、肺で空気と血液の間を二つの気体がどちら向きに移るかを学びます。",
+          "keywords": [
+            "肺",
+            "酸素",
+            "二酸化炭素",
+            "血液",
+            "気体の交換"
+          ],
+          "sources": [
+            {
+              "name": "国立病院機構 西新潟中央病院「肺の構造とはたらき」",
+              "url": "https://nishiniigata.hosp.go.jp/center-list/respiratory-center/respiratory-disease/structure.php"
             }
           ]
         }
