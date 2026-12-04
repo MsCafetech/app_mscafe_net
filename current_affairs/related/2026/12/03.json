@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 58,
+  "related_count": 59,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -71,6 +71,30 @@
             {
               "name": "気象庁「エルニーニョ現象発生時の日本の天候の特徴」",
               "url": "https://www.data.jma.go.jp/cpd/data/elnino/learning/tenkou/nihon1.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-002-R04",
+          "relation_type": "answer",
+          "title": "深い海の水が支えるペルー沖（おき）の漁場",
+          "description": "南アメリカのペルーの海岸近くでは、海の深い所から、養分を多くふくんだ冷たい水が上がってきます。その養分を使って植物プランクトンが増え、それをえさにするカタクチイワシなどの魚が集まります。深い海の水が、魚を多くとれる漁場を支えているのです。",
+          "relationship": "エルニーニョ現象で海水温が平年より高くなるペルー沖に注目し、ふだんは深い所から上がる水が魚のえさを支えていることを学びます。",
+          "keywords": [
+            "ペルー沖",
+            "沿岸湧昇",
+            "植物プランクトン",
+            "カタクチイワシ",
+            "漁場"
+          ],
+          "sources": [
+            {
+              "name": "名古屋大学 宇宙地球環境研究所「エルニーニョ現象とは？」",
+              "url": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/52.html"
+            },
+            {
+              "name": "名古屋大学 宇宙地球環境研究所「気候の変動は漁獲量に影響するの？」",
+              "url": "https://www.isee.nagoya-u.ac.jp/50naze/oceanography/47.html"
             }
           ]
         }
