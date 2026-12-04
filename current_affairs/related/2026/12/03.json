@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 64,
+  "related_count": 65,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -989,6 +989,25 @@
             {
               "name": "トヨタ自動車 クルマこどもサイト",
               "url": "https://global.toyota/jp/kids/faq/ingenuity-and-effort/001.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-013-R04",
+          "relation_type": "answer",
+          "title": "車検では何を調べるか",
+          "description": "車検では、使われている車を一台ずつ調べ、安全に関わる基準に合っているかを確かめます。たとえば、車の前を照らすヘッドライトは、光の強さと向きが基準に合っているかを調べます。",
+          "relationship": "リコールは対象の車に共通する不具合への対応です。一方、車検では、検査を受ける車を一台ずつ調べます。",
+          "keywords": [
+            "車検",
+            "継続検査",
+            "安全基準",
+            "ヘッドライト"
+          ],
+          "sources": [
+            {
+              "name": "自動車技術総合機構「継続検査の流れ 第2ブロック」",
+              "url": "https://www.naltec.go.jp/business/inspection/howto/flow/carryingout/block2.html"
             }
           ]
         }
