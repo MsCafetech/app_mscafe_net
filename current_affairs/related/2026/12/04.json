@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "language": "ja",
   "question_count": 10,
-  "related_count": 10,
+  "related_count": 11,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -75,6 +75,26 @@
             {
               "name": "個人情報保護委員会 よくある質問 Q4-17",
               "url": "https://www.ppc.go.jp/all_faq_index/faq1-q4-17"
+            }
+          ]
+        },
+        {
+          "id": "20261204-003-R02",
+          "relation_type": "question",
+          "title": "インターネット広告の効果をどう測るか",
+          "description": "インターネット広告の効果を調べるときは、何を知りたいかによって数えるものを変えます。画面に広告が出た回数を数えると、広告がどれだけ表示されたかが分かります。広告がクリックされた回数を数えると、広告を押したという反応が分かります。商品を売ることが目標なら、商品が買われた回数も調べます。広告が何度も画面に出たことと、商品がたくさん売れたことは別だからです。",
+          "relationship": "メールの件名などが広告の効果を調べる外部サービスに送られたニュースをきっかけに、広告の効果を調べるときに何を数えるのかを学びます。",
+          "keywords": [
+            "インターネット広告",
+            "広告効果測定",
+            "表示回数",
+            "クリック数",
+            "購入"
+          ],
+          "sources": [
+            {
+              "name": "Google 広告の用語集",
+              "url": "https://business.google.com/jp/accelerate/announcements/ads-glossary?utm_team=twg-it&utm_theme=AI"
             }
           ]
         }
