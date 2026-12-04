@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 44,
+  "related_count": 45,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -735,6 +735,26 @@
             {
               "name": "参議院キッズページ「法律ができるまで」",
               "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/houritsu.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-014-R03",
+          "relation_type": "answer",
+          "title": "海面より低い土地を水害から守るしくみ",
+          "description": "川の水面が町の地面より高い場所では、堤防（ていぼう）が川の水を町に入れないようにしています。海面より低い土地では、たまった水が自然に流れ出にくいため、排水設備（はいすいせつび）で水を外へ送り出します。堤防は水が入るのを防ぎ、排水設備はたまった水を外へ出すという役割の違（ちが）いがあります。",
+          "relationship": "地下水のくみ上げなどによる地盤沈下（じばんちんか）で、地面が海面より低くなった地域があります。元の問題で学んだ地面の高さの変化を手がかりに、低い土地を水害から守るしくみを学びます。",
+          "keywords": [
+            "低地",
+            "ゼロメートル地帯",
+            "堤防",
+            "排水設備",
+            "地盤沈下"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省「高規格堤防を整備する首都圏・近畿圏のゼロメートル地帯等の特徴」",
+              "url": "https://www.mlit.go.jp/river/kasen/koukikaku/pdf/feature.pdf"
             }
           ]
         }
