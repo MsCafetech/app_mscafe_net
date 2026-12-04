@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 17,
-  "related_count": 17,
+  "question_count": 18,
+  "related_count": 18,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -426,6 +426,30 @@
             {
               "name": "参議院キッズページ「国会のしごと」",
               "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/shigoto.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-018",
+      "related": [
+        {
+          "id": "20261203-018-R01",
+          "relation_type": "question",
+          "title": "肥満（ひまん）と肥満症（ひまんしょう）の違（ちが）い",
+          "description": "肥満は、体に脂肪（しぼう）がたまりすぎた状態を指し、それだけで病気というわけではありません。肥満が関係する健康上の問題があるか、今後そうした問題が起こりやすく、体重を減らす治療（ちりょう）が必要な場合を肥満症といいます。見た目や体重だけでは、肥満症かどうかは分かりません。",
+          "relationship": "ニュースの飲み薬は、肥満そのものではなく、肥満症の治療を目的としています。",
+          "keywords": [
+            "肥満",
+            "肥満症",
+            "健康障害",
+            "減量治療"
+          ],
+          "sources": [
+            {
+              "name": "厚生労働省 e-ヘルスネット「肥満と肥満症」",
+              "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-009.html"
             }
           ]
         }
