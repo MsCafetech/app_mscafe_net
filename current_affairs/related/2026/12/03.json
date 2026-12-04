@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 66,
+  "related_count": 67,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -1158,6 +1158,28 @@
             {
               "name": "国民生活センター",
               "url": "https://www.kokusen.go.jp/news/data/n-20200708_1.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-015-R04",
+          "relation_type": "question",
+          "title": "日本の東西で異なる電気の周波数",
+          "description": "日本では、電気の周波数は東日本で主に50ヘルツ、西日本で主に60ヘルツです。東日本と西日本の間で電気を送るときは、送り先に合うように周波数を変える設備を使います。",
+          "relationship": "東京電力が新会社にまとめると報じられた事業の一つが、電気を届ける送配電です。ここでは、家庭まで電気を届ける流れとは別に、東日本と西日本の間で電気を送るときのしくみを学びます。",
+          "keywords": [
+            "周波数",
+            "東日本",
+            "西日本",
+            "50ヘルツ",
+            "60ヘルツ",
+            "周波数変換設備",
+            "送配電"
+          ],
+          "sources": [
+            {
+              "name": "電気事業連合会 Enelog「緊急時に備え周波数変換設備を増設」",
+              "url": "https://www.fepc.or.jp/enelog/cover/vol_40.html"
             }
           ]
         }
