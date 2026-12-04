@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-02",
   "language": "ja",
-  "question_count": 11,
-  "related_count": 11,
+  "question_count": 12,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -285,6 +285,36 @@
             {
               "name": "厚生労働省「診療報酬制度について」",
               "url": "https://www.mhlw.go.jp/bunya/iryouhoken/iryouhoken01/dl/01b.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261202-012",
+      "related": [
+        {
+          "id": "20261202-012-R01",
+          "relation_type": "question",
+          "title": "歯石はどのようにできるのか",
+          "description": "歯の表面についた歯垢（しこう）に、唾液（だえき）にふくまれるカルシウムなどがたまると、歯垢は石のように固くなります。これが歯石です。歯石の中に、食べ物に由来するデンプンの小さなつぶが残ることもあります。",
+          "relationship": "大阪の昔の墓から見つかった人の歯石を調べた研究をきっかけに、歯石のでき方と、食べ物の成分がその中に残ることを学びます。",
+          "keywords": [
+            "歯石",
+            "歯垢",
+            "プラーク",
+            "唾液",
+            "カルシウム",
+            "デンプン"
+          ],
+          "sources": [
+            {
+              "name": "厚生労働省 e-ヘルスネット「歯石」",
+              "url": "https://kennet.mhlw.go.jp/information/information/dictionary/teeth/yh-034.html"
+            },
+            {
+              "name": "岡山大学の研究発表（PR TIMES掲載）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000772.000072793.html"
             }
           ]
         }
