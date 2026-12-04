@@ -1,8 +1,39 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 648,
+  "count": 656,
   "articles": [
+    {
+      "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "NVIDIAフアン氏、地政学リスク「認識不足だった」　米議会で公開証言",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409222474112",
+      "discovered_url": "https://www.nikkei.com/video/6409222474112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:02:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:02:20+09:00"
+    },
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
       "source_id": "nikkei",
@@ -1876,6 +1907,35 @@
       "collected_at": "2026-11-29T12:33:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:14+09:00"
+    },
+    {
+      "id": "12aa21e1985d79d57db643d71b896b45da4b6faabd961f24d629bfb9ddc8f232",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "4人死亡の川崎クレーン解体中事故　落下した重りを海中から引き揚げ 動画：朝日新聞",
+      "discovery_title": "4人死亡の川崎クレーン解体中事故　落下した重りを海中から引き揚げ",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD40SSJVD4ULOB00MM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD40SSJVD4ULOB00MM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:04:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:04:38+09:00"
     },
     {
       "id": "12c1e8308a3dfcec8b00a56a9338a94271b963e2a08cc4e7ec3c977b61b3daa0",
@@ -4189,6 +4249,37 @@
       "first_collected_at": "2026-11-27T15:30:21+09:00"
     },
     {
+      "id": "3054526cb1a1451a2b050cc17ddbe8527eedf65e3c6257e442c1c57819581a63",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)",
+      "discovery_title": "インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048375/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048375/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:01:58+09:00"
+    },
+    {
       "id": "309bd234aab85fbff5395c79f767326a0dff1b61ac2c419a43d0bd0b3386d5b4",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -4305,6 +4396,35 @@
       "collected_at": "2026-11-29T12:30:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:57+09:00"
+    },
+    {
+      "id": "32494995650c1ec4c54f3fbcb6205c874629018f527be9eaa6a015940f97257e",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "温暖な天草の海にクリオネ？　羽ばたくように泳ぐ生物発見、新種か 動画：朝日新聞",
+      "discovery_title": "温暖な天草の海にクリオネ？　羽ばたくように泳ぐ生物発見、新種か",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD30FRCVD3UEFT004M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD30FRCVD3UEFT004M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:04:40+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:04:40+09:00"
     },
     {
       "id": "325a9642cfb1decf9b2ed0868cb911e3eb44f40863e0a0b9d9c94690b896f808",
@@ -8013,6 +8133,37 @@
       "first_collected_at": "2026-11-27T15:35:39+09:00"
     },
     {
+      "id": "5d403680708f3dc4f7743f63689420be41b5e4cb5e65c1ca7e665077912c7480",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "AI相場、次の主役は　半導体株から逃げたマネーの行方　 - 日本経済新聞",
+      "discovery_title": "AI相場、次の主役は　半導体株から逃げたマネーの行方　7日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261119001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00003_V21C26A1000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:01:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:01:59+09:00"
+    },
+    {
       "id": "5d79f650e58840542f35cebf6824302114aeb173b6d7d1b49f3ce1209ff7d26e",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -10071,12 +10222,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T17:11:18+09:00",
+      "collected_at": "2026-12-04T18:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T17:11:18+09:00"
     },
@@ -13910,6 +14061,37 @@
       "first_collected_at": "2026-11-27T15:40:54+09:00"
     },
     {
+      "id": "b29a20879346eb60c0a2fd93009f7acf662b251d7a67c57e0eaa8678e399ce2f",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費生活用製品の重大製品事故:リコール製品で火災等(電気シェーバー、ポータブル液晶テレビ)(12月4日)",
+      "discovery_title": "消費生活用製品の重大製品事故:リコール製品で火災等(電気シェーバー、ポータブル液晶テレビ)(12月4日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048399/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048399/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:01:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:01:55+09:00"
+    },
+    {
       "id": "b2d7767f87a8d9541eaf5baafeab4576bd7dac58e9b18dc047e26f7b5e28ea38",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -14937,6 +15119,36 @@
       "first_collected_at": "2026-11-27T15:37:57+09:00"
     },
     {
+      "id": "c328d735d8815f20aa50cbadde92225aee8ac3a1e438817fa37381535721e2e9",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "緊急消防援助隊動態情報システムのクライアント証明書の不正取得",
+      "discovery_title": "緊急消防援助隊動態情報システムのクライアント証明書の不正取得",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf",
+      "discovered_url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261204_kouiki_cyousei_fuseisyutoku_01.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:01:57+09:00"
+    },
+    {
       "id": "c33d064c257bdbb5ba61f028e080d77cc430a8e472ad99082d73178fae160945",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -15699,6 +15911,37 @@
       "first_collected_at": "2026-11-27T15:38:11+09:00"
     },
     {
+      "id": "d0aca1a38afe583072d35fb520e306790a608f2e0e69a506bdf6d35435610e91",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "堀井消費者庁長官記者会見要旨 (2026年12月3日(木) 14:00～14:11 於:中央合同庁舎第4号館6階消費者庁記者会見室/オンライン開催)",
+      "discovery_title": "堀井長官記者会見要旨(12月3日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/statement/horii/048406.html",
+      "discovered_url": "https://www.caa.go.jp/notice/statement/horii/048406.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T18:01:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T18:01:53+09:00"
+    },
+    {
       "id": "d2077c9c522c9e94abc8e12fe15639683c38e1a56fde3593353fbaf60ab84a68",
       "source_id": "caa",
       "publisher_id": "caa",
@@ -15720,12 +15963,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T17:11:20+09:00",
+      "collected_at": "2026-12-04T18:02:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T17:11:20+09:00"
     },
