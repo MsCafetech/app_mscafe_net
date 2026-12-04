@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -98,6 +98,33 @@
             {
               "name": "那覇地方裁判所「裁判傍聴ガイド」",
               "url": "https://www.courts.go.jp/naha/vc-files/naha/2020/chisai/saibanboutyogaido.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-005",
+      "related": [
+        {
+          "id": "20261204-005-R01",
+          "relation_type": "question",
+          "title": "宇宙（うちゅう）ステーションに届く食べ物",
+          "description": "国際宇宙ステーションで長く過ごす宇宙飛行士には、地球から食べ物が届けられます。日本の補給機（ほきゅうき）HTV-Xの1号機が届けた食べ物には、りんごやトマトもありました。",
+          "relationship": "打ち上げ予定の見直しが話題になったのは2号機です。先に飛んだ1号機が運んだ食べ物から、補給機が宇宙での生活をどう支えるかが分かります。",
+          "keywords": [
+            "国際宇宙ステーション",
+            "ISS",
+            "HTV-X",
+            "無人補給機",
+            "生鮮食品",
+            "りんご",
+            "トマト"
+          ],
+          "sources": [
+            {
+              "name": "JAXA「新型宇宙ステーション補給機1号機（HTV-X1）に搭載した生鮮食品」",
+              "url": "https://www.jaxa.jp/press/2025/10/20251031-1_j.html"
             }
           ]
         }
