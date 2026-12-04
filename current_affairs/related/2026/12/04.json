@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -75,6 +75,29 @@
             {
               "name": "個人情報保護委員会 よくある質問 Q4-17",
               "url": "https://www.ppc.go.jp/all_faq_index/faq1-q4-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-004",
+      "related": [
+        {
+          "id": "20261204-004-R01",
+          "relation_type": "question",
+          "title": "民事裁判と刑事裁判（けいじさいばん）の違い（ちがい）",
+          "description": "「貸したお金を返してほしい」といった、生活の中で起きる法律上の争いを扱う（あつかう）のが民事裁判です。一方、刑事裁判では、たとえば人の物をぬすんだと疑われて（うたがわれて）いる人について、罪があるかどうかを判断します。罪があると判断した場合は、どのような罰（ばつ）にするかも決めます。",
+          "relationship": "ホテルに宿泊（しゅくはく）できなかった女性が運営会社をうったえたのは、民事裁判の例です。元問題では裁判の終わり方を学び、この記事では裁判の種類を学びます。",
+          "keywords": [
+            "民事裁判",
+            "刑事裁判",
+            "裁判所"
+          ],
+          "sources": [
+            {
+              "name": "那覇地方裁判所「裁判傍聴ガイド」",
+              "url": "https://www.courts.go.jp/naha/vc-files/naha/2020/chisai/saibanboutyogaido.pdf"
             }
           ]
         }
