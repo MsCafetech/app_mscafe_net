@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 41,
+  "related_count": 42,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -163,6 +163,28 @@
             {
               "name": "裁判所「概要」",
               "url": "https://www.courts.go.jp/about/sosiki/gaiyo/index.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-005-R03",
+          "relation_type": "answer",
+          "title": "三権分立と裁判所の役割",
+          "description": "日本では、国会が法律を作り（立法）、内閣（ないかく）が法律にもとづいて国の仕事を進め、裁判所が法律にもとづいて争いを解決します。内閣の役割は行政、裁判所の役割は司法です。このように国の大切な役割を分け、一つの機関に力が集まりすぎないようにして、国民の権利を守る仕組みを三権分立といいます。",
+          "relationship": "県が出した決定をめぐって裁判が行われたことから、行政が決定を行う役割と、裁判所が法律にもとづいて争いを判断する役割のちがいがわかります。",
+          "keywords": [
+            "三権分立",
+            "立法",
+            "行政",
+            "司法",
+            "国会",
+            "内閣",
+            "裁判所"
+          ],
+          "sources": [
+            {
+              "name": "首相官邸「三権分立とは？ はじめに」",
+              "url": "https://www.kantei.go.jp/jp/kids/separation-of-powers/intro.html"
             }
           ]
         }
