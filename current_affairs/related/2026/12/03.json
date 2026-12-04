@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 10,
-  "related_count": 10,
+  "question_count": 11,
+  "related_count": 11,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -250,6 +250,30 @@
             {
               "name": "水産庁・水産研究・教育機構「令和7年度 国際漁業資源の現況 スケトウダラ（総説）」",
               "url": "https://www.kokushi.fra.go.jp/R07/R07_64_ALK-R.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-011",
+      "related": [
+        {
+          "id": "20261203-011-R01",
+          "relation_type": "question",
+          "title": "東京裁判と連合国",
+          "description": "東京裁判は、第二次世界大戦が終わった後の1946年に始まりました。東條英機（とうじょうひでき）ら28人が罪に問われました。裁判を行う側には、アメリカ、イギリス、中国、ソ連、フィリピン、インドなど、連合国側の11か国から裁判官が参加しました。",
+          "relationship": "ソ連が行ったハバロフスク裁判と比べると、東京裁判ではソ連をふくむ複数（ふくすう）の国の裁判官が参加した点がちがいます。",
+          "keywords": [
+            "東京裁判",
+            "極東国際軍事裁判",
+            "連合国",
+            "東條英機"
+          ],
+          "sources": [
+            {
+              "name": "国立国会図書館",
+              "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/IMTFE"
             }
           ]
         }
