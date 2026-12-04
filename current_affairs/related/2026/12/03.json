@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 19,
-  "related_count": 19,
+  "question_count": 20,
+  "related_count": 20,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -474,6 +474,34 @@
             {
               "name": "総務省「情報公開法制の概要」",
               "url": "https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/jyohokokai/gaiyo.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-020",
+      "related": [
+        {
+          "id": "20261203-020-R01",
+          "relation_type": "question",
+          "title": "国や地域で違（ちが）う結婚（けっこん）のルール",
+          "description": "結婚できる年れいは、どこでも同じではありません。日本では男女とも18才からですが、スコットランドでは原則として16才からです。結婚できる年れいは、国や地域によってルールが異（こと）なる一例です。",
+          "relationship": "フランスでの結婚が日本でも認（みと）められるかが問われたニュースをきっかけに、結婚の条件が国や地域でどう違うかを、年れいの例で学びます。",
+          "keywords": [
+            "結婚年齢",
+            "婚姻開始年齢",
+            "日本",
+            "スコットランド"
+          ],
+          "sources": [
+            {
+              "name": "法務省",
+              "url": "https://www.moj.go.jp/MINJI/minji07_00218.html"
+            },
+            {
+              "name": "スコットランド政府（mygov.scot）",
+              "url": "https://www.mygov.scot/getting-married"
             }
           ]
         }
