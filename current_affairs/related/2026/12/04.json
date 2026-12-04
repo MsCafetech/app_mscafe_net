@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -25,6 +25,31 @@
             {
               "name": "内閣官房・経済産業省「大阪・関西万博の準備等に直接資する事業に係る費用」",
               "url": "https://www.cas.go.jp/jp/seisaku/expo_suisin_honbu/pdf/cost_20260128.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-002",
+      "related": [
+        {
+          "id": "20261204-002-R01",
+          "relation_type": "question",
+          "title": "刑事裁判（けいじさいばん）と民事裁判の違い",
+          "description": "刑事裁判と民事裁判では、裁判所が答えを出す問いが違います。たとえば、人の物をぬすんだとされる事件の刑事裁判では、有罪か無罪かを判断し、有罪ならどのような罰（ばつ）を科すかを決めます。一方、貸したお金が返ってこないという争いの民事裁判では、借りたとされる人にお金を返す義務があるかなどを判断します。",
+          "relationship": "前大統領の事件で有罪か無罪かが争われたことを手がかりに、日本の刑事裁判と民事裁判がそれぞれ何を決めるのかを学びます。",
+          "keywords": [
+            "刑事裁判",
+            "民事裁判",
+            "裁判所",
+            "窃盗",
+            "お金の貸し借り"
+          ],
+          "sources": [
+            {
+              "name": "那覇地方裁判所「裁判傍聴ガイド」",
+              "url": "https://www.courts.go.jp/naha/vc-files/naha/2020/chisai/saibanboutyogaido.pdf"
             }
           ]
         }
