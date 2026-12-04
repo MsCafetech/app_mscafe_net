@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 67,
+  "related_count": 68,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -1247,6 +1247,30 @@
             {
               "name": "東京大学医科学研究所",
               "url": "https://www.ims.u-tokyo.ac.jp/imsut/jp/about/press/page_00125.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-016-R04",
+          "relation_type": "answer",
+          "title": "割合を使って件数を比べる",
+          "description": "全体の人数がちがうときは、当てはまる人数を全体の人数で割ると、割合を比べられます。たとえば、歩いて通学する人が、A組では20人のうち10人、B組では30人のうち12人だとします。人数ではB組の方が多いですが、割合はA組が50％、B組が40％で、A組の方が高くなります。ただし、片方の組だけ「通学のとちゅうで少しでも歩く人」を数えたなら、同じ数え方ではないので、そのまま比べることはできません。",
+          "relationship": "治療（ちりょう）後の報告を比べるときも、治療を受けた人が何人いたか、どのような場合に報告する決まりだったかを確かめることが大切です。",
+          "keywords": [
+            "割合",
+            "件数",
+            "全体の人数",
+            "統計",
+            "報告の基準"
+          ],
+          "sources": [
+            {
+              "name": "小学校第5学年 算数「割合」単元計画と学習指導案",
+              "url": "https://www.edu-c.pref.miyagi.jp/midori/tankyu/kyotan/img/%E5%8D%98%E5%85%83%E8%A8%88%E7%94%BB%E3%81%A8%E5%AD%A6%E7%BF%92%E6%8C%87%E5%B0%8E%E6%A1%88%EF%BC%88%E5%B0%8F%EF%BC%95%E7%AE%97%E6%95%B0%20%E5%89%B2%E5%90%88%EF%BC%89.pdf"
+            },
+            {
+              "name": "島根県政策企画局統計調査課「文系でも統計を使おう」",
+              "url": "https://pref.shimane-toukei.jp/upload/user/00002388-0B4xoT.pdf"
             }
           ]
         }
