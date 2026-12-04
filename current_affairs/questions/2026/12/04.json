@@ -312,7 +312,41 @@
         }
       ],
       "id": "20261204-009"
+    },
+    {
+      "news_date": "2026-12-04",
+      "category": "economy",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "サンマの水揚げ（みずあげ）が8～11月で過去最低に",
+      "news_summary": "2026年8月から11月末までの全国のサンマの水揚げは1万1548トンで、前年の同じ時期より約8割減り、この時期としては過去最低となりました。",
+      "question": "8月から11月末までの全国のサンマの水揚げは、前年の同じ時期より約8割減りました。サンマが通る海域によって、漁場の位置も変わります。\n\nサンマが南へ移動するときに沿って泳ぐ海流はどれですか。",
+      "choices": [
+        "親潮",
+        "黒潮",
+        "対馬海流",
+        "リマン海流"
+      ],
+      "correct_index": 0,
+      "explanation": "サンマは南へ移動するとき、冷たい親潮の水に沿って泳ぎます。親潮が日本の近くまで流れてくるかどうかで、サンマの漁場の位置も変わります。漁場が港から遠いと、船の往復に時間がかかり、水揚げの回数が少なくなることがあります。",
+      "keywords": [
+        "サンマ",
+        "水揚げ",
+        "漁場",
+        "回遊"
+      ],
+      "sources": [
+        {
+          "name": "テレ朝news",
+          "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552680.html"
+        },
+        {
+          "name": "東京水産振興会「近年のサンマ水揚量の減少と漁場および漁獲物の変化」",
+          "url": "https://lib.suisan-shinkou.or.jp/column/suisan-shigen/vol13.html"
+        }
+      ],
+      "id": "20261204-010"
     }
   ],
-  "question_count": 9
+  "question_count": 10
 }
