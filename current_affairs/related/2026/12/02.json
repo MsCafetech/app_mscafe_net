@@ -3,7 +3,7 @@
   "date": "2026-12-02",
   "language": "ja",
   "question_count": 13,
-  "related_count": 14,
+  "related_count": 15,
   "questions": [
     {
       "question_id": "20261202-001",
@@ -71,6 +71,28 @@
             {
               "name": "参議院キッズページ「法律ができるまで」",
               "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/houritsu.html"
+            }
+          ]
+        },
+        {
+          "id": "20261202-002-R02",
+          "relation_type": "question",
+          "title": "刑事事件（けいじじけん）での警察と裁判所の役割",
+          "description": "警察は、事件で何が起きたのかを明らかにするため、手がかりとなる証拠（しょうこ）を集めます。このような調べを捜査（そうさ）といいます。一方、裁判所は、裁判に出された証拠を調べ、その人が罪を犯（おか）したと言えるかどうかを判断します。証拠を調べても、罪を犯したと確かに言えないときは、無罪とします。",
+          "relationship": "警察が事件を調べるために通信の内容を確認できるようにする法律のニュースをきっかけに、捜査で証拠を集めることと、裁判で有罪かどうかを決めることの違（ちが）いを学べます。",
+          "keywords": [
+            "刑事事件",
+            "警察",
+            "捜査",
+            "証拠",
+            "裁判所",
+            "有罪",
+            "無罪"
+          ],
+          "sources": [
+            {
+              "name": "裁判所「刑事事件」",
+              "url": "https://www.courts.go.jp/saiban/syurui/syurui_keizi/index.html"
             }
           ]
         }
