@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 11,
-  "related_count": 11,
+  "question_count": 12,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -274,6 +274,31 @@
             {
               "name": "国立国会図書館",
               "url": "https://ndlsearch.ndl.go.jp/rnavi/occupation/IMTFE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-012",
+      "related": [
+        {
+          "id": "20261203-012-R01",
+          "relation_type": "question",
+          "title": "道路で分かれる野生生物のすみか",
+          "description": "野生の動物は、休む場所や食べ物を取る場所、水を飲む場所を行き来して生活しています。たとえば、森を通る道路ができて、休む場所から水を飲む場所へ行けなくなったとします。道路の両側に森が残っていても、その動物が使える場所は減ってしまいます。すみかを守るには、広さだけでなく、必要な場所を行き来できることも大切です。",
+          "relationship": "カリフォルニア州の橋がなぜ必要だったのかを、森が残っていても、道路で分かれると動物が使える場所は減ることがある、という点から考えます。",
+          "keywords": [
+            "生息地の分断",
+            "道路",
+            "野生動物",
+            "すみか",
+            "行動範囲"
+          ],
+          "sources": [
+            {
+              "name": "国土技術政策総合研究所「動物の生息地の分断対策」",
+              "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0721pdf/ks072104.pdf"
             }
           ]
         }
