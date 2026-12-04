@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -50,6 +50,31 @@
             {
               "name": "那覇地方裁判所「裁判傍聴ガイド」",
               "url": "https://www.courts.go.jp/naha/vc-files/naha/2020/chisai/saibanboutyogaido.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-003",
+      "related": [
+        {
+          "id": "20261204-003-R01",
+          "relation_type": "question",
+          "title": "個人情報を集める目的",
+          "description": "お店などが、申しこみの用紙やインターネットの入力画面で本人から住所などの個人情報を集めるときは、原則として、何に使うのかをはっきり伝える必要があります。使い道が分かれば、入力する人は何のために住所を聞かれているのかを知ることができます。たとえば、当たった商品を届けるために住所を使う場合のように、情報を集めるときの状況（じょうきょう）から使い道が明らかなら、あらためて伝える必要はありません。",
+          "relationship": "メールの件名などが広告の効果を調べるために外部へ送られたニュースをきっかけに、通信の秘密が何を守るかとは別に、個人情報を集めるときに使い道を伝える意味を学びます。",
+          "keywords": [
+            "個人情報保護",
+            "利用目的",
+            "個人情報保護委員会",
+            "住所",
+            "商品発送"
+          ],
+          "sources": [
+            {
+              "name": "個人情報保護委員会 よくある質問 Q4-17",
+              "url": "https://www.ppc.go.jp/all_faq_index/faq1-q4-17"
             }
           ]
         }
