@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 32,
+  "related_count": 33,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -632,6 +632,27 @@
             {
               "name": "東証マネ部！「株式会社とは」",
               "url": "https://money-bu-jpx.com/basic/stock/equities"
+            }
+          ]
+        },
+        {
+          "id": "20261203-015-R02",
+          "relation_type": "question",
+          "title": "家庭に電気を届ける送配電の役割",
+          "description": "発電所でつくった電気は、まず送電線で変電所へ運ばれます。変電所では電圧（でんあつ）を下げます。その先は配電線が受け持ち、電圧をさらに下げて、家の照明やテレビなどに使えるようにしてから家庭へ届けます。",
+          "relationship": "東京電力が新会社にまとめる方向だと報じられた事業の一つが、送配電です。株主の権利を問う元の問題とは別に、ここでは送配電が家庭のくらしをどう支えているかを学びます。",
+          "keywords": [
+            "送配電",
+            "発電所",
+            "送電線",
+            "変電所",
+            "配電線",
+            "電圧"
+          ],
+          "sources": [
+            {
+              "name": "関西電力送配電「おくりんの電気教室：電気の道」",
+              "url": "https://www.kansai-td.co.jp/corporate/learning-with-okurin/electric-road.html"
             }
           ]
         }
