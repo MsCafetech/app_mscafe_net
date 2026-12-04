@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 15,
-  "related_count": 15,
+  "question_count": 16,
+  "related_count": 16,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -378,6 +378,30 @@
             {
               "name": "東証マネ部！「株式会社とは」",
               "url": "https://money-bu-jpx.com/basic/stock/equities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-016",
+      "related": [
+        {
+          "id": "20261203-016-R01",
+          "relation_type": "question",
+          "title": "再生医療（さいせいいりょう）は何を目指す治療（ちりょう）か",
+          "description": "再生医療は、傷んだ体の部分をおぎない、その働きを取りもどすことを目指す治療です。たとえば、目の角膜（かくまく）が白くにごると、ものが見えにくくなることがあります。大阪大学の研究では、細胞（さいぼう）をうすいシートにして角膜の表面をおぎなう方法が試され、治療を受けた人の見え方に改善が見られました。",
+          "relationship": "元の問題では治療後の報告が安全性の確認にどう役立つかを考えます。この記事では、その報告の対象となる再生医療が、体の働きを取りもどすためにどんな工夫をするのかを学びます。",
+          "keywords": [
+            "再生医療",
+            "角膜",
+            "細胞シート",
+            "視力"
+          ],
+          "sources": [
+            {
+              "name": "大阪大学 ResOU",
+              "url": "https://resou.osaka-u.ac.jp/ja/research/2024/20241108_4"
             }
           ]
         }
