@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 656,
+  "count": 657,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -18912,6 +18912,37 @@
       "collected_at": "2026-11-29T12:36:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:21+09:00"
+    },
+    {
+      "id": "f9fbb4a12368db9750f6320fbd0bf03d35ba7e2331d075b41bf846023782f06e",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "NIKKEI Film 売られるスマホの位置情報　調査報道ドキュメント",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6408274421112",
+      "discovered_url": "https://www.nikkei.com/video/6408274421112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-05T00:03:05+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-05T00:03:05+09:00"
     },
     {
       "id": "fa35a17f7f7eb8d1d509faf53d0cfcb7a961b1c736ed124ce98df6dcf65fd971",
