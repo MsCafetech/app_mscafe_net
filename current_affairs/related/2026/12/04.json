@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -204,6 +204,35 @@
             {
               "name": "学校保健ポータルサイト掲載資料「健康相談及び保健指導事例」",
               "url": "https://www.gakkohoken.jp/book/ebook/ebook_R030120/data/578/src/578.pdf?d=1649381093832"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-010",
+      "related": [
+        {
+          "id": "20261204-010-R01",
+          "relation_type": "question",
+          "title": "魚の回遊と季節の変化",
+          "description": "魚の中には、えさを求めたり、卵を産んだりするために、すむ場所を移すものがいます。このような移動を回遊といいます。サンマは夏に北の海でえさをとり、夏の終わりごろから南へ移動し、冬には卵を産む海にたどり着きます。",
+          "relationship": "元の問題ではサンマが南へ泳ぐときに沿う海流を考えます。ここでは、サンマが季節によって場所を変える理由に注目します。",
+          "keywords": [
+            "魚の回遊",
+            "サンマ",
+            "季節",
+            "えさ",
+            "産卵"
+          ],
+          "sources": [
+            {
+              "name": "日本生態学会第64回全国大会 講演要旨「青森県沿岸におけるマイワシの回遊履歴の推定」",
+              "url": "https://esj.ne.jp/meeting/abst/64/P1-M-354.html"
+            },
+            {
+              "name": "水産庁・水産研究・教育機構「令和7年度 国際漁業資源の現況 82 サンマ 北太平洋」",
+              "url": "https://kokushi.fra.go.jp/R07/R07_82_SAP.pdf"
             }
           ]
         }
