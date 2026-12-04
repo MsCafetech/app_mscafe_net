@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -125,6 +125,31 @@
             {
               "name": "JAXA「新型宇宙ステーション補給機1号機（HTV-X1）に搭載した生鮮食品」",
               "url": "https://www.jaxa.jp/press/2025/10/20251031-1_j.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-007",
+      "related": [
+        {
+          "id": "20261204-007-R01",
+          "relation_type": "question",
+          "title": "自動車の安全を守る国の基準",
+          "description": "自動車を走らせるには、国が定めた基準を満たす必要があります。たとえば、車を止めるブレーキも、安全のための基準がある設備の一つです。国が共通の基準を設けるのは、車を使う人だけでなく、道を歩く人などの安全も守るためです。",
+          "relationship": "バスに非常時の出口を設ける方針をきっかけに、ブレーキなどの身近な設備にも国が安全のための基準を設けていることを学べます。",
+          "keywords": [
+            "自動車",
+            "安全基準",
+            "保安基準",
+            "ブレーキ",
+            "国土交通省"
+          ],
+          "sources": [
+            {
+              "name": "国土交通省「自動運転車の安全性能確保策に関する現行制度等について」",
+              "url": "https://www.mlit.go.jp/jidosha/content/001851520.pdf"
             }
           ]
         }
