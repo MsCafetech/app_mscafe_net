@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "language": "ja",
+  "questions": [
+    {
+      "news_date": "2026-12-04",
+      "category": "politics",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "大阪・関西万博の会場建設費、試算の資料が残らず",
+      "news_summary": "大阪・関西万博の会場建設費の試算は、万博の開催を呼びかけた時点より8割増えた。会計検査院は、万博協会が試算の資料を保存しておらず、増額の経緯が妥当だったか確認できないと指摘した。",
+      "question": "大阪・関西万博の会場建設費をめぐり、会計検査院は、試算の資料が残っておらず、費用を多く見積もった経緯（けいい）が適切だったか確認できないと指摘（してき）しました。\n\n会計検査院が毎年行う仕事はどれですか。",
+      "choices": [
+        "国の収入と支出の決算を検査する",
+        "国の予算案を作って国会に出す",
+        "国の予算を国会で議決する",
+        "国の決算を検査報告とともに国会に出す"
+      ],
+      "correct_index": 0,
+      "explanation": "決算は、国に実際に入ったお金と、国が実際に使ったお金をまとめたものです。日本国憲法は、国の決算を毎年検査する仕事を会計検査院に任せています。予算案を作るのは内閣で、予算を議決するのは国会です。検査報告と決算を国会に出すのは内閣です。",
+      "keywords": [
+        "大阪・関西万博",
+        "万博協会",
+        "会場建設費",
+        "試算資料"
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUD264VH0W6A121C2000000/"
+        },
+        {
+          "name": "衆議院「日本国憲法」",
+          "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+        }
+      ],
+      "id": "20261204-001"
+    }
+  ],
+  "question_count": 1
+}
