@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-02",
-  "count": 923,
+  "count": 924,
   "articles": [
     {
       "id": "0053bce7e498784fca9a1c5fb9c3951620d8d37595dfd194ee0edaa496d64c93",
@@ -110,6 +110,34 @@
       "collected_at": "2026-12-03T00:01:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:19+09:00"
+    },
+    {
+      "id": "01171bcaf2c9b7800ebb9c9c1b8485dc7c3afa7b618727c2cfa27999edbd0b98",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "今年の一皿に「背徳グルメ」、ぐるなび発表…「充足感得られるご褒美」「再現困難な濃厚さやボリューム」",
+      "discovery_title": "今年の一皿に「背徳グルメ」、ぐるなび発表…「充足感得られるご褒美」「再現困難な濃厚さやボリューム」",
+      "published_at": "2026-12-02T13:30:00+09:00",
+      "publication_day": "2026-12-02",
+      "updated_at": "2026-12-02T15:07:14+09:00",
+      "url": "https://www.yomiuri.co.jp/economy/20261202-GYT1T00160/",
+      "discovered_url": "https://www.yomiuri.co.jp/economy/20261202-GYT1T00160/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T12:01:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T12:01:38+09:00"
     },
     {
       "id": "011d3cdba6312a58915cf261c6caa063d748f73803d3c934b236dd9ef1f25de6",
@@ -1994,7 +2022,7 @@
       "role": "discovery",
       "category": "news",
       "title": "救急車内で傷病者を\"やゆする卑わいな発言\" 電話切っておらず通報者の夫が憤慨…別の救急隊出動し搬送約50分遅れる 30代男性消防職員を減給処分＝静岡市",
-      "discovery_title": "5 救急車内で傷病者を\"やゆする卑わいな発言\" 電話切っておらず通報者の夫が憤慨…別…",
+      "discovery_title": "4 救急車内で傷病者を\"やゆする卑わいな発言\" 電話切っておらず通報者の夫が憤慨…別…",
       "published_at": "2026-12-02T15:00:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T20:02:00+09:00",
@@ -2010,7 +2038,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T06:01:44+09:00",
+      "collected_at": "2026-12-04T12:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:29+09:00"
     },
@@ -5124,7 +5152,7 @@
       "role": "discovery",
       "category": "news",
       "title": "米ロックアウトで横浜高・織田どうなる？　専門家「心配ない」 - 毎日新聞",
-      "discovery_title": "米ロックアウトで横浜高・織田どうなる？　専門家「心配ない」 12/2 20:37",
+      "discovery_title": "10 米ロックアウトで横浜高・織田どうなる？　専門家「心配ない」 12/2 20:37",
       "published_at": "2026-12-02T20:37:13+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T20:37:19+09:00",
@@ -5140,7 +5168,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:03:57+09:00",
+      "collected_at": "2026-12-04T12:02:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:02:04+09:00"
     },
@@ -6278,7 +6306,7 @@
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T14:21:55+09:00",
       "url": "https://www.asahi.com/articles/ASVD21FH1VD2ULFA003M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD21FH1VD2ULFA003M.html?iref=comtop_Rensai1_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD21FH1VD2ULFA003M.html?iref=comtop_Rensai2_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6289,7 +6317,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:05:21+09:00",
+      "collected_at": "2026-12-04T12:05:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:05:02+09:00"
     },
@@ -6474,7 +6502,7 @@
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T12:01:06+09:00",
       "url": "https://www.asahi.com/articles/ASVD17SBVVD1UHBI02GM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD17SBVVD1UHBI02GM.html?iref=comtop_Obituaries_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD17SBVVD1UHBI02GM.html?iref=comtop_Obituaries_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6485,7 +6513,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:03:15+09:00",
+      "collected_at": "2026-12-04T12:03:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:02:59+09:00"
     },
@@ -8374,7 +8402,7 @@
       "role": "discovery",
       "category": "news",
       "title": "台湾危機「既に経済有事」レアアースが配給制になる日　有識者12人分析",
-      "discovery_title": "台湾危機「既に経済有事」レアアースが配給制になる日　有識者12人分析",
+      "discovery_title": "台湾危機「既に経済有事」レアアース配給制になる日",
       "published_at": "2026-12-02T05:00:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": null,
@@ -8391,7 +8419,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T00:01:10+09:00",
+      "collected_at": "2026-12-04T12:02:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:10+09:00"
     },
@@ -8464,7 +8492,7 @@
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-03T23:13:13+09:00",
       "url": "https://www.asahi.com/articles/ASVD203B8VD2SFVU0QJM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD203B8VD2SFVU0QJM.html?iref=comtop_Obituaries_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD203B8VD2SFVU0QJM.html?iref=comtop_Obituaries_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8475,7 +8503,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:03:12+09:00",
+      "collected_at": "2026-12-04T12:03:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:04:27+09:00"
     },
@@ -9934,7 +9962,7 @@
       "role": "discovery",
       "category": "news",
       "title": "中国サイバー攻撃は「未知の破壊力」　台湾グレーゾーン事態、危機が連鎖",
-      "discovery_title": "中国サイバー攻撃は「未知の破壊力」　台湾グレーゾーン事態、危機が連鎖",
+      "discovery_title": "中国サイバー攻撃「未知の破壊力」　危機が連鎖",
       "published_at": "2026-12-02T05:00:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T09:04:13+09:00",
@@ -9951,7 +9979,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T18:01:24+09:00",
+      "collected_at": "2026-12-04T12:02:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T18:01:24+09:00"
     },
@@ -10148,6 +10176,35 @@
       "collected_at": "2026-12-03T00:01:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:19+09:00"
+    },
+    {
+      "id": "61418cf310fb6d3f4387014064d8fa1d98d755d06f68d07701883d55119ae168",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "聴取半日も疑惑晴れず　民主党、トランプ政権に矛先―フアン氏、米下院で非公開聴取",
+      "discovery_title": "聴取半日も疑惑晴れず　民主党、トランプ政権に矛先―フアン氏、米下院で非公開聴取 2026年12月02日",
+      "published_at": "2026-12-02T17:05:00+09:00",
+      "publication_day": "2026-12-02",
+      "updated_at": "2026-12-02T18:31:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026120200826&g=cyr",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2026120200826&g=cyr",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T12:01:16+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T12:01:16+09:00"
     },
     {
       "id": "61870508fe354789a080387ce9f9d3fe546c47c106a8e2a3eb23befaa01d8325",
@@ -14012,7 +14069,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「オープンチャットに学校生活での悩み」行方不明の男子中学生（12）父親がチャット利用者に情報提供呼びかけ　福島・郡山市",
-      "discovery_title": "2 「オープンチャットに学校生活での悩み」行方不明の男子中学生（12）父親がチャット…",
+      "discovery_title": "1 「オープンチャットに学校生活での悩み」行方不明の男子中学生（12）父親がチャット…",
       "published_at": "2026-12-02T17:31:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-03T11:23:00+09:00",
@@ -14028,7 +14085,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T06:01:35+09:00",
+      "collected_at": "2026-12-04T12:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:27+09:00"
     },
@@ -17922,37 +17979,6 @@
       "first_collected_at": "2026-12-03T00:02:54+09:00"
     },
     {
-      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
-      "source_id": "mof",
-      "publisher_id": "mof",
-      "source_name": "財務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "国債 国債金利情報(令和8年12月2日)(CSV:1KB)",
-      "discovery_title": "国債 国債金利情報(令和8年12月2日)(CSV:1KB)",
-      "published_at": "2026-12-02",
-      "publication_day": "2026-12-02",
-      "updated_at": null,
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-03T12:01:37+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:59:35+09:00"
-    },
-    {
       "id": "b40aac90d0229dfb4345146f7d135261c13f8c187ed9b56de3016a89f239a0c9",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -18885,7 +18911,7 @@
       "role": "discovery",
       "category": "news",
       "title": "“お前の答弁はクソ答弁”パワハラ15件認定された岩手県の千葉幸也企画理事　調査終了前に復帰させ、調査予算の減額指示した知事に「ハラスメント撲滅の意識が希薄」と報告書で指摘(2日午後6時9分追記)",
-      "discovery_title": "5 “お前の答弁はクソ答弁”パワハラ15件認定された岩手県の千葉幸也企画理事　調査終…",
+      "discovery_title": "4 “お前の答弁はクソ答弁”パワハラ15件認定された岩手県の千葉幸也企画理事　調査終…",
       "published_at": "2026-12-02T18:48:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-03T11:12:00+09:00",
@@ -18901,7 +18927,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:01:39+09:00",
+      "collected_at": "2026-12-04T12:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T12:01:23+09:00"
     },
@@ -21791,7 +21817,7 @@
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T16:16:41+09:00",
       "url": "https://www.asahi.com/articles/ASVD226H3VD2UCVL028M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD226H3VD2UCVL028M.html?iref=comtop_Obituaries_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD226H3VD2UCVL028M.html?iref=comtop_Obituaries_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -21802,7 +21828,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T18:02:23+09:00",
+      "collected_at": "2026-12-04T12:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:02:57+09:00"
     },
@@ -25006,7 +25032,7 @@
       "role": "discovery",
       "category": "news",
       "title": "椎間板ヘルニア再発【 神田うの 】4時間近くの大手術を終え退院「仰向けに寝られるようになった事に感動」術前後のMRI写真も公開",
-      "discovery_title": "3 椎間板ヘルニア再発【 神田うの 】4時間近くの大手術を終え退院「仰向けに寝られる…",
+      "discovery_title": "5 椎間板ヘルニア再発【 神田うの 】4時間近くの大手術を終え退院「仰向けに寝られる…",
       "published_at": "2026-12-02T20:16:00+09:00",
       "publication_day": "2026-12-02",
       "updated_at": "2026-12-02T20:17:00+09:00",
@@ -25022,7 +25048,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:01:35+09:00",
+      "collected_at": "2026-12-04T12:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:01:35+09:00"
     },

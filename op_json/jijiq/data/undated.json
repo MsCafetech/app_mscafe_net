@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 646,
+  "count": 648,
   "articles": [
     {
       "id": "00fd4a1eb837571b18e0880ab4e898be49743c91394e3a212fde718d4c28b4d0",
@@ -464,12 +464,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-03T12:01:37+09:00",
+      "collected_at": "2026-12-04T12:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T12:01:37+09:00"
     },
@@ -9990,6 +9990,37 @@
       "first_collected_at": "2026-11-27T15:38:39+09:00"
     },
     {
+      "id": "7bb8d2b4aaff133eca490dbed2197087815f92b65c969fe9cfc6abf661d5083f",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者支援機構関西と合同会社ユー・エス・ジェイとの間の訴訟に関する最高裁決定について",
+      "discovery_title": "消費者支援機構関西と合同会社ユー・エス・ジェイとの間の訴訟に関する最高裁決定について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048320/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048320/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T12:01:46+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T12:01:46+09:00"
+    },
+    {
       "id": "7c1d83b31a12cbdbd998957744245ac8a1a8e233453cf5d86e127fe86af96037",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -14607,6 +14638,37 @@
       "collected_at": "2026-11-29T12:37:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:43+09:00"
+    },
+    {
+      "id": "bee588c501f520c789f0c3faccff23c9a7e54ac4e28abd8e36fa76039eac83a7",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国債 個人向け国債の発行条件等(PDF:72KB)",
+      "discovery_title": "国債 個人向け国債の発行条件等(PDF:72KB)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.pdf",
+      "discovered_url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "pdf_encryption_present",
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-04T12:01:43+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-04T12:01:43+09:00"
     },
     {
       "id": "bf1c37c16a6a45c6e4c2d34c469e311aec91d0c669593d46d2de64e0d6b9e36c",
