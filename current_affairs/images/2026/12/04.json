@@ -3,8 +3,8 @@
   "date": "2026-12-04",
   "language": "ja",
   "question_count": 10,
-  "related_count": 3,
-  "image_count": 13,
+  "related_count": 4,
+  "image_count": 14,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -137,7 +137,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261204-004-R01",
+          "images": [
+            {
+              "id": "20261204-004-R01-I01",
+              "type": "diagram",
+              "title": "民事裁判と刑事裁判で扱う事例",
+              "caption": "お金の返済をめぐる争いと、持ち物が盗まれた疑いの例を、裁判官へ向かう矢印で示したAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261204-004-R01-d28672d1c6287eb25ea4.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261204-004-R01-d28672d1c6287eb25ea4.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261204-005",
