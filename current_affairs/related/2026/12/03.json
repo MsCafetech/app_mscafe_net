@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 16,
-  "related_count": 16,
+  "question_count": 17,
+  "related_count": 17,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -402,6 +402,30 @@
             {
               "name": "大阪大学 ResOU",
               "url": "https://resou.osaka-u.ac.jp/ja/research/2024/20241108_4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-017",
+      "related": [
+        {
+          "id": "20261203-017-R01",
+          "relation_type": "question",
+          "title": "国の予算を議決する国会",
+          "description": "国の予算は、国に入るお金を見積もり、何にいくら使うかを示す計画です。内閣（ないかく）が予算案を作って国会に出し、国会がその使い道を話し合って決めます。このように、予算案を作る役割と、議決する役割は分かれています。",
+          "relationship": "基金に残ったお金の管理を見直すニュースをきっかけに、国のお金の使い道を決めるときの内閣と国会の役割を学びます。",
+          "keywords": [
+            "国の予算",
+            "内閣",
+            "国会",
+            "議決"
+          ],
+          "sources": [
+            {
+              "name": "参議院キッズページ「国会のしごと」",
+              "url": "https://www.sangiin.go.jp/jpn/shiryo/kids/html/shikumi/shigoto.html"
             }
           ]
         }
