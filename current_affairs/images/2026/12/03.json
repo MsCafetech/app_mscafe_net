@@ -3,8 +3,8 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 24,
-  "image_count": 43,
+  "related_count": 25,
+  "image_count": 44,
   "questions": [
     {
       "question_id": "20261203-001",
@@ -719,7 +719,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261203-017-R01",
+          "images": [
+            {
+              "id": "20261203-017-R01-I01",
+              "type": "diagram",
+              "title": "予算案の作成から国会の議決まで",
+              "caption": "内閣が予算案を作り、国会が審議・議決する流れを示したAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261203-017-R01-3da250cc76fb2fe97fc4.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261203-017-R01-3da250cc76fb2fe97fc4.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261203-018",
