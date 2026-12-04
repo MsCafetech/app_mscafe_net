@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-03",
   "language": "ja",
-  "question_count": 18,
-  "related_count": 18,
+  "question_count": 19,
+  "related_count": 19,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -450,6 +450,30 @@
             {
               "name": "厚生労働省 e-ヘルスネット「肥満と肥満症」",
               "url": "https://kennet.mhlw.go.jp/information/information/metabolic/m-05-009.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261203-019",
+      "related": [
+        {
+          "id": "20261203-019-R01",
+          "relation_type": "answer",
+          "title": "情報公開制度―国の役所の文書を見るための仕組み",
+          "description": "日本では、だれでも国の役所に、仕事で使っている文書を見せてほしいと求めることができます。たとえば、役所の人が仕事で作り、役所が仕事に使うために保管している図面も対象です。この制度には、国がどんな仕事をしているかを国民に説明できるようにする目的があります。ただし、だれの情報かが分かる個人情報など、公開されない情報もあります。",
+          "relationship": "元の問題では、報道が市民の知る権利を支えることを学びます。情報公開制度は、報道を通さず、市民が国の役所に直接、文書を見せてほしいと求められる仕組みです。",
+          "keywords": [
+            "情報公開制度",
+            "行政文書",
+            "開示請求",
+            "知る権利"
+          ],
+          "sources": [
+            {
+              "name": "総務省「情報公開法制の概要」",
+              "url": "https://www.soumu.go.jp/main_sosiki/gyoukan/kanri/jyohokokai/gaiyo.html"
             }
           ]
         }
