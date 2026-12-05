@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "language": "ja",
   "question_count": 10,
-  "related_count": 23,
+  "related_count": 24,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -163,6 +163,25 @@
             {
               "name": "Google 広告の用語集",
               "url": "https://business.google.com/jp/accelerate/announcements/ads-glossary?utm_team=twg-it&utm_theme=AI"
+            }
+          ]
+        },
+        {
+          "id": "20261204-003-R03",
+          "relation_type": "question",
+          "title": "電子メールを届けるサーバーの役割",
+          "description": "電子メールは、送る人のスマートフォンから相手のスマートフォンに直接届くわけではありません。まず、メールを取り次ぐコンピューターに送られます。このコンピューターをメールサーバーといいます。送る側のサーバーは、メールを送り先のサーバーに渡（わた）します。受け取る人は、送り先のサーバーにある自分のメール箱を開いて、届いたメールを読みます。",
+          "relationship": "メールサービスの会社が件名などを外部に送ったニュースをきっかけに、ふだんのメールのやり取りで、サービスのサーバーがどんな役割を果たすのかを学びます。",
+          "keywords": [
+            "電子メール",
+            "メールサーバー",
+            "メールボックス",
+            "メールが届く仕組み"
+          ],
+          "sources": [
+            {
+              "name": "総務省「電子メールの仕組み」",
+              "url": "https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/basic/service/04"
             }
           ]
         }
