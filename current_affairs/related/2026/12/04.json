@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "language": "ja",
   "question_count": 10,
-  "related_count": 30,
+  "related_count": 31,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -360,6 +360,31 @@
             {
               "name": "JAXA「『きぼう』日本実験棟」",
               "url": "https://humans-in-space.jaxa.jp/kibo/"
+            }
+          ]
+        },
+        {
+          "id": "20261204-005-R04",
+          "relation_type": "answer",
+          "title": "地上と宇宙（うちゅう）でくらべる水玉の形",
+          "description": "葉の上の小さな水玉は、丸く盛（も）り上がります。水の表面をできるだけ小さくしようとする力がはたらくからです。この力を表面張力といいます。地上では、水をはじく面にできた大きな水玉も、自分の重みで平たくなります。一方、重力の影響（えいきょう）が小さい宇宙船の中では、空中に浮（う）いた水がボールのような形にまとまります。",
+          "relationship": "補給機（ほきゅうき）が物資を届ける国際宇宙ステーションでも、重力の影響が小さい環境（かんきょう）を利用して、水の性質を調べる実演が行われています。",
+          "keywords": [
+            "水滴",
+            "水玉",
+            "表面張力",
+            "微小重力",
+            "国際宇宙ステーション",
+            "ISS"
+          ],
+          "sources": [
+            {
+              "name": "JAXA 宇宙教育センター「水玉実験」",
+              "url": "https://edu.jaxa.jp/materialDB/contents/material/pdf/78942.pdf"
+            },
+            {
+              "name": "NASA「STEMonstrations: Surface Tension」",
+              "url": "https://nasa.gov/stem-content/stemonstrations-surface-tension"
             }
           ]
         }
