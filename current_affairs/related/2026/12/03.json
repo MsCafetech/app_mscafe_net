@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 71,
+  "related_count": 72,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -381,6 +381,30 @@
             {
               "name": "海難審判所「海の知識・船の知識」",
               "url": "https://www.mlit.go.jp/jmat/monoshiri/houki/houkinyumon/umichisiki.htm"
+            }
+          ]
+        },
+        {
+          "id": "20261203-006-R05",
+          "relation_type": "question",
+          "title": "深くもぐるほど大きくなる水圧",
+          "description": "水がものを押（お）す力の強さを水圧といいます。海では、深くもぐるほど頭の上にある海水が多くなり、その重さで水圧が大きくなります。深い海を調べる「しんかい6500」では、人が入る部分の外がわをボールのような形にしています。球の形は、外から押される力に強いからです。",
+          "relationship": "南鳥島沖（みなみとりしまおき）の海底にあるレアアースを調べるときも、深い海では大きな水圧に耐（た）える工夫が必要です。",
+          "keywords": [
+            "水圧",
+            "深海",
+            "水深",
+            "しんかい6500",
+            "球形"
+          ],
+          "sources": [
+            {
+              "name": "海洋研究開発機構「海洋観測コラム：深さと圧力」",
+              "url": "https://www.jamstec.go.jp/j/pr/topics/column-20210428/"
+            },
+            {
+              "name": "海洋研究開発機構「有人潜水調査船『しんかい6500』」",
+              "url": "https://www.jamstec.go.jp/mare3/j/ships/deep_sea/shinkai6500.html"
             }
           ]
         }
