@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 660,
+  "count": 659,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4079,7 +4079,7 @@
       "role": "discovery",
       "category": "news",
       "title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？ - 日本経済新聞",
-      "discovery_title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？　あす午後4時から生配信",
+      "discovery_title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -4098,7 +4098,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T00:02:23+09:00",
+      "collected_at": "2026-12-06T06:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T18:02:02+09:00"
     },
@@ -14944,35 +14944,6 @@
       "first_collected_at": "2026-11-30T12:02:07+09:00"
     },
     {
-      "id": "bfa272821417a83de1ab88680e12b5c30f917499a64a181fed40455ee6a42fb0",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "シャコタン、ドリフト族…不正改造車を峠で取り締まり　神奈川県警 動画：朝日新聞",
-      "discovery_title": "シャコタン、ドリフト族…不正改造車を峠で取り締まり　神奈川県警",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVCW3HRFVCWULOB01KM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVCW3HRFVCWULOB01KM.html?iref=comtop_Movie_01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-06T00:04:33+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-06T00:04:33+09:00"
-    },
-    {
       "id": "bfa5274c54a83d9296bd9feea03e327a3f306c6e341cbf806412494bc309d97b",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -19024,12 +18995,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-05T00:03:05+09:00",
+      "collected_at": "2026-12-06T06:02:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:03:05+09:00"
     },
