@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "language": "ja",
   "question_count": 10,
-  "related_count": 32,
+  "related_count": 33,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -689,6 +689,30 @@
             {
               "name": "東京都中央卸売市場「おいしいさかなが家庭に届くまで」",
               "url": "https://www.shijou.metro.tokyo.lg.jp/general/kids/sikumi/shina/sakana"
+            }
+          ]
+        },
+        {
+          "id": "20261204-010-R04",
+          "relation_type": "question",
+          "title": "海の食物連鎖（しょくもつれんさ）とサンマのえさ",
+          "description": "海には、植物プランクトンを食べる動物プランクトンがいます。サンマは、動物プランクトンを主なえさにしています。このように、食べる・食べられる関係が、植物プランクトンから動物プランクトン、サンマへとつながることを、食物連鎖といいます。",
+          "relationship": "サンマが南へ移動するときに通る海流から目を転じて、今度はサンマが海で何を食べているかに注目します。",
+          "keywords": [
+            "サンマ",
+            "えさ",
+            "食物連鎖",
+            "植物プランクトン",
+            "動物プランクトン"
+          ],
+          "sources": [
+            {
+              "name": "令和4年度 国際漁業資源の現況「サンマ 北太平洋」",
+              "url": "https://kokushi.fra.go.jp/R04/R04_81_SAP.pdf"
+            },
+            {
+              "name": "東京大学 大気海洋研究所 国際沿岸海洋研究センター",
+              "url": "https://www.icrc.aori.u-tokyo.ac.jp/teams/whats-happening/interviews/009/"
             }
           ]
         }
