@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 74,
+  "related_count": 75,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -1176,6 +1176,26 @@
             {
               "name": "国土交通省「地下水利用の現状」",
               "url": "https://www.mlit.go.jp/mizukokudo/mizsei/mizukokudo_mizsei_tk1_000062.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-014-R05",
+          "relation_type": "answer",
+          "title": "同じ場所で土地の高さを測る",
+          "description": "愛知県では、高さを調べるための目印を各地に置いています。この目印を水準点といいます。同じ水準点の高さをくり返し測り、前に測った高さと比べると、地面がどれだけ高くなったり低くなったりしたかが分かります。",
+          "relationship": "元の問題に出てきた地盤沈下（じばんちんか）で、地面がどれだけ低くなったかを調べる方法です。",
+          "keywords": [
+            "水準点",
+            "水準測量",
+            "地盤沈下",
+            "土地の高さ",
+            "愛知県"
+          ],
+          "sources": [
+            {
+              "name": "愛知県「愛知県水準測量調査結果」",
+              "url": "https://www.pref.aichi.jp/soshiki/mizutaiki/0000068670.html"
             }
           ]
         }
