@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 657,
+  "count": 658,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -10162,12 +10162,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-04T12:01:46+09:00",
+      "collected_at": "2026-12-05T18:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T12:01:46+09:00"
     },
@@ -15673,6 +15673,37 @@
       "collected_at": "2026-11-29T12:33:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:34+09:00"
+    },
+    {
+      "id": "cb566a396a5b22f60a9b6fe52e82f67a60e9a0ffee97fc247289c3b64c45c739",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "沖縄インフルエンザ　2週連続で増加　注意報基準に迫る 05時00分 琉球新報",
+      "discovery_title": "沖縄インフルエンザ　2週連続で増加　注意報基準に迫る 05時00分 琉球新報",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.47news.jp/15333941.html",
+      "discovered_url": "https://www.47news.jp/15333941.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-05T18:03:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-05T18:03:57+09:00"
     },
     {
       "id": "cc649e52bf9464ebca32d13c4538b1e2af1a9580c37e264f78948887aa47d738",
