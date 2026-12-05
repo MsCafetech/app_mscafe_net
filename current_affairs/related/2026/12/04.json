@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 25,
+  "question_count": 9,
+  "related_count": 26,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -554,6 +554,31 @@
             {
               "name": "気象庁「地震一口メモ No.218 津波のしくみと特徴」",
               "url": "https://www.data.jma.go.jp/osaka/jishinkazan/hitokuchi/218_HowTsunamiOccur_202307.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-013",
+      "related": [
+        {
+          "id": "20261204-013-R01",
+          "relation_type": "question",
+          "title": "共同声明とは何か",
+          "description": "共同声明とは、二つ以上の国などが、共通の考えやこれからの方針を、一つの文書にまとめて発表するものです。たとえば、フランスとデンマークはパリで首脳会談を開き、ヨーロッパの安全を守るという共通の目標と、核抑止（かくよくし）の分野で協力を強める方針を、共同声明で示しました。",
+          "relationship": "元問題ではNATO（ナトー）の集団防衛の仕組みを学びます。この記事では、ニュースに出てきた共同声明を例に、国どうしが共通の目標や方針をどう公に伝えるかを学びます。",
+          "keywords": [
+            "共同声明",
+            "首脳会談",
+            "外交",
+            "フランス",
+            "デンマーク"
+          ],
+          "sources": [
+            {
+              "name": "ABEMA NEWS（テレビ朝日）",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000552692.html"
             }
           ]
         }
