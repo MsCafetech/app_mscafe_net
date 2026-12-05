@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "count": 900,
+  "count": 903,
   "articles": [
     {
       "id": "00c635a121b76a1cf38546978f2ffd30d30c8edad439b437168f6a18aba70d02",
@@ -4771,7 +4771,7 @@
       "publication_day": "2026-12-03",
       "updated_at": "2026-12-01T18:21:23+09:00",
       "url": "https://www.asahi.com/articles/ASVD12TC9VD1UCVL02NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD12TC9VD1UCVL02NM.html?iref=comtop_IgoShougi_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD12TC9VD1UCVL02NM.html?iref=comtop_IgoShougi_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4782,7 +4782,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-05T00:03:08+09:00",
+      "collected_at": "2026-12-05T12:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:03:08+09:00"
     },
@@ -9726,6 +9726,34 @@
       "first_collected_at": "2026-12-04T00:02:10+09:00"
     },
     {
+      "id": "675e5c4434daded0de038345f48688829c41ab2304b5169252b61fe266891828",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "失業後の再就職、早期なら手当増　人材活用狙い法改正へ、厚労省",
+      "discovery_title": "失業後の再就職、早期なら手当増　人材活用狙い法改正へ、厚労省 12月03日 共同通信",
+      "published_at": "2026-12-03T17:09:20+09:00",
+      "publication_day": "2026-12-03",
+      "updated_at": "2026-12-04T10:45:24+09:00",
+      "url": "https://www.47news.jp/15325482.html",
+      "discovered_url": "https://www.47news.jp/15325482.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-05T12:03:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-05T12:03:50+09:00"
+    },
+    {
       "id": "6772e7f60eb3c8a1f2d57d6ac5fdc2e8e517aff5ae15a3ccc0b281e4220944dc",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -10366,6 +10394,34 @@
       "collected_at": "2026-12-04T00:02:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:02:12+09:00"
+    },
+    {
+      "id": "6e8acd574c009f437e407a1657911a1a040c40782f1f53fdaa6aa5f68b8ec2cf",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「中野サンプラザ」跡地再開発ビル、住宅とホテル必須とせず…建設費上昇を踏まえ区が新たな計画素案",
+      "discovery_title": "「中野サンプラザ」跡地再開発ビル、住宅とホテル必須とせず…建設費上昇を踏まえ区が新たな計画素案",
+      "published_at": "2026-12-03T17:38:00+09:00",
+      "publication_day": "2026-12-03",
+      "updated_at": "2026-12-03T17:40:47+09:00",
+      "url": "https://www.yomiuri.co.jp/national/20261203-GYT1T00086/",
+      "discovered_url": "https://www.yomiuri.co.jp/national/20261203-GYT1T00086/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-05T12:01:31+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-05T12:01:31+09:00"
     },
     {
       "id": "6ef367e3b1a14712d35e114b753b4083ca879f2d09ddeeb754facb73cf3b00c5",
@@ -16836,7 +16892,7 @@
       "publication_day": "2026-12-03",
       "updated_at": "2026-12-02T18:12:13+09:00",
       "url": "https://www.asahi.com/articles/ASVD21CKJVD2UCVL04ZM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD21CKJVD2UCVL04ZM.html?iref=comtop_IgoShougi_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD21CKJVD2UCVL04ZM.html?iref=comtop_IgoShougi_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16847,7 +16903,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-05T00:03:06+09:00",
+      "collected_at": "2026-12-05T12:03:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:03:06+09:00"
     },
@@ -17366,7 +17422,7 @@
       "role": "discovery",
       "category": "news",
       "title": "運転講習中の女性にわいせつ疑い　ドライビングスクール代表逮捕 - 毎日新聞",
-      "discovery_title": "2 運転講習中の女性にわいせつ疑い　ドライビングスクール代表逮捕 12/3 15:37",
+      "discovery_title": "3 運転講習中の女性にわいせつ疑い　ドライビングスクール代表逮捕 12/3 15:37",
       "published_at": "2026-12-03T15:37:15+09:00",
       "publication_day": "2026-12-03",
       "updated_at": "2026-12-03T15:37:23+09:00",
@@ -17382,7 +17438,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-05T00:02:01+09:00",
+      "collected_at": "2026-12-05T12:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:01:45+09:00"
     },
@@ -25093,6 +25149,34 @@
       "collected_at": "2026-12-04T06:04:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:05:10+09:00"
+    },
+    {
+      "id": "fe60cd0ded78daf1b0946c6b68569d6c5ac29578058e93f16290a054a266a9a8",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ノーベル賞受賞者・大村智さん　研究へ向かわせた書道の魅力とは - 毎日新聞",
+      "discovery_title": "ノーベル賞受賞者・大村智さん　研究へ向かわせた書道の魅力とは 12/3 10:00 インタビュー",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "publication_day": "2026-12-03",
+      "updated_at": "2026-12-03T10:00:13+09:00",
+      "url": "https://mainichi.jp/articles/20261201/k00/00m/040/256000c",
+      "discovered_url": "https://mainichi.jp/articles/20261201/k00/00m/040/256000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-05T12:02:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-05T12:02:53+09:00"
     },
     {
       "id": "fea9bc74559bbefcc7e5d69d0a0cecf7c199a3d5dc97d02b552ddbeb4890a240",
