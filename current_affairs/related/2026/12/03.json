@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "language": "ja",
   "question_count": 20,
-  "related_count": 73,
+  "related_count": 74,
   "questions": [
     {
       "question_id": "20261203-002",
@@ -1071,6 +1071,26 @@
             {
               "name": "自動車技術総合機構「継続検査の流れ 第2ブロック」",
               "url": "https://www.naltec.go.jp/business/inspection/howto/flow/carryingout/block2.html"
+            }
+          ]
+        },
+        {
+          "id": "20261203-013-R05",
+          "relation_type": "question",
+          "title": "雨の日はなぜ車が止まりにくいのか",
+          "description": "車がブレーキをかけて止まるときには、タイヤと道路の間にはたらく摩擦（まさつ）が車の動きを弱めます。道路が雨でぬれると、タイヤがすべりやすくなり、車を止める力が弱くなります。そのため、同じ速さでブレーキをかけても、道路がかわいているときより、止まるまでに進む距離（きょり）が長くなりやすいのです。",
+          "relationship": "自動運転の車も、道路の状態に合わせて安全に止まる必要があります。雨の日を例に、道路の状態が車の止まりやすさにどう関わるかを学びます。",
+          "keywords": [
+            "雨",
+            "タイヤ",
+            "路面",
+            "摩擦",
+            "制動距離"
+          ],
+          "sources": [
+            {
+              "name": "阪神高速道路「あんぜん走行ナビ」",
+              "url": "https://www.hanshin-exp.co.jp/drivers/driver/column/column04.html"
             }
           ]
         }
