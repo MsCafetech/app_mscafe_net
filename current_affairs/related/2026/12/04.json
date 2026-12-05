@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 24,
+  "question_count": 8,
+  "related_count": 25,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -531,6 +531,29 @@
             {
               "name": "環境省「放射線と放射能の単位」",
               "url": "https://www.env.go.jp/chemi/rhm/current/01-01-03.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261204-011",
+      "related": [
+        {
+          "id": "20261204-011-R01",
+          "relation_type": "answer",
+          "title": "津波（つなみ）は深い海ほど速く進む",
+          "description": "津波が進む速さは、海面から海底までの深さによって変わります。深い海では速く進み、岸に近づいて海が浅くなると、進む速さはおそくなります。",
+          "relationship": "元の問題では津波で海水のどの部分が動くかを学び、ここでは波が岸へ向かうとき、海の深さによって速さがどう変わるかを学びます。",
+          "keywords": [
+            "津波",
+            "水深",
+            "波の速さ"
+          ],
+          "sources": [
+            {
+              "name": "気象庁「地震一口メモ No.218 津波のしくみと特徴」",
+              "url": "https://www.data.jma.go.jp/osaka/jishinkazan/hitokuchi/218_HowTsunamiOccur_202307.pdf"
             }
           ]
         }
