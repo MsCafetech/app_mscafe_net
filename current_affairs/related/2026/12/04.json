@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "language": "ja",
   "question_count": 10,
-  "related_count": 28,
+  "related_count": 29,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -182,6 +182,29 @@
             {
               "name": "総務省「電子メールの仕組み」",
               "url": "https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/basic/service/04"
+            }
+          ]
+        },
+        {
+          "id": "20261204-003-R04",
+          "relation_type": "answer",
+          "title": "日本国憲法が保障する基本的人権",
+          "description": "日本国憲法は、人が生活するうえで大切な権利を「基本的人権」として守っています。たとえば、教育を受ける権利です。この権利を保障するとは、学んでよいと認めるだけでなく、国が学べる仕組みを整えることも求められるということです。その一つとして、憲法は義務教育の授業料を取らないと定めています。",
+          "relationship": "メールのやり取りに関する情報を守る「通信の秘密」を入り口に、今度は教育を例に、憲法が権利を保障するとはどういうことかを学びます。",
+          "keywords": [
+            "日本国憲法",
+            "基本的人権",
+            "教育を受ける権利",
+            "義務教育の無償"
+          ],
+          "sources": [
+            {
+              "name": "NHK for School「基本的人権」",
+              "url": "https://edu.web.nhk/school/watch/clip/?das_id=D0005311243_00000"
+            },
+            {
+              "name": "衆議院憲法調査会事務局「教育を受ける権利に関する基礎的資料」",
+              "url": "https://www.shugiin.go.jp/internet/itdb_kenpou.nsf/html/kenpou/chosa/shukenshi015.pdf/$File/shukenshi015.pdf"
             }
           ]
         }
