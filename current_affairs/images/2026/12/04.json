@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-04",
   "language": "ja",
-  "question_count": 8,
+  "question_count": 9,
   "related_count": 23,
-  "image_count": 31,
+  "image_count": 32,
   "questions": [
     {
       "question_id": "20261204-001",
@@ -571,6 +571,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261204-011-0cea4df9df0bd25f8c6d.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261204-011-0cea4df9df0bd25f8c6d.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261204-012",
+      "images": [
+        {
+          "id": "20261204-012-I01",
+          "type": "illustration",
+          "title": "サーバーと半導体、上向きの矢印",
+          "caption": "AI関連投資や半導体取引が経済成長を後押しするという見通しを表した、AI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261204-012-25e9f2e443e4f08c4cde.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261204-012-25e9f2e443e4f08c4cde.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
