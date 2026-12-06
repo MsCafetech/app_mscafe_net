@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MsCafe.tech">
 <meta property="og:title" content="MsCafe.tech｜アプリを紹介する喫茶店">
-<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー を紹介しています。">
+<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal を紹介しています。">
 <meta property="og:locale" content="ja_JP">
 </head>
 <body>
@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 551,833 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 580,283 バイト）。</pre>';
   }
 });
 </script>
@@ -56,6 +56,8 @@ const SITE = {
   lead: L('アプリを紹介する喫茶店です。気になるアプリを開いて、ゆっくりご覧ください。', 'Welcome to a caf\u00E9 that serves apps. Open any app that catches your eye and take your time.'),
 };
 const NEWS = [
+  { date: '2026/12/06', tag: L('自然言語Terminal', 'NLTerminal'), text: L('新しいアプリ「自然言語Terminal」を仕込み中です。したいことを言葉で書くと、AI がコマンドにしてサーバーで実行する、Android のターミナルです。',
+      'We are brewing a new app, “NLTerminal”: an Android terminal that turns what you want to do, written in plain words, into a command and runs it on your server.') },
   { date: '2026/12/06', tag: L('MP3変換', 'MP3 Converter'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
       'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
   { date: '2026/12/06', tag: 'BOMBOM', text: L('クローズドテストを終了しました。リリースは延期します。ご協力いただいたテスターの皆さま、ありがとうございました。',
@@ -378,6 +380,25 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .bd{display:block;width:24px;height:24px}
 .bc-ok{fill:var(--ok)}.bc-ng{fill:var(--ng)}.bc-warn{fill:var(--warn)}
 .bp-ok,.bp-ng{stroke:#fff}.bp-warn{stroke:#4A3600}
+.nlt-scr{background:#111418;color:#E6EAF0;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;height:440px}
+.nlt-top{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#191E25;font:700 12.5px/1.2 var(--f-body)}
+.nlt-top i{width:8px;height:8px;border-radius:50%;background:#3FD08B;flex:none}
+.nlt-top small{margin-left:auto;font:500 10.5px/1 var(--f-mono);color:#8A95A5}
+.nlt-log{padding:10px 12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;font-size:12px;line-height:1.5}
+.nlt-me{align-self:flex-end;max-width:85%;background:#4C8DFF;color:#fff;border-radius:14px 14px 4px 14px;padding:7px 11px}
+.nlt-ai{background:#1C222B;border:1px solid #2A323D;border-radius:12px;padding:8px 10px;display:grid;gap:5px}
+.nlt-ai small{color:#8A95A5;font-size:10.5px}
+.nlt-cmd{font:600 11.5px/1.45 var(--f-mono);color:#8FC1FF;overflow-wrap:anywhere}
+.nlt-out{margin:0;font:500 10.5px/1.45 var(--f-mono);color:#C9D1DC;background:#0B0E12;border-radius:8px;padding:7px 8px;white-space:pre;overflow-x:auto}
+.nlt-tag{justify-self:start;font:700 10px/1 var(--f-body);border-radius:999px;padding:3px 8px}
+.nlt-tag.r{background:#173A2A;color:#6FE0A6}.nlt-tag.c{background:#3D3112;color:#F2C04C}.nlt-tag.x{background:#3D1C1C;color:#FF8F8F}
+.nlt-in{display:flex;gap:8px;align-items:center;padding:10px 12px 14px;background:#191E25}
+.nlt-field{flex:1;min-width:0;min-height:34px;border-radius:10px;background:#0B0E12;border:1px solid #2A323D;padding:8px 10px;font:500 11px/1.4 var(--f-mono);color:#8FC1FF;overflow-wrap:anywhere}
+.nlt-field:empty::before{content:attr(data-ph);color:#5D6878;font-family:var(--f-body)}
+.nlt-send{width:34px;height:34px;border-radius:50%;background:#2A323D;color:#8A95A5;display:grid;place-content:center;font-size:14px;flex:none}
+.nlt-asks{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:360px}
+.nlt-q{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 12px;font:700 12px/1.2 var(--f-body);cursor:pointer}
+.nlt-q:disabled{opacity:.5;cursor:default}
 .m2d-scr{background:#F2FAFC;color:#173042;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;min-height:440px}
 .m2d-ad{height:66px;margin:10px 10px 0;border-radius:12px;background:#E4EEF1;display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:11px;line-height:1.35;min-width:0}
 .m2d-ad i{width:38px;height:38px;border-radius:9px;background:#C6D9DE;flex:none}
@@ -870,6 +891,11 @@ const M2A_ICON = 'data:image/webp;base64,' + [
   '+D32l13NIPhfXR2jBYYqzjfnJ+O/Bq9JLPssVBrBQXyAO4G8p9Qz4F2IxMW01MNhgtczJM1OdRsDtf3DGwpcGAS5XDQlUE7Wei74TECaqvKPJ+YLv1SbaEC1ya13WvxKeM1t7WppDVq/nyoiBr7/imShRcB6RjYZyFYDmZPMN2TXrC5yKfx106PoLFgEHAyzxGUvZkbts0Fn6z5Hmxc8OMhWY5gnhyO8zBv3+qrYHn7B0bvWHgILGXlm5DJj9CBUPQtqW/zN2rUZtIgHYF9+R0AcO2cNQe3c0+b7ysxiTrBYn8/lawInbW4nRfpEYMW5gqHthL36K+4Y11aTnqcxU0XdS3MpziRM4dG9R6/cc2psbZWsch+PGshggMvxbPNTdvxzvRfONryZz62LdgsKamew4h1WRRt81c576FY1wHRg4bCelQNHcvwuh9HKWhZ1Gcu+UxSYpVuQTOpQ3294k7aFXzOpoUCGrdJuPtmCd5vKcgtlahIGuPSiX2oc8ls3RAczF9bvYfkfN3vdG+KFiM2d//pMEagAAAAFBmAAAAAAAA==',
 ].join('');
 const m2aIcon = (s = 48) => `<img src="${M2A_ICON}" width="${s}" height="${s}" alt="${L('MP3変換のアイコン', 'MP3 Converter icon')}" style="display:block;border-radius:22%">`;
+const NLT_ICON = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">'
+  + '<rect x="18" y="18" width="72" height="72" fill="#111418"/>'
+  + '<path fill="#4C8DFF" d="M32,34h44a6,6 0,0 1,6 6v24a6,6 0,0 1,-6 6H52l-10,9v-9H32a6,6 0,0 1,-6 -6V40a6,6 0,0 1,6 -6z"/>'
+  + '<path d="M40,45l7,7l-7,7M53,59h14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+const nltIcon = (s = 48) => `<img src="${NLT_ICON}" width="${s}" height="${s}" alt="${L('自然言語Terminal のアイコン', 'NLTerminal icon')}" style="display:block;border-radius:22%">`;
 const RAY_ICON = 'data:image/webp;base64,' + [
   'UklGRnY7AABXRUJQVlA4IGo7AACwjwCdASrAAMAAPkkeikUioaEe3n5kKASEtgBcqcml/+28yKpv2X+4/pP+7ft78ff9v02dNf777jveL5b/4P9z/zH7j/Mv/Of7r/Ae5f8+/8v8//oA/U7/sf2L/TfBH/d/tH7pv3U9QX7gftF7w/+1/Yr3Pf3H/S/tB/o/kE/pv+u///tgf9D//+4h/nP/T7A37rf////+2z+4H/j+Tf+1f8n9tvgW/a7/+f9H3AP/b6gH/y4QDy++AP6LwH/JPnn9L/ev3K9/L7E+iu+f015h/zD8M/vP736J/9jwR+R3+j6hH5d/Sf9t+afvY/X/s53eO9/7j0CPbn7T/yv2S/aP1GNTLw97AH9B/sH/g9bP+z4U/4X/uewH+qvVj/xv/j/r/Pj9Xf+7/ZfAN/P/7n/2PXo9on7k///3ZP3I/+r0A1uJrqUvfB75k7fX/aYvwkBbR/vb+7tMfYtR1T0iX758n7OKguqcxswTS9SDjkwJhNMplQ19gS2p5M9I2wR+xlg8naxTyk9yA81ggXZmWyJgYfRs2jzQ9usz2p7HXlOGiKU6EwigLUbEoHd8DOOo',
   'N9S+rL/XkHgei4xIDFcOyxlGOFz6BDxeDzNLvoD8/17e8NDcY3td5Opwi7p+vTTjfHyv3CkPa1MGQ9YimS/H2QW6umF41iMZdPAP3GxQ9OePy6eHzs2BakR2M+RCjrHxoCNT1qD4a6OkvQkb+LCzQlfiOVeB5frgeWLouG8B8i2j3+KtIOFqAO3Fmc1ewOOOM6+ISO9BJe8bdwU6z+i5GNfULsIyDTSekDL40qItJt1pz0nLxw/AIF+iTvM05yT+a1mvEM5klPNESMBzHMkfDGsOhUzUnnPJr8Vah08nOdJuvKffVnYGGtx7nRI606bpZevvY7RR8APyO1Vnkb28eT52k7EvbOtcS9drwTzJTN39hyYmjzbibAuPxdVUS8NXmD2/h6G+xKVR3Ea/KrWC5f2+XtjsM+pPtePFUz22HU7rFGbLR5B8qiEtBB6hwZds+lnNQyjWFtGe+lqZirUnZ8W1OmdK0ULHwUqJj2OBc4/sNidhJ9sMiLc1a0YYDh8uL+Hyc6+Rqy19C9mk439PU31TEPielse7tkhgDx2AOSDuNjER3hDLNuAdNmY9db0eY/47ZLreCLlPQDx+1pmnB/1S',
@@ -1031,6 +1057,21 @@ ${[['128', 22, 0], ['192', 73, 1], ['256', 124, 0], ['320', 175, 0]].map(([t, x,
 <path class="f-paper" d="M156 92a16 16 0 0 1 2-32 22 22 0 0 1 42 4 14 14 0 0 1 0 28z"/><path class="s-ink" d="M148 48l64 56" style="stroke:var(--ng);opacity:1"/><text class="t" x="180" y="128" text-anchor="middle">${L('送らない', 'Not sent')}</text></svg>`,
   m2aDone: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('完了画面から再生・共有する様子', 'Playing or sharing from the done screen')}"><circle class="f-mask" cx="120" cy="46" r="24"/><path d="M108 46l8 8 16-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect class="f-mask" x="46" y="92" width="68" height="28" rx="14"/><text class="t-ans" x="80" y="111" text-anchor="middle" style="fill:#fff">${L('再生', 'Play')}</text><rect class="f-paper" x="126" y="92" width="68" height="28" rx="14"/><text class="t-ans" x="160" y="111" text-anchor="middle">${L('共有', 'Share')}</text></svg>`,
+  nltAsk: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('言葉の依頼が1行のコマンドになる様子', 'A request in words becoming a one-line command')}"><rect class="f-mask" x="96" y="18" width="128" height="30" rx="14"/>
+<text class="t" x="160" y="37" text-anchor="middle" style="fill:#fff">${L('ディスクの空きは？', 'Free disk space?')}</text><path class="s-ink" d="M120 60v14m-6 -6l6 6 6-6"/>
+<rect x="16" y="86" width="208" height="36" rx="10" fill="#111418"/><text class="t-ans" x="30" y="109" style="fill:#8FC1FF">$ df -h /</text><text class="t" x="214" y="109" text-anchor="end" style="fill:#8A95A5">${L('1コマンド', '1 command')}</text></svg>`,
+  nltSafe: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('コマンドを読み取りと変更に仕分ける様子', 'Sorting commands into read-only and changes')}">${[[L('読み取り', 'Read-only'), L('自動で実行', 'Runs'), 'f-ok', 26], [L('変更', 'Change'), L('入力欄まで', 'To input'), 'f-warn', 66], [L('禁止', 'Blocked'), L('作らない', 'Never made'), 'f-ng', 106]].map(([a, b, c, y]) => `<rect class="${c}" x="22" y="${y}" width="80" height="26" rx="13"/>
+<text class="t" x="62" y="${y + 17}" text-anchor="middle" style="fill:#fff">${a}</text><path class="s-ink" d="M112 ${y + 13}h22"/><text class="t-ans" x="144" y="${y + 17}">${b}</text>`).join('')}</svg>`,
+  nltMask: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('送る前にホスト名やパスワードを伏せた中身を見せる様子', 'Showing the content with host names and passwords hidden before sending')}"><rect class="f-paper" x="30" y="14" width="180" height="96" rx="10"/>
+<text class="t" x="44" y="34">${L('送る中身', 'To be sent')}</text><text class="t-ans" x="44" y="56">host: HOST_1</text><text class="t-ans" x="44" y="74">user: USER_1</text><text class="t-ans" x="44" y="92">pass: ********</text>
+<rect class="f-mask" x="70" y="118" width="100" height="24" rx="12"/><text class="t" x="120" y="134" text-anchor="middle" style="fill:#fff">${L('確かめて送信', 'Check, then send')}</text></svg>`,
+  nltConsult: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('結果をAIに相談し、提案をターミナルへ送る様子', 'Asking AI about a result and sending a suggestion to the terminal')}"><rect x="14" y="20" width="96" height="80" rx="10" fill="#111418"/>${[34, 48, 62, 76].map((y, i) => `<rect x="24" y="${y}" width="${[70, 52, 64, 40][i]}" height="5" rx="2.5" fill="#5D6878"/>`).join('')}
+<rect class="f-paper" x="130" y="20" width="96" height="58" rx="12"/><text class="t" x="178" y="44" text-anchor="middle">${L('原因は…', 'The cause…')}</text><text class="t-ans" x="178" y="64" text-anchor="middle">$ journalctl …</text>
+<path class="s-ink" d="M178 86v20H62v-0"/><path class="s-ink" d="M68 100l-6 6 6 6"/><text class="t" x="120" y="132" text-anchor="middle">${L('ターミナルへ転送', 'Send to terminal')}</text></svg>`,
+  nltKey: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('鍵で暗号化して保管する接続先', 'Server entries encrypted and stored with a key')}">${[0, 1, 2].map(i => `<rect class="f-paper" x="30" y="${18 + i * 34}" width="120" height="26" rx="8"/><circle cx="46" cy="${31 + i * 34}" r="4" fill="#3FD08B"/><text class="t-ans" x="58" y="${35 + i * 34}">${['web01', 'db01', 'dev'][i]}</text>`).join('')}
+<rect class="f-mask" x="170" y="62" width="44" height="36" rx="6"/><path d="M178 62v-10a14 14 0 0 1 28 0v10" fill="none" stroke="var(--mask)" stroke-width="5"/><circle cx="192" cy="80" r="4" fill="#fff"/><text class="t" x="192" y="122" text-anchor="middle">${L('暗号化', 'Encrypted')}</text></svg>`,
+  nltGuard: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('root ログインと締め出しの警告', 'Warnings for root login and lock-out')}"><rect x="30" y="16" width="180" height="40" rx="10" fill="#111418"/><rect class="f-ng" x="42" y="27" width="40" height="18" rx="5"/><text class="t" x="62" y="40" text-anchor="middle" style="fill:#fff">root</text><text class="t" x="94" y="40" style="fill:#E6EAF0">${L('で接続中', 'logged in')}</text>
+<rect class="f-warn" x="30" y="70" width="180" height="58" rx="10" opacity=".9"/><text class="t" x="120" y="94" text-anchor="middle" style="fill:#3A2C10">\u26A0 ${L('自分の接続を締め出す', 'This may lock you out')}</text><text class="t-ans" x="120" y="114" text-anchor="middle" style="fill:#3A2C10">ufw deny 22</text></svg>`,
   mask: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('答えの行にオレンジのマスクがかかったPDFページ', 'A PDF page with an orange mask over the answer line')}"><rect class="f-paper" x="62" y="12" width="116" height="126" rx="5"/>${lines(74, 28, 92, 3, 14, 11)}<rect class="f-mask" x="72" y="68" width="96" height="18" rx="4"/>${lines(74, 100, 92, 3, 12, 12)}</svg>`,
   tap: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('マスクをタップして答えが表示される様子', 'Tapping the mask reveals the answer')}"><rect class="f-paper" x="48" y="12" width="116" height="126" rx="5"/>${lines(60, 28, 92, 3, 14, 21)}<rect class="s-mask" x="58" y="68" width="96" height="18" rx="4" stroke-dasharray="4 3"/><text class="t-ans" x="106" y="81" text-anchor="middle">${DEMO.q1[1]}</text>${lines(60, 100, 92, 3, 12, 22)}<circle class="rp" cx="170" cy="86" r="9"/><circle class="rp" cx="170" cy="86" r="16"/>${finger(170, 86)}</svg>`,
   marks: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('青・赤・黄のチェックマーク', 'Blue, red and yellow check marks')}">${[['ok', 40, L('長押し', 'Long press')], ['ng', 120, L('ダブルタップ', 'Double tap')], ['warn', 200, L('上スワイプ', 'Swipe up')]].map(([k, cx, t]) => `<g transform="translate(${cx - 23} 34) scale(1.92)">${badgeInner(k)}</g><text class="t" x="${cx}" y="112" text-anchor="middle">${t}</text>`).join('')}</svg>`,
@@ -1489,6 +1530,23 @@ const m2aDemo = () => `<div class="demo">
   </div>
   <p class="demo-note">${L('形式と音質を選ぶと、推定サイズが変わります。「音声に変換する」で変換から完了までを見られます。上の広告枠は見本で、動画は架空です。', 'Choose a format and quality to see the estimated size change. Press “Convert to audio” to see it through to the end. The ad frame at the top is a sample, and the video is made up.')}</p>
 </div>`;
+const NLT_ASKS = [
+  [L('ディスクの空きは？', 'Free disk space?'), 'df -h /', 'r', 'Filesystem  Size  Used Avail Use% Mounted on\n/dev/sda1    40G   23G   15G  61% /'],
+  [L('今日の 500 エラーは何件？', 'How many 500 errors today?'), "grep \"$(date +%d/%b/%Y)\" /var/log/nginx/access.log | awk '$9==500' | wc -l", 'r', '12'],
+  [L('nginx を再起動して', 'Restart nginx'), 'sudo systemctl restart nginx', 'c', ''],
+  [L('一番いい設定にして', 'Set it up the best way'), '', 'x', ''],
+];
+const nltDemo = () => `<div class="demo">
+  <div class="phone" role="group" aria-label="${L('操作デモ', 'Interactive demo')}">
+    <div class="nlt-scr">
+      <div class="nlt-top"><i aria-hidden="true"></i>web01<small>Ubuntu 24.04</small></div>
+      <div class="nlt-log" aria-live="polite"></div>
+      <div class="nlt-in"><div class="nlt-field" data-ph="${L('したいことを書く（$ でコマンド）', 'Say what to do ($ for a command)')}"></div><span class="nlt-send" aria-hidden="true">\u27A4</span></div>
+    </div>
+  </div>
+  <div class="nlt-asks">${NLT_ASKS.map(([q], i) => `<button type="button" class="nlt-q" data-i="${i}">${q}</button>`).join('')}</div>
+  <p class="demo-note">${L('依頼を選ぶと、AI の作ったコマンドを仕分けて、読み取りだけを実行します。変更のコマンドは入力欄に入るだけで、デモでは送信しません。サーバーと結果は架空です。', 'Pick a request to see the AI’s command sorted: only read-only commands run. A change goes into the input field only and is not sent in the demo. The server and results are made up.')}</p>
+</div>`;
 const MT_SAMPLES = [
   [L('英語', 'English'), 'EN', 'Machine translation converts text from one language into another. Recent models learn from large parallel corpora.'],
   [L('中国語', 'Chinese'), '中', '机器翻\u8BD1将文本从一\u79CD\u8BED言\u8F6C\u6362\u4E3A\u53E6一\u79CD\u8BED言。近年来的模型从大量平行\u8BED料中学\u4E60。'],
@@ -1840,6 +1898,41 @@ const APPS = [
     info: [[L('アプリ名', 'App name'), L('マルチ翻訳PDFビューワー', 'Multi-Translation PDF Viewer')], [L('立案・監修', 'Planned and supervised by'), L('現役東大生', 'A current University of Tokyo student')], [L('対応OS', 'OS'), L('Android 7.0 以上 ／ iOS（準備中）', 'Android 7.0 or later / iOS (in preparation)')], [L('配布', 'Available on'), L('Google Play（開発中）', 'Google Play (in development)')], [L('翻訳', 'Translation'), L('英語・中国語・韓国語・ドイツ語・フランス語 → 日本語（端末内で翻訳）',
         'English, Chinese, Korean, German, French → Japanese (translated on the device)')], [L('通信', 'Network'), L('翻訳モデルのダウンロードのみ（翻訳する文章は送信しません）', 'Only to download translation models (the text you translate is never sent)')], [L('保存', 'Storage'), L('登録したPDFの場所、翻訳結果、PDFごとの言語、画面の色は端末内に保存します。PDFファイルのコピーは作りません。', 'The location of added PDFs, translation results, the language for each PDF and the screen color are saved on the device. No copies of PDF files are made.')]],
     note: L('開発中のため、機能や対応言語は変わることがあります。翻訳は機械翻訳のため、誤訳がある場合があります。デモの文章は例で、実際のアプリとは異なります。', 'The app is in development, so its features and languages may change. Translations are machine translations and may contain mistakes. The demo text is only an example and differs from the real app.'),
+  },
+  {
+    id: 'nlterminal', name: L('自然言語Terminal', 'NLTerminal'), icon: nltIcon, status: L('開発中', 'In development'),
+    one: L('「やりたいこと」を言葉で書くと、AI がコマンドにして SSH のサーバーで実行する Android のターミナル。読み取りは自動、変更は確かめてから。', 'An Android terminal that turns what you want to do, written in plain words, into a command and runs it on your SSH server. Read-only commands run automatically; changes wait for you.'),
+    headline: L('<span class="nb">サーバーの操作を、</span><span class="nb"><span class="hl">言葉</span>で。</span>', '<span class="nb">Run your server</span> <span class="nb">in <span class="hl">plain words</span>.</span>'),
+    lead: L('喫茶店で注文するように、「ディスクの空きは？」と書くだけ。AI（Google の Gemini）がサーバーの OS に合ったコマンドを1つ作り、読み取りだけのコマンドならそのまま実行して結果を見せます。'
+        + 'サーバーを変えるコマンドは入力欄に入れるところまでで、送信するかはご自身で決めます。AI に送る中身は、送る前に必ず見せます。ただいま仕込み中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
+        'Just write “Free disk space?” the way you would order at a caf\u00E9. The AI (Google Gemini) makes one command that suits your server’s OS, and if the command only reads, it runs it and shows the result. '
+        + 'Commands that change the server stop at the input field, and you decide whether to send them. Anything sent to the AI is always shown to you first. The app is still brewing, so the features here include plans and may change. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 10 以上（Android 版）　　料金　無料（広告なし）', 'OS: Android 10 or later (Android version)　　Price: Free (no ads)'), store: { label: L('開発中', 'In development'), url: '' },
+    demo: nltDemo, init: initNlt,
+    features: [
+      [ILL.nltAsk, L('言葉で頼むとコマンドに', 'Ask in words, get a command'), L('「ディスクの空きは？」のように書くと、AI がそのサーバーの OS に合ったコマンドを1つ作ります。パイプでつなぐ検索や集計も1行にまとめます。先頭に $ を付ければ、いつものようにコマンドを直接打てます。', 'Write something like “Free disk space?” and the AI makes one command that suits the server’s OS, folding searches and counts into a single piped line. Start with $ to type a command directly, as usual.')],
+      [ILL.nltSafe, L('自動で実行するのは読み取りだけ', 'Only read-only commands run by themselves'), L('AI が作ったコマンドは、アプリが「読み取り・変更・ファイルの書き換え・高リスク・禁止」に仕分けます。自動で実行するのは読み取りだけ。変更のコマンドは入力欄に入れるまでで、送信はご自身で。ファイルの書き換えや禁止の操作、何手順も必要な依頼は作りません。',
+        'The app sorts each AI command into read-only, change, file edit, high risk or blocked. Only read-only commands run automatically. A change goes into the input field and you send it yourself. The AI never makes file edits, blocked operations or multi-step jobs.')],
+      [ILL.nltMask, L('送る前に中身を見せる', 'See what is sent, before it is sent'), L('AI に送るのは、ふだんは依頼文とサーバーの OS の種類だけ。結果を相談するときは、IP アドレス・ホスト名・ユーザー名を仮の名前に、パスワードや鍵を伏せ字にしてから、送る中身を見せます。秘密鍵などは、同意があっても送りません。',
+        'Normally only your request and the server’s OS type go to the AI. When you ask about a result, IP addresses, host names and user names are replaced with placeholders and passwords and keys are hidden, and you see the content before it is sent. Private keys and the like are never sent, even with consent.')],
+      [ILL.nltConsult, L('結果から相談', 'Ask about a result'), L('実行した結果をもとに、原因や次の一手を AI に相談できます。提案されたコマンドは「ターミナルへ転送」で入力欄へ。自動では実行しません。', 'Ask the AI about the cause or the next step based on a result. A suggested command goes to the input field with “Send to terminal” and is never run automatically.')],
+      [ILL.nltKey, L('接続先は暗号化して保管', 'Servers stored encrypted'), L('接続先は10件まで。パスワードのほか、秘密鍵（Ed25519・ECDSA・RSA、パスフレーズ付きも）で接続できます。初回はホスト鍵の指紋を確かめ、変わっていたら接続を止めます。資格情報は Android Keystore の鍵で暗号化して端末に保存し、バックアップにも含めません。',
+        'Up to 10 servers, with a password or a private key (Ed25519, ECDSA or RSA, with or without a passphrase). The host key fingerprint is checked the first time, and the connection stops if it changes. Credentials are encrypted with an Android Keystore key, stored on the device and left out of backups.')],
+      [ILL.nltGuard, L('root や締め出しを見張る', 'Watches for root and lock-outs'), L('root でログインしているときは、いつも表示して知らせます。ファイアウォールの設定で自分の接続を締め出しそうなコマンドには警告を出します。sudo のパスワードはその場で入力し、保存しません。実行中のコマンドは停止（Ctrl-C）で止められます。',
+        'Logging in as root is always shown on screen. Commands that could lock you out through firewall settings get a warning. The sudo password is typed when needed and never saved. Stop (Ctrl-C) halts a running command.')],
+    ],
+    steps: [
+      [L('AI を選ぶ', 'Choose the AI'), L('初めに「Gemini（おすすめ）」「あとで設定」「AI なしで始める」から選びます。Gemini は、Google AI Studio で取ったご自身の API キーを貼り付けると、接続を確かめて使うモデルを自動で選びます。', 'First choose “Gemini (recommended)”, “Set up later” or “Start without AI”. For Gemini, paste your own API key from Google AI Studio, and the app tests the connection and picks the models.')],
+      [L('接続先を登録する', 'Add a server'), L('名前・ホスト・ポート・ユーザー名と、パスワードまたは秘密鍵を入れます。', 'Enter a name, host, port and user name, and a password or private key.')],
+      [L('言葉で頼む', 'Ask in words'), L('ターミナルに、したいことを書きます。読み取りのコマンドはそのまま実行され、変更のコマンドは入力欄に入るので、確かめてから送信します。', 'Write what you want to do. Read-only commands run right away; a change goes into the input field so you can check it before sending.')],
+    ],
+    info: [[L('アプリ名', 'App name'), L('自然言語Terminal（NLTerminal）', '自然言語Terminal (NLTerminal)')], [L('対応OS', 'OS'), L('Android 10 以上（Android 版）', 'Android 10 or later (Android version)')], [L('料金', 'Price'),
+        L('無料（広告なし）。Gemini API の料金は、ご自身の API キーの契約によります。', 'Free (no ads). Gemini API charges depend on your own API key’s plan.')], [L('配布', 'Available on'), L('Google Play（開発中）', 'Google Play (in development)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
+      [L('AI', 'AI'), L('Google の Gemini API（ご自身の API キー）。AI なしの SSH ターミナルとしても使えます。', 'Google Gemini API (your own API key). Also works as a plain SSH terminal without AI.')],
+      [L('外部との通信', 'External connections'), L('登録したサーバーへの SSH、AI を使うときの Gemini API（Google）、AI の出力を「報告」するときの店長の受付窓口だけ。', 'Only SSH to your servers, the Gemini API (Google) when you use AI, and the Manager’s inbox when you report an AI output.')],
+      [L('保存', 'Storage'), L('接続先・API キー・送信ログ・実行の記録は、端末の中に暗号化して保存します。バックアップや機種変更の引き継ぎには含めません。', 'Servers, API keys, the send log and the run record are encrypted and saved on the device, and are not included in backups or device transfers.')]],
+    note: L('開発中のため、機能は変わることがあります。AI が作るコマンドは間違っていることがあります。実行する前に内容を確かめ、本番のサーバーでは特に注意してください。全画面・対話型のコマンド（vim・top・less など）には、まだ対応していません。Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。デモのサーバーと結果は架空です。',
+        'The app is in development, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
   },
 ];
 function initPdf(root) {
@@ -2391,11 +2484,11 @@ const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last upda
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
 const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り';
-const NOAD_APPS = 'マルチ翻訳PDFビューワー';
+const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal';
 const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter) and アプリ見守り (App Monitor)';
-const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer)';
-const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー';
-const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer)';
+const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer) and 自然言語Terminal (NLTerminal)';
+const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal';
+const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer) and 自然言語Terminal (NLTerminal)';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
 const L_GOOGLE_ADS = 'https://policies.google.com/technologies/ads';
 const L_GOOGLE_PRIV = 'https://policies.google.com/privacy';
@@ -2409,6 +2502,9 @@ const L_FFMPEGKIT = 'https://github.com/arthenica/ffmpeg-kit';
 const L_LAME = 'https://lame.sourceforge.io/';
 const L_LGPL21 = 'https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html';
 const L_LGPL3 = 'https://www.gnu.org/licenses/lgpl-3.0.html';
+const L_GEMINI_TERMS = 'https://ai.google.dev/gemini-api/terms';
+const L_SSHJ = 'https://github.com/hierynomus/sshj';
+const L_BC = 'https://www.bouncycastle.org/';
 const LEGAL = [
 { id: 'privacy', ic: 'shield', title: 'プライバシーポリシー', one: '取得する情報、広告（AdMob）・外部サービス、問い合わせ窓口について',
   body: dateLine + P(`本サイト（app.mscafe.net）は、アプリを紹介する喫茶店です。店長として本サイトを運営する M.A.C.Y（以下「店長」）は、本サイトおよび店長が提供するアプリにおける、利用者の情報の取り扱いを以下のとおり定めます。`) +
@@ -2444,6 +2540,14 @@ const LEGAL = [
     '時事Q の「間違い連絡」は、利用者が理由を選んで「送信」を押したときだけ、問題の番号、問題データの版、選んだ理由（正しい答え・問題文・解説・その他）の3つを、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。名前・メールアドレス・自由記述・端末の識別子は送りません。'
       + '受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、問題の確認と修正のために店長が管理します。自動で送り直すことはありません。',
     '時事Q は、不具合の調査とアプリの改善のため、Firebase（Crashlytics / Analytics）を利用します。ユーザー ID は設定せず、広告 ID などの端末の識別子も集めません。送るのは、クラッシュ情報と、画面の表示、回答（問題の番号・分野・正誤・難易度）、絞り込みの条件、間違い連絡やデータ更新の結果などの利用状況です。',
+    '自然言語Terminal（NLTerminal）は、利用者が登録した接続先（名前、ホスト、ポート、ユーザー名、パスワードまたは秘密鍵とパスフレーズ）、Gemini の API キー、送信ログ、実行の記録を、Android Keystore の鍵で暗号化して端末内に保存し、店長には送信しません。'
+      + 'これらは Android のバックアップや機種変更の引き継ぎの対象にしていません。sudo のパスワードは保存しません。',
+    '自然言語Terminal は、利用者が登録したサーバーに、端末から SSH で直接接続します。サーバーとのやり取りが店長を経由することはありません。',
+    `自然言語Terminal の AI 機能は、利用者がご自身で取得した Google の Gemini API キーを使い、端末から Google（Gemini API）へ直接送信します。ふだん送るのは、依頼文とサーバーの OS の種類・版です。`
+      + `初回の同意のうえで、利用者が送る前の中身を確かめて送信を押したときだけ、コマンドの結果などのサーバーの情報も送ります。このとき、グローバル IP アドレス・ホスト名・ユーザー名は仮の名前に置き換え、パスワードや鍵などの秘密情報は伏せ字にし、秘密鍵などの送信禁止の情報は送りません（検知は完全ではありません）。`
+      + `Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。Google による取り扱いは、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}と Google のプライバシーポリシーに従います。AI を使わない設定にもできます。`,
+    '自然言語Terminal の「報告（不適切な出力）」は、利用者が理由を選んで送信を押したときだけ、依頼文と AI の出力、選んだ理由、補足、アプリの版と AI のモデル名を、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。'
+      + 'IP アドレス・ホスト名・ユーザー名・メールアドレス・秘密情報は伏せてから、送る内容を表示します。受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、AI の出力の確認と改善のために店長が管理します。自動で送り直すことはありません。',
     'PDF暗記マーカーの BGM は、端末の中で再生します。利用者が選んだ曲は、Android のファイル選択で選んだファイルだけを読み込み、曲の場所とファイル名を設定として端末内に保存します。曲を店長を含む外部へ送信することはありません。',
     '「写真から問題集を作る」で撮影・選択した写真は、端末内で PDF にして、端末の Download フォルダに保存します。写真や作成した PDF を店長が受け取ることはありません。',
     'アプリがサーバーと通信する際（出題データの取得など）、サーバー側でIPアドレスが記録されます。それ以外の個人を特定する情報は取得しません。',
@@ -2543,6 +2647,14 @@ const LEGAL = [
     'JijiQ’s “Report a mistake” sends three items, the question number, the version of the question data and the reason you chose (answer, question, explanation or other), to the Manager’s reception service (which runs on services of Cloudflare, Inc.), only when you choose a reason and press “Send”. No name, email address, free text or device identifier is sent. '
       + 'To prevent excessive sending, the reception service uses the sender’s IP address to check how many reports are sent. The Manager handles the reports to check and fix questions. Reports are never re-sent automatically.',
     'JijiQ uses Firebase (Crashlytics / Analytics) to investigate bugs and improve the app. No user ID is set, and device identifiers such as the advertising ID are not collected. What is sent is crash information and usage such as screens viewed, answers (question number, subject, right or wrong, and difficulty), filter settings, and the results of mistake reports and data updates.',
+    'NLTerminal (自然言語Terminal) stores the servers you add (name, host, port, user name, and password or private key and passphrase), your Gemini API keys, the send log and the run record on your device, encrypted with an Android Keystore key, and does not send them to the Manager. '
+      + 'They are excluded from Android backups and device transfers. The sudo password is never saved.',
+    'NLTerminal connects directly from your device to the servers you add over SSH. Your traffic with the servers never passes through the Manager.',
+    `NLTerminal’s AI features use a Google Gemini API key that you obtain yourself, and send data directly from your device to Google (the Gemini API). Normally, only your request and the server’s OS type and version are sent. `
+      + `Only after your first consent, and only when you have checked the content and pressed Send, server information such as command output is also sent. Global IP addresses, host names and user names are replaced with placeholders, secrets such as passwords and keys are masked, and blocked items such as private keys are never sent (detection is not perfect). `
+      + `On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. Google handles it under the ${A(L_GEMINI_TERMS, 'Gemini API Terms of Service')} and the Google Privacy Policy. You can also use the app without AI.`,
+    'NLTerminal’s “Report (inappropriate output)” sends your request, the AI output, the reason you chose, your comment, the app version and the AI model name to the Manager’s inbox (using a service of Cloudflare, Inc.) only when you choose a reason and press Send. '
+      + 'IP addresses, host names, user names, email addresses and secrets are masked first, and you see the content before it is sent. The inbox uses the sender’s IP address to limit how often reports can be sent. Reports are managed by the Manager to check and improve AI output. Reports are never re-sent automatically.',
     'Background music in PDF Memorization Marker is played on your device. For a song you choose, the app reads only the file you pick with the Android file picker, and saves its location and file name as a setting on your device. The song is never sent to anyone, including the Manager.',
     'Photos you take or select with “Make a workbook from photos” are converted to a PDF on your device and saved in the device’s Download folder. The Manager never receives the photos or the PDF.',
     'When an app communicates with a server (for example, to download question data), the server records your IP address. No other personally identifiable information is collected.',
@@ -2635,6 +2747,7 @@ const LEGAL = [
     '時事Q の資料イラストの一部は、店長が生成AI（OpenAI の画像生成）で作成し、本サイトから配信しているもので、実際の写真ではありません。アプリでは赤い「AI」の印を付けています。生成したイラストは、OpenAI の利用規約に従って利用しています。',
     `MP3変換は、音声の変換に ${A(L_FFMPEG, 'FFmpeg')}（LGPL 2.1 以降）と ${A(L_FFMPEGKIT, 'FFmpegKit')}（LGPL 3.0。アプリに組み込んでいるのは、その後継として公開されている com.antonkarpenko:ffmpeg-kit-audio 2.2.3 で、FFmpeg 8.1 を含みます）を、MP3 の作成に ${A(L_LAME, 'LAME')}（LGPL）を利用しています。` +
     `これらは店長が改変せず、LGPL の条件に従って、置き換えのできるライブラリとして組み込んでいます。ソースコードは各プロジェクトの公開ページから入手でき、ライセンスの全文は ${A(L_LGPL21, 'GNU LGPL 2.1')}・${A(L_LGPL3, 'GNU LGPL 3.0')} でご覧いただけます。FFmpegKit の audio 版に含まれるそのほかの音声ライブラリも、それぞれのライセンスに従って利用しています。アプリのメニューの「アプリについて」にも、使用しているソフトウェアを表示しています。`,
+    `自然言語Terminal は、SSH の接続に ${A(L_SSHJ, 'sshj')}（Apache License 2.0）を、暗号の処理に ${A(L_BC, 'Bouncy Castle')}（MIT ライセンスと同様の Bouncy Castle License）を利用しています。Gemini は Google LLC の商標です。`,
     'アプリの出題データは、店長が用意したものです。第三者の権利を侵害しないよう配慮します。',
     '利用者が取り込む PDF の著作権は、それぞれの権利者に帰属します。権利者の許諾なく取り込んだり、印刷・配布したりしないでください。',
     'PDF暗記マーカーのデフォルトの BGM「Midnight Study - Cool Jazz Trio」は、店長が Flow Music（生成AI）で作成した音源で、著作権は店長に帰属します。アプリの外で使ったり、取り出して配布したりしないでください。利用者が選んで流す曲の著作権は、それぞれの権利者に帰属します。',
@@ -2670,6 +2783,7 @@ const LEGAL = [
     'Some of JijiQ’s reference illustrations were made by the Manager with generative AI (OpenAI’s image generation) and are delivered from this website; they are not real photos and carry a red “AI” mark in the app. The generated illustrations are used in accordance with OpenAI’s Terms of Use.',
     `MP3 Converter uses ${A(L_FFMPEG, 'FFmpeg')} (LGPL 2.1 or later) and ${A(L_FFMPEGKIT, 'FFmpegKit')} (LGPL 3.0; the app includes com.antonkarpenko:ffmpeg-kit-audio 2.2.3, a successor release that contains FFmpeg 8.1) for audio conversion, and ${A(L_LAME, 'LAME')} (LGPL) for creating MP3 files.` +
     ` The Manager has not modified them, and they are included as replaceable libraries under the terms of the LGPL. Their source code is available from each project’s website, and the full license texts are at ${A(L_LGPL21, 'GNU LGPL 2.1')} and ${A(L_LGPL3, 'GNU LGPL 3.0')}. The other audio libraries included in the audio edition of FFmpegKit are also used under their respective licenses. The software used is also listed under “About” in the app’s menu.`,
+    `NLTerminal uses ${A(L_SSHJ, 'sshj')} (Apache License 2.0) for SSH connections and ${A(L_BC, 'Bouncy Castle')} (the Bouncy Castle License, an MIT-style license) for cryptography. Gemini is a trademark of Google LLC.`,
     'The question data in the apps is prepared by the Manager, with care not to infringe the rights of others.',
     'The copyright of PDFs you open in the apps belongs to their respective owners. Please do not import, print or distribute them without the owner’s permission.',
     'The default background music in PDF Memorization Marker, “Midnight Study - Cool Jazz Trio”, was created by the Manager with Flow Music (generative AI), and its copyright belongs to the Manager. Please do not use it outside the app or extract and distribute it. The copyright of songs you choose to play belongs to their respective owners.',
@@ -2692,6 +2806,7 @@ const LEGAL = [
     'アプリの入手・更新には、Google Play の利用規約が適用されます。iOS 版を App Store で提供する場合は、App Store の利用規約と Apple の標準使用許諾契約（' + A(L_APPLE_EULA, 'Licensed Application End User License Agreement') + '）も適用されます。',
     '利用料金：アプリは無料で利用できます。',
     'BOMBOM のアイテムやログインボーナスは、ゲームの中だけで使える無料のものです。お金や他のものと交換したり、他の人に譲ったりすることはできません。アイテムには使用期限があり、期限が過ぎたものや、「データ初期化」で消したものは戻りません。',
+    `自然言語Terminal は、利用者が管理する、または管理者から使う許可を得ているサーバーに接続するためのアプリで、使うにはサーバーと通信が必要です。AI 機能には、ご自身で取得した Google の Gemini API キーが必要で、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}（利用は18歳以上）も適用されます。Gemini API の料金は、利用者と Google との契約によります。`,
     `英文翻訳機能には、Google の ML Kit を利用します。ML Kit の${A(L_MLKIT, '利用規約')}も適用されます。`,
   ]) +
   H('3. 未成年の方の利用') +
@@ -2716,6 +2831,7 @@ const LEGAL = [
     'アプリの解析・改変・再配布（法令で認められる範囲を除きます）',
     '広告の不正なタップなど、広告配信を妨げる行為',
     '自動化した操作などで、アプリの照会機能や間違い連絡を本来の用途を超えて大量に使う行為',
+    '自然言語Terminal を使って、使う権限のないサーバーに接続・操作する行為',
     'その他、店長が不適切と判断する行為',
   ]) +
   H('7. 知的財産権') +
@@ -2734,6 +2850,7 @@ const LEGAL = [
     '時事Q の問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。AI で作ったイラストは、内容を分かりやすく示すためのもので、実際の様子と細かな点が異なることがあります。',
     'RAY は開発中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
     'MP3変換は、端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。',
+    '自然言語Terminal の AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
     '外部のサービス（広告、ストアなど）や第三者のサイトの内容・動作について、店長は責任を負いません。',
   ]) +
   P('ただし、店長に故意または重大な過失がある場合は、この項は適用されません。') +
@@ -2761,6 +2878,7 @@ const LEGAL = [
     'The Google Play Terms of Service apply to downloading and updating the apps. If iOS versions are offered on the App Store, the App Store Terms and Apple’s ' + A(L_APPLE_EULA, 'Licensed Application End User License Agreement') + ' also apply.',
     'Fees: The apps are free to use.',
     'Items and login bonuses in BOMBOM are free and can be used only within the game. They cannot be exchanged for money or anything else, or transferred to others. Items have an expiration period, and expired items or items erased with “Reset data” cannot be restored.',
+    `NLTerminal is for connecting to servers that you manage or are allowed to use by their administrator, and it needs a network connection to those servers. Its AI features need a Google Gemini API key that you obtain yourself, and the ${A(L_GEMINI_TERMS, 'Gemini API Terms of Service')} (for users aged 18 or over) also apply. Gemini API charges depend on your own agreement with Google.`,
     `The English translation feature uses Google ML Kit. The ${A(L_MLKIT, 'ML Kit Terms of Service')} also apply.`,
   ]) +
   H('3. Use by minors') +
@@ -2785,6 +2903,7 @@ const LEGAL = [
     'Reverse engineering, modifying or redistributing the apps (except as permitted by law)',
     'Interfering with ad delivery, such as fraudulent ad taps',
     'Using an app’s lookup feature or mistake reports in bulk beyond their intended use, such as through automated operation',
+    'Using NLTerminal to connect to or operate servers you are not authorized to use',
     'Any other conduct the Manager considers inappropriate',
   ]) +
   H('7. Intellectual property') +
@@ -2803,6 +2922,7 @@ const LEGAL = [
     'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news. Illustrations made with AI are meant to make the content easier to understand, and details may differ from the real thing.',
     'RAY is a game in development, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.',
     'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use.',
+    'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.',
     'The Manager is not responsible for the content or operation of external services (ads, app stores, etc.) or third-party websites.',
   ]) +
   P('However, this section does not apply where the Manager acts with intent or gross negligence.') +
@@ -2942,6 +3062,30 @@ const initNews = () => {
   $('.bubble-x', bub).addEventListener('click', () => { toggle(false); btn.focus(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !bub.hidden) { toggle(false); btn.focus(); } }, SIG);
 };
+function initNlt(root) {
+  const log = $('.nlt-log', root), field = $('.nlt-field', root), qs = $$('.nlt-q', root);
+  const tags = { r: [L('読み取り', 'Read-only'), L('自動で実行しました', 'Ran automatically')], c: [L('変更', 'Change'), L('入力欄に入れました。確かめてから送信してください', 'Put in the input field. Check it, then send')],
+    x: [L('対応外', 'Not supported'), L('何手順も必要な依頼には、まだ対応していません。1つのコマンドで答えられる依頼にしてください', 'Requests that need several steps are not supported yet. Ask for something one command can answer')] };
+  const add = (cls, build) => { const d = document.createElement('div'); d.className = cls; build(d); log.append(d); log.scrollTop = log.scrollHeight; return d; };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e; };
+  let timer = 0;
+  qs.forEach(b => b.addEventListener('click', () => {
+    const [q, cmd, k, out] = NLT_ASKS[+b.dataset.i];
+    clearTimeout(timer); qs.forEach(x => x.disabled = true); field.textContent = '';
+    add('nlt-me', d => d.textContent = q);
+    timer = setTimeout(() => {
+      add('nlt-ai', d => {
+        d.append(el('small', '', 'AI \u00B7 ' + tags[k][1]));
+        if (cmd) d.append(el('div', 'nlt-cmd', '$ ' + cmd));
+        d.append(el('span', 'nlt-tag ' + k, tags[k][0]));
+        if (k === 'r') d.append(el('pre', 'nlt-out', out + '\n' + L('終了コード 0', 'exit code 0')));
+      });
+      if (k === 'c') field.textContent = cmd;
+      qs.forEach(x => x.disabled = false);
+    }, 650);
+  }));
+  add('nlt-ai', d => d.append(el('small', '', L('web01 に接続しました。したいことを書いてください。', 'Connected to web01. Tell me what you want to do.'))));
+}
 const panel = a => `<div class="pn">
   ${a.flag ? `<div class="pn-flag" role="note"><b>\u26A0 ${a.flag[0]}</b><span>${a.flag[1]}</span></div>` : ''}
   <div class="pn-top">
