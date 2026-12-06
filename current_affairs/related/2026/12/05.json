@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -129,6 +129,30 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVD52Q3ZVD5UHBI00YM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261205-007",
+      "related": [
+        {
+          "id": "20261205-007-R01",
+          "relation_type": "question",
+          "title": "道具が見つかった場所から昔のくらしを知る",
+          "description": "昔の家の跡（あと）を発掘（はっくつ）するときは、何が見つかったかだけでなく、どこで見つかったかも記録します。たとえば、家の中で火をたいた跡のそばから、食べ物をにるのに使ったと考えられる土器が見つかれば、その場所で食事のしたくをしていたと考える手がかりになります。",
+          "relationship": "静岡県小山町では、富士山の宝永噴火（ほうえいふんか）でうもれた家の調査が進んでいます。家を調べるとき、道具の見つかった場所が昔のくらしを知る手がかりになることを学びます。",
+          "keywords": [
+            "発掘",
+            "家の跡",
+            "土器",
+            "昔のくらし"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD44FSLVD4UTPB00FM.html"
             }
           ]
         }
