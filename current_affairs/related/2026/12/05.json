@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -197,6 +197,29 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261205de86677"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261205-010",
+      "related": [
+        {
+          "id": "20261205-010-R01",
+          "relation_type": "question",
+          "title": "海岸の堤防（ていぼう）は何を守るのか",
+          "description": "海岸の堤防は、海と陸の間に造られた高い仕切りです。断面図（だんめんず）で見ると、「海 → ▲（堤防） → 陸」のように、海水が陸へ進む道を高い仕切りがさえぎっています。こうして、海岸近くの家や道路が海水につかるのを防ぎます。ただし、波などが堤防の上をこえると、海水は陸に入りこみます。",
+          "relationship": "日本が修理を支えることになったトンガの堤防をきっかけに、海岸の堤防が陸を守る仕組みを学ぶ。",
+          "keywords": [
+            "海岸",
+            "堤防",
+            "防災"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1165678"
             }
           ]
         }
