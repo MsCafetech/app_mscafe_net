@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 551,314 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 551,599 バイト）。</pre>';
   }
 });
 </script>
@@ -56,6 +56,8 @@ const SITE = {
   lead: L('アプリを紹介する喫茶店です。気になるアプリを開いて、ゆっくりご覧ください。', 'Welcome to a caf\u00E9 that serves apps. Open any app that catches your eye and take your time.'),
 };
 const NEWS = [
+  { date: '2026/12/06', tag: L('MP3変換', 'MP3 Converter'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
+      'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
   { date: '2026/12/03', tag: L('時事Q', 'JijiQ'), text: L('Android 版のクローズドテストを始めました。毎日のニュースから、1日20問まで出題します。紹介に「時事Q のしくみ」の図を加えました。',
       'Closed testing of the Android version has started, with up to 20 questions a day from the news. We have added a diagram of how JijiQ is made to its introduction.') },
   { date: '2026/11/28', tag: 'RAY', text: L('アイコンが、さびた鉄板の「RAY」に変わりました。ボスは5体になり、画面を汚すのはスライムゾンビだけ（スワイプで拭き取り）に。紹介を更新しました。',
@@ -85,7 +87,7 @@ const TEST_URL_MT = '';
 const TEST_URL_FR = 'https://play.google.com/store/apps/details?id=net.mscafe.furush';
 const TEST_URL_AM = 'https://play.google.com/store/apps/details?id=net.mscafe.appmonitor';
 const STORE_URL_TP = 'https://play.google.com/store/apps/details?id=net.mscafe.tapru';
-const TEST_URL_M2A = 'https://play.google.com/store/apps/details?id=net.mscafe.movie2audio';
+const STORE_URL_M2A = 'https://play.google.com/store/apps/details?id=net.mscafe.movie2audio';
 const TEST_URL_BB = 'https://play.google.com/store/apps/details?id=net.mscafe.bombom2';
 const SHOW_TODO = true;
 const ADMIN_ICON = 'data:image/jpeg;base64,' + [
@@ -1755,12 +1757,12 @@ const APPS = [
         'Masks, checks, highlights, doodles and bookmarks are saved for each PDF. No copies of PDF files are made.')], [L('操作説明', 'How-to'), L('初回に動く絵で説明します。PDFを開いた画面のメニュー（\u2630）から、いつでも見直せます。', 'Animated guides are shown the first time. You can see them again any time from the menu (\u2630) on the PDF screen.')]],
   },
   {
-    id: 'mp3-convert', name: L('MP3変換', 'MP3 Converter'), icon: m2aIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_M2A,
+    id: 'mp3-convert', name: L('MP3変換', 'MP3 Converter'), icon: m2aIcon, status: L('リリース ／ Android版', 'Released / Android'),
     one: L('動画から音声だけを取り出して、MP3・AAC(M4A)・WAV に変換する Android アプリ。広告はあっても邪魔にならず、広告を見ながら手軽に変換。', 'An Android app that takes just the audio from a video and converts it to MP3, AAC (M4A) or WAV. The ads stay out of your way, so you can convert with ease while they sit quietly on screen.'),
     headline: L('<span class="nb">動画の音だけ、</span><span class="nb"><span class="hl">手軽に</span>MP3に。</span>', '<span class="nb">Just the sound,</span> <span class="nb"><span class="hl">easily</span> to MP3.</span>'),
-    lead: L('コーヒーを一杯淹れるくらいの手軽さで、動画から音声だけを取り出します。動画を選んで、形式と音質を決めて、ボタンをひとつ押すだけ。MP3・AAC(M4A)・WAV に変換できます。広告は画面の上の決まった枠にだけ出して、操作の邪魔をしません。広告を眺めながら、手軽に変換できます。変換は端末の中だけで行い、動画や音声をサーバーへ送りません。ただいまクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
-        'As easy as making a cup of coffee: take just the audio out of a video. Choose a video, pick a format and quality, and press one button to convert it to MP3, AAC (M4A) or WAV. Ads appear only in a fixed frame at the top of the screen and never get in the way, so you can convert with ease while they sit quietly on screen. Everything happens on your device; videos and audio are never sent to a server. Now in closed testing. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+    lead: L('コーヒーを一杯淹れるくらいの手軽さで、動画から音声だけを取り出します。動画を選んで、形式と音質を決めて、ボタンをひとつ押すだけ。MP3・AAC(M4A)・WAV に変換できます。広告は画面の上の決まった枠にだけ出して、操作の邪魔をしません。広告を眺めながら、手軽に変換できます。変換は端末の中だけで行い、動画や音声をサーバーへ送りません。Google Play で公開中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
+        'As easy as making a cup of coffee: take just the audio out of a video. Choose a video, pick a format and quality, and press one button to convert it to MP3, AAC (M4A) or WAV. Ads appear only in a fixed frame at the top of the screen and never get in the way, so you can convert with ease while they sit quietly on screen. Everything happens on your device; videos and audio are never sent to a server. Now available on Google Play. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('Google Play で公開', 'On Google Play'), url: STORE_URL_M2A },
     demo: m2aDemo, init: initM2a,
     features: [
       [ILL.m2aPick, L('動画を選ぶだけ', 'Just choose a video'), L('端末のファイル選択から動画を1本選ぶと、再生時間や音声トラックを確認します。音声が入っていない動画は、その場でお知らせします。', 'Pick one video with your device’s file picker, and the app checks its length and audio tracks. If a video has no audio, it tells you right away.')],
@@ -1777,11 +1779,11 @@ const APPS = [
       [L('「音声に変換する」を押す', 'Press “Convert to audio”'), L('画面の下のボタンで変換が始まります。変換中はアプリを開いたままお待ちください。ほかのアプリに切り替えたり、画面をロックしたりすると、変換は中止されます。', 'The button at the bottom starts the conversion. Keep the app open while it runs; switching to another app or locking the screen stops the conversion.')],
     ],
     info: [[L('アプリ名', 'App name'), L('MP3変換（MP3 Converter）', 'MP3変換 (MP3 Converter)')], [L('対応OS', 'OS'), L('Android 10 以上（縦画面）', 'Android 10 or later (portrait)')], [L('料金',
-        'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (closed testing)')], [L('変換形式',
+        'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（Android版）', 'Google Play (Android)')], [L('変換形式',
         'Formats'), 'MP3 / AAC (M4A) / WAV'], [L('言語', 'Languages'), L('日本語・English', 'Japanese, English')], [L('外部との通信', 'External connections'), L('広告の表示と、広告の同意の確認（Google AdMob）だけ。動画や音声は送りません。',
         'Only to show ads and check ad consent (Google AdMob). Videos and audio are never sent.')]],
-    note: L('クローズドテスト中のため、内容は変わることがあります。変換するのは、ご自身で撮影した動画など、使ってよい動画だけにしてください。コピー防止（DRM）のかかった動画や壊れた動画、一部の形式（WMV・FLV・TS など）は、変換できないことがあります。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。',
-        'The app is in closed testing, so details may change. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original.'),
+    note: L('内容は、アップデートで変わることがあります。変換するのは、ご自身で撮影した動画など、使ってよい動画だけにしてください。コピー防止（DRM）のかかった動画や壊れた動画、一部の形式（WMV・FLV・TS など）は、変換できないことがあります。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。',
+        'Details may change with updates. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original.'),
   },
   {
     id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_AM,
