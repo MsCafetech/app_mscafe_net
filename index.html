@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 580,283 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 581,876 バイト）。</pre>';
   }
 });
 </script>
@@ -214,6 +214,9 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .app-links a{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--mask);text-underline-offset:4px;white-space:nowrap}
 .sec-head{margin-bottom:28px}
 .accs{display:grid;gap:16px}
+.app-grp+.app-grp{margin-top:44px}
+.grp-h{font:900 22px/1.3 var(--f-display);color:var(--ink)}
+.grp-lead{margin:6px 0 16px;color:var(--muted);font-size:14px}
 .acc{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;overflow:hidden;scroll-margin-top:12px;transition:border-color .2s}
 .acc.open{border-color:var(--mask)}
 .acc-hd{margin:0}
@@ -1603,7 +1606,7 @@ const APPS = [
     note: L('エフェクトなどの内容は、アップデートで変わることがあります。計測結果は遊びとして楽しむためのもので、医学的・科学的な評価ではありません。連打のしすぎにご注意いただき、適度に休憩しながらお楽しみください。', 'Effects and other details may change with updates. The results are just for fun and are not a medical or scientific assessment. Please do not overdo the tapping, and take breaks as you play.'),
   },
   {
-    id: 'bombom', name: 'BOMBOM', genre: L('ゲーム', 'Game'), icon: bbIcon, status: L('リリース延期', 'Release postponed'),
+    id: 'bombom', name: 'BOMBOM', genre: L('ゲーム', 'Game'), icon: bbIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
     one: L('カラフルなボムに着火して、誘爆の連鎖でハイスコアを狙う爆発パズルゲーム。', 'An explosive puzzle game: light a colorful bomb and chain the blasts for a high score.'),
     headline: L('<span class="nb">ひとつの火で、</span><span class="nb"><span class="hl">大連鎖</span>。</span>', '<span class="nb">One spark,</span> <span class="nb">a <span class="hl">huge chain</span>.</span>'),
     lead: L('マッチ一本で、テーブルいっぱいの大騒ぎ。盤面のボムをひとつタップして着火すると、爆炎がとなりのボムへ燃え移り、次々に誘爆します。'
@@ -1653,7 +1656,7 @@ const APPS = [
         'The game is still in development, so stages, scores, items and other details may change. Progress and items are saved on the device (if Android backup is on, they can move with you to a new device).'),
   },
   {
-    id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, status: L('開発中', 'In development'),
+    id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, stage: 'dev', status: L('開発中', 'In development'),
     one: L('指でなぞって放つビームの軌跡を重ねて、押し寄せるゾンビの群れを薙ぎ払う、縦画面の防衛ゲーム。', 'A portrait defense game: swipe to fire a beam, overlap its trails and sweep away the hordes of zombies.'),
     headline: L('<span class="nb">なぞって、重ねて、</span><span class="nb"><span class="hl">薙ぎ払え</span>。</span>', '<span class="nb">Swipe, overlap,</span> <span class="nb"><span class="hl">sweep</span> them away.</span>'),
     lead: L('一杯のコーヒーでは晴れないモヤモヤも、ビームでまとめて薙ぎ払いましょう。廃墟の街の道路を、ゾンビの群れがフェンスへ押し寄せてきます。'
@@ -1712,7 +1715,7 @@ const APPS = [
         'The game is in development, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
   },
   {
-    id: 'jijiq', name: L('時事Q', 'JijiQ'), icon: jqIcon, status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
+    id: 'jijiq', name: L('時事Q', 'JijiQ'), icon: jqIcon, stage: 'test', status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
     one: L('毎日のニュースから出題する4択クイズ。背景と関連知識まで学べる、学生の日々の学習向け時事問題アプリ。', 'A four-choice quiz made from each day’s news. A current-affairs app for students’ everyday learning, with background and related knowledge.'),
     headline: L('<span class="nb">今朝のニュースで、</span><span class="nb"><span class="hl">一問</span>。</span>', '<span class="nb">This morning’s news,</span> <span class="nb">in <span class="hl">one question</span>.</span>'),
     lead: L('モーニングのお供に、今日の一問はいかがですか。時事Q は、学生の日々の学習向けの時事問題アプリです。毎日のニュースから作った問題を、ニュースの背景を読んでから4択で解き、'
@@ -1761,7 +1764,7 @@ const APPS = [
         'The app is in testing, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
   },
   {
-    id: 'furush', name: 'FuRUSH', icon: frIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_FR,
+    id: 'furush', name: 'FuRUSH', icon: frIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_FR,
     one: L('答えが一瞬だけ出るフラッシュカードで、年号や化学式を考える前に答えが出るまで刻む暗記アプリ。', 'A memorization app with flashcards that show the answer for just an instant, drilling dates and chemical formulas until the answer comes before you think.'),
     headline: L('<span class="nb">脳に刻め。</span><span class="nb"><span class="hl">脊髄</span>に刻め。</span>', '<span class="nb">Carve it into your brain.</span> <span class="nb">Into your <span class="hl">spine</span>.</span>'),
     lead: L('こんなレベルは、知識じゃない。年号・化学式・山手線・国旗・地図などを、答えが一瞬だけ出るフラッシュカードで、考える前に答えが出るまで繰り返します。THINK LESS. KNOW INSTANTLY. ただいま Android 版のクローズドテスト中です。モードは全部で14、いまは社会の略語・日本地図・日本の地形・化学式の4つが使えます（ほかは仕込み中）。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1792,7 +1795,7 @@ const APPS = [
     one: L('問題集PDFの答えをマスクして、タップで確かめる暗記アプリ。現役東大生監修。', 'A study app that masks the answers in your workbook PDFs so you can check them with a tap. Supervised by a current University of Tokyo student.'),
     headline: L('<span class="nb"><span class="hl">答え</span>を隠して、</span><span class="nb">タップで確かめる。</span>', '<span class="nb">Hide the <span class="hl">answers</span>,</span> <span class="nb">check with a tap.</span>'),
     lead: L('お手持ちの問題集PDFが、そのまま自分専用の暗記帳になります。答えにマスクをかけてタップで見え隠れ。ハイライト・書き込み・チェック・栞から、見直したいページだけの印刷まで、勉強に要るものをひとつのアプリにそろえました。紙の問題集も、写真から PDF にできます。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。', 'The workbook PDFs you already have become your own flashcard books. Mask the answers and show or hide them with a tap. From highlights, handwriting, checks and bookmarks to printing just the pages you want to review, everything you need for studying is in one app. Paper workbooks can be turned into PDFs from photos, too. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 8.0 以上 ／ iOS（未開発）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS (not developed yet)　　Price: Free (with ads)'), store: { label: L('Google Play で公開（リンクは近日掲載）', 'On Google Play (link coming soon)'), url: STORE_URL_PDF },
+    os: L('対応OS　Android 8.0 以上 ／ iOS（未開発）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS (not developed yet)　　Price: Free (with ads)'), store: { label: L('Google Play で公開', 'On Google Play'), url: STORE_URL_PDF },
     demo: pdfDemo, init: initPdf,
     features: [
       [ILL.mask, L('答えをマスクで隠す', 'Hide answers with masks'), L('マスキングモードで、隠したい所を指でなぞるとマスクができます。色はコーラル・ネイビー・ブルー・ミント・ピンクの5色。まとめて削除もできます。', 'In masking mode, trace over what you want to hide to make a mask. Choose from five colors: coral, navy, blue, mint and pink. You can also delete masks all at once.')],
@@ -1846,7 +1849,7 @@ const APPS = [
         'Details may change with updates. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original.'),
   },
   {
-    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, status: L('リリース延期', 'Release postponed'),
+    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
     one: L('不正な通信をするアプリを見つけて、アンインストールをすすめる Android の警告アプリ。', 'An Android alert app that finds apps with suspicious network traffic and recommends uninstalling them.'),
     headline: L('<span class="nb">怪しいアプリに、</span><span class="nb"><span class="hl">気づける</span>。</span>', '<span class="nb">Spot the</span> <span class="nb"><span class="hl">suspicious</span> apps.</span>'),
     lead: L('スマホのアプリが、知らないうちに怪しい通信をしていないか。店長が店内を見回るように、アプリごとの通信を端末の中で記録して、Bot 化や不正利用の兆候を見つけたら警告します。不正な通信をするアプリは、アンインストールを検討してください。記録は端末の中だけに保存し、外部へは送りません。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1875,7 +1878,7 @@ const APPS = [
         'Risk levels are reference information rated mechanically by fixed rules. Please make the final decision yourself. On networks with a firewall, such as at work or school, traffic may be blocked or altered, which can cause false alarms. Before use, set “Private DNS” in Settings to “Automatic” or “Off”. It cannot be used at the same time as other VPN apps. Traffic with devices on your home LAN, such as printers and TVs, is not monitored.'),
   },
   {
-    id: 'mt-pdf', name: L('マルチ翻訳PDFビューワー', 'Multi-Translation PDF Viewer'), icon: mtIcon, status: L('開発中', 'In development'), test: TEST_URL_MT,
+    id: 'mt-pdf', name: L('マルチ翻訳PDFビューワー', 'Multi-Translation PDF Viewer'), icon: mtIcon, stage: 'dev', status: L('開発中', 'In development'), test: TEST_URL_MT,
     one: L('論文や技術文書のPDFを、枠で囲んで日本語に訳せるPDFビューワー。現役東大生立案・監修。', 'A PDF viewer that translates any part of a paper or technical document into Japanese when you draw a frame around it. Planned and supervised by a current University of Tokyo student.'),
     headline: L('<span class="nb">読めない所を、</span><span class="nb"><span class="hl">囲む</span>だけ。</span>', '<span class="nb">Can’t read it?</span> <span class="nb">Just <span class="hl">frame</span> it.</span>'),
     lead: L('海外の論文や資料も、コーヒー片手にゆっくり読めるように。英語・中国語・韓国語・ドイツ語・フランス語のPDFを、指でなぞって囲んだ所だけ日本語に訳すビューワーを仕込み中です。翻訳は端末の中で行うので、文章を外に送りません。まだまだ開発中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。', 'So you can read papers and documents from abroad slowly, with a coffee in hand. We are still brewing a viewer that translates just the part of an English, Chinese, Korean, German or French PDF you trace a frame around into Japanese. Translation runs on the device, so your text is never sent anywhere. The app is still in development, so the features described here include plans and may change. The screens on this site differ in detail from the real app.'),
@@ -1900,7 +1903,7 @@ const APPS = [
     note: L('開発中のため、機能や対応言語は変わることがあります。翻訳は機械翻訳のため、誤訳がある場合があります。デモの文章は例で、実際のアプリとは異なります。', 'The app is in development, so its features and languages may change. Translations are machine translations and may contain mistakes. The demo text is only an example and differs from the real app.'),
   },
   {
-    id: 'nlterminal', name: L('自然言語Terminal', 'NLTerminal'), icon: nltIcon, status: L('開発中', 'In development'),
+    id: 'nlterminal', name: L('自然言語Terminal', 'NLTerminal'), icon: nltIcon, stage: 'dev', status: L('開発中', 'In development'),
     one: L('「やりたいこと」を言葉で書くと、AI がコマンドにして SSH のサーバーで実行する Android のターミナル。読み取りは自動、変更は確かめてから。', 'An Android terminal that turns what you want to do, written in plain words, into a command and runs it on your SSH server. Read-only commands run automatically; changes wait for you.'),
     headline: L('<span class="nb">サーバーの操作を、</span><span class="nb"><span class="hl">言葉</span>で。</span>', '<span class="nb">Run your server</span> <span class="nb">in <span class="hl">plain words</span>.</span>'),
     lead: L('喫茶店で注文するように、「ディスクの空きは？」と書くだけ。AI（Google の Gemini）がサーバーの OS に合ったコマンドを1つ作り、読み取りだけのコマンドならそのまま実行して結果を見せます。'
@@ -3086,6 +3089,13 @@ function initNlt(root) {
   }));
   add('nlt-ai', d => d.append(el('small', '', L('web01 に接続しました。したいことを書いてください。', 'Connected to web01. Tell me what you want to do.'))));
 }
+const APP_GROUPS = () => [
+  ['', L('公開中', 'Now serving'), L('Google Play で公開しているアプリです。', 'Apps available now on Google Play.')],
+  ['test', L('テスト中', 'In testing'), L('クローズドテストで試していただいているアプリです。', 'Apps now being tried out in closed testing.')],
+  ['dev', L('仕込み中（開発中）', 'Brewing (in development)'), L('ただいま仕込み中のアプリです。紹介している機能は予定を含みます。', 'Apps we are still brewing. The features shown include plans.')],
+  ['hold', L('お休み中（リリース延期）', 'On hold (release postponed)'), L('リリースを延期しているアプリです。再開するときは、お知らせでご案内します。', 'Apps whose release is postponed. We will let you know in the news when they return.')],
+].map(([k, title, lead]) => ({ title, lead, apps: APPS.filter(a => (a.stage || '') === k) }))
+  .filter(g => g.apps.length);
 const panel = a => `<div class="pn">
   ${a.flag ? `<div class="pn-flag" role="note"><b>\u26A0 ${a.flag[0]}</b><span>${a.flag[1]}</span></div>` : ''}
   <div class="pn-top">
@@ -3134,8 +3144,8 @@ const render = () => {
     ${newsEl()}
   </section>
   <section class="sec wrap" id="apps">
-    <div class="sec-head"><h2>${L('アプリ', 'Apps')}</h2><p class="sec-lead app-links"><span>${L('本日のメニュー', 'Today’s menu')}</span>${APPS.map(a => `<a href="#${a.id}" data-open="${a.id}">${a.name}</a>`).join('')}</p></div>
-    <div class="accs" data-default="${APPS[0].id}">${APPS.map(accItem).join('')}</div>
+    <div class="sec-head"><h2>${L('アプリ', 'Apps')}</h2><p class="sec-lead app-links">${APP_GROUPS().map(g => `<span>${g.title}</span>${g.apps.map(a => `<a href="#${a.id}" data-open="${a.id}">${a.name}</a>`).join('')}`).join('')}</p></div>
+    ${APP_GROUPS().map((g, i) => `<div class="app-grp"><h3 class="grp-h">${g.title}</h3><p class="grp-lead">${g.lead}</p><div class="accs"${i ? '' : ` data-default="${g.apps[0].id}"`}>${g.apps.map(accItem).join('')}</div></div>`).join('')}
   </section>
   <section class="sec wrap" id="team">
     <div class="sec-head"><h2>${L('開発体制', 'Our team')}</h2><p class="sec-lead">${L('人とAIのスタッフで役割を分けて、アプリを作っています。', 'Our staff of people and AI share the work of making the apps.')}</p></div>
@@ -3182,7 +3192,9 @@ const paintBg = () => {
 };
 const initAccordions = (keep = {}) => {
   const BASE = SITE.name + SITE.tld;
-  const groups = $$('.accs').map(el => ({ el, items: $$('.acc', el), def: el.dataset.default || null }));
+  const appAccs = $$('#apps .accs');
+  const groups = [...(appAccs.length ? [{ items: appAccs.flatMap(el => $$('.acc', el)), def: (appAccs.find(el => el.dataset.default) || {}).dataset?.default || null }] : []),
+    ...$$('.accs').filter(el => !appAccs.includes(el)).map(el => ({ items: $$('.acc', el), def: el.dataset.default || null }))];
   const all = groups.flatMap(g => g.items);
   const groupOf = id => groups.find(g => g.items.some(it => it.dataset.id === id));
   const isLegal = id => !!id && LEGAL.some(d => d.id === id);
