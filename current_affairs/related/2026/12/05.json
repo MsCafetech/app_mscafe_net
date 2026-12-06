@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -155,6 +155,26 @@
               "url": "https://www.asahi.com/articles/ASVD44FSLVD4UTPB00FM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261205-008",
+      "related": [
+        {
+          "id": "20261205-008-R01",
+          "relation_type": "question",
+          "title": "中央銀行と身近な銀行の違い（ちがい）",
+          "description": "家庭は、身近な銀行に口座を作ってお金を預けます。一方、民間銀行も、日本の中央銀行である日本銀行に口座を持ち、銀行同士の支払いに使います。たとえば、ある銀行が別の銀行にお金を支払うとき、日本銀行は、支払う銀行の口座の残高をへらし、受け取る銀行の口座の残高をふやします。",
+          "relationship": "元問題に登場する欧州中央銀行（おうしゅうちゅうおうぎんこう）と同じく、日本銀行も中央銀行です。日本銀行を例に、物価の安定とは別の、銀行同士の支払いを支える役割を学びます。",
+          "keywords": [
+            "中央銀行",
+            "日本銀行",
+            "民間銀行",
+            "口座",
+            "銀行同士の支払い"
+          ],
+          "sources": []
         }
       ]
     }
