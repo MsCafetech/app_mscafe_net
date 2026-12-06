@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "count": 947,
+  "count": 948,
   "articles": [
     {
       "id": "001d463f34c00691544f3b981a6e7954093316281d6a62fe96263ee7f048b551",
@@ -2391,6 +2391,34 @@
       "collected_at": "2026-12-05T00:01:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:01:50+09:00"
+    },
+    {
+      "id": "12c5f0f96c9b72ae404757daf6725f3c57239d5e5a6151ec3c2553e8f2372f33",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "維新・吉村代表がXで福岡県議会刷新を訴え　「必要なのは議会の刷新」公文書偽造問題受け",
+      "discovery_title": "維新・吉村代表がXで福岡県議会刷新を訴え　「必要なのは議会の刷新」公文書偽造問題受け 12月04日 西日本新聞",
+      "published_at": "2026-12-04T16:18:00+09:00",
+      "publication_day": "2026-12-04",
+      "updated_at": "2026-12-04T17:46:07+09:00",
+      "url": "https://www.47news.jp/15330857.html",
+      "discovered_url": "https://www.47news.jp/15330857.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-06T18:02:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-06T18:02:45+09:00"
     },
     {
       "id": "12ccbf30ef6766ddf4d648a943ca5f24900150ed2e02ad446adae867b6dd9814",
@@ -7247,7 +7275,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「議会うまく回すため」隠した高額視察費　常態化した偽造　福岡 - 毎日新聞",
-      "discovery_title": "「議会うまく回すため」隠した高額視察費　常態化した偽造　福岡 12/4 21:12 図解あり",
+      "discovery_title": "「議会うまく回すため」隠した高額視察費　常態化した偽造 12/4 21:12 図解あり",
       "published_at": "2026-12-04T21:12:48+09:00",
       "publication_day": "2026-12-04",
       "updated_at": "2026-12-04T23:08:04+09:00",
@@ -7263,7 +7291,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-05T06:01:21+09:00",
+      "collected_at": "2026-12-06T18:02:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:01:22+09:00"
     },
@@ -20692,7 +20720,7 @@
       "role": "discovery",
       "category": "news",
       "title": "在日韓国人への宿泊拒否を謝罪で和解　地裁「善意であっても差別」 - 毎日新聞",
-      "discovery_title": "2 在日韓国人への宿泊拒否を謝罪で和解　地裁「善意であっても差別」 12/4 19:36",
+      "discovery_title": "4 在日韓国人への宿泊拒否を謝罪で和解　地裁「善意であっても差別」 12/4 19:36",
       "published_at": "2026-12-04T19:36:21+09:00",
       "publication_day": "2026-12-04",
       "updated_at": "2026-12-04T20:58:31+09:00",
@@ -20708,7 +20736,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T06:01:41+09:00",
+      "collected_at": "2026-12-06T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:01:27+09:00"
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-05",
-  "count": 729,
+  "count": 731,
   "articles": [
     {
       "id": "00be2016d283bbaafa03eeb7f1839d837b022baecf53228c972efed0d4e3a817",
@@ -146,6 +146,34 @@
       "first_collected_at": "2026-12-06T00:01:33+09:00"
     },
     {
+      "id": "0360babe6c32baf5701c3b84aad163874bf591d4ef7cc6c99aacf91c783f1456",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "まさに外交敗戦だ！　孤立する“高市アジア外交”の舞台ウラ - 毎日新聞",
+      "discovery_title": "まさに外交敗戦だ！　孤立する“高市アジア外交”の舞台ウラ 12/5 12:00",
+      "published_at": "2026-12-05T12:00:00+09:00",
+      "publication_day": "2026-12-05",
+      "updated_at": "2026-12-05T12:00:16+09:00",
+      "url": "https://mainichi.jp/sunday/articles/20261130/org/00m/010/010000c",
+      "discovered_url": "https://mainichi.jp/sunday/articles/20261130/org/00m/010/010000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-06T18:01:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-06T18:01:29+09:00"
+    },
+    {
       "id": "038fc734aa0af7a16f824dea906bed7943b12c5cbd621bb38d170da8b8adcad4",
       "source_id": "ntv",
       "publisher_id": "ntv",
@@ -237,12 +265,12 @@
       "role": "discovery",
       "category": "news",
       "title": "維新・藤田氏、国民民主に「同時審議拒否、信用ならぬ」玉木氏は反論",
-      "discovery_title": "19時間前 維新・藤田氏、国民民主に「同時審議拒否、信用ならぬ」玉木氏は反論",
+      "discovery_title": "維新・藤田氏、国民民主に「同時審議拒否、信用ならぬ」玉木氏は反論",
       "published_at": "2026-12-05T16:34:36+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T16:34:43+09:00",
       "url": "https://www.asahi.com/articles/ASVD52DC1VD5UTFK004M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD52DC1VD5UTFK004M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD52DC1VD5UTFK004M.html?iref=comtop_AcsRank_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -253,7 +281,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:18+09:00",
+      "collected_at": "2026-12-06T18:04:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:42+09:00"
     },
@@ -799,7 +827,7 @@
       "role": "discovery",
       "category": "news",
       "title": "松尾県議、視察先のハワイでゴルフ認める　自民福岡県議団前会長 - 毎日新聞",
-      "discovery_title": "8 松尾県議、視察先のハワイでゴルフ認める　自民福岡県議団前会長 12/5 19:20",
+      "discovery_title": "6 松尾県議、視察先のハワイでゴルフ認める　自民福岡県議団前会長 12/5 19:20",
       "published_at": "2026-12-05T19:20:22+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T19:20:28+09:00",
@@ -815,7 +843,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:01:43+09:00",
+      "collected_at": "2026-12-06T18:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:02:05+09:00"
     },
@@ -1970,7 +1998,7 @@
       "role": "discovery",
       "category": "news",
       "title": "パキスタンの鉱山施設を襲撃　外国人ら人質に、分離独立派が声明",
-      "discovery_title": "16時間前 パキスタンの鉱山施設を襲撃　外国人ら人質に、分離独立派が声明",
+      "discovery_title": "22時間前 パキスタンの鉱山施設を襲撃　外国人ら人質に、分離独立派が声明",
       "published_at": "2026-12-05T19:29:57+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-06T03:28:52+09:00",
@@ -1986,7 +2014,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:05+09:00",
+      "collected_at": "2026-12-06T18:02:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T12:03:05+09:00"
     },
@@ -3245,6 +3273,34 @@
       "collected_at": "2026-12-06T00:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:27+09:00"
+    },
+    {
+      "id": "2ecbc4dc2b07f45f9eea8d79d91a7acc685ae87ded084dde911ee1ce1dfafe79",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "社会学的皇室ウォッチング！:『日経』元皇室担当が描いた「雅子妃」誕生までの真相 - 毎日新聞",
+      "discovery_title": "社会学的皇室ウォッチング！:『日経』元皇室担当が描いた「雅子妃」誕生までの真相 12/5 15:00",
+      "published_at": "2026-12-05T15:00:00+09:00",
+      "publication_day": "2026-12-05",
+      "updated_at": "2026-12-05T15:00:16+09:00",
+      "url": "https://mainichi.jp/sunday/articles/20261130/org/00m/040/015000c",
+      "discovered_url": "https://mainichi.jp/sunday/articles/20261130/org/00m/040/015000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-06T18:01:24+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-06T18:01:24+09:00"
     },
     {
       "id": "2ed3ff9c9465ae7a643f69e89a086fffd46d76d680e9f07f465b676fc558c4b5",
@@ -4711,7 +4767,7 @@
       "role": "discovery",
       "category": "news",
       "title": "町田消防署で消防士が暴行、負傷させたか　罰金20万円の略式命令",
-      "discovery_title": "20時間前 町田消防署で消防士が暴行、負傷させたか　罰金20万円の略式命令",
+      "discovery_title": "26時間前 町田消防署で消防士が暴行、負傷させたか　罰金20万円の略式命令",
       "published_at": "2026-12-05T15:00:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T14:16:32+09:00",
@@ -4727,7 +4783,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:26+09:00",
+      "collected_at": "2026-12-06T18:03:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:03:13+09:00"
     },
@@ -5411,7 +5467,7 @@
       "role": "discovery",
       "category": "news",
       "title": "YouTubeが歌手まねたAI動画に歯止め策「声の不当利用防ぐ」",
-      "discovery_title": "19時間前 YouTubeが歌手まねたAI動画に歯止め策「声の不当利用防ぐ」",
+      "discovery_title": "25時間前 YouTubeが歌手まねたAI動画に歯止め策「声の不当利用防ぐ」",
       "published_at": "2026-12-05T16:35:26+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T20:41:47+09:00",
@@ -5427,7 +5483,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:15+09:00",
+      "collected_at": "2026-12-06T18:03:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:03:52+09:00"
     },
@@ -5581,12 +5637,12 @@
       "role": "discovery",
       "category": "news",
       "title": "伊勢志摩地域で、ライバルが異例の連携　観光客の分散に一役",
-      "discovery_title": "伊勢志摩地域で、ライバルが異例の連携　観光客の分散に一役",
+      "discovery_title": "25時間前 伊勢志摩地域で、ライバルが異例の連携　観光客の分散に一役",
       "published_at": "2026-12-05T16:00:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T22:56:13+09:00",
       "url": "https://www.asahi.com/articles/ASVD23TRJVD2PLFA00GM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD23TRJVD2PLFA00GM.html?iref=comtop_AcsRank_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD23TRJVD2PLFA00GM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5597,7 +5653,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:04:20+09:00",
+      "collected_at": "2026-12-06T18:03:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:03:58+09:00"
     },
@@ -7485,7 +7541,7 @@
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-04T20:10:56+09:00",
       "url": "https://www.asahi.com/articles/ASVD42F95VD4PLBJ001M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD42F95VD4PLBJ001M.html?iref=comtop_AreaArticle_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD42F95VD4PLBJ001M.html?iref=comtop_Apital_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7496,7 +7552,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T00:04:52+09:00",
+      "collected_at": "2026-12-06T18:02:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:02:07+09:00"
     },
@@ -8011,7 +8067,7 @@
       "role": "discovery",
       "category": "news",
       "title": "宮崎知事選「因縁の再戦」へ　現職と東国原英夫氏、前回選は僅差 - 毎日新聞",
-      "discovery_title": "5 宮崎知事選「因縁の再戦」へ　現職と東国原英夫氏、前回選は僅差 12/5 19:03",
+      "discovery_title": "2 宮崎知事選「因縁の再戦」へ　現職と東国原英夫氏、前回選は僅差 12/5 19:03",
       "published_at": "2026-12-05T19:03:44+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T19:03:57+09:00",
@@ -8027,7 +8083,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:01:39+09:00",
+      "collected_at": "2026-12-06T18:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:22+09:00"
     },
@@ -8151,7 +8207,7 @@
       "role": "discovery",
       "category": "news",
       "title": "核禁条約再検討会議、対話姿勢強める　政治宣言、実効性重視も強調",
-      "discovery_title": "16時間前 核禁条約再検討会議、対話姿勢強める　政治宣言、実効性重視も強調",
+      "discovery_title": "22時間前 核禁条約再検討会議、対話姿勢強める　政治宣言、実効性重視も強調",
       "published_at": "2026-12-05T19:00:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T22:02:04+09:00",
@@ -8167,7 +8223,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:09+09:00",
+      "collected_at": "2026-12-06T18:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:20+09:00"
     },
@@ -8179,7 +8235,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【特集】蛯原アナ親子インタビュー②　ドラマ「俺たちの箱根駅伝」の舞台裏に迫る～現場の熱量と初挑戦の演技秘話～",
-      "discovery_title": "【特集】蛯原アナ親子インタビュー②　ドラマ「俺たちの箱根駅伝」の舞台裏に迫る～現場の熱量と初挑戦の演技秘話～ 12月5日 18:00",
+      "discovery_title": "【特集】蛯原アナ親子インタビュー②　ドラマ「俺たちの箱根駅伝」の舞台裏に迫る～現場の... 12月5日 18:00",
       "published_at": "2026-12-05T18:00:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T18:00:00+09:00",
@@ -8195,7 +8251,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T00:02:00+09:00",
+      "collected_at": "2026-12-06T18:01:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:02:00+09:00"
     },
@@ -8240,7 +8296,7 @@
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-01T21:08:53+09:00",
       "url": "https://www.asahi.com/articles/ASVD12SLKVD1UTIL00PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD12SLKVD1UTIL00PM.html?iref=comtop_Edu_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD12SLKVD1UTIL00PM.html?iref=comtop_Edu_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8251,7 +8307,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:02:54+09:00",
+      "collected_at": "2026-12-06T18:02:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:02:38+09:00"
     },
@@ -10306,7 +10362,7 @@
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-01T21:06:17+09:00",
       "url": "https://www.asahi.com/articles/ASVD12S6GVD1UTIL00QM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD12S6GVD1UTIL00QM.html?iref=comtop_Edu_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD12S6GVD1UTIL00QM.html?iref=comtop_Edu_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -10317,7 +10373,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:02:52+09:00",
+      "collected_at": "2026-12-06T18:02:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T12:02:52+09:00"
     },
@@ -12990,7 +13046,7 @@
       "role": "discovery",
       "category": "news",
       "title": "東京ドームシティ従業員死亡事故　「容疑者不詳」で書類送検　警視庁",
-      "discovery_title": "21時間前 東京ドームシティ従業員死亡事故　「容疑者不詳」で書類送検　警視庁",
+      "discovery_title": "27時間前 東京ドームシティ従業員死亡事故　「容疑者不詳」で書類送検　警視庁",
       "published_at": "2026-12-05T14:30:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T14:04:33+09:00",
@@ -13006,7 +13062,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:28+09:00",
+      "collected_at": "2026-12-06T18:03:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:03:15+09:00"
     },
@@ -13046,7 +13102,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【卓球】混合団体W杯・決勝カードは日本－中国に決定　今大会10戦負けなしの両チームが激突",
-      "discovery_title": "2 【卓球】混合団体W杯・決勝カードは日本－中国に決定　今大会10戦負けなしの両チームが激突 12月5日 20:36",
+      "discovery_title": "1 【卓球】混合団体W杯・決勝カードは日本－中国に決定　今大会10戦負けなしの両チームが... 12月5日 20:36",
       "published_at": "2026-12-05T20:36:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T20:36:00+09:00",
@@ -13062,7 +13118,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T00:02:07+09:00",
+      "collected_at": "2026-12-06T18:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:02:07+09:00"
     },
@@ -14190,7 +14246,7 @@
       "role": "discovery",
       "category": "news",
       "title": "特殊詐欺広報コンテスト「まずは、疑え」佐賀県立高など10作品入賞",
-      "discovery_title": "20時間前 特殊詐欺広報コンテスト「まずは、疑え」佐賀県立高など10作品入賞",
+      "discovery_title": "26時間前 特殊詐欺広報コンテスト「まずは、疑え」佐賀県立高など10作品入賞",
       "published_at": "2026-12-05T15:30:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T14:24:26+09:00",
@@ -14206,7 +14262,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:22+09:00",
+      "collected_at": "2026-12-06T18:03:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:26+09:00"
     },
@@ -16811,7 +16867,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ホワイトハウス新報道官にウォルツ国連大使　トランプ氏が発表",
-      "discovery_title": "18時間前 ホワイトハウス新報道官にウォルツ国連大使　トランプ氏が発表",
+      "discovery_title": "24時間前 ホワイトハウス新報道官にウォルツ国連大使　トランプ氏が発表",
       "published_at": "2026-12-05T17:47:05+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T17:48:26+09:00",
@@ -16827,7 +16883,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:11+09:00",
+      "collected_at": "2026-12-06T18:03:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:59+09:00"
     },
@@ -17202,7 +17258,7 @@
       "role": "discovery",
       "category": "news",
       "title": "エヌビディア、四半期報告書提出できず　内部統制に「重大な不備」",
-      "discovery_title": "20時間前 エヌビディア、四半期報告書提出できず　内部統制に「重大な不備」",
+      "discovery_title": "26時間前 エヌビディア、四半期報告書提出できず　内部統制に「重大な不備」",
       "published_at": "2026-12-05T15:18:09+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T15:18:17+09:00",
@@ -17218,7 +17274,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:24+09:00",
+      "collected_at": "2026-12-06T18:03:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:03:11+09:00"
     },
@@ -17625,7 +17681,7 @@
       "role": "discovery",
       "category": "news",
       "title": "新庁舎整備への考えは？　三島市長選、立候補予定者4人が公開討論会",
-      "discovery_title": "16時間前 新庁舎整備への考えは？　三島市長選、立候補予定者4人が公開討論会",
+      "discovery_title": "22時間前 新庁舎整備への考えは？　三島市長選、立候補予定者4人が公開討論会",
       "published_at": "2026-12-05T19:00:00+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-05T18:14:41+09:00",
@@ -17641,7 +17697,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:07+09:00",
+      "collected_at": "2026-12-06T18:03:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:40+09:00"
     },
@@ -19582,7 +19638,7 @@
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-02T14:24:12+09:00",
       "url": "https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html?iref=comtop_Politics_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -19593,7 +19649,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:01:49+09:00",
+      "collected_at": "2026-12-06T18:02:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T00:01:44+09:00"
     },
@@ -19633,7 +19689,7 @@
       "role": "discovery",
       "category": "news",
       "title": "核兵器禁止条約の初の再検討会議、「政治宣言」で閉幕　現場から詳報",
-      "discovery_title": "18時間前 核兵器禁止条約の初の再検討会議、「政治宣言」で閉幕　現場から詳報",
+      "discovery_title": "24時間前 核兵器禁止条約の初の再検討会議、「政治宣言」で閉幕　現場から詳報",
       "published_at": "2026-12-05T17:35:49+09:00",
       "publication_day": "2026-12-05",
       "updated_at": "2026-12-06T00:14:47+09:00",
@@ -19649,7 +19705,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:03:13+09:00",
+      "collected_at": "2026-12-06T18:03:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T00:01:47+09:00"
     },
