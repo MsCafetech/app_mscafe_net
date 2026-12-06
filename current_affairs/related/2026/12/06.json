@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -23,6 +23,31 @@
             {
               "name": "FNNプライムオンライン",
               "url": "https://www.fnn.jp/articles/-/1165986"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261206-002",
+      "related": [
+        {
+          "id": "20261206-002-R01",
+          "relation_type": "question",
+          "title": "ガザ地区とヨルダン川西岸の位置",
+          "description": "ガザ地区は地中海に面し、イスラエルとエジプトの両方に接しています。地図では、地中海の東側で、エジプトとイスラエルが接するあたりの海岸を探すと見つかります。ヨルダン川西岸は、その名のとおりヨルダン川の西側にあります。ガザ地区から見ると北東にあり、間にはイスラエルがあるため、二つの地域はつながっていません。",
+          "relationship": "ニュースの舞台（ぶたい）となったガザ地区を地図で見つけ、ヨルダン川西岸との位置関係を学びます。",
+          "keywords": [
+            "ガザ地区",
+            "ヨルダン川西岸",
+            "地中海",
+            "イスラエル",
+            "エジプト"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOCB062NW0W6A201C2000000/"
             }
           ]
         }
