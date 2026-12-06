@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 659,
+  "count": 660,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -7869,6 +7869,37 @@
       "collected_at": "2026-11-29T12:34:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:54+09:00"
+    },
+    {
+      "id": "5abd216db01db043e1bd20fd391b311267cfaa8def311af0fc2a7894087a9d9b",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "木くずや食品かす「溶かして発電」　燃やすより電力量3倍、実証実験（LBS）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6408172912112",
+      "discovered_url": "https://www.nikkei.com/video/6408172912112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-06T12:01:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-06T12:01:56+09:00"
     },
     {
       "id": "5afe4d206901dfc2e76c5194756b17951963ee2f6bcd95e65430e29b8abab28a",
