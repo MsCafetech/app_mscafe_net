@@ -3,7 +3,7 @@
   "date": "2026-12-05",
   "language": "ja",
   "question_count": 10,
-  "related_count": 13,
+  "related_count": 14,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -158,6 +158,27 @@
             "救命いかだ"
           ],
           "sources": []
+        },
+        {
+          "id": "20261205-005-R02",
+          "relation_type": "question",
+          "title": "温室効果ガスと地球の気温",
+          "description": "地面や海の表面は、太陽の光を受けて温まり、宇宙（うちゅう）に向かって熱を出します。空気中の温室効果ガスは、その熱の一部を吸収（きゅうしゅう）し、地面や海の方にも熱を出します。そのため、温室効果ガスが増えると、ほかの条件が同じなら、地面や海の表面に近い空気の温度が上がります。",
+          "relationship": "船から出る温室効果ガスを減らす取り組みを手がかりに、温室効果ガスが地球の気温を上げるしくみを学びます。",
+          "keywords": [
+            "温室効果ガス",
+            "地球の気温"
+          ],
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/know/env/radiation/know_adv_rad.html"
+            },
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15333137.html"
+            }
+          ]
         }
       ]
     },
