@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 581,876 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 581,999 バイト）。</pre>';
   }
 });
 </script>
@@ -1656,18 +1656,18 @@ const APPS = [
         'The game is still in development, so stages, scores, items and other details may change. Progress and items are saved on the device (if Android backup is on, they can move with you to a new device).'),
   },
   {
-    id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, stage: 'dev', status: L('開発中', 'In development'),
+    id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'),
     one: L('指でなぞって放つビームの軌跡を重ねて、押し寄せるゾンビの群れを薙ぎ払う、縦画面の防衛ゲーム。', 'A portrait defense game: swipe to fire a beam, overlap its trails and sweep away the hordes of zombies.'),
     headline: L('<span class="nb">なぞって、重ねて、</span><span class="nb"><span class="hl">薙ぎ払え</span>。</span>', '<span class="nb">Swipe, overlap,</span> <span class="nb"><span class="hl">sweep</span> them away.</span>'),
     lead: L('一杯のコーヒーでは晴れないモヤモヤも、ビームでまとめて薙ぎ払いましょう。廃墟の街の道路を、ゾンビの群れがフェンスへ押し寄せてきます。'
         + '画面の下のビーム砲から、指でなぞった所へビームを照射。ビームの軌跡はしばらく残り、同じ場所に重ねるほどダメージが大きくなります。'
         + 'WAVE ごとに倍々に増えるゾンビを倒しきり、9 WAVE ごとに現れるボスを倒して、フェンスを守り抜いてください。ステージが進むと、投げ物や充電装置の故障などの邪魔も入ります。'
-        + 'ただいま Android 版を仕込み中です。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
+        + 'ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
         'Whatever a cup of coffee cannot clear away, sweep it away with a beam. Hordes of zombies come down the roads of a ruined city toward your fence. '
         + 'Swipe the screen to fire the beam from the cannon at the bottom. Its trail stays for a moment, and the more you overlap it in the same place, the more damage it does. '
         + 'Wipe out the zombies, which double with every wave, beat the boss that appears every 9 waves, and hold the fence. As the stages go on, hazards such as thrown objects and a broken charger get in your way. '
-        + 'The Android version is now in the works. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 8.0 以上　　料金　無料（広告あり）', 'OS: Android 8.0 or later　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
+        + 'The Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 8.0 以上　　料金　無料（広告あり）', 'OS: Android 8.0 or later　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
     demo: rayDemo, init: initRay,
     features: [
       [ILL.rayTrail, L('軌跡を重ねるほど強く', 'Overlap the trails for more power'), L('ビームの軌跡はしばらく残り、その上を通ったゾンビにもダメージを与えます。同じ所に止めたままではダメージは増えません。'
@@ -1705,14 +1705,14 @@ const APPS = [
       [L('フェンスを守り抜く', 'Hold the fence'), L('全滅させれば WAVE クリア。フェンスが壊れたら GAME OVER で、到達した WAVE と撃破数が記録されます。', 'Wipe them all out to clear the wave. When the fence breaks, the game is over, and your wave and kills are recorded.')],
     ],
     info: [[L('アプリ名', 'App name'), 'RAY'], [L('ジャンル', 'Genre'), L('ゲーム（防衛）', 'Game (defense)')], [L('対応OS', 'OS'), L('Android 8.0 以上（縦画面）',
-        'Android 8.0 or later (portrait)')], [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（準備中）',
-        'Google Play (in preparation)')], [L('記録', 'Records'), L('進み具合（WAVE・フェンス・敵の強さ）、累計撃破数・強化・解放したビームは、端末の中だけに保存します。',
+        'Android 8.0 or later (portrait)')], [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）',
+        'Google Play (closed testing)')], [L('記録', 'Records'), L('進み具合（WAVE・フェンス・敵の強さ）、累計撃破数・強化・解放したビームは、端末の中だけに保存します。',
         'Progress (wave, fence and enemy strength), total kills, upgrades and unlocked beams are saved on the device only.')],
         [L('サウンド', 'Sound'), L('HOME とバトルの BGM、ビーム・爆発・フェンスなどの効果音', 'BGM for HOME and battle, and sound effects for beams, explosions, the fence and more')],
         [L('外部との通信', 'External connections'), L('広告の表示（Google AdMob）と、不具合の調査・利用状況の分析（Firebase）だけ。遊んだ記録は店長に送りません。',
         'Only to show ads (Google AdMob) and for bug reports and usage analytics (Firebase). Your play records are never sent to the Manager.')], [L('言語', 'Languages'), L('日本語・English', 'Japanese, English')]],
-    note: L('開発中のため、敵・WAVE・ビーム・アイテムなどの内容は変わることがあります。ボスの登場時の赤い点滅など、画面の点滅や大量の敵が出る場面があります。長く遊ぶときは、適度に休憩してください。',
-        'The game is in development, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
+    note: L('クローズドテスト中のため、敵・WAVE・ビーム・アイテムなどの内容は変わることがあります。ボスの登場時の赤い点滅など、画面の点滅や大量の敵が出る場面があります。長く遊ぶときは、適度に休憩してください。',
+        'The game is in closed testing, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
   },
   {
     id: 'jijiq', name: L('時事Q', 'JijiQ'), icon: jqIcon, stage: 'test', status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
@@ -2851,7 +2851,7 @@ const LEGAL = [
     'タップる？の計測結果・分析・称号は、遊びとして楽しむためのもので、医学的・科学的な評価ではありません。計測値は、端末の性能やタッチパネルによって変わることがあります。連打による指や手首の痛み、端末の故障・破損について、店長は責任を負いません。適度に休憩しながらお楽しみください。',
     'BOMBOM は開発中のゲームで、ステージ・得点・アイテムの内容は予告なく変わることがあります。進み具合やアイテムは端末の中に保存しているため、店長は復元できません。',
     '時事Q の問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。AI で作ったイラストは、内容を分かりやすく示すためのもので、実際の様子と細かな点が異なることがあります。',
-    'RAY は開発中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
+    'RAY はクローズドテスト中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
     'MP3変換は、端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。',
     '自然言語Terminal の AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
     '外部のサービス（広告、ストアなど）や第三者のサイトの内容・動作について、店長は責任を負いません。',
@@ -2923,7 +2923,7 @@ const LEGAL = [
     'TaPru’s measurements, analyses and titles are for fun and are not medical or scientific evaluations. Measured values may vary depending on device performance and touch screen. The Manager is not responsible for finger or wrist pain from rapid tapping, or for device failure or damage. Please take breaks as you play.',
     'BOMBOM is a game still in development, and its stages, scores and items may change without notice. Progress and items are saved on your device, and the Manager cannot restore them.',
     'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news. Illustrations made with AI are meant to make the content easier to understand, and details may differ from the real thing.',
-    'RAY is a game in development, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.',
+    'RAY is a game in closed testing, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.',
     'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use.',
     'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.',
     'The Manager is not responsible for the content or operation of external services (ads, app stores, etc.) or third-party websites.',
