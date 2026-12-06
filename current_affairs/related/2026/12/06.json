@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -118,6 +118,25 @@
               "url": "https://www.asahi.com/articles/ASVD11SD7VD1OIPE00ZM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261206-006",
+      "related": [
+        {
+          "id": "20261206-006-R01",
+          "relation_type": "question",
+          "title": "日本銀行はどんな銀行か",
+          "description": "日本銀行は、日本の中央銀行です。千円札や一万円札などの紙幣（しへい）を発行するのは、日本銀行です。私たちが銀行の口座にあずけるお金を、預金（よきん）といいます。身近な銀行では個人の預金を受け付けますが、日本銀行では受け付けません。",
+          "relationship": "ニュースに登場する日本銀行を、私たちがお金をあずける身近な銀行と比べ、その役割のちがいを学びます。",
+          "keywords": [
+            "日本銀行",
+            "中央銀行",
+            "紙幣",
+            "預金"
+          ],
+          "sources": []
         }
       ]
     }
