@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -184,6 +184,24 @@
               "url": "https://www.nikkei.com/article/DGXZQOUC060210W6A201C2000000/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261206-009",
+      "related": [
+        {
+          "id": "20261206-009-R01",
+          "relation_type": "question",
+          "title": "出生届（しゅっしょうとどけ）と生まれたときの記録",
+          "description": "日本では、子どもが生まれたことを市区町村に知らせるために、出生届を出します。届け出には、子どもの名前や生まれた日時、場所などを書きます。日本国籍（にほんこくせき）の子どもは、この届け出をもとに戸籍（こせき）に記録されます。戸籍は、人が生まれたことや親子の関係などを記録する公的な台帳です。",
+          "relationship": "父親をさがすという話題から、子どもが生まれたときにどんな情報が公的な記録に残るのかを学びます。",
+          "keywords": [
+            "出生届",
+            "戸籍",
+            "市区町村"
+          ],
+          "sources": []
         }
       ]
     }
