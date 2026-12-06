@@ -3,8 +3,8 @@
   "date": "2026-12-05",
   "language": "ja",
   "question_count": 10,
-  "related_count": 17,
-  "image_count": 26,
+  "related_count": 18,
+  "image_count": 27,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -415,7 +415,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261205-010-R01",
+          "images": [
+            {
+              "id": "20261205-010-R01-I01",
+              "type": "diagram",
+              "title": "海岸の堤防と陸側の浸水",
+              "caption": "海水が堤防でさえぎられる場合と、堤防を越えて道路や家の周りに流れ込む場合を比べたAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261205-010-R01-d597bd7334b4cefde74b.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261205-010-R01-d597bd7334b4cefde74b.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261205-002",
