@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -48,6 +48,30 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOCB062NW0W6A201C2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261206-003",
+      "related": [
+        {
+          "id": "20261206-003-R01",
+          "relation_type": "question",
+          "title": "世界遺産（せかいいさん）を守る国際協力",
+          "description": "世界遺産条約（せかいいさんじょうやく）は、人類全体にとって大切な文化や自然の遺産を、国どうしが協力して守るための取り決めです。遺産を守るのは、まずその遺産がある国の役目です。必要に応じて、ほかの国もお金や技術などで助けます。広島市の原爆（げんばく）ドームは、世界遺産のうち文化遺産（ぶんかいさん）に登録されています。",
+          "relationship": "原爆ドームの登録を記念する式典をきっかけに、世界遺産を国どうしで守る仕組みを学べます。",
+          "keywords": [
+            "世界遺産条約",
+            "文化遺産",
+            "国際協力",
+            "原爆ドーム"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15338989.html"
             }
           ]
         }
