@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -70,6 +70,24 @@
               "url": "https://www.47news.jp/15334381.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261205-004",
+      "related": [
+        {
+          "id": "20261205-004-R01",
+          "relation_type": "question",
+          "title": "国際条約（こくさいじょうやく）とは何か",
+          "description": "国際条約とは、国どうしが取り交わす、国際法（こくさいほう）に基（もと）づく約束です。条約に加わった国は、条約がその国に対して効力を持つようになると、その約束を守る義務を負います。加わっていない国には、原則として、その条約を守る義務はありません。",
+          "relationship": "元問題に出てくる核兵器禁止条約（かくへいききんしじょうやく）を入口に、条約を守る義務をどの国が負うのかを学びます。",
+          "keywords": [
+            "国際条約",
+            "国際法",
+            "条約を守る義務"
+          ],
+          "sources": []
         }
       ]
     }
