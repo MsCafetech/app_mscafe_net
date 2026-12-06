@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -108,6 +108,29 @@
             "救命いかだ"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261205-006",
+      "related": [
+        {
+          "id": "20261205-006-R01",
+          "relation_type": "question",
+          "title": "国際機関を支える分担金",
+          "description": "分担金とは、国際機関などを運営するために、参加する国が決められた分を受け持って出すお金です。たとえば、国際刑事裁判所（こくさいけいじさいばんしょ）では、裁判所をつくる条約に加わった国々が、運営にかかる費用を分担金で支えています。",
+          "relationship": "カナダなどが分担金を前もって支払ったニュースをきっかけに、国際機関を支えるお金の仕組みを学べます。",
+          "keywords": [
+            "分担金",
+            "国際機関",
+            "運営費"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD52Q3ZVD5UHBI00YM.html"
+            }
+          ]
         }
       ]
     }
