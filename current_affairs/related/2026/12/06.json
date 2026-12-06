@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -159,6 +159,29 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/533189"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261206-008",
+      "related": [
+        {
+          "id": "20261206-008-R01",
+          "relation_type": "answer",
+          "title": "個人情報保護法と事業者の責任",
+          "description": "名前と住所が外にもれると、だれがどこに住んでいるかを、本人が知らせたくない相手にも知られるおそれがあります。個人情報保護法は、こうして本人に不利益が生じるのを防ぐため、個人データを取りあつかう事業者に、安全に管理するための対策を求めています。たとえば、仕事で必要な人だけが住所の一覧を見られるようにするのも、対策の一つです。",
+          "relationship": "メール配信サービスから氏名や住所が流出したニュースをきっかけに、情報を取りあつかう事業者が、流出を防ぐために負う責任を学びます。",
+          "keywords": [
+            "個人情報保護法",
+            "個人データ",
+            "安全管理"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC060210W6A201C2000000/"
             }
           ]
         }
