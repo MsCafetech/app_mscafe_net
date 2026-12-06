@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261205-001",
@@ -175,6 +175,30 @@
             "銀行同士の支払い"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261205-009",
+      "related": [
+        {
+          "id": "20261205-009-R01",
+          "relation_type": "question",
+          "title": "原油を運ぶタンカー",
+          "description": "原油を運ぶタンカーには、船の内部に大きなタンクがいくつもあります。液体の原油は、これらのタンクに入れて運びます。",
+          "relationship": "ニュースに出てきた原油の輸送に注目し、船の中で原油を入れる場所を学びます。",
+          "keywords": [
+            "原油",
+            "タンカー",
+            "タンク",
+            "海上輸送"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261205de86677"
+            }
+          ]
         }
       ]
     }
