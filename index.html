@@ -27,7 +27,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 551,599 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 551,833 バイト）。</pre>';
   }
 });
 </script>
@@ -58,6 +58,10 @@ const SITE = {
 const NEWS = [
   { date: '2026/12/06', tag: L('MP3変換', 'MP3 Converter'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
       'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
+  { date: '2026/12/06', tag: 'BOMBOM', text: L('クローズドテストを終了しました。リリースは延期します。ご協力いただいたテスターの皆さま、ありがとうございました。',
+      'Closed testing has ended, and the release is postponed. Many thanks to all the testers who took part.') },
+  { date: '2026/12/06', tag: L('アプリ見守り', 'App Monitor'), text: L('クローズドテストを終了しました。リリースは延期します。ご協力いただいたテスターの皆さま、ありがとうございました。',
+      'Closed testing has ended, and the release is postponed. Many thanks to all the testers who took part.') },
   { date: '2026/12/03', tag: L('時事Q', 'JijiQ'), text: L('Android 版のクローズドテストを始めました。毎日のニュースから、1日20問まで出題します。紹介に「時事Q のしくみ」の図を加えました。',
       'Closed testing of the Android version has started, with up to 20 questions a day from the news. We have added a diagram of how JijiQ is made to its introduction.') },
   { date: '2026/11/28', tag: 'RAY', text: L('アイコンが、さびた鉄板の「RAY」に変わりました。ボスは5体になり、画面を汚すのはスライムゾンビだけ（スワイプで拭き取り）に。紹介を更新しました。',
@@ -85,10 +89,8 @@ const TESTER_GROUP = 'mscafemobiletester@googlegroups.com';
 const STORE_URL_PDF = 'https://play.google.com/store/apps/details?id=net.mscafe.pdfmasking';
 const TEST_URL_MT = '';
 const TEST_URL_FR = 'https://play.google.com/store/apps/details?id=net.mscafe.furush';
-const TEST_URL_AM = 'https://play.google.com/store/apps/details?id=net.mscafe.appmonitor';
 const STORE_URL_TP = 'https://play.google.com/store/apps/details?id=net.mscafe.tapru';
 const STORE_URL_M2A = 'https://play.google.com/store/apps/details?id=net.mscafe.movie2audio';
-const TEST_URL_BB = 'https://play.google.com/store/apps/details?id=net.mscafe.bombom2';
 const SHOW_TODO = true;
 const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCAEAAQADASIAAhEBAxEB/8QAHQABAAEFAQEBAAAA',
@@ -138,7 +140,7 @@ const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   'BSoRQhKhFKFGajNFOSAgKURAERMkAREQBERAEQIgGaIiAIiIAiIgCZoiAKETJCBTmijJATmoUqEBOahMkVB//9k=',
 ].join('');
 const LEGAL_DATE = '2026年10月11日';
-const LEGAL_UPDATED = '2026年12月3日';
+const LEGAL_UPDATED = '2026年12月6日';
 const MAIL_R = '==QbvNmLslWYtdGQ5JXZ25SeuFWbukncyVWb';
 const TEAM = [
   { cls: 'pm',     role: 'PM',      name: 'M.A.C.Y', kind: 'human', desc: L('企画と優先順位を決める', 'Plans the menu and sets priorities') },
@@ -1543,18 +1545,18 @@ const APPS = [
     note: L('エフェクトなどの内容は、アップデートで変わることがあります。計測結果は遊びとして楽しむためのもので、医学的・科学的な評価ではありません。連打のしすぎにご注意いただき、適度に休憩しながらお楽しみください。', 'Effects and other details may change with updates. The results are just for fun and are not a medical or scientific assessment. Please do not overdo the tapping, and take breaks as you play.'),
   },
   {
-    id: 'bombom', name: 'BOMBOM', genre: L('ゲーム', 'Game'), icon: bbIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_BB,
+    id: 'bombom', name: 'BOMBOM', genre: L('ゲーム', 'Game'), icon: bbIcon, status: L('リリース延期', 'Release postponed'),
     one: L('カラフルなボムに着火して、誘爆の連鎖でハイスコアを狙う爆発パズルゲーム。', 'An explosive puzzle game: light a colorful bomb and chain the blasts for a high score.'),
     headline: L('<span class="nb">ひとつの火で、</span><span class="nb"><span class="hl">大連鎖</span>。</span>', '<span class="nb">One spark,</span> <span class="nb">a <span class="hl">huge chain</span>.</span>'),
     lead: L('マッチ一本で、テーブルいっぱいの大騒ぎ。盤面のボムをひとつタップして着火すると、爆炎がとなりのボムへ燃え移り、次々に誘爆します。'
         + 'ボムは色ごとに爆炎の向きが違い、青はその場だけ、赤は上下、緑は左右、黄は斜め、紫は上下左右。爆発のあとはボムが落ちて補充され、'
         + '盤面に残った火種やアイテムから次のウェーブが自動で始まります。1ステージ3ターンの合計スコアで、ブロンズ・シルバー・ゴールドを目指します。'
-        + 'ただいまクローズドテスト中で、第1章「平原」のステージ1\u301C10を遊べます。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
+        + 'クローズドテストは終了し、リリースは延期しています。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
         'One match, a whole table of chaos. Tap a bomb on the board to light it, and the blast spreads to the bombs next to it, setting them off one after another. '
         + 'Each color blasts in its own direction: blue only where it stands, red up and down, green left and right, yellow diagonally, and purple in all four directions. '
         + 'After the blasts, bombs fall and refill, and the next wave starts by itself from fire left on the board or from your items. Add up the score of 3 turns to aim for bronze, silver or gold. '
-        + 'Now in closed testing, with stages 1 to 10 of Chapter 1, “Plains”. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 8.0 以上　　料金　無料（広告あり）', 'OS: Android 8.0 or later　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+        + 'Closed testing has ended, and the release is postponed. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 8.0 以上　　料金　無料（広告あり）', 'OS: Android 8.0 or later　　Price: Free (with ads)'), store: { label: L('リリース延期', 'Release postponed'), url: '' },
     demo: bbDemo, init: initBb,
     features: [
       [ILL.bbColor, L('色ごとに違う爆炎', 'Each color blasts its own way'), L('青はその場だけ、赤は上下、緑は左右、黄は斜め、紫は上下左右の1マスに爆炎が広がります。'
@@ -1577,8 +1579,8 @@ const APPS = [
       [ILL.bbTutorial, L('姫が教えるチュートリアル', 'Tutorials with the princess'), L('はじめは姫が、着火のしかた、レアボムと岩、アイテムの使い方を、3つのチュートリアルで教えてくれます。',
           'At the start, the princess teaches you how to light bombs, about rare bombs and rocks, and how to use items, in three tutorials.')],
       [ILL.bbMap, L('ワールドマップを進む', 'Travel the world map'), L('ステージはワールドマップの道に並んでいます。マップを進むキャラは、ボムの仲間から選べます。'
-          + '全6章120ステージを予定していて、クローズドテストでは第1章のステージ1\u301C10を遊べます。', 'Stages line the roads of the world map, and you choose which bomb buddy walks the map. '
-          + 'Six chapters and 120 stages are planned; the closed test has stages 1 to 10 of Chapter 1.')],
+          + '全6章120ステージを予定しています。', 'Stages line the roads of the world map, and you choose which bomb buddy walks the map. '
+          + 'Six chapters and 120 stages are planned.')],
     ],
     steps: [
       [L('ステージを選ぶ', 'Choose a stage'), L('ワールドマップでステージをタップし、目標スコアを確かめて始めます。', 'Tap a stage on the world map, check the target score, and start.')],
@@ -1586,11 +1588,11 @@ const APPS = [
       [L('3ターンでメダル', 'A medal after 3 turns'), L('連鎖とウェーブが終わるとターン終了。3ターンの合計スコアでメダルが決まります。', 'The turn ends when the chains and waves stop. Your 3-turn total decides the medal.')],
     ],
     info: [[L('アプリ名', 'App name'), 'BOMBOM'], [L('ジャンル', 'Genre'), L('ゲーム（パズル）', 'Game (puzzle)')], [L('対応OS', 'OS'), L('Android 8.0 以上（縦画面）',
-        'Android 8.0 or later (portrait)')], [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）',
-        'Google Play (closed testing)')], [L('記録', 'Records'), L('進み具合・最高スコア・アイテムは、端末の中だけに保存します。', 'Progress, best scores and items are saved on the device only.')],
+        'Android 8.0 or later (portrait)')], [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('未公開（リリース延期）',
+        'Not available (release postponed)')], [L('記録', 'Records'), L('進み具合・最高スコア・アイテムは、端末の中だけに保存します。', 'Progress, best scores and items are saved on the device only.')],
         [L('外部との通信', 'External connections'), L('広告の表示（Google AdMob）と、ステージなどのゲームデータの更新（GitHub）だけ。遊んだ記録は送りません。', 'Only to show ads (Google AdMob) and update game data such as stages (GitHub). Your play records are never sent.')], [L('言語', 'Languages'), L('日本語', 'Japanese')]],
-    note: L('クローズドテスト中のため、ステージ・得点・アイテムなどの内容は変わることがあります。進み具合やアイテムは端末の中に保存しています（Android のバックアップが有効なら、機種変更のときに移せます）。',
-        'The app is in closed testing, so stages, scores, items and other details may change. Progress and items are saved on the device (if Android backup is on, they can move with you to a new device).'),
+    note: L('開発中のため、ステージ・得点・アイテムなどの内容は変わることがあります。進み具合やアイテムは端末の中に保存しています（Android のバックアップが有効なら、機種変更のときに移せます）。',
+        'The game is still in development, so stages, scores, items and other details may change. Progress and items are saved on the device (if Android backup is on, they can move with you to a new device).'),
   },
   {
     id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, status: L('開発中', 'In development'),
@@ -1786,12 +1788,12 @@ const APPS = [
         'Details may change with updates. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original.'),
   },
   {
-    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_AM,
+    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, status: L('リリース延期', 'Release postponed'),
     one: L('不正な通信をするアプリを見つけて、アンインストールをすすめる Android の警告アプリ。', 'An Android alert app that finds apps with suspicious network traffic and recommends uninstalling them.'),
     headline: L('<span class="nb">怪しいアプリに、</span><span class="nb"><span class="hl">気づける</span>。</span>', '<span class="nb">Spot the</span> <span class="nb"><span class="hl">suspicious</span> apps.</span>'),
     lead: L('スマホのアプリが、知らないうちに怪しい通信をしていないか。店長が店内を見回るように、アプリごとの通信を端末の中で記録して、Bot 化や不正利用の兆候を見つけたら警告します。不正な通信をするアプリは、アンインストールを検討してください。記録は端末の中だけに保存し、外部へは送りません。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
         'Are the apps on your phone making suspicious connections without you knowing? Like a caf\u00E9 manager walking the floor, App Monitor records each app’s traffic on the device and warns you when it finds signs that an app has become a bot or is being misused. Please consider uninstalling apps with suspicious traffic. Records stay on the device only and are never sent out. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 9 以上（Android のみ）　　料金　無料（広告あり）', 'OS: Android 9 or later (Android only)　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+    os: L('対応OS　Android 9 以上（Android のみ）　　料金　無料（広告あり）', 'OS: Android 9 or later (Android only)　　Price: Free (with ads)'), store: { label: L('リリース延期', 'Release postponed'), url: '' },
     demo: amDemo, init: initAm,
     features: [
       [ILL.amVpn, L('端末の中だけで見守る', 'Monitors on the device only'), L('VPN の仕組みで、アプリごとの通信を端末の中で中継・記録します。外部の VPN サーバーは使わず、root も不要です。', 'Using the VPN mechanism, each app’s traffic is relayed and recorded on the device. No outside VPN server is used, and no root is needed.')],
@@ -1809,7 +1811,7 @@ const APPS = [
       [L('気になるアプリを確認', 'Check the apps that concern you'), L('「アプリ別に見る」で危険度の高い順に並び、見つかった兆候の説明が読めます。', '“View by app” lists apps from highest risk down, with explanations of the signs that were found.')],
     ],
     info: [[L('アプリ名', 'App name'), L('アプリ見守り', 'App Monitor')], [L('対応OS', 'OS'), L('Android 9 以上（iOS 版はありません）', 'Android 9 or later (no iOS version)')], [L('料金',
-        'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (closed testing)')], [L('記録',
+        'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('未公開（リリース延期）', 'Not available (release postponed)')], [L('記録',
         'Records'), L('端末の中に25時間分。外部へは送りません。', '25 hours, kept on the device. Never sent out.')], [L('外部との通信', 'External connections'), L('脅威リストと国データの取得、広告の表示、異常終了時のクラッシュ報告だけ（通信の記録は送りません）', 'Only to download threat lists and country data, show ads and send crash reports (traffic records are never sent)')]],
     note: L('危険度は、決めたルールに当てはめて機械的に判定した参考情報です。最終的な判断はご自身で行ってください。会社や学校など、ファイアウォールのあるネットワークにつないでいるときは、通信が遮られたり書き換えられたりするため、誤検知することがあります。使う前に、設定の「プライベート DNS」を「自動」か「オフ」にしてください。ほかの VPN アプリとは同時に使えません。家庭内のプリンターやテレビなど、LAN の機器との通信は見守りの対象外です。',
         'Risk levels are reference information rated mechanically by fixed rules. Please make the final decision yourself. On networks with a firewall, such as at work or school, traffic may be blocked or altered, which can cause false alarms. Before use, set “Private DNS” in Settings to “Automatic” or “Off”. It cannot be used at the same time as other VPN apps. Traffic with devices on your home LAN, such as printers and TVs, is not monitored.'),
@@ -2728,7 +2730,7 @@ const LEGAL = [
     'アプリ見守りの危険度は、決めたルールに当てはめて機械的に判定した参考情報です。アプリが正常かどうかの最終的な判断は、利用者ご自身で行ってください。判定をもとに行ったアンインストールなどの操作の結果について、店長は責任を負いません。',
     'アプリ見守りが表示する運営会社と回線の持ち主は、内蔵の一覧とインターネットの登録機関（RDAP）の登録情報による参考情報です。登録情報は古いことがあり、回線の持ち主とサービスの運営者が別のこともあります（クラウドや CDN など）。「個人向け回線」などの種類は名前からの推定です。店長はこれらの正確さと、これをもとに行った操作の結果について責任を負いません。照会の結果を、特定の人や会社への嫌がらせなど不正な目的に使わないでください。',
     'タップる？の計測結果・分析・称号は、遊びとして楽しむためのもので、医学的・科学的な評価ではありません。計測値は、端末の性能やタッチパネルによって変わることがあります。連打による指や手首の痛み、端末の故障・破損について、店長は責任を負いません。適度に休憩しながらお楽しみください。',
-    'BOMBOM はクローズドテスト中のゲームで、ステージ・得点・アイテムの内容は予告なく変わることがあります。進み具合やアイテムは端末の中に保存しているため、店長は復元できません。',
+    'BOMBOM は開発中のゲームで、ステージ・得点・アイテムの内容は予告なく変わることがあります。進み具合やアイテムは端末の中に保存しているため、店長は復元できません。',
     '時事Q の問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。AI で作ったイラストは、内容を分かりやすく示すためのもので、実際の様子と細かな点が異なることがあります。',
     'RAY は開発中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
     'MP3変換は、端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。',
@@ -2797,7 +2799,7 @@ const LEGAL = [
     'The risk levels in App Monitor are reference information determined mechanically by fixed rules. You must make the final decision on whether an app is safe. The Manager is not responsible for the results of actions such as uninstalling an app based on these levels.',
     'The operators and network owners shown in App Monitor are reference information from a built-in list and from internet registry (RDAP) records. Records may be out of date, and the network owner may differ from the service operator (for example, cloud and CDN providers). Types such as “home line” are guesses from names. The Manager is not responsible for their accuracy or for the results of actions taken based on them. Do not use lookup results for improper purposes such as harassing a person or company.',
     'TaPru’s measurements, analyses and titles are for fun and are not medical or scientific evaluations. Measured values may vary depending on device performance and touch screen. The Manager is not responsible for finger or wrist pain from rapid tapping, or for device failure or damage. Please take breaks as you play.',
-    'BOMBOM is a game in closed testing, and its stages, scores and items may change without notice. Progress and items are saved on your device, and the Manager cannot restore them.',
+    'BOMBOM is a game still in development, and its stages, scores and items may change without notice. Progress and items are saved on your device, and the Manager cannot restore them.',
     'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news. Illustrations made with AI are meant to make the content easier to understand, and details may differ from the real thing.',
     'RAY is a game in development, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.',
     'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use.',
