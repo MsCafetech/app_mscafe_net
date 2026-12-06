@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-06",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -94,6 +94,30 @@
             "源氏"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261206-005",
+      "related": [
+        {
+          "id": "20261206-005-R01",
+          "relation_type": "question",
+          "title": "琵琶法師（びわほうし）と『平家物語』の語り",
+          "description": "琵琶（びわ）は、弦（げん）をはじいて音を出す楽器です。琵琶法師は、琵琶の演奏（えんそう）を交えながら、節をつけて『平家物語』を語り伝えました。このような『平家物語』の語りを平曲（へいきょく）といいます。",
+          "relationship": "『平家正節（へいけまぶし）』に記された語り方を入口に、物語が楽器の音とともに人々に伝えられたことを学べます。",
+          "keywords": [
+            "琵琶法師",
+            "琵琶",
+            "平家物語",
+            "平曲"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD11SD7VD1OIPE00ZM.html"
+            }
+          ]
         }
       ]
     }
