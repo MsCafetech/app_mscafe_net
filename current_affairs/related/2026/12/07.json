@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -211,6 +211,25 @@
               "url": "https://www.47news.jp/15343428.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-010",
+      "related": [
+        {
+          "id": "20261207-010-R01",
+          "relation_type": "question",
+          "title": "アラビア半島のサウジアラビアとイエメン",
+          "description": "アラビア半島はアジアの南西部にあります。サウジアラビアは半島の大部分をしめ、イエメンは半島の南西部にあります。イエメンの北側では、サウジアラビアと陸の国境を接しています。",
+          "relationship": "元問題に登場する二つの国を地図で見つけ、位置関係を学びます。",
+          "keywords": [
+            "アラビア半島",
+            "サウジアラビア",
+            "イエメン",
+            "国境"
+          ],
+          "sources": []
         }
       ]
     }
