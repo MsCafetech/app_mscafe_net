@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 14,
+  "related_count": 15,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -207,6 +207,25 @@
             "支流",
             "上流",
             "下流"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000553274.html"
+            }
+          ]
+        },
+        {
+          "id": "20261207-006-R02",
+          "relation_type": "question",
+          "title": "洪水（こうずい）から住宅地を守る堤防（ていぼう）",
+          "description": "堤防は、川と住宅地などの間に、川にそって造られた高い土手などです。大雨などで川の水が増えたとき、水が住宅地のほうへ流れ出るのを防ぎます。ただし、水面が堤防の上より高くなると、水が乗りこえることがあります。",
+          "relationship": "ペルー北部で大雨による洪水が起きたニュースをきっかけに、川の水が住宅地にあふれるのを防ぐ堤防の役割を学びます。",
+          "keywords": [
+            "堤防",
+            "洪水",
+            "増水",
+            "住宅地"
           ],
           "sources": [
             {
