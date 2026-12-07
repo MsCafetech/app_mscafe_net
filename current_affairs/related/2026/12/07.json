@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -96,6 +96,26 @@
               "url": "https://www.asahi.com/articles/ASVD712FDVD7UTIL00MM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-005",
+      "related": [
+        {
+          "id": "20261207-005-R01",
+          "relation_type": "question",
+          "title": "一日の天気と長い期間で見る気候",
+          "description": "一日の観測では、その場所でその日に雪がどれくらいふったかなど、天気のようすが分かります。何十年も観測を続けると、季節ごとの平均気温や雪のふり方など、その地域の天気の特ちょうが見えてきます。こうした長い期間で見た天気の特ちょうを気候といいます。大雪が一度ふっただけでは、地球全体の平均気温が長い期間で上がっているかどうかは分かりません。",
+          "relationship": "大雪を入り口に、一日の天気と長い期間で見る気候を区別します。",
+          "keywords": [
+            "天気",
+            "気候",
+            "観測",
+            "平均気温",
+            "大雪"
+          ],
+          "sources": []
         }
       ]
     }
