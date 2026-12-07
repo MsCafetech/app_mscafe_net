@@ -3,8 +3,8 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 1,
-  "image_count": 11,
+  "related_count": 2,
+  "image_count": 12,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -61,7 +61,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261207-002-R01",
+          "images": [
+            {
+              "id": "20261207-002-R01-I01",
+              "type": "diagram",
+              "title": "ふだんの水温と比べる海洋熱波",
+              "caption": "ふだんの水温を大きく上回る状態が続く例（上）と、ふだんの水温自体が高く、水温がその近くで推移する例（下）を比べたAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261207-002-R01-e92c6e2962454e4ebab8.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261207-002-R01-e92c6e2962454e4ebab8.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261207-003",
