@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -25,6 +25,29 @@
             {
               "name": "FNNプライムオンライン",
               "url": "https://www.fnn.jp/articles/-/1166865"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-002",
+      "related": [
+        {
+          "id": "20261207-002-R01",
+          "relation_type": "question",
+          "title": "海洋熱波は、ふだんの水温と比べてわかる",
+          "description": "海洋熱波とは、ある場所の海水温が、その場所の同じ時期のふだんの水温に比べて特に高い状態が、何日も続くことです。もともと水温が高い海でも、その時期としてふつうの水温なら、海洋熱波とはよびません。",
+          "relationship": "元問題に出てくる北大西洋の海洋熱波を入口に、海水温を場所や時期ごとのふだんの水温と比べる理由を学びます。",
+          "keywords": [
+            "海洋熱波",
+            "海水温",
+            "北大西洋"
+          ],
+          "sources": [
+            {
+              "name": "国立環境研究所",
+              "url": "https://www.nies.go.jp/pr/news-and-updates/2026/press20261207-2.html"
             }
           ]
         }
