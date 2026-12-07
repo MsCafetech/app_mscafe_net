@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -71,6 +71,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVD70RJMVD7UTFL01LM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-004",
+      "related": [
+        {
+          "id": "20261207-004-R01",
+          "relation_type": "question",
+          "title": "学習指導要領は学校で学ぶ内容の基準",
+          "description": "学習指導要領は、学校が授業などの計画を立てるときに使う、全国共通の基準です。文部科学省が定め、国語や算数などの教科ごとに、何を身につけることを目指すか、何を学ぶかを示しています。",
+          "relationship": "小中学校で情報の授業を増やす案は、学習指導要領の見直し案の一部です。",
+          "keywords": [
+            "学習指導要領",
+            "文部科学省",
+            "教科"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD712FDVD7UTIL00MM.html"
             }
           ]
         }
