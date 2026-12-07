@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -187,6 +187,28 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVD734F9VD7ULFA00BM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-009",
+      "related": [
+        {
+          "id": "20261207-009-R01",
+          "relation_type": "question",
+          "title": "会社の合併（がっぺい）とは",
+          "description": "合併とは、別々だった会社が一つの会社になることです。\n合併前：A社・B社（2社） → 合併後：一つの会社（1社）\nA社とB社がいっしょに仕事をしても、別々の会社のままなら合併ではありません。",
+          "relationship": "EUのニュースで取り上げられた合併について、会社のまとまり方に注目します。",
+          "keywords": [
+            "合併",
+            "会社"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15343428.html"
             }
           ]
         }
