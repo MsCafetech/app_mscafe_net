@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "language": "ja",
   "question_count": 10,
-  "related_count": 30,
+  "related_count": 31,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -332,6 +332,30 @@
             "灯油"
           ],
           "sources": []
+        },
+        {
+          "id": "20261206-006-R04",
+          "relation_type": "answer",
+          "title": "日本はどこから原油を輸入しているか",
+          "description": "2024年に公表された資源エネルギー庁の「エネルギー白書」によると、2022年度に日本が輸入した原油の約95％は中東から来ました。主な輸入先は、サウジアラビアとアラブ首長国連邦（アラブしゅちょうこくれんぽう）です。どちらもアジアの西部にあり、ペルシャ湾（ペルシャわん）に面しています。",
+          "relationship": "問題に出てくる原油を手がかりに、日本が原油を多く買う国を地図で確かめます。",
+          "keywords": [
+            "原油",
+            "中東",
+            "サウジアラビア",
+            "アラブ首長国連邦",
+            "ペルシャ湾"
+          ],
+          "sources": [
+            {
+              "name": "エネルギー・金属鉱物資源機構（JOGMEC）",
+              "url": "https://journal.jogmec.go.jp/content/300517225.pdf"
+            },
+            {
+              "name": "ENEOS",
+              "url": "https://www.eneos.co.jp/binran/document/data/pdf/22.pdf"
+            }
+          ]
         }
       ]
     },
