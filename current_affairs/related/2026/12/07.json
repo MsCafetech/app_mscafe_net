@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 21,
+  "related_count": 22,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -120,6 +120,25 @@
             "個人情報",
             "氏名",
             "生年月日"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD70RJMVD7UTFL01LM.html"
+            }
+          ]
+        },
+        {
+          "id": "20261207-003-R03",
+          "relation_type": "answer",
+          "title": "法律と条例の違い（ちがい）",
+          "description": "法律は国会が定める国のルールで、原則として全国に当てはまります。条例は都道府県や市町村の議会が定めるルールで、原則としてその都道府県や市町村の中で当てはまります。条例は、法律に反しない範囲（はんい）で定めます。",
+          "relationship": "子どものSNS利用をめぐる対策案をきっかけに、国の法律と地域の条例をくらべます。",
+          "keywords": [
+            "法律",
+            "条例",
+            "国会",
+            "地方議会"
           ],
           "sources": [
             {
