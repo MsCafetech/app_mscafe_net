@@ -3,8 +3,8 @@
   "date": "2026-12-06",
   "language": "ja",
   "question_count": 10,
-  "related_count": 13,
-  "image_count": 23,
+  "related_count": 14,
+  "image_count": 24,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -409,6 +409,24 @@
               "license": "OpenAI利用規約（生成出力）",
               "license_url": "https://openai.com/policies/terms-of-use/",
               "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261206-003-R05",
+          "images": [
+            {
+              "id": "20261206-003-R05-I01",
+              "type": "photo",
+              "title": "上空から見た太田川の三角州",
+              "caption": "資料：太田川の河口付近。海へ注ぐいくつもの流れの間に、広島の市街地が広がっています。",
+              "is_reference": true,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/%E5%A4%AA%E7%94%B0%E5%B7%9D%E3%81%AE%E4%B8%89%E8%A7%92%E5%B7%9E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E7%94%B0%E5%B7%9D%E3%81%AE%E4%B8%89%E8%A7%92%E5%B7%9E.jpg",
+              "credit": "Tomizo8",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "usage_notes": "商用利用可。作者・作品・出典・ライセンスへのリンクを表示し、改変時はその旨を明示。改変物を配布する場合は同一または互換ライセンスで提供。肖像・商標等の別個の権利に留意。"
             }
           ]
         }
