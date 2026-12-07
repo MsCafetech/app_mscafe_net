@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "count": 903,
+  "count": 900,
   "articles": [
     {
       "id": "00c635a121b76a1cf38546978f2ffd30d30c8edad439b437168f6a18aba70d02",
@@ -1993,34 +1993,6 @@
       "collected_at": "2026-12-04T00:03:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:03:32+09:00"
-    },
-    {
-      "id": "1496d801b787178cd575bec48ffb1c4f6613995862d1d079240ddea5dcdee1d0",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【更新中】関文科大臣の政治資金パーティー問題　問責決議案否決後の新たな問題公表　「誤りないよう慎重に確認」　“隠ぺい”を否定　与党幹部からも苦言相次ぐ【これまでの経緯】",
-      "discovery_title": "【更新中】関文科大臣の政治資金パーティー問題　問責決議案否決後の新たな問題公表　「誤りないよう慎重に確認」　“隠ぺい”を否定　与党幹部からも苦言相次ぐ【これまでの経緯】 2026 年 12 月 3 日 15:20",
-      "published_at": "2026-12-03T15:20:00+09:00",
-      "publication_day": "2026-12-03",
-      "updated_at": "2026-12-03T16:43:21+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900204826.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_politics/articles/900204826.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-04T00:02:20+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:27:08+09:00"
     },
     {
       "id": "14b4f249124bd23fcac0dd23bb245370c42eeccb243f8cec42db535fa56a44e4",
@@ -7506,32 +7478,6 @@
       "first_collected_at": "2026-12-04T00:01:26+09:00"
     },
     {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-03T18:57:00+09:00",
-      "publication_day": "2026-12-03",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-04T00:01:26+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
-    },
-    {
       "id": "4ed482a7fe9bb814b140a55d40ab37458ecda78ff4bf11439095b9ee5d053064",
       "source_id": "tvasahi",
       "publisher_id": "tvasahi",
@@ -9495,35 +9441,6 @@
       "collected_at": "2026-12-04T00:02:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:02:50+09:00"
-    },
-    {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "一般競争入札：富士山噴火に伴う降灰対策に係る首都圏所在データセンター防護計画調査検討業務を掲載しました",
-      "published_at": "2026-12-03",
-      "publication_day": "2026-12-03",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-04T00:02:34+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
     },
     {
       "id": "6579ddf9b30b4e4e639a789cdaf9603c37d07afa221e893d71d1bfe968a0dc4e",

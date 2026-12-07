@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "count": 962,
+  "count": 960,
   "articles": [
     {
       "id": "001f9ef12de2037958a68d44dce9279fbf6aca99be3725358124501319ed5d86",
@@ -17388,37 +17388,6 @@
       "first_collected_at": "2026-12-03T18:03:35+09:00"
     },
     {
-      "id": "9efdc547d60692eb1ec402c9ef11d184ee8f86bd47d784418ec55e464d07b0a8",
-      "source_id": "caa",
-      "publisher_id": "caa",
-      "source_name": "消費者庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "鳥インフルエンザに関する情報",
-      "discovery_title": "鳥インフルエンザに関する情報(2026年12月1日更新)",
-      "published_at": "2026-12-01",
-      "publication_day": "2026-12-01",
-      "updated_at": null,
-      "url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_012/",
-      "discovered_url": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_012/",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-02T00:02:13+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-01T00:02:22+09:00"
-    },
-    {
       "id": "9fbcf2c71b772d7167c4ec45a73d70ff22bb3a390bcfc863d3694c39d08e9412",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -20102,35 +20071,6 @@
       "collected_at": "2026-12-02T00:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T00:01:52+09:00"
-    },
-    {
-      "id": "b71c43146b1ad395570304e20377b227edbccede358ed51ec2474eff5dc6d72e",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "公金受取口座として登録可能な口座の金融機関｜デジタル庁",
-      "discovery_title": "公金受取口座として登録可能な口座の金融機関の一覧を更新しました",
-      "published_at": "2026-12-01",
-      "publication_day": "2026-12-01",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/policies/account_registration/list-registerable-account",
-      "discovered_url": "https://www.digital.go.jp/policies/account_registration/list-registerable-account",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-02T00:02:18+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T16:30:45+09:00"
     },
     {
       "id": "b74d34b41a07b7aecde74ef7dfc8dfd04e51c90425046d6513aab9a5150f9733",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "count": 947,
+  "count": 945,
   "articles": [
     {
       "id": "001d463f34c00691544f3b981a6e7954093316281d6a62fe96263ee7f048b551",
@@ -1744,34 +1744,6 @@
       "collected_at": "2026-12-05T00:06:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:06:07+09:00"
-    },
-    {
-      "id": "0efe7b827b712f88dfc2844afd89bee510f1f4d4e0da7eceb3ec3afbaea90c63",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "古川大臣記者会見（令和8年12月4日）｜デジタル庁",
-      "discovery_title": "古川大臣記者会見（令和8年12月4日）動画を掲載しました",
-      "published_at": "2026-12-04T10:24:51+09:00",
-      "publication_day": "2026-12-04",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/speech/minister-261204-01",
-      "discovered_url": "https://www.digital.go.jp/speech/minister-261204-01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-05T00:02:43+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-05T00:02:43+09:00"
     },
     {
       "id": "0f258a17eca0db9e495ab814cb0583d84203446f3f286975c391709716e89ce3",
@@ -14270,34 +14242,6 @@
       "collected_at": "2026-12-05T00:02:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:02:41+09:00"
-    },
-    {
-      "id": "89e4307871813f8feac877f3e249cf6876cc8a6dc1ba37ee4fb3a25c88907bab",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "discovery_title": "9時間前 【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "published_at": "2026-12-04T20:21:02+09:00",
-      "publication_day": "2026-12-04",
-      "updated_at": "2026-12-04T20:21:12+09:00",
-      "url": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?iref=comtop_BreakingNews_list",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-05T06:02:14+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:19:03+09:00"
     },
     {
       "id": "8a6a443674b340b56c3ac356497cdce3e841d5e7e3572bfc7884047d89b65079",
