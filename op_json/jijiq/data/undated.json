@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 661,
+  "count": 664,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4542,6 +4542,37 @@
       "first_collected_at": "2026-11-27T15:33:38+09:00"
     },
     {
+      "id": "32bdd7242f6b32a2d55e4119c0182707835237ec67c15f9632e7195ada1d1533",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令(案)に関する意見募集について",
+      "discovery_title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品...",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048395/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048395/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-07T12:01:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-07T12:01:49+09:00"
+    },
+    {
       "id": "32e540570f80ef576068f1d2391b5fd2051ed00530bc1c0e7d6bd243f0274c54",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -7548,6 +7579,35 @@
       "first_collected_at": "2026-11-27T15:34:10+09:00"
     },
     {
+      "id": "587aada5e9f80dac23b9b376fc9b8252200e4b9fe4ad766a45a2440188d1ce09",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「右腕がほしい」でも採れない、若者人気の職種、地方でどう増やす？",
+      "discovery_title": "「右腕がほしい」でも採れない、若者人気の職種、地方でどう増やす？",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVCW4JF0VCWPITB00FM.html?iref=comtop_Rensai3_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVCW4JF0VCWPITB00FM.html?iref=comtop_Rensai3_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-07T12:05:24+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-07T12:05:24+09:00"
+    },
+    {
       "id": "587b7b9a16d1ae59b055a7e6b11886c3a187cb9d3b9232f70fe650d3df60aea6",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -7892,12 +7952,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-06T12:01:56+09:00",
+      "collected_at": "2026-12-07T12:02:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-06T12:01:56+09:00"
     },
@@ -10261,6 +10321,37 @@
       "collected_at": "2026-12-04T18:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T17:11:18+09:00"
+    },
+    {
+      "id": "7c9797d1e0a25a0d7c15d355ebfe55b8b20837dc991591e69578129be001b897",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "止まらぬインフレ、ウォーシュFRBの利上げ判断は　FOMC超速解説 - 日本経済新聞",
+      "discovery_title": "止まらぬインフレ、ウォーシュFRBの利上げ判断は　10日超速解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261126001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00008_W6A121C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-07T12:02:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-07T12:02:09+09:00"
     },
     {
       "id": "7cd2067166d33ad3bb2144b96d8daecd08d80522ea3fbe59625b6f766f6ef101",
