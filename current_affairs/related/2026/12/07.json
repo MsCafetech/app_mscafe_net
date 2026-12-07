@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 22,
+  "related_count": 23,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -276,6 +276,32 @@
             "住宅地"
           ],
           "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000553274.html"
+            }
+          ]
+        },
+        {
+          "id": "20261207-006-R03",
+          "relation_type": "question",
+          "title": "洪水（こうずい）ハザードマップの読み方",
+          "description": "洪水ハザードマップでは、川の水があふれたときに地面からどのくらいの高さまで水につかると考えられるかを、色分けで示します。調べたい場所の色を、地図の凡例（はんれい）にある同じ色と見比べると、水の深さの目安が分かります。この色は、決められた雨の降り方などをもとに予想したもので、今その場所が水につかっているかどうかを示すものではありません。",
+          "relationship": "ペルー北部で大雨による洪水が起きたニュースをきっかけに、日本でも身近な場所がどのくらい水につかるおそれがあるかを地図で調べてみましょう。",
+          "keywords": [
+            "洪水ハザードマップ",
+            "凡例",
+            "水の深さ"
+          ],
+          "sources": [
+            {
+              "name": "横浜市",
+              "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/bousai-saigai/map/faqmap/hazard/qajohohm010.html"
+            },
+            {
+              "name": "新潟市",
+              "url": "https://www.city.niigata.lg.jp/kurashi/bosai/hinanjo/kouzui_hinanchizu/kouzui_map/index.html"
+            },
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000553274.html"
