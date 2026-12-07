@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 4,
+  "question_count": 5,
   "related_count": 0,
-  "image_count": 4,
+  "image_count": 5,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -74,6 +74,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261207-004-95d38a9d88a63a2a5558.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261207-004-95d38a9d88a63a2a5558.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261207-005",
+      "images": [
+        {
+          "id": "20261207-005-I01",
+          "type": "illustration",
+          "title": "海沿いの雪雲と降雪",
+          "caption": "海と、雪雲から雪が降る海沿いの陸地を描いたAI生成の資料イラスト。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261207-005-f532c1ac16e63f723429.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261207-005-f532c1ac16e63f723429.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
