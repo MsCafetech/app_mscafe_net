@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -139,6 +139,31 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000553274.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-007",
+      "related": [
+        {
+          "id": "20261207-007-R01",
+          "relation_type": "question",
+          "title": "エアコンのモーターに使われる磁石（じしゃく）",
+          "description": "エアコンには、気体を押し縮める圧縮機（あっしゅくき）という部品があります。圧縮機を動かすモーターには、永久磁石（えいきゅうじしゃく）を使うものがあります。このタイプのモーターでは、外側のコイルに流す電流を切りかえ、磁石を引きつけたりしりぞけたりする力の向きを変えます。こうして、磁石がついた内側の部分を回し続けます。",
+          "relationship": "エアコンからレアアースを回収したニュースをきっかけに、圧縮機を動かすモーターで磁石の力がどう役立つかを学びます。",
+          "keywords": [
+            "エアコン",
+            "圧縮機",
+            "モーター",
+            "永久磁石",
+            "電流"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC240M90U6A121C2000000/"
             }
           ]
         }
