@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -164,6 +164,29 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUC240M90U6A121C2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-008",
+      "related": [
+        {
+          "id": "20261207-008-R01",
+          "relation_type": "question",
+          "title": "介護記録（かいごきろく）は何のために残すのか",
+          "description": "介護記録には、世話を受ける人の体の調子や、職員（しょくいん）がどんな手助けをしたかを書きます。たとえば「昼食を半分残した」「立ち上がるときに体を支えた」などです。次の担当（たんとう）の職員は、記録を読んでそれまでの様子を知り、何に気をつけ、どんな手助けをするかを考えます。",
+          "relationship": "政府の計画には、AIで介護記録を作る取り組みがふくまれます。ここでは、その記録が職員の交代にどう役立つかを学びます。",
+          "keywords": [
+            "介護記録",
+            "体の調子",
+            "職員の交代"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD734F9VD7ULFA00BM.html"
             }
           ]
         }
