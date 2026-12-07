@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 664,
+  "count": 667,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -3068,6 +3068,35 @@
       "first_collected_at": "2026-11-27T15:38:31+09:00"
     },
     {
+      "id": "228d02e3da2169cdad2bade892bbbad35de7672faeadbe24a94e50c490170d4d",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "日本の原発に核兵器のウランが？　米ロ「世紀の取引」知られざる歴史 動画：朝日新聞",
+      "discovery_title": "日本の原発に核兵器のウランが？　米ロ「世紀の取引」知られざる歴史",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVCM2SL8VCMPTIL01LM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVCM2SL8VCMPTIL01LM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-07T18:04:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-07T18:04:38+09:00"
+    },
+    {
       "id": "22ea27a5b1fd3dbaf53dbb970169be3baec0c0006cab075ee802b21461e5ebd1",
       "source_id": "caa",
       "publisher_id": "caa",
@@ -5390,6 +5419,35 @@
       "first_collected_at": "2026-11-27T15:30:25+09:00"
     },
     {
+      "id": "3afeb3786ee6679316f02f342b877383d02dde0f3abf6dc5fea1f69ab04cb01e",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "海遊館にラッコ4頭、鳥羽水族館も歓迎　「高いハードルを超えた」 動画：朝日新聞",
+      "discovery_title": "海遊館にラッコ4頭、鳥羽水族館も歓迎　「高いハードルを超えた」",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD42Q3KVD4PTIL01SM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD42Q3KVD4PTIL01SM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-07T18:04:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-07T18:04:36+09:00"
+    },
+    {
       "id": "3b12086b79b561ca7808f4a0841f13d1e0453bbe220dd145ddedb8754d1b645d",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -6378,6 +6436,36 @@
       "collected_at": "2026-11-29T12:29:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:59+09:00"
+    },
+    {
+      "id": "469307f0727f1edb319bd0735fe9a6f591686ec7d94d7012e015a7c3dab6d523",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消防指令業務のAIトランスフォーメーション推進に係る検討会の開催について",
+      "discovery_title": "消防指令業務のAIトランスフォーメーション推進に係る検討会の開催について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/pressrelease/info/items/261207_boujyo_1.pdf",
+      "discovered_url": "https://www.fdma.go.jp/pressrelease/info/items/261207_boujyo_1.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-07T18:01:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-07T18:01:50+09:00"
     },
     {
       "id": "47a8b185691d8cd06f38566cb681c3946d5ef3398830d7b30b3b5656d1bf96bf",
