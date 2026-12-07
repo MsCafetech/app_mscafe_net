@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-07",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -116,6 +116,31 @@
             "大雪"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261207-006",
+      "related": [
+        {
+          "id": "20261207-006-R01",
+          "relation_type": "answer",
+          "title": "雨水を集める川の流域",
+          "description": "ある川の本流や支流に雨水が集まる土地の範囲（はんい）を、流域といいます。支流は、本流や別の支流に合流する川である。\n\n支流A ─┐\n        ├→ 本流 → 下流\n支流B ─┘\n\n上流の流域に降った雨の一部は、支流などを通って下流に届きます。",
+          "relationship": "ペルー北部では、大雨で洪水（こうずい）が起きました。流域を考えると、下流で雨が降っていなくても、上流の雨で下流の水位が上がることがあると分かります。",
+          "keywords": [
+            "流域",
+            "本流",
+            "支流",
+            "上流",
+            "下流"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000553274.html"
+            }
+          ]
         }
       ]
     }
