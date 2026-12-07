@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "language": "ja",
   "question_count": 10,
-  "related_count": 25,
+  "related_count": 26,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -430,6 +430,25 @@
             "国籍",
             "生まれた場所",
             "親の国籍"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD31RGFVD3UTFL00HM.html"
+            }
+          ]
+        },
+        {
+          "id": "20261206-009-R03",
+          "relation_type": "question",
+          "title": "フィリピンは東南アジアの島国",
+          "description": "フィリピンは東南アジアにあります。北を上にした地図では、日本から見て南西（左下）にあります。フィリピンの国土は、一つの大きな陸地ではなく、多くの島からできています。",
+          "relationship": "父親をさがす相談が寄せられたフィリピンを、日本と同じ地図で見つけてみましょう。",
+          "keywords": [
+            "フィリピン",
+            "東南アジア",
+            "南西",
+            "島国"
           ],
           "sources": [
             {
