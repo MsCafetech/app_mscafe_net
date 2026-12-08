@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 674,
+  "count": 675,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -8725,6 +8725,37 @@
       "collected_at": "2026-11-29T12:34:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:13+09:00"
+    },
+    {
+      "id": "62e33b47a66b873e9d0939d6acb0761680d11d44fe65bc08b6b624d329fa53d8",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？ - 日本経済新聞",
+      "discovery_title": "AIの進化で「熱いチーム」は時代遅れか、最先端か？",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261109002/live",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00001_X11C26A1000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T06:02:10+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T06:02:10+09:00"
     },
     {
       "id": "62f4c082b273d7cc5db76494a4d14a802c12d6a4862db751cac0ce4ad9281d1a",
