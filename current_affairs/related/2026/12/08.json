@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-08",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -48,6 +48,32 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261208de88408"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261208-003",
+      "related": [
+        {
+          "id": "20261208-003-R01",
+          "relation_type": "answer",
+          "title": "法律をつくる議会の役割",
+          "description": "オーストラリアの連邦議会（れんぽうぎかい）には、国民が選挙で選ぶ議員が集まる下院と上院があります。議員は、新しい法律をつくったり、今ある法律を変えたりするための案について話し合い、賛成か反対かを投票で決めます。法律案が先に進むには、原則として、下院と上院が同じ内容の案を可決（かけつ）する必要があります。可決とは、議会が案を認めることです。",
+          "relationship": "元問題で取り上げた子どものSNS利用を制限する法律を入り口に、法律ができるまでに議会が果たす役割を学びます。",
+          "keywords": [
+            "オーストラリア",
+            "連邦議会",
+            "法律案",
+            "下院",
+            "上院",
+            "可決"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD833LZVD8SFVU2JWM.html"
             }
           ]
         }
