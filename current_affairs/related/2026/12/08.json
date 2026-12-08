@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-08",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -211,6 +211,25 @@
               "url": "https://www.47news.jp/15345299.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261208-005",
+      "related": [
+        {
+          "id": "20261208-005-R01",
+          "relation_type": "question",
+          "title": "データセンターはなぜ電気を使うのか",
+          "description": "データセンターは、インターネット上のサービスなどを支えるコンピューターをたくさん集めた施設（しせつ）です。コンピューターは電気で動き、動くと熱を出します。熱がこもると機器がうまく動かなくなることがあるため、冷房などで熱を取り除くのにも電気を使います。",
+          "relationship": "AIの広がりと電力の利用を考える手がかりとして、データセンターで電気が何に使われるかを学びます。",
+          "keywords": [
+            "データセンター",
+            "コンピューター",
+            "電気",
+            "冷房"
+          ],
+          "sources": []
         }
       ]
     }
