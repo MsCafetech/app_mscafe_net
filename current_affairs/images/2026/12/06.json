@@ -3,8 +3,8 @@
   "date": "2026-12-06",
   "language": "ja",
   "question_count": 10,
-  "related_count": 28,
-  "image_count": 38,
+  "related_count": 29,
+  "image_count": 39,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -445,7 +445,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261206-007-R01",
+          "images": [
+            {
+              "id": "20261206-007-R01-I01",
+              "type": "illustration",
+              "title": "「止まれ」の標識と停止線",
+              "caption": "標識を見て学ぶ場面と、車が交差点の停止線の手前にいる場面を並べたAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261206-007-R01-82d2487dab8ddcd49e5b.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261206-007-R01-82d2487dab8ddcd49e5b.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261206-008",
