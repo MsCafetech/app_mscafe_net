@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "count": 845,
+  "count": 855,
   "articles": [
     {
       "id": "000f937f6e9e8ea555e219272c0be776e4ba1d8efa3fd0d183d0ad9ad4265ace",
@@ -560,6 +560,34 @@
       "collected_at": "2026-12-08T00:02:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:57+09:00"
+    },
+    {
+      "id": "05dca455c7c6e723d16af0df3b216161089f6a30de6d31ddf203b633f9dd3318",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和８年度財政融資資金運用計画の一部変更 : 財務省",
+      "discovery_title": "財政投融資 令和８年度財政融資資金運用計画の一部変更を行いました",
+      "published_at": "2026-12-07",
+      "publication_day": "2026-12-07",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/policy/filp/plan/fy2026/20261208.html",
+      "discovered_url": "https://www.mof.go.jp/policy/filp/plan/fy2026/20261208.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:47+09:00"
     },
     {
       "id": "067e3b45d81f4c4b7cedd7ca7f548cb33d68a3b3d4cfa93bb46455f73f6cc588",
@@ -2190,6 +2218,34 @@
       "first_collected_at": "2026-12-08T00:01:27+09:00"
     },
     {
+      "id": "12e0ad4b6585396f69e5589060421331fdb03834684d5f5c339b00877fcf2011",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ファッションデザイナー山本里美の愛犬は父の山本耀司が「もう一度飼いたい」と願った秋田犬",
+      "discovery_title": "山本里美の愛犬は父の山本耀司が「もう一度飼いたい」と願った秋田犬",
+      "published_at": "2026-12-07T11:00:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-04T14:31:10+09:00",
+      "url": "https://www.yomiuri.co.jp/otekomachi/20261201-GYT8T00066/",
+      "discovered_url": "https://www.yomiuri.co.jp/otekomachi/20261201-GYT8T00066/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:29+09:00"
+    },
+    {
       "id": "1363e8b418f4f36bbb3f4f1791a49a9fbc6ea5a36408aa63d1a4ba1d2c758f0b",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -2470,6 +2526,34 @@
       "collected_at": "2026-12-08T00:01:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:22+09:00"
+    },
+    {
+      "id": "18d19dc80f337474c8c1858b97b213a0d5d3f8c4bb59d61b550dde6285dfff98",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "【卓球】WTTファイナルズ男子のドロー決定！日本勢は松島輝空、張本智和、戸上隼輔が挑む　16人のみが出場するハ...",
+      "discovery_title": "3 【卓球】WTTファイナルズ男子のドロー決定！日本勢は松島輝空、張本智和、戸上隼輔が挑む　16人のみが出場するハイレベルな大会 12月7日 18:06",
+      "published_at": "2026-12-07T18:06:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T18:06:00+09:00",
+      "url": "https://news.ntv.co.jp/category/sports/c26c7c178829421792e6955c3f035520",
+      "discovered_url": "https://news.ntv.co.jp/category/sports/c26c7c178829421792e6955c3f035520",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:49+09:00"
     },
     {
       "id": "1958a08d5f3b81f74ce4b75e87de9ec4a0b8a549ce984afc1297615c9147f4a2",
@@ -2866,6 +2950,34 @@
       "collected_at": "2026-12-08T06:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:17+09:00"
+    },
+    {
+      "id": "1d99c16be976892b5f15250a1fb145c5d1c692c6e1640003d25a0ad86f659536",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "【まとめてわかる】福岡県議会の海外視察で不正　何が問題？今後は？",
+      "discovery_title": "【まとめてわかる】福岡県議会の海外視察で不正　何が問題？今後は？",
+      "published_at": "2026-12-07T12:00:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T10:59:31+09:00",
+      "url": "https://www.asahi.com/articles/ASVD64D43VD6TIPE00GM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVD64D43VD6TIPE00GM.html?iref=comtop_AcsRank_05",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:04:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:04:11+09:00"
     },
     {
       "id": "1e6f002a23e827959c50839666628a7d4870028abfa1e99fc3d722182cd06041",
@@ -3299,7 +3411,7 @@
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T18:43:10+09:00",
       "url": "https://www.asahi.com/articles/ASVD72F1ZVD7UTIL01XM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD72F1ZVD7UTIL01XM.html?iref=comtop_AcsRank_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD72F1ZVD7UTIL01XM.html?iref=comtop_AcsRank_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3310,7 +3422,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:04:27+09:00",
+      "collected_at": "2026-12-08T18:04:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:04:28+09:00"
     },
@@ -4127,6 +4239,35 @@
       "collected_at": "2026-12-08T06:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:21+09:00"
+    },
+    {
+      "id": "2b368aa61aed7b90135b783db2013833be40fc06cfdf6262726b45a3a197e639",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "中国「無人機母艦」就役へ　カタパルト搭載、大型ステルス機発着可能に",
+      "discovery_title": "中国「無人機母艦」就役へ",
+      "published_at": "2026-12-07T11:00:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOGM080NV0Y6A101C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOGM080NV0Y6A101C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:02:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:02:20+09:00"
     },
     {
       "id": "2bc891d505aee3d3f9c0c321275eb9972de111fe8fc716b280837f2de0df8d49",
@@ -6466,7 +6607,7 @@
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T18:54:17+09:00",
       "url": "https://www.asahi.com/articles/ASVD712FDVD7UTIL00MM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD712FDVD7UTIL00MM.html?iref=comtop_Edu_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVD712FDVD7UTIL00MM.html?iref=comtop_Edu_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6477,7 +6618,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T00:02:47+09:00",
+      "collected_at": "2026-12-08T18:02:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:47+09:00"
     },
@@ -8013,6 +8154,34 @@
       "first_collected_at": "2026-12-08T00:01:27+09:00"
     },
     {
+      "id": "575cc02c4feee67e3c527080ff467f573836a1e186846d73fc278317c61b1251",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "【卓球】WTTファイナルズ女子ドロー決定！　早田ひなはいきなり世界1位の王曼昱と激突　初戦から張本美和vs大藤...",
+      "discovery_title": "5 【卓球】WTTファイナルズ女子ドロー決定！　早田ひなはいきなり世界1位の王曼昱と激突　初戦から張本美和vs大藤沙月の日本人対決も 12月7日 18:30",
+      "published_at": "2026-12-07T18:30:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T18:53:00+09:00",
+      "url": "https://news.ntv.co.jp/category/sports/def4ff97fab54388a0fe752ea35a4b54",
+      "discovered_url": "https://news.ntv.co.jp/category/sports/def4ff97fab54388a0fe752ea35a4b54",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:53+09:00"
+    },
+    {
       "id": "577c50f5b94fda8b34e14380305a6af40e162393b7c0bbf998ddf4e64739288d",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -8721,7 +8890,7 @@
       "role": "discovery",
       "category": "news",
       "title": "滝川クリステルさん事故　長男は車輪の間…警備員は下敷きに　「動かしちゃだめ」緊迫の一部始終",
-      "discovery_title": "6:57 滝川クリステルさん事故　長男は車輪の間…警備員は下敷きに　「動かしちゃだめ」緊迫の一... 滝川クリステルさんが運転する車が、長男と警備員をはねた事故。現場に居合わせた人は車から出てきてぼう然と立ち尽くす女性の姿を目撃していました。\n\n※詳しくは動画をご覧ください（12月7日放送『news zero』より） 12月7日 23:44",
+      "discovery_title": "2 6:57 滝川クリステルさん事故　長男は車輪の間…警備員は下敷きに　「動かしちゃだめ」緊迫の一部始終 12月7日 23:44",
       "published_at": "2026-12-07T23:44:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T23:44:00+09:00",
@@ -8737,7 +8906,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T06:01:15+09:00",
+      "collected_at": "2026-12-08T18:01:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:17+09:00"
     },
@@ -8885,10 +9054,10 @@
       "role": "discovery",
       "category": "news",
       "title": "政界引退の自民・尾辻秀久元参院議員（86）9100万円を移動…解散直前の支部から個人の資金管理団体に寄付",
-      "discovery_title": "1 政界引退の自民・尾辻秀久元参院議員（86）9100万円を移動…解散直前の支部から個人…",
+      "discovery_title": "2 政界引退の自民・尾辻秀久元参院議員（86）9100万円を移動…解散直前の支部から個人…",
       "published_at": "2026-12-07T19:07:00+09:00",
       "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T19:45:00+09:00",
+      "updated_at": "2026-12-08T11:01:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3140351",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3140351?display=1",
       "summary": null,
@@ -8901,7 +9070,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T06:01:31+09:00",
+      "collected_at": "2026-12-08T18:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T06:01:31+09:00"
     },
@@ -9309,7 +9478,7 @@
       "role": "discovery",
       "category": "news",
       "title": "“うねちゃん”の愛称で親しまれ…MBC采野吉洋アナウンサー(67)死去　45年間現役で最後のラジオ放送を終えた後に亡くなる",
-      "discovery_title": "4 “うねちゃん”の愛称で親しまれ…MBC采野吉洋アナウンサー(67)死去　45年間現役で…",
+      "discovery_title": "5 “うねちゃん”の愛称で親しまれ…MBC采野吉洋アナウンサー(67)死去　45年間現役で…",
       "published_at": "2026-12-07T19:49:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T22:15:00+09:00",
@@ -9325,7 +9494,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T06:01:37+09:00",
+      "collected_at": "2026-12-08T18:01:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:34+09:00"
     },
@@ -11011,7 +11180,7 @@
       "role": "discovery",
       "category": "news",
       "title": "名証IRエキスポ2026、過去最多の1万1100人来場",
-      "discovery_title": "名証IRエキスポ2026、過去最多の1万1100人来場 7日 14:21",
+      "discovery_title": "名証IRエキスポ2026、過去最多の1万1100人来場 7日",
       "published_at": "2026-12-07T14:21:54+09:00",
       "publication_day": "2026-12-07",
       "updated_at": null,
@@ -11028,7 +11197,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T00:03:09+09:00",
+      "collected_at": "2026-12-08T18:02:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:09+09:00"
     },
@@ -11961,7 +12130,7 @@
       "role": "discovery",
       "category": "news",
       "title": "夫の小泉進次郎防衛大臣にも車が接触　現場にSP不在　滝川クリステルさんが運転する車が6歳長男ら2人をはね重軽傷負わせた事故　ブレーキとアクセルを踏み間違えた可能性",
-      "discovery_title": "4 夫の小泉進次郎防衛大臣にも車が接触　現場にSP不在　滝川クリステルさんが運転する…",
+      "discovery_title": "2 夫の小泉進次郎防衛大臣にも車が接触　現場にSP不在　滝川クリステルさんが運転する…",
       "published_at": "2026-12-07T11:49:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-08T08:21:00+09:00",
@@ -11977,7 +12146,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:01:40+09:00",
+      "collected_at": "2026-12-08T18:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:30+09:00"
     },
@@ -12955,6 +13124,34 @@
       "first_collected_at": "2026-12-08T00:02:09+09:00"
     },
     {
+      "id": "8f3dafee15fa4900d803f22b10adb10b7c797a1726604feb1d8d8f1c44281b88",
+      "source_id": "tbs",
+      "publisher_id": "tbs",
+      "source_name": "TBS NEWS DIG",
+      "role": "discovery",
+      "category": "news",
+      "title": "「自由に使って良いものだと…」同僚の洗顔料を盗んだ3等海曹（20代）　停職15日の懲戒処分　海上自衛隊呉地方総監部　",
+      "discovery_title": "1 「自由に使って良いものだと…」同僚の洗顔料を盗んだ3等海曹（20代）　停職15日の…",
+      "published_at": "2026-12-07T13:46:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-08T17:56:00+09:00",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3139144",
+      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3139144?display=1",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:36+09:00"
+    },
+    {
       "id": "8fc78543e77d13c8dd2ac53d8e7224d90a74289b10d268f7f2faa640992ded96",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -13076,7 +13273,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「なりすまし」で血縁ない子が出生　父がクリニックを提訴 - 毎日新聞",
-      "discovery_title": "2 「なりすまし」で血縁ない子が出生　父がクリニックを提訴 12/7 05:00",
+      "discovery_title": "3 「なりすまし」で血縁ない子が出生　父がクリニックを提訴 12/7 05:00",
       "published_at": "2026-12-07T05:00:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T07:07:52+09:00",
@@ -13092,7 +13289,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:01:53+09:00",
+      "collected_at": "2026-12-08T18:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:45+09:00"
     },
@@ -13807,7 +14004,7 @@
       "role": "discovery",
       "category": "news",
       "title": "原爆ドームと宮島、世界遺産登録30年　脱・通過型観光へ夜間イベント",
-      "discovery_title": "原爆ドームと宮島、世界遺産登録30年　脱・通過型観光へ夜間イベント 7日 15:30",
+      "discovery_title": "原爆ドームと宮島、世界遺産登録30年　脱・通過型観光へ夜間イベント 7日",
       "published_at": "2026-12-07T15:30:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": null,
@@ -13824,7 +14021,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T00:03:16+09:00",
+      "collected_at": "2026-12-08T18:02:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:16+09:00"
     },
@@ -16202,6 +16399,34 @@
       "first_collected_at": "2026-12-08T00:02:55+09:00"
     },
     {
+      "id": "ab09b75748de1cb2407d1c5d94a222c6c718d25cc199fdf257488964d9740156",
+      "source_id": "tbs",
+      "publisher_id": "tbs",
+      "source_name": "TBS NEWS DIG",
+      "role": "discovery",
+      "category": "news",
+      "title": "支援金「1人最大10万円・子ども4万円」高市総理が表明　年間総額は2兆円台後半の見通し…JNN調査で約6割が消費税減税「効果ない」【Nスタ解説】",
+      "discovery_title": "4 支援金「1人最大10万円・子ども4万円」高市総理が表明　年間総額は2兆円台後半の見…",
+      "published_at": "2026-12-07T22:15:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T22:15:00+09:00",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3140594",
+      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3140594?display=1",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:40+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:40+09:00"
+    },
+    {
       "id": "abac2b4645312c6c31a5664c7659bcf9154f3fbfd676a65cbbc200583ea1fd91",
       "source_id": "ntv",
       "publisher_id": "ntv",
@@ -16624,6 +16849,35 @@
       "collected_at": "2026-12-08T06:03:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:09+09:00"
+    },
+    {
+      "id": "b20ba223a1e0f04db245f80ade6a54a175508e0d022ea57ee7c8ba433bf2c3b4",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "中国、新型ステルス戦闘機「殲35A」公開　航空ショー開幕",
+      "discovery_title": "中国、新型ステルス戦闘機「殲35A」公開",
+      "published_at": "2026-12-07T14:23:17+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOCB0745K0X01C26A2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOCB0745K0X01C26A2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:59+09:00"
     },
     {
       "id": "b2245381abccfc928e811ed268d7ca31af2b4bd54f4ae40ff8d43ffb02fe0471",
@@ -18095,7 +18349,7 @@
       "role": "discovery",
       "category": "news",
       "title": "万博バス、EVMJ社が破産へ　民事再生断念、損害金の回収困難に - 毎日新聞",
-      "discovery_title": "5 万博バス、EVMJ社が破産へ　民事再生断念、損害金の回収困難に 12/7 22:41",
+      "discovery_title": "万博バス、EVMJ社が破産へ　民事再生断念、損害金の回収困難に 12/7 22:41",
       "published_at": "2026-12-07T22:41:51+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-08T07:25:26+09:00",
@@ -18111,7 +18365,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:02:07+09:00",
+      "collected_at": "2026-12-08T18:02:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:40+09:00"
     },
@@ -19438,12 +19692,12 @@
       "role": "discovery",
       "category": "news",
       "title": "福岡県議、公費でスイートルーム宿泊か　海外視察で不正支出の可能性",
-      "discovery_title": "12時間前 福岡県議、公費でスイートルーム宿泊か　海外視察で不正支出の可能性",
+      "discovery_title": "福岡県議、公費でスイートルーム宿泊か　海外視察で不正支出の可能性",
       "published_at": "2026-12-07T23:12:53+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T23:13:03+09:00",
       "url": "https://www.asahi.com/articles/ASVD7463VVD7TIPE013M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD7463VVD7TIPE013M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD7463VVD7TIPE013M.html?iref=comtop_ThemeLeftS_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -19454,7 +19708,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:03:38+09:00",
+      "collected_at": "2026-12-08T18:04:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:04:18+09:00"
     },
@@ -20637,6 +20891,34 @@
       "collected_at": "2026-12-08T00:01:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:22+09:00"
+    },
+    {
+      "id": "ddfeeda1366095b6c7909a3fe9fc067ee6ca273ae64bf00a849d62f586bba883",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "財政投融資分科会（令和8年12月8日開催）資料一覧 : 財務省",
+      "discovery_title": "財政投融資 財政投融資分科会（令和8年12月8日開催）資料一覧",
+      "published_at": "2026-12-07",
+      "publication_day": "2026-12-07",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html",
+      "discovered_url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-08T18:01:41+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:41+09:00"
     },
     {
       "id": "de188fac54f59d2a1878a803183ef02e99e050361af11d0aab9d342f8295fb29",
@@ -23272,8 +23554,8 @@
       "source_name": "NHK NEWS WEB",
       "role": "discovery",
       "category": "news",
-      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月7日の動き）",
-      "discovery_title": "【随時更新】ロシア ウクライナに軍事侵攻（12月7日の動き）",
+      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月7日の動き）",
+      "discovery_title": "【詳細】ロシア ウクライナに軍事侵攻（12月7日の動き）",
       "published_at": "2026-12-07T14:22:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": null,
@@ -23287,7 +23569,7 @@
       "date_method": "feed_date",
       "quality_flags": [],
       "article_status": "metadata_only",
-      "collected_at": "2026-12-08T00:01:27+09:00",
+      "collected_at": "2026-12-08T18:01:29+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:27+09:00"
     },
