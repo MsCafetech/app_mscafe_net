@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-08",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -74,6 +74,31 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVD833LZVD8SFVU2JWM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261208-004",
+      "related": [
+        {
+          "id": "20261208-004-R01",
+          "relation_type": "question",
+          "title": "ハワイの位置とアメリカ合衆国",
+          "description": "ハワイ州は、北アメリカ大陸から南西に遠く離（はな）れた、太平洋の島々からなるアメリカ合衆国の州です。真珠湾（しんじゅわん）は、その島々の一つ、オアフ島の南側にあります。",
+          "relationship": "式典が開かれたのは、真珠湾に面した記念公園です。地図では、太平洋のハワイ州を見つけてから、オアフ島の真珠湾を探してみましょう。",
+          "keywords": [
+            "ハワイ州",
+            "太平洋",
+            "北アメリカ大陸",
+            "オアフ島",
+            "真珠湾"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88082"
             }
           ]
         }
