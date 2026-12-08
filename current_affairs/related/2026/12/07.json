@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 27,
+  "related_count": 28,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -219,6 +219,25 @@
             "共有機能"
           ],
           "sources": []
+        },
+        {
+          "id": "20261207-004-R03",
+          "relation_type": "answer",
+          "title": "国勢調査（こくせいちょうさ）で分かる人口と世帯",
+          "description": "国勢調査は、日本に住む人と世帯のようすを調べるために、５年に一度行われます。一人で住んでいる人も、一つの世帯として数えます。調査の結果をまとめると、たとえば、市町村ごとに一人で暮らす世帯がいくつあるかが分かります。",
+          "relationship": "人口や世帯についての情報を見かけたとき、もとの資料として確かめられる公的な統計の一例が、国勢調査の結果です。",
+          "keywords": [
+            "国勢調査",
+            "人口",
+            "世帯",
+            "統計"
+          ],
+          "sources": [
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/data/kokusei/2025/kekka/qa-kaitou.html"
+            }
+          ]
         }
       ]
     },
