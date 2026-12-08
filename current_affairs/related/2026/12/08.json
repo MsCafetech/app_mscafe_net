@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-08",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -139,6 +139,30 @@
             "ポルトープランス"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261208-008",
+      "related": [
+        {
+          "id": "20261208-008-R01",
+          "relation_type": "question",
+          "title": "気温を測るときは、なぜ日光をさえぎるのか",
+          "description": "気温とは、空気の温度のことです。温度計に日光が直接当たると、温度計そのものが温まり、空気の温度より高い値を示すことがあります。そのため、気温を測るときは、温度計に日光が直接当たらないようにしながら、まわりの空気が温度計のところを通るようにします。",
+          "relationship": "東京都心で12月に気温が20度を超えた日が3回あったというニュースから、空気の温度を測るための工夫に目を向けます。",
+          "keywords": [
+            "気温",
+            "温度計",
+            "日光",
+            "空気"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1167465"
+            }
+          ]
         }
       ]
     }
