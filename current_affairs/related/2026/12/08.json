@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-08",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -25,6 +25,29 @@
             {
               "name": "BBCニュース",
               "url": "https://www.bbc.com/japanese/articles/cm4gn51j128zo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261208-002",
+      "related": [
+        {
+          "id": "20261208-002-R01",
+          "relation_type": "question",
+          "title": "宇宙望遠鏡（うちゅうぼうえんきょう）を大気の外に置く理由",
+          "description": "地上に届く星の光は、温度のちがう空気の層（そう）を通るとき、進む向きが少し曲がります。空気が動くと光の曲がり方もたえず変わり、星の明るさが変わって見えることがあります。これが星のまたたきです。同じように、地上の望遠鏡で見る星の像もゆれたり、ぼやけたりします。大気の外にある宇宙望遠鏡なら、この影響（えいきょう）を受けずに星のすがたをとらえられます。",
+          "relationship": "新しい宇宙望遠鏡の初画像が公開されたニュースをきっかけに、地上と宇宙での星の見え方のちがいを学びます。",
+          "keywords": [
+            "宇宙望遠鏡",
+            "大気",
+            "星のまたたき"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88408"
             }
           ]
         }
