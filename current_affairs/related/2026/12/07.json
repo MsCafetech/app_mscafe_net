@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 24,
+  "related_count": 25,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -79,6 +79,25 @@
             "世界の平均気温",
             "平年",
             "地域差"
+          ],
+          "sources": [
+            {
+              "name": "国立環境研究所",
+              "url": "https://www.nies.go.jp/pr/news-and-updates/2026/press20261207-2.html"
+            }
+          ]
+        },
+        {
+          "id": "20261207-002-R03",
+          "relation_type": "answer",
+          "title": "海から空気へ熱が伝わるとき",
+          "description": "海面の温度がすぐ上の空気の温度より高いとき、海面にふれている空気に海から熱が伝わります。熱は、温度が高い方から低い方へ移ります。",
+          "relationship": "元問題では、研究チームが海の上の暖（あたた）かい空気を風が大陸へ運んだと考えています。ここでは、風が空気を運ぶこととは別に、海がその上の空気を暖めるしくみに注目します。",
+          "keywords": [
+            "海面",
+            "海水温",
+            "気温",
+            "熱の移動"
           ],
           "sources": [
             {
