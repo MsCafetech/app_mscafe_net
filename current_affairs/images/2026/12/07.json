@@ -3,8 +3,8 @@
   "date": "2026-12-07",
   "language": "ja",
   "question_count": 10,
-  "related_count": 33,
-  "image_count": 43,
+  "related_count": 34,
+  "image_count": 44,
   "questions": [
     {
       "question_id": "20261207-001",
@@ -517,6 +517,24 @@
               "license": "OpenAI利用規約（生成出力）",
               "license_url": "https://openai.com/policies/terms-of-use/",
               "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        },
+        {
+          "related_id": "20261207-006-R04",
+          "images": [
+            {
+              "id": "20261207-006-R04-I01",
+              "type": "map",
+              "title": "ペルーの地形とアンデス山脈",
+              "caption": "地形資料：ペルーの太平洋岸の東側をアンデス山脈が北西から南東へ延び、そのさらに東には低地が広がる。",
+              "is_reference": true,
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Peru_physical_map.svg/1280px-Peru_physical_map.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "source_url": "https://commons.wikimedia.org/wiki/File:Peru_physical_map.svg",
+              "credit": "Urutseg / Own work , topographical information from Shuttle Radar Topography Mission",
+              "license": "CC0",
+              "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+              "usage_notes": "CC0 1.0。商用利用・改変可。資料の来歴として作者・作品・出典・ライセンスを表示。肖像・商標等の別個の権利に留意。"
             }
           ]
         }
