@@ -3,8 +3,8 @@
   "date": "2026-12-06",
   "language": "ja",
   "question_count": 10,
-  "related_count": 23,
-  "image_count": 33,
+  "related_count": 24,
+  "image_count": 34,
   "questions": [
     {
       "question_id": "20261206-001",
@@ -335,7 +335,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261206-006-R01",
+          "images": [
+            {
+              "id": "20261206-006-R01-I01",
+              "type": "diagram",
+              "title": "日本銀行の紙幣発行と身近な銀行の預金",
+              "caption": "日本銀行は紙幣を発行するが個人の預金は受け付けず、身近な銀行は個人の預金を受け付けることを示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261206-006-R01-c0e5e8b4573ab4da5916.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261206-006-R01-c0e5e8b4573ab4da5916.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261206-007",
