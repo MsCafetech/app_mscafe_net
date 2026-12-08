@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-08",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -185,6 +185,30 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOGR03BGQ0T01C26A2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261208-010",
+      "related": [
+        {
+          "id": "20261208-010-R01",
+          "relation_type": "question",
+          "title": "人権はだれにでもある",
+          "description": "人権とは、だれもが人として生まれながらに持つ権利です。世界人権宣言（せかいじんけんせんげん）は、民族や国籍（こくせき）のちがいにかかわらず、すべての人に同じように人権があると示しています。たとえば、自分の考えを自由に伝えることも、人権の一つです。",
+          "relationship": "少数民族ロヒンギャへの迫害（はくがい）をめぐる問題をきっかけに、どの民族の人にも人権があるという原則を学びます。",
+          "keywords": [
+            "人権",
+            "世界人権宣言",
+            "民族",
+            "国籍"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15345299.html"
             }
           ]
         }
