@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "count": 855,
+  "count": 852,
   "articles": [
     {
       "id": "000f937f6e9e8ea555e219272c0be776e4ba1d8efa3fd0d183d0ad9ad4265ace",
@@ -870,6 +870,34 @@
       "collected_at": "2026-12-08T06:05:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:06:04+09:00"
+    },
+    {
+      "id": "07aa5a36f35928a8dee8497bc90ee4cd5114316be42e731907acc227606ac397",
+      "source_id": "itmedia",
+      "publisher_id": "itmedia",
+      "source_name": "ITmedia NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "未成年の犯罪被害「入口」SNS、X上回りインスタグラムが最多に　性犯罪、低年齢化深刻",
+      "discovery_title": "ニュース 未成年の犯罪被害「入口」SNS、X上回りインスタグラムが最多に　性犯罪、低年齢化深刻 2026年12月07日 18時21分",
+      "published_at": "2026-12-07T18:21:20+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T18:21:20+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003794/",
+      "discovered_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003794/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T00:01:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:01:50+09:00"
     },
     {
       "id": "07b13265e2faf3a2c2acf94e223db8db17471ebfb5891650ec2ae205ed07eed3",
@@ -2851,7 +2879,7 @@
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T21:43:55+09:00",
       "url": "https://www.asahi.com/articles/ASVD73Q30VD7UTQP00NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD73Q30VD7UTQP00NM.html?iref=comtop_Sports_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD73Q30VD7UTQP00NM.html?iref=comtop_Sports_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -2862,7 +2890,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:02:06+09:00",
+      "collected_at": "2026-12-09T00:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:02+09:00"
     },
@@ -2922,34 +2950,6 @@
       "collected_at": "2026-12-08T00:03:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:12+09:00"
-    },
-    {
-      "id": "1d965d8330264f12ac7251d4a50ee24d2ea965a6ecbad3475923cc4affb01f52",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "JR呉駅で停電、電灯消え自動改札機も使えず　運転を一時見合わせ",
-      "discovery_title": "7時間前 JR呉駅で停電、電灯消え自動改札機も使えず　運転を一時見合わせ",
-      "published_at": "2026-12-07T22:03:48+09:00",
-      "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T22:07:48+09:00",
-      "url": "https://www.asahi.com/articles/ASVD741DSVD7PITB00LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD741DSVD7PITB00LM.html?iref=comtop_BreakingNews_list",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T06:01:51+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-08T00:01:17+09:00"
     },
     {
       "id": "1d99c16be976892b5f15250a1fb145c5d1c692c6e1640003d25a0ad86f659536",
@@ -5366,6 +5366,34 @@
       "first_collected_at": "2026-12-08T00:01:31+09:00"
     },
     {
+      "id": "372767e122303b78f6bf5efad68ef03b9d7edcb399041ddf6b753e7f95f9ee6c",
+      "source_id": "itmedia",
+      "publisher_id": "itmedia",
+      "source_name": "ITmedia NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい",
+      "discovery_title": "ニュース SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい 2026年12月07日 19時06分",
+      "published_at": "2026-12-07T19:06:06+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T19:06:06+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "discovered_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T00:01:46+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:01:46+09:00"
+    },
+    {
       "id": "373cf72081e1035771df316aefa4201f40e9407a3957ec43c13de853d9304003",
       "source_id": "mainichi",
       "publisher_id": "mainichi",
@@ -7429,32 +7457,6 @@
       "first_collected_at": "2026-12-08T00:02:48+09:00"
     },
     {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-07T20:13:40+09:00",
-      "publication_day": "2026-12-07",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-08T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
-    },
-    {
       "id": "4fd3f3b5f8d63b980c25fa1623fca5935ee9bb3c7b96b92fdfcf51bb1fba3c9c",
       "source_id": "utokyo",
       "publisher_id": "utokyo",
@@ -9499,35 +9501,6 @@
       "first_collected_at": "2026-12-08T00:01:34+09:00"
     },
     {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "意見招請：PMH（自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub））に関する工程管理等支援業務を掲載しました",
-      "published_at": "2026-12-07",
-      "publication_day": "2026-12-07",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T00:02:21+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
-    },
-    {
       "id": "667fddb3362e0b7ea6480c065b78fc5dcda3bfe59b940bb832c8ffd67ccc4ecc",
       "source_id": "sankei",
       "publisher_id": "sankei",
@@ -10340,10 +10313,10 @@
       "role": "discovery",
       "category": "news",
       "title": "SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
-      "discovery_title": "3 SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
-      "published_at": "2026-12-07T05:00:00+00:00",
+      "discovery_title": "7 SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
+      "published_at": "2026-12-07T05:00:00+09:00",
       "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T05:00:00+00:00",
+      "updated_at": "2026-12-07T05:00:00+09:00",
       "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
       "discovered_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
       "summary": null,
@@ -10356,7 +10329,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T06:01:38+09:00",
+      "collected_at": "2026-12-09T00:02:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:00+09:00"
     },
@@ -10674,12 +10647,12 @@
       "role": "discovery",
       "category": "news",
       "title": "子どものネット利用、保護者の関わり方は？　有識者会議の骨子を解説",
-      "discovery_title": "子どものネット利用、保護者の関わり方は？　有識者会議の骨子を解説",
+      "discovery_title": "子どものネット利用　国が示した年齢別の対応案は「非現実的」",
       "published_at": "2026-12-07T14:00:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T17:54:41+09:00",
       "url": "https://www.asahi.com/articles/ASVD715Z2VD7UTFL026M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD715Z2VD7UTFL026M.html?iref=comtop_Edu_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD715Z2VD7UTFL026M.html?comment_id=51880&iref=comtop_Appeal1",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -10690,7 +10663,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T00:02:52+09:00",
+      "collected_at": "2026-12-09T00:04:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:18+09:00"
     },
@@ -12511,34 +12484,6 @@
       "first_collected_at": "2026-12-08T00:03:49+09:00"
     },
     {
-      "id": "89e4307871813f8feac877f3e249cf6876cc8a6dc1ba37ee4fb3a25c88907bab",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "discovery_title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "published_at": "2026-12-07T22:03:50+09:00",
-      "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T22:03:59+09:00",
-      "url": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?iref=comtop_Business_05",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T12:01:37+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:19:03+09:00"
-    },
-    {
       "id": "8a3c3e6a166c96cd4e5ce3d1c05fa75e70f02e77578c0b3ff0e13e42f703cd7f",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -13131,7 +13076,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「自由に使って良いものだと…」同僚の洗顔料を盗んだ3等海曹（20代）　停職15日の懲戒処分　海上自衛隊呉地方総監部　",
-      "discovery_title": "1 「自由に使って良いものだと…」同僚の洗顔料を盗んだ3等海曹（20代）　停職15日の…",
+      "discovery_title": "4 「自由に使って良いものだと…」同僚の洗顔料を盗んだ3等海曹（20代）　停職15日の…",
       "published_at": "2026-12-07T13:46:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-08T17:56:00+09:00",
@@ -13147,7 +13092,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T18:01:36+09:00",
+      "collected_at": "2026-12-09T00:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T18:01:36+09:00"
     },
@@ -13273,7 +13218,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「なりすまし」で血縁ない子が出生　父がクリニックを提訴 - 毎日新聞",
-      "discovery_title": "3 「なりすまし」で血縁ない子が出生　父がクリニックを提訴 12/7 05:00",
+      "discovery_title": "1 「なりすまし」で血縁ない子が出生　父がクリニックを提訴 12/7 05:00",
       "published_at": "2026-12-07T05:00:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T07:07:52+09:00",
@@ -13289,7 +13234,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T18:01:40+09:00",
+      "collected_at": "2026-12-09T00:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:45+09:00"
     },
@@ -13883,36 +13828,6 @@
       "first_collected_at": "2026-12-08T00:04:27+09:00"
     },
     {
-      "id": "95ea57ad3248808b837b86c563a6e8d96fb35093ec7aac531ef6645ef4040f01",
-      "source_id": "tbs",
-      "publisher_id": "tbs",
-      "source_name": "TBS NEWS DIG",
-      "role": "discovery",
-      "category": "news",
-      "title": "東京都港区の天気・防災情報 | TBS NEWS DIG",
-      "discovery_title": "22℃ / 12℃",
-      "published_at": "2026-12-07T20:18:00+09:00",
-      "publication_day": "2026-12-07",
-      "updated_at": null,
-      "url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "discovered_url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified",
-        "article_identity_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T00:01:45+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:25:41+09:00"
-    },
-    {
       "id": "960c8ce03e29ebb40dce7bf3af171a7941f95ae4191f28a428b078d67e8da828",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -14139,34 +14054,6 @@
       "first_collected_at": "2026-12-08T00:02:32+09:00"
     },
     {
-      "id": "974f337a48b868db263936f7b761cceec58c60134919a5874b833a95e4f10dc5",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【情報まとめ】ノーベル化学賞に東京理科大学栄誉教授の硤合憲三さん　「Soai（そあい）反応」と呼ばれる自己触媒反応を発見　「彼の発見は唯一無二で本物」とチェコの共同研究者も祝福",
-      "discovery_title": "【情報まとめ】ノーベル化学賞に東京理科大学栄誉教授の硤合憲三さん　「Soai（そあい）反応」と呼ばれる自己触媒反応を発見　「彼の発見は唯一無二で本物」とチェコの共同研究者も祝福 2026 年 12 月 7 日 19:00",
-      "published_at": "2026-12-07T19:00:00+09:00",
-      "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T18:48:22+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/900201362.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_international/articles/900201362.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T00:03:24+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-08T00:03:24+09:00"
-    },
-    {
       "id": "976195b50055b00d7c59364667338ade066472c62c48f65dfc1a307a290ef9e9",
       "source_id": "fnn",
       "publisher_id": "fnn",
@@ -14344,12 +14231,12 @@
       "role": "discovery",
       "category": "news",
       "title": "西山朋佳白玲が就位式　来春から棋士「変わらず、真摯な気持ちで」",
-      "discovery_title": "9時間前 西山朋佳白玲が就位式　来春から棋士「変わらず、真摯な気持ちで」",
+      "discovery_title": "西山朋佳白玲が就位式　来春から棋士「変わらず、真摯な気持ちで」",
       "published_at": "2026-12-07T20:23:02+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T20:23:10+09:00",
       "url": "https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html?iref=comtop_Topic_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14360,7 +14247,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T06:02:04+09:00",
+      "collected_at": "2026-12-09T00:04:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:09+09:00"
     },
@@ -18037,7 +17924,7 @@
       "role": "discovery",
       "category": "news",
       "title": "フリー素材と思い込み…44自治体「無断使用」計1800万円超 - 毎日新聞",
-      "discovery_title": "7 フリー素材と思い込み…44自治体「無断使用」計1800万円超 12/7 07:15",
+      "discovery_title": "8 フリー素材と思い込み…44自治体「無断使用」計1800万円超 12/7 07:15",
       "published_at": "2026-12-07T07:15:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T14:31:15+09:00",
@@ -18053,7 +17940,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T12:02:16+09:00",
+      "collected_at": "2026-12-09T00:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:58+09:00"
     },
@@ -20637,6 +20524,34 @@
       "collected_at": "2026-12-08T12:03:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:03+09:00"
+    },
+    {
+      "id": "da2b7d15ded0a9069b44a71de68760eb18ffbb8806145c53913fdcb85e618a2d",
+      "source_id": "itmedia",
+      "publisher_id": "itmedia",
+      "source_name": "ITmedia NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
+      "discovery_title": "ニュース 生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？ 2026年12月07日 18時46分",
+      "published_at": "2026-12-07T18:46:33+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-07T18:46:33+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
+      "discovered_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T00:01:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:01:48+09:00"
     },
     {
       "id": "da9b883f1973fe73643899ba929b853f27c1fdb4545bdd928cb0e1bc6988961f",

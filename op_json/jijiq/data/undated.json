@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 670,
+  "count": 674,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -3088,11 +3088,11 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-07T18:04:38+09:00",
+      "collected_at": "2026-12-09T00:04:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-07T18:04:38+09:00"
     },
@@ -6670,6 +6670,37 @@
       "collected_at": "2026-11-29T12:36:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:36+09:00"
+    },
+    {
+      "id": "4a3f7329aa52c0f60cca633cf40bf1bdb8d859f0b867ed013b1323aec083c2b1",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "将棋王座戦　広瀬章人新王座が自戦解説 - 日本経済新聞",
+      "discovery_title": "将棋王座戦　広瀬章人新王座が自戦解説　あす午後6時生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261113006",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00008_X11C26A1000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T00:02:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:02:26+09:00"
     },
     {
       "id": "4a7c7388e70b7090f2d55a9b5dd4fe5d14539f94ace79cad1f49e4bfa60c318f",
@@ -12615,6 +12646,35 @@
       "first_collected_at": "2026-11-27T15:40:10+09:00"
     },
     {
+      "id": "966c8eaefd49ec503183834cbc72c69db2ed1f2b43dd063359a75153b064881d",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "5時間前 虐待されている動物の「緊急一時保護」制度導入へ、超党派議連が方針",
+      "discovery_title": "5時間前 虐待されている動物の「緊急一時保護」制度導入へ、超党派議連が方針",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD82W6QVD8OXIE03NM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD82W6QVD8OXIE03NM.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-09T00:03:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:03:48+09:00"
+    },
+    {
       "id": "96cdc935e8892306f27b56af0305241d4f27c800965352d665895cfdeafbc031",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -14097,6 +14157,37 @@
       "first_collected_at": "2026-11-27T15:38:16+09:00"
     },
     {
+      "id": "ab882cfe04c3ff147ebcd8f9a09a9f0815a7c5013988995977783d808b4b8eb2",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "城下町・宿坊・商店街…歴史が育んだ「町の資産」、観光で守り生かす(LBS)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409074456112",
+      "discovered_url": "https://www.nikkei.com/video/6409074456112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T00:03:03+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:03:03+09:00"
+    },
+    {
       "id": "ac815046cc33b00b8c8c5452e5931811839e25c39c4582e91bc04050c82a0233",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -15479,6 +15570,36 @@
       "collected_at": "2026-11-29T12:37:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:55+09:00"
+    },
+    {
+      "id": "c3b930c8277878dbdd4763436d2b736f13fb0cd11305510ab6daa6bf9c2f8025",
+      "source_id": "tbs",
+      "publisher_id": "tbs",
+      "source_name": "TBS NEWS DIG",
+      "role": "discovery",
+      "category": "news",
+      "title": "宮城の山中で2遺体　決め手は「リレー捜査」…高1女子生徒を遺棄した疑いで34歳の男を再逮捕　 取り調べに“黙秘” 5時間前",
+      "discovery_title": "宮城の山中で2遺体　決め手は「リレー捜査」…高1女子生徒を遺棄した疑いで34歳の男を再逮捕　 取り調べに“黙秘” 5時間前",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://newsdig.tbs.co.jp/articles/-/3143163?display=1",
+      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3143163?display=1",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "network_error",
+      "collected_at": "2026-12-09T00:01:22+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T00:01:22+09:00"
     },
     {
       "id": "c403b7df835814b187d54096c7d821bca56364c57f160b0f2b59a08d434e62d8",
