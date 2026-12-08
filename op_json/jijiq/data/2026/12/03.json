@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "count": 900,
+  "count": 899,
   "articles": [
     {
       "id": "00c635a121b76a1cf38546978f2ffd30d30c8edad439b437168f6a18aba70d02",
@@ -17607,37 +17607,6 @@
       "collected_at": "2026-12-04T00:04:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-04T00:04:24+09:00"
-    },
-    {
-      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
-      "source_id": "mof",
-      "publisher_id": "mof",
-      "source_name": "財務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "国債 国債金利情報(令和8年12月3日)(CSV:1KB)",
-      "discovery_title": "国債 国債金利情報(令和8年12月3日)(CSV:1KB)",
-      "published_at": "2026-12-03",
-      "publication_day": "2026-12-03",
-      "updated_at": null,
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-04T12:01:47+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:59:35+09:00"
     },
     {
       "id": "b3ffaeb1821bce5273af99889809de20f16b53aa2208f05c886e51604e5ca12b",
