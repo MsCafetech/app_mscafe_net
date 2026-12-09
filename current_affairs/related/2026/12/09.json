@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -141,6 +141,30 @@
             {
               "name": "共同通信",
               "url": "https://www.47news.jp/15355076.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261209-007",
+      "related": [
+        {
+          "id": "20261209-007-R01",
+          "relation_type": "question",
+          "title": "養殖（ようしょく）のカキと天然のカキのとり方",
+          "description": "カキの養殖では、カキの赤ちゃんを貝がらなどに付けて育てます。例えば、カキが付いた貝がらを、海にうかべたいかだからつり下げ、大きくなったら引き上げて収穫（しゅうかく）します。一方、天然のカキをとるときは、人が育てたものではなく、海の岩などに付いて自然に育ったものをとります。",
+          "relationship": "水産庁が成育のようすを調べたのは、人が育てる養殖のカキです。天然のカキのとり方と比べると、養殖ではとる前に人が育てるというちがいが分かります。",
+          "keywords": [
+            "カキ",
+            "養殖",
+            "天然のカキ",
+            "いかだ"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261209-WQHBYP53DZP7PGR457ZCNLGBUE/"
             }
           ]
         }
