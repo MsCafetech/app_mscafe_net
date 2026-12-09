@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 681,
+  "count": 682,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1117,6 +1117,37 @@
       "collected_at": "2026-11-29T12:30:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:33+09:00"
+    },
+    {
+      "id": "0a1c8706409137a20bc04311dff927558d10d17fafb8872b73f14935f9989066",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "第3次世界大戦の足音?　秋田コメンテーターがリトアニア図上演習参加 - 日本経済新聞",
+      "discovery_title": "第3次世界大戦の足音？　秋田コメンテーターがリトアニア図上演習参加　16日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261207002",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00002_Y6A201C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T00:02:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T00:02:39+09:00"
     },
     {
       "id": "0a46f889472cc60e64de440525f59c4b903d9da8219a4402595147b2dc61dff0",
@@ -6820,6 +6851,35 @@
       "first_collected_at": "2026-11-27T15:35:59+09:00"
     },
     {
+      "id": "4b525af020cd9818df945a5ad8526fc900337ce9bd4b230eaa892853fbe46b43",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "歯科医院で院長が撃たれ死亡　患者の85歳、発砲後に自殺か　広島",
+      "discovery_title": "歯科医院で院長が撃たれ死亡　患者の85歳、発砲後に自殺か　広島",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html?iref=comtop_AcsRank_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html?iref=comtop_AcsRank_05",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-10T00:04:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T00:04:55+09:00"
+    },
+    {
       "id": "4be33234104cc32e7f69649998850e1bdaeb079957a49deb53c9d7dfdaa83a91",
       "source_id": "naro",
       "publisher_id": "naro",
@@ -8513,12 +8573,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T18:01:55+09:00",
+      "collected_at": "2026-12-10T00:02:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T18:01:55+09:00"
     },
@@ -10647,12 +10707,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T18:01:58+09:00",
+      "collected_at": "2026-12-10T00:02:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T18:01:58+09:00"
     },
@@ -10664,7 +10724,7 @@
       "role": "discovery",
       "category": "news",
       "title": "止まらぬインフレ、ウォーシュFRBの利上げ判断は　FOMC超速解説 - 日本経済新聞",
-      "discovery_title": "止まらぬインフレ、ウォーシュFRBの利上げ判断は　10日超速解説",
+      "discovery_title": "止まらぬインフレ、ウォーシュFRBの利上げ判断は　午前8時から超速解説",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -10683,7 +10743,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T18:02:18+09:00",
+      "collected_at": "2026-12-10T00:02:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-07T12:02:09+09:00"
     },
@@ -15692,35 +15752,6 @@
       "collected_at": "2026-11-29T12:32:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:57+09:00"
-    },
-    {
-      "id": "c258ca47623d5ed8e7af609b1d292471af3ba37418767f93540fc74212f9daf6",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "JALやANAなどで一時システム不具合　委託先アマデウス社で障害 動画：朝日新聞",
-      "discovery_title": "JALやANAなどで一時システム不具合　委託先アマデウス社で障害",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVD91R9YVD9UTIL01FM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVD91R9YVD9UTIL01FM.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-09T18:04:26+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-09T18:04:26+09:00"
     },
     {
       "id": "c328d735d8815f20aa50cbadde92225aee8ac3a1e438817fa37381535721e2e9",
