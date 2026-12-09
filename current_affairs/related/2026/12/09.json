@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -94,6 +94,30 @@
             {
               "name": "AP通信（Yahoo!ニュース配信）",
               "url": "https://news.yahoo.co.jp/articles/bbcc083e3c982e2b3e19b66781a40222c636d7cf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261209-005",
+      "related": [
+        {
+          "id": "20261209-005-R01",
+          "relation_type": "question",
+          "title": "ホルムズ海峡（ホルムズかいきょう）と石油の輸送",
+          "description": "ホルムズ海峡は、イランの南にあり、ペルシャ湾（ペルシャわん）とオマーン湾を結ぶせまい海です。ペルシャ湾の港から外海へ向かう船は、この海峡を通ります。そのため、ペルシャ湾の周りの国々が石油を船で外国へ運ぶときの重要な通り道です。",
+          "relationship": "航空燃料費のニュースに出てくるイランを地図でさがし、その南にある石油の輸送路に注目します。",
+          "keywords": [
+            "ホルムズ海峡",
+            "ペルシャ湾",
+            "イラン",
+            "石油輸送"
+          ],
+          "sources": [
+            {
+              "name": "テレ東BIZ",
+              "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_353981"
             }
           ]
         }
