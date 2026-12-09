@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 678,
+  "count": 681,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -6060,6 +6060,35 @@
       "first_collected_at": "2026-11-27T15:41:04+09:00"
     },
     {
+      "id": "420d3d378226f4e3ef565b724ec18857cf46441c963aab27460e77a3f3f01281",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "今年振り返る報道写真展が日本橋三越で開幕　森保監督が作品と自撮り 動画：朝日新聞",
+      "discovery_title": "今年振り返る報道写真展が日本橋三越で開幕　森保監督が作品と自撮り",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD90R9SVD9UQIP03WM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD90R9SVD9UQIP03WM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:04:23+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:04:23+09:00"
+    },
+    {
       "id": "4220cbfea211ab1a4d2230e2e5fae09b47c0c5aa86bd52d8fd1846dc797cf95e",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -9391,6 +9420,37 @@
       "collected_at": "2026-11-29T12:33:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:55+09:00"
+    },
+    {
+      "id": "69c8f264c9958c8c829822ccd7dcf877623ae1edcccd1d8a4baa4626d25e8cc4",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "「犬が嫌がらない」歯ブラシ、ヤギの毛で柔らかく　飼い主の心つかむ（LBS）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409072863112",
+      "discovered_url": "https://www.nikkei.com/video/6409072863112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:02:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:02:21+09:00"
     },
     {
       "id": "69e38d6e4bd080625a7439504e48c741835b283650c5f8b04efddcdab27e952c",
@@ -13494,35 +13554,6 @@
       "first_collected_at": "2026-11-27T15:34:40+09:00"
     },
     {
-      "id": "9f1e11ced98f8077d86fb270c6e4aba2d1526bec0fe1e7b8460cdc3f13049ae9",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "消費税特別委に高市総理出席　支援金の具体的方針も　重要法案採決は間に合う？ 2026 年 12 月 8 日 18:00",
-      "discovery_title": "消費税特別委に高市総理出席　支援金の具体的方針も　重要法案採決は間に合う？ 2026 年 12 月 8 日 18:00",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900206170.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_politics/articles/900206170.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "publication_date_unknown",
-        "article_fetch_failed"
-      ],
-      "article_status": "http_error",
-      "collected_at": "2026-12-08T18:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-08T18:01:27+09:00"
-    },
-    {
       "id": "9f38620180c48f977f8e9ee0437021326d4c145a0e0e0edc7a5dfab81719b382",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -13608,6 +13639,36 @@
       "collected_at": "2026-11-29T12:28:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:56+09:00"
+    },
+    {
+      "id": "a092f21e37e2d215351c553ed74b6fa0b76de3da6d6eaab6ee5d8548acdb307a",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "報道写真展、都内で始まる　サッカー・森保氏がテープカット:写真　:日本経済新聞",
+      "discovery_title": "報道写真展、都内で始まる　サッカー・森保氏がテープカット",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/photo/news/article/?ng=DGXZQOFH041WG0U6A201C2000000",
+      "discovered_url": "https://www.nikkei.com/photo/news/article/?ng=DGXZQOFH041WG0U6A201C2000000",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:02:19+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:02:19+09:00"
     },
     {
       "id": "a14565d9d8ecee8316f67d25532d04ba4fa864a0eebbb2e4fc4ac0bca70609bc",
@@ -15631,6 +15692,35 @@
       "collected_at": "2026-11-29T12:32:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:57+09:00"
+    },
+    {
+      "id": "c258ca47623d5ed8e7af609b1d292471af3ba37418767f93540fc74212f9daf6",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "JALやANAなどで一時システム不具合　委託先アマデウス社で障害 動画：朝日新聞",
+      "discovery_title": "JALやANAなどで一時システム不具合　委託先アマデウス社で障害",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD91R9YVD9UTIL01FM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD91R9YVD9UTIL01FM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:04:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:04:26+09:00"
     },
     {
       "id": "c328d735d8815f20aa50cbadde92225aee8ac3a1e438817fa37381535721e2e9",

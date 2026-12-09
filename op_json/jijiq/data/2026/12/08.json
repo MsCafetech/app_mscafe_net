@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "count": 904,
+  "count": 909,
   "articles": [
     {
       "id": "00889c8ca62f52032ce8528099987c0d2fcf80571edc517edf5b267099d1303d",
@@ -1459,6 +1459,34 @@
       "first_collected_at": "2026-12-09T00:03:43+09:00"
     },
     {
+      "id": "110c72e5c1f6d541ded0b30aaff5bd1c13521bb382e877ef9f0baf25151bdeb4",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "スマホ画面のコーティング剤「根拠のない表示」1億6000万円課徴金",
+      "discovery_title": "3 スマホ画面のコーティング剤「根拠のない表示」1億6000万円課徴金 12月8日 18:30",
+      "published_at": "2026-12-08T18:30:00+09:00",
+      "publication_day": "2026-12-08",
+      "updated_at": "2026-12-08T18:30:00+09:00",
+      "url": "https://news.ntv.co.jp/category/society/f06ff790b5804efda7e2a9c09b0c5cfd",
+      "discovered_url": "https://news.ntv.co.jp/category/society/f06ff790b5804efda7e2a9c09b0c5cfd",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:01:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:01:45+09:00"
+    },
+    {
       "id": "115bba1746f84c0e79787b590fc0e8ec8b6bc3e6b054dd93ca339f3092a9a3ee",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -2365,7 +2393,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Cygames「ウマ娘」「グラブル」などメンテで緊急停止　サーバ管理会社への不正アクセスで（1/2 ページ）",
-      "discovery_title": "3 Cygames「ウマ娘」「グラブル」などメンテで緊急停止　サーバ管理会社への不正アクセスで",
+      "discovery_title": "10 Cygames「ウマ娘」「グラブル」などメンテで緊急停止　サーバ管理会社への不正アクセスで",
       "published_at": "2026-12-08T07:38:55+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T07:38:55+09:00",
@@ -2381,7 +2409,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T06:01:34+09:00",
+      "collected_at": "2026-12-09T18:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:16+09:00"
     },
@@ -2636,6 +2664,34 @@
       "collected_at": "2026-12-09T06:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:50+09:00"
+    },
+    {
+      "id": "1e22d6d72bf1a1aed47873ec30a8a9f871fe2ac761eb0525a11c4a1ac265329c",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "立憲、民主改革との「再結集」目指す方針　党首間協議呼びかけへ",
+      "discovery_title": "立憲と民主改革「再結集」はいばらの道　「同じ方向を向いていない」",
+      "published_at": "2026-12-08T11:06:23+09:00",
+      "publication_day": "2026-12-08",
+      "updated_at": "2026-12-08T11:26:44+09:00",
+      "url": "https://www.asahi.com/articles/ASVD80HV7VD8UTFK004M.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVD80HV7VD8UTFK004M.html?comment_id=51893&iref=comtop_Appeal2",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:04:01+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:04:01+09:00"
     },
     {
       "id": "1e3af324591baa590d71a1e885ea1cf8d0736faf1e4c96a9944b9f1fa4b1d110",
@@ -6709,7 +6765,7 @@
       "role": "discovery",
       "category": "news",
       "title": "知事の「県スポーツ協会をつぶす」発言　やり取り記録を公開【徳島】",
-      "discovery_title": "4 4:21 知事の「県スポーツ協会をつぶす」発言　やり取り記録を公開【徳島】 12月8日 18:45",
+      "discovery_title": "2 4:21 知事の「県スポーツ協会をつぶす」発言　やり取り記録を公開【徳島】 12月8日 18:45",
       "published_at": "2026-12-08T18:45:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T19:16:00+09:00",
@@ -6725,7 +6781,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:01:52+09:00",
+      "collected_at": "2026-12-09T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T06:02:00+09:00"
     },
@@ -7075,10 +7131,10 @@
       "role": "discovery",
       "category": "news",
       "title": "元TOKIO山口達也さん「私はアルコール依存症者。1人で酒を止めることができない」依存症と向き合う大切さ伝える",
-      "discovery_title": "5 元TOKIO山口達也さん「私はアルコール依存症者。1人で酒を止めることができない」依…",
+      "discovery_title": "3 元TOKIO山口達也さん「私はアルコール依存症者。1人で酒を止めることができない」依…",
       "published_at": "2026-12-08T20:00:00+09:00",
       "publication_day": "2026-12-08",
-      "updated_at": "2026-12-09T09:05:00+09:00",
+      "updated_at": "2026-12-09T14:11:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3143044",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3143044?display=1",
       "summary": null,
@@ -7091,7 +7147,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:01:43+09:00",
+      "collected_at": "2026-12-09T18:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T12:01:43+09:00"
     },
@@ -8916,6 +8972,36 @@
       "collected_at": "2026-12-09T00:04:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:04:27+09:00"
+    },
+    {
+      "id": "5ca0d2b963691a57c01c1d141d6483547f61a2724bc0a07975c30bec07f606ba",
+      "source_id": "moj",
+      "publisher_id": "moj",
+      "source_name": "法務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "法務大臣閣議後記者会見の概要",
+      "discovery_title": "12月9日（水） 法務大臣閣議後記者会見の概要－令和８年１２月８日（火）",
+      "published_at": "2026-12-08",
+      "publication_day": "2026-12-08",
+      "updated_at": null,
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01198.html",
+      "discovered_url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01198.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "heading_nearby_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:01:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:01:49+09:00"
     },
     {
       "id": "5ca5ec8afc60bca3fe0794454394ef2ee99d47f715c5503cf1fdadddeb10c7fc",
@@ -13678,10 +13764,10 @@
       "role": "discovery",
       "category": "news",
       "title": "SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
-      "discovery_title": "ニュース SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か 2026年12月08日 16時35分",
+      "discovery_title": "1 SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
       "published_at": "2026-12-08T16:35:05+09:00",
       "publication_day": "2026-12-08",
-      "updated_at": "2026-12-08T16:35:05+09:00",
+      "updated_at": "2026-12-09T13:53:42+09:00",
       "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
       "discovered_url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
       "summary": null,
@@ -13694,7 +13780,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:01:25+09:00",
+      "collected_at": "2026-12-09T18:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:00+09:00"
     },
@@ -14259,6 +14345,34 @@
       "collected_at": "2026-12-09T00:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:42+09:00"
+    },
+    {
+      "id": "90d573a62f171fb511e200833c9656873567aa6a0e5aa73a68461bed2e2500e2",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "がんで休職の52歳、赤字の家計支えた320万円　医療保険は必要か",
+      "discovery_title": "がんで休職の52歳、赤字の家計支えた320万円　医療保険は必要か",
+      "published_at": "2026-12-08T06:00:00+09:00",
+      "publication_day": "2026-12-08",
+      "updated_at": "2026-12-08T07:18:13+09:00",
+      "url": "https://www.asahi.com/articles/ASVD30D0MVD3UTFL00GM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVD30D0MVD3UTFL00GM.html?iref=comtop_AcsRank_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:04:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T18:04:32+09:00"
     },
     {
       "id": "9134242b84a0f80bb265caca4b448f720172fec11e4968a44bb256464d543d45",
@@ -16027,6 +16141,34 @@
       "collected_at": "2026-12-09T00:01:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:30+09:00"
+    },
+    {
+      "id": "9f1e11ced98f8077d86fb270c6e4aba2d1526bec0fe1e7b8460cdc3f13049ae9",
+      "source_id": "tvasahi",
+      "publisher_id": "tvasahi",
+      "source_name": "テレ朝news",
+      "role": "discovery",
+      "category": "news",
+      "title": "消費税特別委に高市総理出席　支援金の具体的方針も　重要法案採決は間に合う？",
+      "discovery_title": "消費税特別委に高市総理出席　支援金の具体的方針も　重要法案採決は間に合う？ 2026 年 12 月 8 日 18:00",
+      "published_at": "2026-12-08T18:00:00+09:00",
+      "publication_day": "2026-12-08",
+      "updated_at": "2026-12-08T18:00:50+09:00",
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900206170.html",
+      "discovered_url": "https://news.tv-asahi.co.jp/news_politics/articles/900206170.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T18:02:23+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-08T18:01:27+09:00"
     },
     {
       "id": "9fc38513ce81c6bbb5300ad3304e4a01ca8b08cc31dcbe02ccf648e1ce89dbb1",
@@ -18755,7 +18897,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「知事をいさめる人が…」　職員が次々去る兵庫県庁、その内側 - 毎日新聞",
-      "discovery_title": "6 「知事をいさめる人が…」　職員が次々去る兵庫県庁、その内側 12/8 05:00 深掘り",
+      "discovery_title": "7 「知事をいさめる人が…」　職員が次々去る兵庫県庁、その内側 12/8 05:00 深掘り",
       "published_at": "2026-12-08T05:00:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T05:00:21+09:00",
@@ -18771,7 +18913,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:02:09+09:00",
+      "collected_at": "2026-12-09T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:00+09:00"
     },
@@ -18896,7 +19038,7 @@
       "category": "news",
       "title": "モンベル 個人情報のべ439万件漏えい クレカ番号の一部も",
       "discovery_title": "モンベル 個人情報のべ439万件漏えい クレカ番号の一部も",
-      "published_at": "2026-12-08T22:40:43+09:00",
+      "published_at": "2026-12-08T22:40:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": null,
       "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677",
@@ -18909,7 +19051,7 @@
       "date_method": "feed_date",
       "quality_flags": [],
       "article_status": "metadata_only",
-      "collected_at": "2026-12-09T00:01:30+09:00",
+      "collected_at": "2026-12-09T18:01:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:30+09:00"
     },
@@ -19174,7 +19316,7 @@
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T19:15:28+09:00",
       "url": "https://www.asahi.com/articles/ASVD2169NVD2UHBI00TM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD2169NVD2UHBI00TM.html?iref=comtop_AcsRank_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD2169NVD2UHBI00TM.html?iref=comtop_AcsRank_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -19185,7 +19327,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:04:42+09:00",
+      "collected_at": "2026-12-09T18:04:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:04:19+09:00"
     },
@@ -19197,7 +19339,7 @@
       "role": "discovery",
       "category": "news",
       "title": "“私的訓練”のあと…陸自20代隊員死亡　ムチや竹刀で集団暴行か　元陸将「外傷が残っているとか、それは訓練じゃな...",
-      "discovery_title": "5 4:15 “私的訓練”のあと…陸自20代隊員死亡　ムチや竹刀で集団暴行か　元陸将「外傷が残っているとか、それは訓練じゃなくて犯罪」傷害致死の疑いを視野に捜査 12月8日 19:55",
+      "discovery_title": "4 4:15 “私的訓練”のあと…陸自20代隊員死亡　ムチや竹刀で集団暴行か　元陸将「外傷が残っているとか、それは訓練じゃなくて犯罪」傷害致死の疑いを視野に捜査 12月8日 19:55",
       "published_at": "2026-12-08T19:55:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T19:55:00+09:00",
@@ -19213,7 +19355,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:01:54+09:00",
+      "collected_at": "2026-12-09T18:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:20+09:00"
     },
