@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -46,6 +46,31 @@
             "金属"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261209-003",
+      "related": [
+        {
+          "id": "20261209-003-R01",
+          "relation_type": "question",
+          "title": "ホヤの「から」は貝がらとはちがう",
+          "description": "ホヤは海にすむ動物ですが、貝の仲間ではありません。ホヤの体は、被のう（ひのう）とよばれるじょうぶな外側の層で包まれています。アサリのような貝のかたい貝がらと、ホヤの被のうは、どちらもやわらかい体を守りますが、つくりがちがいます。貝がらの主な成分は炭酸カルシウムで、ホヤの被のうにはセルロースという成分がふくまれています。",
+          "relationship": "二酸化炭素から燃料を作る研究で使うホヤの「から」は、貝がらではなく、ホヤの体を包む被のうです。",
+          "keywords": [
+            "ホヤ",
+            "被のう",
+            "貝がら",
+            "炭酸カルシウム",
+            "セルロース"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOCC086CN0Y6A201C2000000/"
+            }
+          ]
         }
       ]
     }
