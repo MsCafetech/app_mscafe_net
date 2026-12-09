@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "count": 905,
+  "count": 906,
   "articles": [
     {
       "id": "00889c8ca62f52032ce8528099987c0d2fcf80571edc517edf5b267099d1303d",
@@ -7350,6 +7350,34 @@
       "first_collected_at": "2026-12-09T00:01:38+09:00"
     },
     {
+      "id": "4bd6c0b1ccef4ba57cba28a25031fc846561b32e85e7cb7f084b19595c357f18",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「税」のカタチ：消費減税は「最も困っている人への支援か」　望ましい給付とは？ - 毎日新聞",
+      "discovery_title": "「税」のカタチ 消費減税は「最も困っている人への支援か」　望ましい給付とは？ 12/8 11:00 インタビュー",
+      "published_at": "2026-12-08T11:00:00+09:00",
+      "publication_day": "2026-12-08",
+      "updated_at": "2026-12-08T11:00:11+09:00",
+      "url": "https://mainichi.jp/articles/20261207/k00/00m/020/101000c",
+      "discovered_url": "https://mainichi.jp/articles/20261207/k00/00m/020/101000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T06:02:11+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T06:02:11+09:00"
+    },
+    {
       "id": "4c61b00360e8adc21a8f86e2759baee0d2eac9125b9de3c3f4cea4d536eae391",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -13710,7 +13738,7 @@
       "role": "discovery",
       "category": "news",
       "title": "SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
-      "discovery_title": "1 SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
+      "discovery_title": "4 SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
       "published_at": "2026-12-08T16:35:05+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-09T13:53:42+09:00",
@@ -13726,7 +13754,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T18:01:42+09:00",
+      "collected_at": "2026-12-10T06:01:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:00+09:00"
     },
@@ -13934,7 +13962,7 @@
       "role": "discovery",
       "category": "news",
       "title": "土俵から支援学校の教壇へ　元力士が第二の人生で上がった舞台 - 毎日新聞",
-      "discovery_title": "6 土俵から支援学校の教壇へ　元力士が第二の人生で上がった舞台 12/8 11:45",
+      "discovery_title": "5 土俵から支援学校の教壇へ　元力士が第二の人生で上がった舞台 12/8 11:45",
       "published_at": "2026-12-08T11:45:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T16:52:57+09:00",
@@ -13950,7 +13978,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:06+09:00",
+      "collected_at": "2026-12-10T06:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:10+09:00"
     },
@@ -17212,7 +17240,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
-      "discovery_title": "8 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
+      "discovery_title": "10 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
       "published_at": "2026-12-08T12:00:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T12:00:00+09:00",
@@ -17228,7 +17256,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:09+09:00",
+      "collected_at": "2026-12-10T06:01:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:12+09:00"
     },
@@ -18785,7 +18813,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「知事をいさめる人が…」　職員が次々去る兵庫県庁、その内側 - 毎日新聞",
-      "discovery_title": "9 「知事をいさめる人が…」　職員が次々去る兵庫県庁、その内側 12/8 05:00 深掘り",
+      "discovery_title": "6 「知事をいさめる人が…」　職員が次々去る兵庫県庁、その内側 12/8 05:00 深掘り",
       "published_at": "2026-12-08T05:00:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T05:00:21+09:00",
@@ -18801,7 +18829,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:21+09:00",
+      "collected_at": "2026-12-10T06:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:00+09:00"
     },
@@ -22495,7 +22523,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【倒産・続報】昭和44年7月に設立の老舗観光ホテルが自己破産を申請　負債約5億1000万円　一部ファンから高い評価得る硫黄泉・大間マグロ・あんこう・アワビなど海産物人気の下風呂観光ホテル 三浦屋",
-      "discovery_title": "3 【倒産・続報】昭和44年7月に設立の老舗観光ホテルが自己破産を申請　負債約5億1000…",
+      "discovery_title": "5 【倒産・続報】昭和44年7月に設立の老舗観光ホテルが自己破産を申請　負債約5億1000…",
       "published_at": "2026-12-08T15:50:00+09:00",
       "publication_day": "2026-12-08",
       "updated_at": "2026-12-08T15:50:00+09:00",
@@ -22511,7 +22539,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T06:01:39+09:00",
+      "collected_at": "2026-12-10T06:01:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:41+09:00"
     },
