@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -118,6 +118,29 @@
             {
               "name": "テレ東BIZ",
               "url": "https://txbiz.tv-tokyo.co.jp/txn/news_txn/post_353981"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261209-006",
+      "related": [
+        {
+          "id": "20261209-006-R01",
+          "relation_type": "question",
+          "title": "介護（かいご）保険を運営する市区町村",
+          "description": "介護保険では、国が法律などで全国共通の基本ルールを定め、市区町村が地域で制度を運営します。たとえば、介護サービスを利用したい人の申しこみを受け付け、どのくらい介護が必要かを認定するのは、市区町村の仕事です。",
+          "relationship": "厚生労働省（こうせいろうどうしょう）が介護保険料やサービスを利用する人の負担割合の決め方を見直す方針を固めたニュースをきっかけに、国と市区町村の役割の違いを学びます。",
+          "keywords": [
+            "介護保険",
+            "市区町村",
+            "国の役割"
+          ],
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15355076.html"
             }
           ]
         }
