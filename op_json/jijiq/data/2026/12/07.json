@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "count": 852,
+  "count": 855,
   "articles": [
     {
       "id": "000f937f6e9e8ea555e219272c0be776e4ba1d8efa3fd0d183d0ad9ad4265ace",
@@ -1545,6 +1545,34 @@
       "collected_at": "2026-12-08T00:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:14+09:00"
+    },
+    {
+      "id": "0d36b0b5a5ba8924cd5290abb838ff56c00894ffab63ef3c56827c3728115272",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国庫短期証券（第1424回）の入札発行 : 財務省",
+      "discovery_title": "国債 国庫短期証券（第1424回）の入札発行",
+      "published_at": "2026-12-07",
+      "publication_day": "2026-12-07",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:01:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:01:39+09:00"
     },
     {
       "id": "0d64047ae62c83fe55d59ea1597130cffb6a586f4dce5fc2097f8193b7ef5e7e",
@@ -5849,10 +5877,10 @@
       "role": "discovery",
       "category": "news",
       "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
-      "discovery_title": "ニュース 松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中 2026年12月07日 11時00分",
-      "published_at": "2026-12-07T11:00:06+00:00",
+      "discovery_title": "6 松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
+      "published_at": "2026-12-07T11:00:06+09:00",
       "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T11:05:05+00:00",
+      "updated_at": "2026-12-07T11:05:05+09:00",
       "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
       "discovered_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
       "summary": null,
@@ -5865,7 +5893,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T00:01:41+09:00",
+      "collected_at": "2026-12-09T12:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:41+09:00"
     },
@@ -8662,6 +8690,34 @@
       "first_collected_at": "2026-12-08T00:01:27+09:00"
     },
     {
+      "id": "5bdfbbdd352b85ab99ddd28d61da86646b70b3ae99e81b8780be973d6e9ed9dd",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「右腕がほしい」でも採れない、若者人気の職種、地方でどう増やす？",
+      "discovery_title": "「右腕がほしい」でも採れない、若者人気の職種、地方でどう増やす？",
+      "published_at": "2026-12-07T06:01:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-05T22:32:31+09:00",
+      "url": "https://www.asahi.com/articles/ASVCW4JF0VCWPITB00FM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVCW4JF0VCWPITB00FM.html?iref=comtop_Rensai1_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:05:01+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:05:01+09:00"
+    },
+    {
       "id": "5be1271c90711dcd1886631cf0d7896b081895bfbde6f6219297cd96018aca0b",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -9056,7 +9112,7 @@
       "role": "discovery",
       "category": "news",
       "title": "政界引退の自民・尾辻秀久元参院議員（86）9100万円を移動…解散直前の支部から個人の資金管理団体に寄付",
-      "discovery_title": "2 政界引退の自民・尾辻秀久元参院議員（86）9100万円を移動…解散直前の支部から個人…",
+      "discovery_title": "5 政界引退の自民・尾辻秀久元参院議員（86）9100万円を移動…解散直前の支部から個人…",
       "published_at": "2026-12-07T19:07:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-08T11:01:00+09:00",
@@ -9072,7 +9128,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T18:01:38+09:00",
+      "collected_at": "2026-12-09T12:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T06:01:31+09:00"
     },
@@ -12993,7 +13049,7 @@
       "role": "discovery",
       "category": "news",
       "title": "マンション価格の高騰が招く都市の空洞化",
-      "discovery_title": "マンション価格の高騰が招く都市の空洞化 東京23区の新築分譲マンションの平均価格は、10年前の2倍にまでなった。その影響で中古マンションの価格も高騰、賃貸料も値上がりしている。住宅を住みたい人の手に取り戻すためには、何か必要なのか。 JAPAN LIFE  |  2026. 12. 07  |  野澤 千絵",
+      "discovery_title": "マンション価格の高騰が招く都市の空洞化 JAPAN LIFE  |  2026. 12. 07  |  野澤 千絵",
       "published_at": "2026-12-07T06:00:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T12:00:14+09:00",
@@ -13009,7 +13065,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-08T00:01:15+09:00",
+      "collected_at": "2026-12-09T12:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:15+09:00"
     },
@@ -13218,7 +13274,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「なりすまし」で血縁ない子が出生　父がクリニックを提訴 - 毎日新聞",
-      "discovery_title": "4 「なりすまし」で血縁ない子が出生　父がクリニックを提訴 12/7 05:00",
+      "discovery_title": "7 「なりすまし」で血縁ない子が出生　父がクリニックを提訴 12/7 05:00",
       "published_at": "2026-12-07T05:00:00+09:00",
       "publication_day": "2026-12-07",
       "updated_at": "2026-12-07T07:07:52+09:00",
@@ -13234,7 +13290,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T06:01:42+09:00",
+      "collected_at": "2026-12-09T12:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:45+09:00"
     },
@@ -16991,37 +17047,6 @@
       "first_collected_at": "2026-12-08T00:03:07+09:00"
     },
     {
-      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
-      "source_id": "mof",
-      "publisher_id": "mof",
-      "source_name": "財務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "国債 国債金利情報(令和8年12月7日)(CSV:1KB)",
-      "discovery_title": "国債 国債金利情報(令和8年12月7日)(CSV:1KB)",
-      "published_at": "2026-12-07",
-      "publication_day": "2026-12-07",
-      "updated_at": null,
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T12:01:54+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:59:35+09:00"
-    },
-    {
       "id": "b4e6a0561928d93cfaa58d7f0da364df621d9957412ac8029481cb43329dfc3b",
       "source_id": "fnn",
       "publisher_id": "fnn",
@@ -19287,6 +19312,34 @@
       "collected_at": "2026-12-08T00:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:27+09:00"
+    },
+    {
+      "id": "cebd2402db05db73f6a05b8d6375f181c9edb813dd2e3615a8ab1d9e967b2c36",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国庫短期証券（第1426回）の発行予定額等 : 財務省",
+      "discovery_title": "国債 国庫短期証券（第1426回）の発行予定額等",
+      "published_at": "2026-12-07",
+      "publication_day": "2026-12-07",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:01:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:01:37+09:00"
     },
     {
       "id": "cf25a66f79275b9e51008c1049d2afd413aef4cd6d1a1593d13b131a76d4ff40",
@@ -21594,6 +21647,34 @@
       "collected_at": "2026-12-08T00:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:01:35+09:00"
+    },
+    {
+      "id": "e749d1bc7d28a9cfbbef0d22e05a08dae3a481506f7b1dbd2e55d8fdc0fbc2a4",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「脳活休暇」や30万円の育児応援金、地方で若者に人気の企業に迫る",
+      "discovery_title": "「脳活休暇」や30万円の育児応援金、地方で若者に人気の企業に迫る",
+      "published_at": "2026-12-07T06:02:00+09:00",
+      "publication_day": "2026-12-07",
+      "updated_at": "2026-12-04T18:26:51+09:00",
+      "url": "https://www.asahi.com/articles/ASVCZ315GVCZPITB00VM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVCZ315GVCZPITB00VM.html?iref=comtop_Rensai1_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:04:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:04:59+09:00"
     },
     {
       "id": "e74a1553e40ca3d48c18a3d4884fb6ed4ea03bd60f9febcd3592b6ae71ca41f3",

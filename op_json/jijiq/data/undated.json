@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 675,
+  "count": 678,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -8581,6 +8581,37 @@
       "first_collected_at": "2026-11-27T15:38:14+09:00"
     },
     {
+      "id": "5f4d77496bed85beb076faa41749dcb97367dcf99f3c7e77d7f05acb11c0962b",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "えひめ消費者ネットと株式会社ファンファレとの間の差止請求に関する協議が調ったことについて",
+      "discovery_title": "えひめ消費者ネットと株式会社ファンファレとの間の差止請求に関する協議が調ったことについて",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048381/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048381/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:01:47+09:00"
+    },
+    {
       "id": "5f8e40dd3a908b97933515234780f8cebab66ffd3f71aaa7e5bbd153330fcc90",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -9769,6 +9800,35 @@
       "collected_at": "2026-11-30T06:02:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-30T06:02:08+09:00"
+    },
+    {
+      "id": "71c6160ab2d6be8c598b9b2d8f37813fba856bceee06952560f051a837127236",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「珍しい市長いたね」で終わらせたくない　産休復帰の京都・八幡市長 動画：朝日新聞",
+      "discovery_title": "「珍しい市長いたね」で終わらせたくない　産休復帰の京都・八幡市長",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD81FS0VD8OXIE031M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD81FS0VD8OXIE031M.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:04:31+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:04:31+09:00"
     },
     {
       "id": "71e3e3cb5f6d7deb003e95b62a6a7f43042eb9ffda23d8c5928433a426c655b8",
@@ -12584,6 +12644,35 @@
       "collected_at": "2026-11-29T12:36:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:36+09:00"
+    },
+    {
+      "id": "955825d0e69d4f7c1a00fb0375f114a096a0e4aa31e0013fce20ca6d29fbc479",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "孫悟空や李白に会える？中国で人気のキャスト　AI時代に光る人の力 動画：朝日新聞",
+      "discovery_title": "孫悟空や李白に会える？中国で人気のキャスト　AI時代に光る人の力",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD42HRXVD4UEFT004M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD42HRXVD4UEFT004M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-09T12:04:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-09T12:04:33+09:00"
     },
     {
       "id": "9562df068959c616dc51bbc7147e5f5a32dc1de8c62ec192ff0f562b82d7932f",
