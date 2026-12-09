@@ -3,7 +3,7 @@
   "date": "2026-12-08",
   "language": "ja",
   "question_count": 10,
-  "related_count": 32,
+  "related_count": 33,
   "questions": [
     {
       "question_id": "20261208-001",
@@ -191,6 +191,25 @@
             "年齢確認",
             "個人情報",
             "生年月日"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD833LZVD8SFVU2JWM.html"
+            }
+          ]
+        },
+        {
+          "id": "20261208-003-R04",
+          "relation_type": "question",
+          "title": "アカウントの件数と利用者の人数",
+          "description": "一人が複数のアカウントを持つことがあります。たとえば、一人が2つ、もう一人が1つ持っていれば、合わせて3件ですが、利用者は2人です。アカウントの件数だけでは、利用者が何人かは分かりません。数字を読むときは、何を数えたのかを確かめましょう。",
+          "relationship": "メタが発表した数字は、取り消したアカウントの件数です。この数字を入り口に、件数と人数のちがいを学びます。",
+          "keywords": [
+            "アカウント",
+            "件数",
+            "人数",
+            "集計"
           ],
           "sources": [
             {
