@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -69,6 +69,31 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOCC086CN0Y6A201C2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261209-004",
+      "related": [
+        {
+          "id": "20261209-004-R01",
+          "relation_type": "question",
+          "title": "一つの島に二つの国：ハイチとドミニカ共和国",
+          "description": "カリブ海にあるイスパニョーラ島は、西側がハイチ、東側がドミニカ共和国です。ハイチの首都ポルトープランスは、島の西側にあり、西に開いた湾（わん）の奥（おく）にあります。",
+          "relationship": "ニュースで見回りが行われたハイチの首都ポルトープランスを、イスパニョーラ島の地図でさがしてみましょう。",
+          "keywords": [
+            "カリブ海",
+            "イスパニョーラ島",
+            "ハイチ",
+            "ドミニカ共和国",
+            "ポルトープランス"
+          ],
+          "sources": [
+            {
+              "name": "AP通信（Yahoo!ニュース配信）",
+              "url": "https://news.yahoo.co.jp/articles/bbcc083e3c982e2b3e19b66781a40222c636d7cf"
             }
           ]
         }
