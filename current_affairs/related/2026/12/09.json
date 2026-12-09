@@ -3,7 +3,7 @@
   "date": "2026-12-09",
   "language": "ja",
   "question_count": 10,
-  "related_count": 17,
+  "related_count": 18,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -355,6 +355,24 @@
             "売れた数"
           ],
           "sources": []
+        },
+        {
+          "id": "20261209-010-R02",
+          "relation_type": "question",
+          "title": "合併（がっぺい）と業務提携（ぎょうむていけい）のちがい",
+          "description": "合併では、二つ以上の会社が一つになります。業務提携では、会社は別々のままで、たとえば新しい商品をいっしょに作るなど、仕事の一部で協力します。",
+          "relationship": "ニュースで見直されたのは、会社の合併を審査するときの方針です。",
+          "keywords": [
+            "合併",
+            "業務提携",
+            "会社"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15354640.html"
+            }
+          ]
         }
       ]
     }
