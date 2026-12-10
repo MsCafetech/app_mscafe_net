@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-08",
-  "count": 907,
+  "count": 905,
   "articles": [
     {
       "id": "00889c8ca62f52032ce8528099987c0d2fcf80571edc517edf5b267099d1303d",
@@ -8362,34 +8362,6 @@
       "first_collected_at": "2026-12-09T00:01:26+09:00"
     },
     {
-      "id": "550615c797ff144b7b13027554a1f8887f30e777281838598503b168ec91ca48",
-      "source_id": "mext",
-      "publisher_id": "mext",
-      "source_name": "文部科学省",
-      "role": "discovery",
-      "category": "government",
-      "title": "先端研究開発基盤強化委員会（第7回）の開催について：文部科学省",
-      "discovery_title": "先端研究開発基盤強化委員会（第7回）の開催について",
-      "published_at": "2026-12-08T14:00:00+09:00",
-      "publication_day": "2026-12-08",
-      "updated_at": null,
-      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu28/002/kaisai/mext_0005_00002.html",
-      "discovered_url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu28/002/kaisai/mext_0005_00002.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-09T00:02:12+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-09T00:02:12+09:00"
-    },
-    {
       "id": "5542145b694974675d22fb4f2748142a9659b946efdf11d57b5a99cce4fb2b26",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -9978,35 +9950,6 @@
       "collected_at": "2026-12-09T06:01:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:01:19+09:00"
-    },
-    {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "意見招請：口座登録法に基づく口座情報登録・連携システムのガバメントクラウド移行に係る設計・開発、運用・保守業務を掲載しました",
-      "published_at": "2026-12-08",
-      "publication_day": "2026-12-08",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-09T00:02:35+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
     },
     {
       "id": "656c625f9d9d5de47d79264cdaac0da8a825bd4a1dcbd4484d903e1fd34db199",

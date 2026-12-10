@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "count": 959,
+  "count": 957,
   "articles": [
     {
       "id": "001f9ef12de2037958a68d44dce9279fbf6aca99be3725358124501319ed5d86",
@@ -20718,36 +20718,6 @@
       "first_collected_at": "2026-12-02T00:03:09+09:00"
     },
     {
-      "id": "bfd1d1ec1dd63c8c143efe955157239984cdcde3ab86c86fff0b1ffeeaf71a4d",
-      "source_id": "mhlw",
-      "publisher_id": "mhlw",
-      "source_name": "厚生労働省",
-      "role": "discovery",
-      "category": "government",
-      "title": "ホーム",
-      "discovery_title": "2026年12月1日 その他 WEBマガジン「厚生労働」（特集[薬の適正使用]ほか更新） NEW",
-      "published_at": "2026-12-01",
-      "publication_day": "2026-12-01",
-      "updated_at": null,
-      "url": "https://www.mhlw.go.jp/web_magazine/",
-      "discovered_url": "https://www.mhlw.go.jp/web_magazine/",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified",
-        "article_identity_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-02T00:02:29+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-02T00:02:29+09:00"
-    },
-    {
       "id": "bfd7790456cc889d15c05530e214a9f27c64dd544e768087ca134b17822f6488",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -21556,34 +21526,6 @@
       "collected_at": "2026-12-02T06:01:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-02T06:01:21+09:00"
-    },
-    {
-      "id": "c688f0d2e09c74c925662dd0436bb2c918e3746bca6a890761470c2a39ea55b6",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第3回） ｜デジタル庁",
-      "discovery_title": "令和8年度（2026年度）デジタル庁情報システム調達改革検討会（第3回） の開催情報と資料を掲載しました",
-      "published_at": "2026-12-01T15:00:00+09:00",
-      "publication_day": "2026-12-01",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375",
-      "discovered_url": "https://www.digital.go.jp/councils/procurement-reform/FY2026/35785e8e-40a4-4ee5-a4d2-77b27d476375",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-02T00:02:22+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-02T00:02:22+09:00"
     },
     {
       "id": "c6b4034f1bfd23a9c5303ef53a6bf8986123db421827f6d7ca4cb3b3fb8056de",
