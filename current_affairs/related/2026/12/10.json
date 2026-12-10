@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -201,6 +201,32 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15360228.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-010",
+      "related": [
+        {
+          "id": "20261210-010-R01",
+          "relation_type": "question",
+          "title": "台湾（たいわん）の西側に広がる平野と都市",
+          "description": "台湾の島の中央部には、南北に山地がのびています。その西側には平野が広がり、主な都市の多くが島の西寄りにあります。台湾の高速鉄道は、北部の台北（たいぺい）から西側の平野を通り、南西部の高雄（たかお）までを結んでいます。",
+          "relationship": "新型車両の追加が発表された高速鉄道の路線を地形図と見比べると、山地や平野と都市の位置関係を確かめられます。",
+          "keywords": [
+            "台湾",
+            "山地",
+            "平野",
+            "台北",
+            "高雄",
+            "高速鉄道"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89335"
             }
           ]
         }
