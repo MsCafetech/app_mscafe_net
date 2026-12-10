@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -23,6 +23,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15356803.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-002",
+      "related": [
+        {
+          "id": "20261210-002-R01",
+          "relation_type": "question",
+          "title": "インターネットに出した個人情報が残るわけ",
+          "description": "インターネットに写真や名前をのせると、それを見た人が、画面を画像にして自分のスマートフォンなどに保存することがあります。その人が画像を別の人に送れば、受け取った人も保存できます。のせた本人が元の書きこみを消しても、すでにほかの人が保存した画像までは消えません。",
+          "relationship": "オーストラリアで子どものSNS利用を制限する法律が使われたニュースをきっかけに、ネットで写真や名前を公開するときに気をつけたいことを学べる。",
+          "keywords": [
+            "個人情報",
+            "SNS",
+            "画像の保存"
+          ],
+          "sources": [
+            {
+              "name": "BBCニュース",
+              "url": "https://www.bbc.com/japanese/articles/cw987213j28zo"
             }
           ]
         }
