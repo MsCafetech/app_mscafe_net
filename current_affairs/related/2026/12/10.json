@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -94,6 +94,29 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000554069.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-005",
+      "related": [
+        {
+          "id": "20261210-005-R01",
+          "relation_type": "question",
+          "title": "インフルエンザの流行を知る定点報告",
+          "description": "インフルエンザの流行を調べるため、あらかじめ決められた病院や診療所（しんりょうじょ）が、インフルエンザと診断（しんだん）した人の数を毎週報告します。報告を受け持つ病院や診療所を「定点」とよびます。報告された人数の合計を、報告した定点の数でわると、１か所あたりの人数が分かります。この数を前の週と比べると、流行が広がっているか、おさまってきているかを知る手がかりになります。",
+          "relationship": "大阪府（おおさかふ）でインフルエンザの流行が注意報レベルに達したニュースに関連して、流行の変化をどう調べるかを学びます。",
+          "keywords": [
+            "インフルエンザ",
+            "定点報告",
+            "流行"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDB11WXVDBOXIE010M.html"
             }
           ]
         }
