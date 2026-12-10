@@ -3,7 +3,7 @@
   "date": "2026-12-09",
   "language": "ja",
   "question_count": 10,
-  "related_count": 21,
+  "related_count": 22,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -307,6 +307,24 @@
             "本州",
             "四国",
             "九州"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261209-WQHBYP53DZP7PGR457ZCNLGBUE/"
+            }
+          ]
+        },
+        {
+          "id": "20261209-007-R03",
+          "relation_type": "question",
+          "title": "水温と水にとける酸素の量",
+          "description": "水にとけていられる酸素の量には、上限があります。水にとけている塩のわり合いと気圧が同じなら、同じ量の水にとけていられる酸素の上限は、冷たい水より温かい水のほうが小さくなります。",
+          "relationship": "水産庁は、昨年のカキの大量死の原因の一つに、海水にとけている酸素が少なかったことを挙（あ）げました。ここでは、今年の原因とは分けて、水温と酸素のとけやすさの関係を学びます。",
+          "keywords": [
+            "水温",
+            "酸素",
+            "海水"
           ],
           "sources": [
             {
