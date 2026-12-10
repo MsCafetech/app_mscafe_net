@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -70,6 +70,30 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDB2TFRVDBPOMB00BM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-004",
+      "related": [
+        {
+          "id": "20261210-004-R01",
+          "relation_type": "question",
+          "title": "エルニーニョ現象と太平洋の水温",
+          "description": "エルニーニョ現象では、赤道に近い太平洋の中央部から、南アメリカの西海岸に近い東部にかけて、海面の水温が平年より高い状態が数か月以上続きます。",
+          "relationship": "カリフォルニアのアシカの食べ物不足の背景として指摘（してき）されたエルニーニョ現象について、太平洋のどこで海面の水温が平年より高くなるのかを学びます。",
+          "keywords": [
+            "エルニーニョ現象",
+            "太平洋",
+            "赤道",
+            "海面水温"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554069.html"
             }
           ]
         }
