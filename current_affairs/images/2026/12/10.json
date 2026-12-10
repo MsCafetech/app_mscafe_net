@@ -3,8 +3,8 @@
   "date": "2026-12-10",
   "language": "ja",
   "question_count": 10,
-  "related_count": 2,
-  "image_count": 12,
+  "related_count": 3,
+  "image_count": 13,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -99,7 +99,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261210-003-R01",
+          "images": [
+            {
+              "id": "20261210-003-R01-I01",
+              "type": "diagram",
+              "title": "柱穴の並びと建物の推定範囲",
+              "caption": "向かい合う柱穴の並びから推定した建物の範囲を青い破線で、列の間隔を両矢印で示したAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261210-003-R01-342a5ecee52afb3733f9.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261210-003-R01-342a5ecee52afb3733f9.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261210-004",
