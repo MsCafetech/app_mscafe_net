@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "count": 881,
+  "count": 897,
   "articles": [
     {
       "id": "00128417e1650b856738e3e89934c7f63b362bfa167a102eca538dd4dbadbb0b",
@@ -181,7 +181,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T16:25:11+09:00",
       "url": "https://www.asahi.com/articles/ASVD656QJVD6UCVL03PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD656QJVD6UCVL03PM.html?iref=comtop_Culture_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD656QJVD6UCVL03PM.html?iref=comtop_Culture_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -192,7 +192,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:19+09:00",
+      "collected_at": "2026-12-10T12:02:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:20+09:00"
     },
@@ -1671,12 +1671,12 @@
       "role": "discovery",
       "category": "news",
       "title": "俳優の北村総一朗さん死去、91歳　「踊る大捜査線」などに出演",
-      "discovery_title": "俳優の北村総一朗さん死去、91歳　「踊る大捜査線」などに出演",
+      "discovery_title": "14時間前 俳優の北村総一朗さん死去、91歳　「踊る大捜査線」などに出演",
       "published_at": "2026-12-09T21:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-10T01:53:48+09:00",
       "url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html?iref=comtop_AcsRank_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1687,7 +1687,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:03:39+09:00",
+      "collected_at": "2026-12-10T12:03:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:16+09:00"
     },
@@ -1859,6 +1859,62 @@
       "collected_at": "2026-12-10T00:04:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:37+09:00"
+    },
+    {
+      "id": "12c6c4a33fd7e8f2ac422b7cf4ec0536b9400c5bbdbcda8729f925e4bd0944cf",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "高市内閣支持41％、最低タイ - 毎日新聞",
+      "discovery_title": "高市内閣支持41％、最低タイ 12/9 17:00",
+      "published_at": "2026-12-09T17:00:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T17:00:13+09:00",
+      "url": "https://mainichi.jp/zukai/articles/20261208/zki/00m/010/007000c",
+      "discovered_url": "https://mainichi.jp/zukai/articles/20261208/zki/00m/010/007000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:02:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:02:12+09:00"
+    },
+    {
+      "id": "12d78139ee467173668897590bb4c11543628a798ddda4f9902ae4d34bb8b879",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札） : 財務省",
+      "discovery_title": "国債 5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+      "published_at": "2026-12-09",
+      "publication_day": "2026-12-09",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:42+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:42+09:00"
     },
     {
       "id": "12f565d472e935080d0cad421781fe87a623d85be0aa02d2fdbd7cb54a141b05",
@@ -2062,7 +2118,7 @@
       "role": "discovery",
       "category": "news",
       "title": "消費税法案巡り攻防激化　与党11日採決提案も野党は強く反発 - 毎日新聞",
-      "discovery_title": "消費税法案巡り攻防激化　与党11日採決提案も野党は強く反発 12/9 22:59 参院審議中の消費税減税関連法案を巡り自民党の磯崎仁彦参院国対委員長は9日、立憲民主党の斎藤嘉隆国対委員長と国会内で会談し、今国会最後の平日となる11日に、特別委員会で採決のうえ、即日で本会議採決に進むことを提案した。斎藤氏は、高市早苗首相に対する質疑時間が不十分などとして強く反発。採決日程で折り合",
+      "discovery_title": "消費税法案巡り攻防激化　与党11日採決提案も野党は強く反発 12/9 22:59",
       "published_at": "2026-12-09T22:59:30+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T22:59:37+09:00",
@@ -2078,7 +2134,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:20+09:00",
+      "collected_at": "2026-12-10T12:03:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:20+09:00"
     },
@@ -2362,6 +2418,34 @@
       "collected_at": "2026-12-10T00:02:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:17+09:00"
+    },
+    {
+      "id": "16e8c834252175926eaed1607253ce8ff6c933960fee651edef443fbdcd4ea46",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "米子市が電気自動車バスを議決を得ずに取得　約1億6千万円で2台を導入　議決の必要性について認識不足を認める　議...",
+      "discovery_title": "5 2:31 米子市が電気自動車バスを議決を得ずに取得　約1億6千万円で2台を導入　議決の必要性について認識不足を認める　議会での追加提案を予定　鳥取県米子市 12月9日 19:12",
+      "published_at": "2026-12-09T19:12:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T19:12:00+09:00",
+      "url": "https://news.ntv.co.jp/n/nkt/category/society/nk84a73e31d5464e38ad82315a93626940",
+      "discovered_url": "https://news.ntv.co.jp/category/society/nk84a73e31d5464e38ad82315a93626940",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:47+09:00"
     },
     {
       "id": "170b1fcdca90ac64c3b9c5a0f36f68f37059bf790e7b2830dd1dbad2d5f3336e",
@@ -2957,7 +3041,7 @@
       "role": "discovery",
       "category": "news",
       "title": "AI新世紀：「とうとう来た」AIに仕事奪われたクリエーター　生き残り策は - 毎日新聞",
-      "discovery_title": "2 「とうとう来た」AIに仕事奪われたクリエーター　生き残り策は 12/9 06:00 深掘り",
+      "discovery_title": "3 「とうとう来た」AIに仕事奪われたクリエーター　生き残り策は 12/9 06:00 深掘り",
       "published_at": "2026-12-09T06:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T06:00:18+09:00",
@@ -2973,7 +3057,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:48+09:00",
+      "collected_at": "2026-12-10T12:01:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:48+09:00"
     },
@@ -3380,7 +3464,7 @@
       "role": "discovery",
       "category": "news",
       "title": "今井記者拘束事件でシンポジウム　報道の自由と連帯を考える　東大で",
-      "discovery_title": "7時間前 今井記者拘束事件でシンポジウム　報道の自由と連帯を考える　東大で",
+      "discovery_title": "13時間前 今井記者拘束事件でシンポジウム　報道の自由と連帯を考える　東大で",
       "published_at": "2026-12-09T22:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T21:24:27+09:00",
@@ -3396,7 +3480,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:32+09:00",
+      "collected_at": "2026-12-10T12:03:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:37+09:00"
     },
@@ -3880,7 +3964,7 @@
       "role": "discovery",
       "category": "news",
       "title": "俳優の北村総一朗さん死去　91歳　「踊る大捜査線」で署長役 - 毎日新聞",
-      "discovery_title": "21:45 俳優の北村総一朗さん死去　91歳　「踊る大捜査線」で署長役",
+      "discovery_title": "俳優の北村総一朗さん死去　91歳　「踊る大捜査線」で署長役 12/9 21:45",
       "published_at": "2026-12-09T21:45:56+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T22:34:15+09:00",
@@ -3896,7 +3980,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:05+09:00",
+      "collected_at": "2026-12-10T12:03:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:43+09:00"
     },
@@ -4132,7 +4216,7 @@
       "role": "discovery",
       "category": "news",
       "title": "アジア大会準V日本代表と応援団に特別表彰　社会人野球年間表彰 - 毎日新聞",
-      "discovery_title": "22:14 アジア大会準V日本代表と応援団に特別表彰　社会人野球年間表彰",
+      "discovery_title": "アジア大会準V日本代表と応援団に特別表彰　社会人野球年間表彰 12/9 22:14",
       "published_at": "2026-12-09T22:14:32+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T22:14:38+09:00",
@@ -4148,7 +4232,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:33+09:00",
+      "collected_at": "2026-12-10T12:03:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:33+09:00"
     },
@@ -5358,6 +5442,34 @@
       "first_collected_at": "2026-12-10T00:03:47+09:00"
     },
     {
+      "id": "36df9618c24e4a7ed6a76a8213a66a0e02dbe62fbd22e2a7fb574f2d5dc6934b",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "【一覧】プロ野球現役ドラフト　12選手が“新天地”へ　2巡目は不成立　22年中日ドラ1仲地礼亜がオリックスへ　...",
+      "discovery_title": "3 【一覧】プロ野球現役ドラフト　12選手が“新天地”へ　2巡目は不成立　22年中日ドラ1仲地礼亜がオリックスへ　巨人は泉圭輔が移籍で楽天の小森航大郎を獲得 12月9日 18:05",
+      "published_at": "2026-12-09T18:05:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T18:09:00+09:00",
+      "url": "https://news.ntv.co.jp/category/sports/9d56f40c72ec41ec97141bd9b0164320",
+      "discovered_url": "https://news.ntv.co.jp/category/sports/9d56f40c72ec41ec97141bd9b0164320",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:42+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:42+09:00"
+    },
+    {
       "id": "36ec30ca22ac77e11dbfb8b594ab8b86b7557782fd6fec4f37c80375382f4bce",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -5533,12 +5645,12 @@
       "role": "discovery",
       "category": "news",
       "title": "海外視察、行程表を改ざんか　「公務減らして」議員の要望で計画変更",
-      "discovery_title": "海外視察、行程表を改ざんか　「公務減らして」議員の要望で計画変更",
+      "discovery_title": "13時間前 海外視察、行程表を改ざんか　「公務減らして」議員の要望で計画変更",
       "published_at": "2026-12-09T22:00:00+09:00",
       "publication_day": "2026-12-09",
-      "updated_at": "2026-12-09T22:30:28+09:00",
+      "updated_at": "2026-12-10T10:01:25+09:00",
       "url": "https://www.asahi.com/articles/ASVD93VHDVD9TIPE01CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD93VHDVD9TIPE01CM.html?iref=comtop_7_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD93VHDVD9TIPE01CM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5549,7 +5661,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:03:12+09:00",
+      "collected_at": "2026-12-10T12:03:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:06+09:00"
     },
@@ -5983,7 +6095,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【 市川團十郎 】麗禾さん＆勸玄さんの “貴重プライベートショット” 公開に反響「麻央さんを思わせる雰囲気」「かわい～ツーショット」",
-      "discovery_title": "4 【 市川團十郎 】麗禾さん＆勸玄さんの “貴重プライベートショット” 公開に反響「…",
+      "discovery_title": "5 【 市川團十郎 】麗禾さん＆勸玄さんの “貴重プライベートショット” 公開に反響「…",
       "published_at": "2026-12-09T11:52:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T11:52:00+09:00",
@@ -5999,7 +6111,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:41+09:00",
+      "collected_at": "2026-12-10T12:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:41+09:00"
     },
@@ -6039,7 +6151,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【会見冒頭】遺族が涙ながらに訴え 自衛隊員“私的な訓練”参加後に死亡 「毎日とてもつらい、息子の方がずっとつらかったと思い耐えている」（2026年12月9日）",
-      "discovery_title": "【会見冒頭】遺族が涙ながらに訴え 自衛隊員“私的な訓練”参加後に死亡 「毎日とてもつらい、息子の方がずっとつらかったと思い耐えている」（2026年12月9日） 7時間前",
+      "discovery_title": "【会見冒頭】遺族が涙ながらに訴え 自衛隊員“私的な訓練”参加後に死亡 「毎日とてもつらい、息子の方がずっとつらかったと思い耐えている」（2026年12月9日） 13時間前",
       "published_at": "2026-12-09T22:40:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T23:33:00+09:00",
@@ -6055,7 +6167,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:01:18+09:00",
+      "collected_at": "2026-12-10T12:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:15+09:00"
     },
@@ -6652,7 +6764,7 @@
       "role": "discovery",
       "category": "news",
       "title": "青森市の県立高校で「いじめ重大事態」　担任に相談も…1か月間いじめの通報と受け止められず",
-      "discovery_title": "5 1:23 青森市の県立高校で「いじめ重大事態」　担任に相談も…1か月間いじめの通報と受け止められず 12月9日 15:42",
+      "discovery_title": "2 1:23 青森市の県立高校で「いじめ重大事態」　担任に相談も…1か月間いじめの通報と受け止められず 12月9日 15:42",
       "published_at": "2026-12-09T15:42:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T16:43:00+09:00",
@@ -6668,7 +6780,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:02+09:00",
+      "collected_at": "2026-12-10T12:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:02+09:00"
     },
@@ -7622,6 +7734,34 @@
       "first_collected_at": "2026-12-10T00:02:38+09:00"
     },
     {
+      "id": "4ef571e1590ceabbdc8fe9cdf01775240aeeb8b8379bb19b56a1dcbf7cf922d1",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "JR東日本の新キャラ「紫のうさぎ」ミャクミャクから継承された赤と青を混ぜた色「考察ブーム」に乗じた謎めいたキャラで人気の兆し",
+      "discovery_title": "【紫のうさぎ】ミャクミャクから継承された謎めいたキャラが人気",
+      "published_at": "2026-12-09T15:00:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-10T10:11:28+09:00",
+      "url": "https://www.yomiuri.co.jp/otekomachi/20261203-GYT8T00048/",
+      "discovered_url": "https://www.yomiuri.co.jp/otekomachi/20261203-GYT8T00048/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:46+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:46+09:00"
+    },
+    {
       "id": "4f77a13c256781d01607791eace23e54ae733473e5f84d544572d1db1bee658d",
       "source_id": "tokyo_np",
       "publisher_id": "tokyo_np",
@@ -7775,7 +7915,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-08T18:22:38+09:00",
       "url": "https://www.asahi.com/articles/ASVD82V2CVD8UPQJ003M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD82V2CVD8UPQJ003M.html?iref=comtop_Opinion_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD82V2CVD8UPQJ003M.html?iref=comtop_Rensai3_01",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7786,7 +7926,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:03:33+09:00",
+      "collected_at": "2026-12-10T12:05:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:33+09:00"
     },
@@ -8790,6 +8930,34 @@
       "first_collected_at": "2026-12-10T06:01:18+09:00"
     },
     {
+      "id": "603eabbd6e5d8326410c2ea99e8ae16166a588f2206a8f71dd69ff8ab5ea8417",
+      "source_id": "tbs",
+      "publisher_id": "tbs",
+      "source_name": "TBS NEWS DIG",
+      "role": "discovery",
+      "category": "news",
+      "title": "「これからの命を青森県のために使っていきたい」大相撲 元小結・阿武咲の打越奎也さん　故郷の相撲道場で指導者として再び土俵に入り相撲の発展に力を注ぐ決意語る「相撲王国青森というものを残していきたい」",
+      "discovery_title": "3 「これからの命を青森県のために使っていきたい」大相撲 元小結・阿武咲の打越奎也…",
+      "published_at": "2026-12-09T21:22:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T21:22:00+09:00",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3146539",
+      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3146539?display=1",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:40+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:40+09:00"
+    },
+    {
       "id": "6090a6ae48ee6a09395c5285c857acffc9597f94537b0eb3d8b8ab30fca7cfbf",
       "source_id": "tvasahi",
       "publisher_id": "tvasahi",
@@ -8830,7 +8998,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T19:59:15+09:00",
       "url": "https://www.asahi.com/articles/ASVD92GPPVD9OXIE01PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD92GPPVD9OXIE01PM.html?iref=comtop_Topnews2_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD92GPPVD9OXIE01PM.html?iref=comtop_Edu_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8841,7 +9009,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:04:27+09:00",
+      "collected_at": "2026-12-10T12:02:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:27+09:00"
     },
@@ -9554,7 +9722,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-      "discovery_title": "速報 Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能 2026年12月09日 08時45分",
+      "discovery_title": "8 Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
       "published_at": "2026-12-09T08:45:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T14:33:05+09:00",
@@ -9570,7 +9738,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:46+09:00",
+      "collected_at": "2026-12-10T12:01:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:46+09:00"
     },
@@ -9827,6 +9995,34 @@
       "collected_at": "2026-12-10T00:02:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:20+09:00"
+    },
+    {
+      "id": "6a404dc365b0031bb496706d5ff9d5f67eb8f2022dcbd048a6285fdefce1df58",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ポリティカルパン、石原さとみと香取慎吾の対決が問う民主主義の危機",
+      "discovery_title": "ポリティカルパン、石原さとみと香取慎吾の対決が問う民主主義の危機",
+      "published_at": "2026-12-09T06:50:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-07T15:37:48+09:00",
+      "url": "https://www.asahi.com/articles/ASVD71H38VD7UCVL031M.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVD71H38VD7UCVL031M.html?iref=comtop_Topic_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:04:31+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:04:31+09:00"
     },
     {
       "id": "6a74aaa52db388cbe98cb44e6cbb5e07c83c6a7dffc397ec44bf62fae03a19a6",
@@ -11269,6 +11465,34 @@
       "first_collected_at": "2026-12-10T00:03:51+09:00"
     },
     {
+      "id": "77dfa10e815fbb8e066328db5ff3269138314758b2d291f78cd6784a0bc88929",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「クリーニング所」２０年で５割以上減少、形状記憶シャツ登場や後継者難などで…溶剤など価格高騰追い打ち：地域ニュース",
+      "discovery_title": "「クリーニング所」２０年で５割以上減少、形状記憶シャツ登場や後継者難などで…溶剤など価格高騰追い打ち",
+      "published_at": "2026-12-09T13:46:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T13:46:00+09:00",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261209-GYS1T00131/",
+      "discovered_url": "https://www.yomiuri.co.jp/local/kyushu/news/20261209-GYS1T00131/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:40+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:40+09:00"
+    },
+    {
       "id": "7835b92146da2650bac5fcbf9ac9c6bf2a7b9a5d02ff6aa3aa3e9521dcc78bf9",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -11915,12 +12139,12 @@
       "role": "discovery",
       "category": "news",
       "title": "「臨海地下鉄」計画推進へ中央区など集会　専門家「鉄道過疎解消を」",
-      "discovery_title": "11時間前 「臨海地下鉄」計画推進へ中央区など集会　専門家「鉄道過疎解消を」",
+      "discovery_title": "「臨海地下鉄」計画推進へ中央区など集会　専門家「鉄道過疎解消を」",
       "published_at": "2026-12-09T18:45:57+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T19:41:59+09:00",
       "url": "https://www.asahi.com/articles/ASVD92T7XVD9OXIE00YM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD92T7XVD9OXIE00YM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD92T7XVD9OXIE00YM.html?iref=comtop_Life_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -11931,7 +12155,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:57+09:00",
+      "collected_at": "2026-12-10T12:02:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:27+09:00"
     },
@@ -12533,7 +12757,7 @@
       "role": "discovery",
       "category": "news",
       "title": "兵庫・斎藤知事給与カット条例案、委員会で否決　自民動向かぎに - 毎日新聞",
-      "discovery_title": "23:17 兵庫・斎藤知事給与カット条例案、委員会で否決　自民動向かぎに",
+      "discovery_title": "11 兵庫・斎藤知事給与カット条例案、委員会で否決　自民動向かぎに 12/9 23:17",
       "published_at": "2026-12-09T23:17:56+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T23:18:01+09:00",
@@ -12549,7 +12773,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:30+09:00",
+      "collected_at": "2026-12-10T12:02:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:30+09:00"
     },
@@ -13016,7 +13240,7 @@
       "role": "discovery",
       "category": "news",
       "title": "個人データを本人の同意なく提供へ　利用企業に求める規則案を公表",
-      "discovery_title": "8時間前 個人データを本人の同意なく提供へ　利用企業に求める規則案を公表",
+      "discovery_title": "14時間前 個人データを本人の同意なく提供へ　利用企業に求める規則案を公表",
       "published_at": "2026-12-09T21:12:46+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-10T01:36:42+09:00",
@@ -13032,7 +13256,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:34+09:00",
+      "collected_at": "2026-12-10T12:03:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:41+09:00"
     },
@@ -13246,7 +13470,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-08T22:03:56+09:00",
       "url": "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html?iref=comtop_Obituaries_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html?iref=comtop_Obituaries_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -13257,7 +13481,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:03:16+09:00",
+      "collected_at": "2026-12-10T12:03:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:03:16+09:00"
     },
@@ -13523,7 +13747,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
-      "discovery_title": "ニュース Innovative Tech ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析 2026年12月09日 12時00分",
+      "discovery_title": "2 ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
       "published_at": "2026-12-09T12:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T12:00:00+09:00",
@@ -13539,7 +13763,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:50+09:00",
+      "collected_at": "2026-12-10T12:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:50+09:00"
     },
@@ -14245,6 +14469,34 @@
       "first_collected_at": "2026-12-10T00:03:32+09:00"
     },
     {
+      "id": "9581192e40d96d7cf5f4cf6458171f717a2c227029f9dfd06e37799c6679dfde",
+      "source_id": "itmedia",
+      "publisher_id": "itmedia",
+      "source_name": "ITmedia NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "discovery_title": "1 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "published_at": "2026-12-09T15:27:09+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-10T06:50:24+09:00",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "discovered_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:49+09:00"
+    },
+    {
       "id": "95ea57ad3248808b837b86c563a6e8d96fb35093ec7aac531ef6645ef4040f01",
       "source_id": "tbs",
       "publisher_id": "tbs",
@@ -14726,6 +14978,34 @@
       "first_collected_at": "2026-12-10T00:02:46+09:00"
     },
     {
+      "id": "9b32c61d577a6a0923bda7a17e77e6b1dde1ea37c7a97136f6d7aab9f3b9bfde",
+      "source_id": "sankei",
+      "publisher_id": "sankei",
+      "source_name": "産経新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "死去した俳優・北村総一朗氏の妻がコメント「あふれんばかりの思いを込めて」",
+      "discovery_title": "死去した俳優・北村総一朗氏の妻がコメント「あふれんばかりの思いを込めて」",
+      "published_at": "2026-12-09T21:17:48+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T21:35:38+09:00",
+      "url": "https://www.sankei.com/article/20261209-XK7GS5KKXBLUBDCVK7XSDGLUY4/",
+      "discovered_url": "https://www.sankei.com/article/20261209-XK7GS5KKXBLUBDCVK7XSDGLUY4/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:57+09:00"
+    },
+    {
       "id": "9b4f0b90c8f9e5ecc1bc209056e83d46c680ff95215f2a9a0e755f08fe809cb7",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -15002,6 +15282,34 @@
       "first_collected_at": "2026-12-10T06:01:31+09:00"
     },
     {
+      "id": "9eb6f599d5b271c57eff0a1793d0cedee057c3dd0ca0ae76ec985bbc75b67f69",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "なぜ自衛隊員が自主訓練？　安全第一に「物足りぬ人」、意図に疑念も",
+      "discovery_title": "なぜ自衛隊員が自主訓練？　安全第一に「物足りぬ人」、意図に疑念も",
+      "published_at": "2026-12-09T17:00:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T18:50:52+09:00",
+      "url": "https://www.asahi.com/articles/ASVD91JDBVD9UTIL001M.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVD91JDBVD9UTIL001M.html?iref=comtop_list_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:03:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:03:55+09:00"
+    },
+    {
       "id": "9ecfc0d7a1594144d42573ac9e8f2cbf6df197a8eda2b385c25bd972151e5a82",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -15126,7 +15434,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-08T20:22:46+09:00",
       "url": "https://www.asahi.com/articles/ASVD83DC0VD8UCVL04DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD83DC0VD8UCVL04DM.html?iref=comtop_Life_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD83DC0VD8UCVL04DM.html?iref=comtop_Life_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15137,7 +15445,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:35+09:00",
+      "collected_at": "2026-12-10T12:02:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:35+09:00"
     },
@@ -15990,7 +16298,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T23:29:21+09:00",
       "url": "https://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html?iref=comtop_7_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html?iref=comtop_AreaArticle_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16001,7 +16309,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:03:18+09:00",
+      "collected_at": "2026-12-10T12:04:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:14+09:00"
     },
@@ -16467,7 +16775,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T13:08:29+09:00",
       "url": "https://www.asahi.com/articles/ASVD64TSPVD6UTIL00WM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD64TSPVD6UTIL00WM.html?iref=comtop_AcsRank_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVD64TSPVD6UTIL00WM.html?iref=comtop_AcsRank_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16478,7 +16786,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:04:46+09:00",
+      "collected_at": "2026-12-10T12:04:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:23+09:00"
     },
@@ -16687,7 +16995,7 @@
       "role": "discovery",
       "category": "news",
       "title": "日刊スポーツのシステム障害、30社に影響　ランサムウェア被害か",
-      "discovery_title": "6時間前 日刊スポーツのシステム障害、30社に影響　ランサムウェア被害か",
+      "discovery_title": "12時間前 日刊スポーツのシステム障害、30社に影響　ランサムウェア被害か",
       "published_at": "2026-12-09T23:38:45+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T23:38:52+09:00",
@@ -16703,7 +17011,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:30+09:00",
+      "collected_at": "2026-12-10T12:03:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:16+09:00"
     },
@@ -16817,6 +17125,34 @@
       "first_collected_at": "2026-12-10T00:01:20+09:00"
     },
     {
+      "id": "b3244afd1dafdb6a298182c367b4cf1b8352a704709632260c394ee1f94a7e95",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "給食で提供された蒸しパンに脱酸素剤が混入　児童食べる前に気づく《新潟・長岡》",
+      "discovery_title": "4 0:59 給食で提供された蒸しパンに脱酸素剤が混入　児童食べる前に気づく《新潟・長岡》 12月9日 12:02",
+      "published_at": "2026-12-09T12:02:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T14:45:00+09:00",
+      "url": "https://news.ntv.co.jp/n/teny/category/society/te828ed46a97004b3fb0da82ad7dcbd1ec",
+      "discovered_url": "https://news.ntv.co.jp/category/society/te828ed46a97004b3fb0da82ad7dcbd1ec",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:45+09:00"
+    },
+    {
       "id": "b32d484120fe91b7a9af42e3246160c0a742fae9589d97956334e2b525866a68",
       "source_id": "isct",
       "publisher_id": "isct",
@@ -16898,6 +17234,37 @@
       "collected_at": "2026-12-10T00:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:27+09:00"
+    },
+    {
+      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国債 国債金利情報(令和8年12月9日)(CSV:1KB)",
+      "discovery_title": "国債 国債金利情報(令和8年12月9日)(CSV:1KB)",
+      "published_at": "2026-12-09",
+      "publication_day": "2026-12-09",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:59:35+09:00"
     },
     {
       "id": "b4c3426ea0a017631075661b6e4f5a66d8a013dc29939d965f28361d8240a4ab",
@@ -17408,7 +17775,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【壇蜜のお悩み相談】結婚に反対した母…謝ってくれたけどやさしくなれない",
-      "discovery_title": "【お悩み相談】結婚に反対した母…謝ってくれたけどやさしくなれない",
+      "discovery_title": "結婚に反対した母…謝ってくれたけどやさしくなれない",
       "published_at": "2026-12-09T06:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-08T17:48:39+09:00",
@@ -17424,7 +17791,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:55+09:00",
+      "collected_at": "2026-12-10T12:01:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:55+09:00"
     },
@@ -17551,7 +17918,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T13:22:48+09:00",
       "url": "https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html?iref=comtop_Life_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html?iref=comtop_Life_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -17562,7 +17929,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:37+09:00",
+      "collected_at": "2026-12-10T12:02:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:37+09:00"
     },
@@ -18111,12 +18478,12 @@
       "role": "discovery",
       "category": "news",
       "title": "横浜園芸博、3月開催まで「あと100日」　ゆず・芦田愛菜さんPR",
-      "discovery_title": "9時間前 横浜園芸博、3月開催まで「あと100日」　ゆず・芦田愛菜さんPR",
+      "discovery_title": "横浜園芸博、3月開催まで「あと100日」　ゆず・芦田愛菜さんPR",
       "published_at": "2026-12-09T20:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T19:15:01+09:00",
       "url": "https://www.asahi.com/articles/ASVD933TTVD9ULOB00SM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD933TTVD9ULOB00SM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD933TTVD9ULOB00SM.html?iref=comtop_Life_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -18127,7 +18494,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:42+09:00",
+      "collected_at": "2026-12-10T12:02:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:22+09:00"
     },
@@ -18842,7 +19209,7 @@
       "role": "discovery",
       "category": "news",
       "title": "無限スクロール有りは利用不可　英国の子どもSNS規制、詳細を発表",
-      "discovery_title": "8時間前 無限スクロール有りは利用不可　英国の子どもSNS規制、詳細を発表",
+      "discovery_title": "14時間前 無限スクロール有りは利用不可　英国の子どもSNS規制、詳細を発表",
       "published_at": "2026-12-09T21:10:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T21:10:10+09:00",
@@ -18858,7 +19225,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:36+09:00",
+      "collected_at": "2026-12-10T12:03:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:49+09:00"
     },
@@ -19266,7 +19633,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ここが地獄」祖父は艦上で特攻を受けたアメリカ兵　特攻隊員の妹の思いに触れ、遺族は涙した　#戦争の記憶　#きおくをつなごう",
-      "discovery_title": "「ここが地獄」祖父は艦上で特攻を受けたアメリカ兵　特攻隊員の妹の思いに触れ、遺族は涙した　#戦争の記憶　#きおくをつなごう 13時間前",
+      "discovery_title": "「ここが地獄」祖父は艦上で特攻を受けたアメリカ兵　特攻隊員の妹の思いに触れ、遺族は涙した　#戦争の記憶　#きおくをつなごう 19時間前",
       "published_at": "2026-12-09T16:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T17:01:00+09:00",
@@ -19282,7 +19649,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:01:37+09:00",
+      "collected_at": "2026-12-10T12:01:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:35+09:00"
     },
@@ -20760,6 +21127,34 @@
       "first_collected_at": "2026-12-10T00:03:28+09:00"
     },
     {
+      "id": "d20ff5ec10c11fd0629a962f6c0c99ca156ddcb876c6eb84f59a0c7815da7f3a",
+      "source_id": "nippon",
+      "publisher_id": "nippon",
+      "source_name": "nippon.com",
+      "role": "discovery",
+      "category": "news",
+      "title": "俳優の北村総一朗さん死去、９１歳＝「踊る大捜査線」シリーズ",
+      "discovery_title": "俳優の北村総一朗さん死去、９１歳＝「踊る大捜査線」シリーズ NEWS  |  2026. 12. 09",
+      "published_at": "2026-12-09T21:54:30+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-10T11:25:28+09:00",
+      "url": "https://www.nippon.com/ja/articles/-/58682",
+      "discovered_url": "https://www.nippon.com/ja/articles/-/58682",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:28+09:00"
+    },
+    {
       "id": "d21bb6e8dbad940edb1d4d065c0e789bce0219fdbca407e8b6fce4177036dcde",
       "source_id": "mainichi",
       "publisher_id": "mainichi",
@@ -20767,7 +21162,7 @@
       "role": "discovery",
       "category": "news",
       "title": "傍聴席から怒号、退場も　兵庫県議会、斎藤知事の答弁で再三中断 - 毎日新聞",
-      "discovery_title": "7 傍聴席から怒号、退場も　兵庫県議会、斎藤知事の答弁で再三中断 12/9 09:30",
+      "discovery_title": "傍聴席から怒号、退場も　兵庫県議会、斎藤知事の答弁で再三中断 12/9 09:30",
       "published_at": "2026-12-09T09:30:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T09:30:13+09:00",
@@ -20783,7 +21178,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:01:46+09:00",
+      "collected_at": "2026-12-10T12:03:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:57+09:00"
     },
@@ -20851,7 +21246,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も",
-      "discovery_title": "「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も 2026年12月09日 10時12分",
+      "discovery_title": "6 「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も",
       "published_at": "2026-12-09T10:12:46+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T10:12:46+09:00",
@@ -20867,7 +21262,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:02+09:00",
+      "collected_at": "2026-12-10T12:01:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:02+09:00"
     },
@@ -21880,6 +22275,34 @@
       "first_collected_at": "2026-12-10T00:03:15+09:00"
     },
     {
+      "id": "e299933eb676baebee556c5e924aacd83eb72bd6cd3d53ef379dc75c2c6294f9",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ＮＡＳＡ、８月に打ち上げた宇宙望遠鏡の撮影画像を初公開…７６００光年先の「りゅうこつ座星雲複合体」も",
+      "discovery_title": "ＮＡＳＡ、８月に打ち上げた宇宙望遠鏡の撮影画像を初公開…７６００光年先の「りゅうこつ座星雲複合体」も",
+      "published_at": "2026-12-09T11:50:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T11:55:44+09:00",
+      "url": "https://www.yomiuri.co.jp/science/20261209-GYT1T00169/",
+      "discovered_url": "https://www.yomiuri.co.jp/science/20261209-GYT1T00169/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:38+09:00"
+    },
+    {
       "id": "e2b0f5c4eec5ab38539317324afef0094e57591d4c668a1ec4e4c60f8e4a7161",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -22476,7 +22899,7 @@
       "role": "discovery",
       "category": "news",
       "title": "モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
-      "discovery_title": "速報 モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も 2026年12月09日 09時15分",
+      "discovery_title": "9 モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
       "published_at": "2026-12-09T09:15:26+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T09:15:26+09:00",
@@ -22492,7 +22915,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:44+09:00",
+      "collected_at": "2026-12-10T12:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:44+09:00"
     },
@@ -22733,7 +23156,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T17:43:33+09:00",
       "url": "https://www.asahi.com/articles/ASVD91F74VD9PIHB00ZM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD91F74VD9PIHB00ZM.html?iref=comtop_Culture_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD91F74VD9PIHB00ZM.html?iref=comtop_Culture_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -22744,7 +23167,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:02:21+09:00",
+      "collected_at": "2026-12-10T12:02:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:22+09:00"
     },
@@ -23120,7 +23543,7 @@
       "role": "discovery",
       "category": "news",
       "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
-      "discovery_title": "ニュース Innovative Tech 企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析 2026年12月09日 12時00分",
+      "discovery_title": "5 企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
       "published_at": "2026-12-09T12:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T12:00:00+09:00",
@@ -23136,7 +23559,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:48+09:00",
+      "collected_at": "2026-12-10T12:01:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:48+09:00"
     },
@@ -23510,10 +23933,10 @@
       "role": "discovery",
       "category": "news",
       "title": "芸能界引退から14年…63歳元女優が拘置所での体験を赤裸々告白　独房に3か月「やることがないので」（ENCOUNT）",
-      "discovery_title": "1 芸能界引退から14年…63歳元女優が拘置所での体験を赤裸々告白　独房に3か月「やることがないので」 ENCOUNT 12/9(水) 21:50",
+      "discovery_title": "5 芸能界引退から14年…63歳元女優が拘置所での体験を赤裸々告白　独房に3か月「やることがないので」 ENCOUNT 12/9(水) 21:50",
       "published_at": "2026-12-09T21:50:00+09:00",
       "publication_day": "2026-12-09",
-      "updated_at": "2026-12-09T22:09:03+09:00",
+      "updated_at": "2026-12-10T10:40:10+09:00",
       "url": "https://news.yahoo.co.jp/articles/f7bc1bb755352265df2e3a4de100c34591db5633",
       "discovered_url": "https://news.yahoo.co.jp/articles/f7bc1bb755352265df2e3a4de100c34591db5633",
       "summary": null,
@@ -23526,7 +23949,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:03:04+09:00",
+      "collected_at": "2026-12-10T12:02:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:03:04+09:00"
     },
@@ -24094,7 +24517,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「外交官になりたいという目標を叶えるために入隊」遺族が都内で会見「あの笑顔を見られないと思うと毎日とてもつらい」　悲痛な胸の内を明かす　「私的な訓練」に参加後に男性隊員が死亡　長野県警が傷害致死の疑いなどを視野に捜査",
-      "discovery_title": "「外交官になりたいという目標を叶えるために入隊」遺族が都内で会見「あの笑顔を見られないと思うと毎日とてもつらい」　悲痛な胸の内を明かす　「私的な訓練」に参加後に男性隊員が死亡　長野県警が傷害致死の疑いなどを視野に捜査 8時間前",
+      "discovery_title": "「外交官になりたいという目標を叶えるために入隊」遺族が都内で会見「あの笑顔を見られないと思うと毎日とてもつらい」　悲痛な胸の内を明かす　「私的な訓練」に参加後に男性隊員が死亡　長野県警が傷害致死の疑いなどを視野に捜査 14時間前",
       "published_at": "2026-12-09T21:17:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T21:29:00+09:00",
@@ -24110,7 +24533,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T06:01:24+09:00",
+      "collected_at": "2026-12-10T12:01:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:17+09:00"
     },
@@ -24150,7 +24573,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「今後も愛子を温かく見守って」　皇后雅子さま感想全文／下 - 毎日新聞",
-      "discovery_title": "3 「今後も愛子を温かく見守って」　皇后雅子さま感想全文／下 12/9 00:00",
+      "discovery_title": "7 「今後も愛子を温かく見守って」　皇后雅子さま感想全文／下 12/9 00:00",
       "published_at": "2026-12-09T00:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T00:00:46+09:00",
@@ -24166,7 +24589,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:52+09:00",
+      "collected_at": "2026-12-10T12:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:52+09:00"
     },
@@ -24322,7 +24745,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T17:17:25+09:00",
       "url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html?iref=comtop_Obituaries_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html?iref=comtop_Obituaries_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -24333,7 +24756,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:03:14+09:00",
+      "collected_at": "2026-12-10T12:02:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:03:14+09:00"
     },
@@ -24366,6 +24789,35 @@
       "collected_at": "2026-12-10T00:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:43+09:00"
+    },
+    {
+      "id": "fb54ff086b9b8af31519814d18eddf1c72a35da4623e347e0d9f9779d15452f7",
+      "source_id": "utokyo",
+      "publisher_id": "utokyo",
+      "source_name": "東京大学",
+      "role": "discovery",
+      "category": "science",
+      "title": "磁気モノポールがほどくスピンの輪 ―トポロジカル相転移がなだらかになる仕組みを双対変換で解明―",
+      "discovery_title": "2026年12月9日 磁気モノポールがほどくスピンの輪 研究成果",
+      "published_at": "2026-12-09",
+      "publication_day": "2026-12-09",
+      "updated_at": null,
+      "url": "https://www.t.u-tokyo.ac.jp/press/pr2026-12-09-001",
+      "discovered_url": "https://www.t.u-tokyo.ac.jp/press/pr2026-12-09-001",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:02:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:02:12+09:00"
     },
     {
       "id": "fc5466b763157eeaa8b354e93832f99b16b821696209e0ad620391ab338dcbd3",

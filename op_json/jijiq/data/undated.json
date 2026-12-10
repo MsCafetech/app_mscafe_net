@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 682,
+  "count": 686,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -6103,7 +6103,7 @@
       "publication_day": null,
       "updated_at": null,
       "url": "https://www.asahi.com/articles/ASVD90R9SVD9UQIP03WM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVD90R9SVD9UQIP03WM.html?iref=comtop_Movie_01",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD90R9SVD9UQIP03WM.html?iref=comtop_Movie_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6111,11 +6111,11 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T18:04:23+09:00",
+      "collected_at": "2026-12-10T12:04:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T18:04:23+09:00"
     },
@@ -8691,12 +8691,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T12:01:47+09:00",
+      "collected_at": "2026-12-10T12:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T12:01:47+09:00"
     },
@@ -10982,6 +10982,36 @@
       "collected_at": "2026-11-29T12:36:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:48+09:00"
+    },
+    {
+      "id": "800901bda3aee10b06c7308348a467a81ce6f2fa5d7a276ad78de11a6b800ece",
+      "source_id": "cas",
+      "publisher_id": "cas",
+      "source_name": "内閣官房",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和８年12月期の期末・勤勉手当が国家公務員に支給されました。（PDF／238KB）",
+      "discovery_title": "令和８年12月期の期末・勤勉手当が国家公務員に支給されました。（PDF／238KB）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/pdf/20261210_bonasu.pdf",
+      "discovered_url": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/pdf/20261210_bonasu.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:34+09:00"
     },
     {
       "id": "8048f1684c359b41d4051194a03c63b94348fc7861eb37252c71b4671bab58f7",
@@ -14309,6 +14339,37 @@
       "first_collected_at": "2026-11-27T15:39:55+09:00"
     },
     {
+      "id": "a9be1ff94d366567ec059cf9d53caf6b968f6c4d9afda62fcca44c7fe63232ea",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和8年度 国際消費者政策研究センターに関する研究運営懇談会(第2回)(2026年11月19日)",
+      "discovery_title": "令和8年度国際消費者政策研究センターに関する研究運営懇談会(第2回)議事要旨の公表について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/policies/future/meeting_materials/review_meeting_005/048371.html",
+      "discovered_url": "https://www.caa.go.jp/policies/future/meeting_materials/review_meeting_005/048371.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:52+09:00"
+    },
+    {
       "id": "aaf16dc20def4671d655f556c3a0e2a9a74b29bc297a6d37e69de96fd5f06244",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -15811,6 +15872,36 @@
       "collected_at": "2026-11-29T12:37:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:55+09:00"
+    },
+    {
+      "id": "c369a378aaf2c9853a9b9a4b81172f27cc937ccb9677b539d33814ebb4d9c613",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "【速報】「次の成長段階に進めてくれる」と三部氏 10時15分 共同通信",
+      "discovery_title": "【速報】「次の成長段階に進めてくれる」と三部氏 10時15分 共同通信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.47news.jp/15357125.html",
+      "discovered_url": "https://www.47news.jp/15357125.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-10T12:03:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:03:50+09:00"
     },
     {
       "id": "c3b930c8277878dbdd4763436d2b736f13fb0cd11305510ab6daa6bf9c2f8025",
@@ -19143,6 +19234,36 @@
       "collected_at": "2026-11-29T12:34:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:59+09:00"
+    },
+    {
+      "id": "f30b983289ef9fd740eb16c45e738cad4471b5395928ad59c781a778467c0e52",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "全国瞬時警報システム全国一斉情報伝達試験（第３回）の結果について",
+      "discovery_title": "全国瞬時警報システム全国一斉情報伝達試験（第３回）の結果について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/pressrelease/info/items/261210_kokuho_1.pdf",
+      "discovered_url": "https://www.fdma.go.jp/pressrelease/info/items/261210_kokuho_1.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T12:01:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T12:01:56+09:00"
     },
     {
       "id": "f49dbdcdf6f225a46e806bfdecd3ee07f63f77cd7df78d0b9dcf3bddc9043bdf",
