@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 691,
+  "count": 693,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1140,12 +1140,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:02:39+09:00",
+      "collected_at": "2026-12-11T06:02:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:39+09:00"
     },
@@ -6938,6 +6938,35 @@
       "collected_at": "2026-12-10T00:04:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:55+09:00"
+    },
+    {
+      "id": "4b70f12b6e23654b8b52ade197ea64f573b9f199ac5f379193f62573a8477907",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "浜岡原発不正｢驚きなかった｣　学ばぬ体質、「推進」問い直す機会に",
+      "discovery_title": "浜岡原発不正｢驚きなかった｣　学ばぬ体質、「推進」問い直す機会に",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD92PL9VD9UPQJ00TM.html?iref=comtop_Opinion_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD92PL9VD9UPQJ00TM.html?iref=comtop_Opinion_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-11T06:03:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T06:03:28+09:00"
     },
     {
       "id": "4be33234104cc32e7f69649998850e1bdaeb079957a49deb53c9d7dfdaa83a91",
@@ -19384,6 +19413,37 @@
       "collected_at": "2026-12-10T12:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:56+09:00"
+    },
+    {
+      "id": "f32c3f26c3a8251e5fd1fc3aa4f2250c64936332748dbe617cfa896e30b31e72",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "ノーベル化学賞、硤合憲三氏らに授与　生命の起源に迫る研究評価",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409523565112",
+      "discovered_url": "https://www.nikkei.com/video/6409523565112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T06:02:40+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T06:02:40+09:00"
     },
     {
       "id": "f49dbdcdf6f225a46e806bfdecd3ee07f63f77cd7df78d0b9dcf3bddc9043bdf",
