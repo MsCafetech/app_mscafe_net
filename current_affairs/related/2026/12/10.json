@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -180,6 +180,29 @@
             "ネットワーク"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-009",
+      "related": [
+        {
+          "id": "20261210-009-R01",
+          "relation_type": "question",
+          "title": "がんとはどのような病気か",
+          "description": "人の体は、細胞（さいぼう）という小さな単位からできています。ふつうの細胞は、古くなった細胞と入れかわるときなどに増えますが、増え方にはブレーキがかかります。がん細胞は、このような調節がうまく働かず、体に必要のないときにも増え続けます。",
+          "relationship": "がんのある部分を冷やす手術の話から、がん細胞とふつうの細胞の増え方のちがいに目を向けます。",
+          "keywords": [
+            "がん",
+            "細胞",
+            "細胞の増え方"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15360228.html"
+            }
+          ]
         }
       ]
     }
