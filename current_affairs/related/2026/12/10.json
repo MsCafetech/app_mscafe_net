@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -117,6 +117,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDB11WXVDBOXIE010M.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-006",
+      "related": [
+        {
+          "id": "20261210-006-R01",
+          "relation_type": "question",
+          "title": "世界貿易機関（WTO）の役割（やくわり）",
+          "description": "世界貿易機関（せかいぼうえききかん、WTO）は、参加する国や地域が決めた貿易の共通ルールを運用する国際機関です。ある国や地域が、相手の貿易の決まりは共通ルールに合っていないと考えたときは、WTOの仕組みを使って、相手と話し合ったり、ルールに合っているかを調べてもらったりできます。",
+          "relationship": "アメリカと中国の貿易をめぐるニュースをきっかけに、二国間の話し合いとは別に、多くの国や地域が共通のルールで貿易の問題に向き合う仕組みを学べます。",
+          "keywords": [
+            "世界貿易機関",
+            "WTO",
+            "貿易の共通ルール"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15361652.html"
             }
           ]
         }
