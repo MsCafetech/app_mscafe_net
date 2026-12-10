@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -46,6 +46,30 @@
             {
               "name": "BBCニュース",
               "url": "https://www.bbc.com/japanese/articles/cw987213j28zo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-003",
+      "related": [
+        {
+          "id": "20261210-003-R01",
+          "relation_type": "question",
+          "title": "柱の穴から昔の建物の形を読み取る",
+          "description": "地面に穴をほって柱を立てた建物では、柱がなくなっても、穴のあとが残ることがあります。発掘（はっくつ）調査では、穴の位置を真上から見た図に記録します。たとえば、３つの穴が等しい間かくで一列に並び、向かい側にも同じ並びがあれば、二つの列のはしを結んで、長方形の建物だった可能性を考えます。図の縮尺（しゅくしゃく）を使うと、柱の列と列の間の実さいの長さも読み取れます。",
+          "relationship": "平城宮（へいじょうきゅう）の朱雀門（すざくもん）近くで建物のあとが見つかったニュースとつなげ、地面に残った穴から昔の建物の形を考える方法を学びます。",
+          "keywords": [
+            "柱の穴",
+            "発掘調査",
+            "建物の形",
+            "縮尺"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDB2TFRVDBPOMB00BM.html"
             }
           ]
         }
