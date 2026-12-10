@@ -3,8 +3,8 @@
   "date": "2026-12-10",
   "language": "ja",
   "question_count": 10,
-  "related_count": 6,
-  "image_count": 16,
+  "related_count": 7,
+  "image_count": 17,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -251,7 +251,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261210-007-R01",
+          "images": [
+            {
+              "id": "20261210-007-R01-I01",
+              "type": "diagram",
+              "title": "3月と4月：暦の年と学校の学年",
+              "caption": "同じ年の3月と4月が、暦では同じ年、学校ではふつう別の学年にあたることを示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261210-007-R01-f405c725c1c96a9ccaf1.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261210-007-R01-f405c725c1c96a9ccaf1.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261210-008",
