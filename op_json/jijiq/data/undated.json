@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 686,
+  "count": 691,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1238,6 +1238,35 @@
       "collected_at": "2026-11-29T12:27:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:32:52+09:00"
+    },
+    {
+      "id": "0c4f3f99ec319b315d94b7a07bbfb59410aacc00097118d4a3164d9641660b45",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ロシアで拘束の日本人記者、妻と娘にかけた言葉　裁判所は勾留を延長 動画：朝日新聞",
+      "discovery_title": "ロシアで拘束の日本人記者、妻と娘にかけた言葉　裁判所は勾留を延長",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD923KQVD9UHBI02BM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD923KQVD9UHBI02BM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T18:04:51+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T18:04:51+09:00"
     },
     {
       "id": "0d200d4e60cae636dd9a132369a513a052079897a93e45173e1a1f8d55b81662",
@@ -6383,6 +6412,37 @@
       "collected_at": "2026-11-29T12:28:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:56+09:00"
+    },
+    {
+      "id": "44a68b6ab6ecdb68e610c32ad656e32b21ace97755000081958cd0f971116667",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "「暑い有明海」からアサリを救え　大林組×味の素、夏だけ陸上飼育（LBS）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409137273112",
+      "discovered_url": "https://www.nikkei.com/video/6409137273112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T18:02:25+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T18:02:25+09:00"
     },
     {
       "id": "44ac15c50bead8058db863d0edffdf38a667099f0ff2174e2156611dce776e33",
@@ -13752,11 +13812,11 @@
       "date_method": null,
       "quality_flags": [
         "possible_paywall",
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-09T18:02:19+09:00",
+      "collected_at": "2026-12-10T18:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T18:02:19+09:00"
     },
@@ -16076,6 +16136,37 @@
       "collected_at": "2026-11-29T12:35:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:48+09:00"
+    },
+    {
+      "id": "c544d9cfdee352addbaef73ee5e4c3617f45924f81c16a0e4f55147719baecbe",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者安全法の重大事故等に係る公表について(12月10日)",
+      "discovery_title": "消費者安全法の重大事故等に係る公表について(12月10日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048470/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048470/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T18:01:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T18:01:59+09:00"
     },
     {
       "id": "c58a64ff233e99b271084cecfd56927b7a1811b7a70f86f8ab742aee4a3720df",
@@ -18594,6 +18685,35 @@
       "first_collected_at": "2026-11-27T15:38:20+09:00"
     },
     {
+      "id": "eb6d7ef029b2b5e706c0a9a03bd7b74a2939c281bb645eccb9ad941d24f6438f",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "33歳の姉が「おばあさん」に　入管でなぜ死んだのか、問い続ける妹 動画：朝日新聞",
+      "discovery_title": "33歳の姉が「おばあさん」に　入管でなぜ死んだのか、問い続ける妹",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD711NXVD7OIPE001M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD711NXVD7OIPE001M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T18:04:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T18:04:53+09:00"
+    },
+    {
       "id": "eb94a173355f0a214a3152560ae7488045c622382b19a251f48219598bd311c3",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -20048,6 +20168,37 @@
       "collected_at": "2026-11-29T12:35:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:41:02+09:00"
+    },
+    {
+      "id": "ff2ae16e6399cf17ef73ef96d9f37ad9b46323d54522fbec8ca73e832bada176",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "北朝鮮人権侵害問題啓発週間について",
+      "discovery_title": "北朝鮮人権侵害問題啓発週間について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/044440/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/044440/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-10T18:02:01+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-10T18:02:01+09:00"
     },
     {
       "id": "ff4316f547cfb93a2fd4fe9c99a57d71683251708ad425cae82cde23cfd65a9c",
