@@ -3,7 +3,7 @@
   "date": "2026-12-09",
   "language": "ja",
   "question_count": 10,
-  "related_count": 20,
+  "related_count": 21,
   "questions": [
     {
       "question_id": "20261209-001",
@@ -115,6 +115,25 @@
             "食品加工",
             "魚粉",
             "養しょく"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOCC086CN0Y6A201C2000000/"
+            }
+          ]
+        },
+        {
+          "id": "20261209-003-R03",
+          "relation_type": "question",
+          "title": "ろうが燃えると二酸化炭素ができる",
+          "description": "ろうそくのろうには炭素がふくまれています。ろうが燃えるときには、空気中の酸素が使われます。ろうにふくまれる炭素が酸素と結びつくと、二酸化炭素ができます。",
+          "relationship": "元の問題で取り上げた研究では、二酸化炭素を燃料の原料にします。一方、ろうそくでは、燃料であるろうが燃えると二酸化炭素ができます。",
+          "keywords": [
+            "ろうそく",
+            "ものの燃え方",
+            "酸素",
+            "二酸化炭素"
           ],
           "sources": [
             {
