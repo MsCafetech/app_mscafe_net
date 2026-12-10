@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -142,6 +142,25 @@
               "url": "https://www.47news.jp/15361652.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261210-007",
+      "related": [
+        {
+          "id": "20261210-007-R01",
+          "relation_type": "question",
+          "title": "学校の学年と暦（こよみ）の年",
+          "description": "日本の学校では、一般に学年は4月に始まり、次の年の3月に終わります。一方、暦の年は1月に始まり、12月に終わります。そのため、たとえば同じ年の3月と4月は、暦では同じ年ですが、学校ではふつう別の学年にあたります。",
+          "relationship": "大学生の就職活動の日程を、学年が始まってから何か月目にあたるかという見方で考えられます。",
+          "keywords": [
+            "学年",
+            "暦",
+            "4月",
+            "1月"
+          ],
+          "sources": []
         }
       ]
     }
