@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -20,6 +20,31 @@
             "遺言"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-002",
+      "related": [
+        {
+          "id": "20261211-002-R01",
+          "relation_type": "question",
+          "title": "都と宮はどうちがう？",
+          "description": "恭仁京（くにきょう）は都全体の名前で、恭仁宮（くにきゅう）はその中心にあった一画の名前です。宮には、天皇が政治を行ったり、朝廷（ちょうてい）の式を行ったりするための建物がありました。",
+          "relationship": "大型の建物の跡が見つかったのは、都全体を指す恭仁京のうち、恭仁宮にあたる場所です。",
+          "keywords": [
+            "恭仁京",
+            "恭仁宮",
+            "都",
+            "政治",
+            "式"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDC2JSTVDCUCVL02LM.html"
+            }
+          ]
         }
       ]
     }
