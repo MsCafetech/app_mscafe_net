@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 696,
+  "count": 701,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4896,6 +4896,35 @@
       "first_collected_at": "2026-11-27T17:18:26+09:00"
     },
     {
+      "id": "3597f33344372963b549737b8695495e1aef890b4fc92c2b8c9070e4a6db7770",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「特捜色」払拭へ在籍経験ない新部長　相次ぐ検察不祥事に異例の一手",
+      "discovery_title": "「特捜色」払拭へ在籍経験ない新部長　相次ぐ検察不祥事に異例の一手",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDC1H7QVDCUTIL012M.html?iref=comtop_Topnews2_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDC1H7QVDCUTIL012M.html?iref=comtop_Topnews2_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-11T18:03:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T18:03:58+09:00"
+    },
+    {
       "id": "35ceb963aea61c3970dcd2ab74d01805f348c7cbe6e3ac49eece94393fb32368",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -6147,6 +6176,37 @@
       "collected_at": "2026-11-29T12:39:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:41:04+09:00"
+    },
+    {
+      "id": "41fba956293deec9bc782fb78ff8d07a0b36ee8357fec515db450442625efbf2",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)",
+      "discovery_title": "消費生活用製品の重大製品事故:電気シェーバーで火災等(12月11日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048476/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048476/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T18:02:04+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T18:02:04+09:00"
     },
     {
       "id": "420d3d378226f4e3ef565b724ec18857cf46441c963aab27460e77a3f3f01281",
@@ -14226,6 +14286,35 @@
       "first_collected_at": "2026-11-27T15:36:36+09:00"
     },
     {
+      "id": "a75744ada61df5ce8cff07f44124e9ab4e850ead2fe51c9d3640a7fbfd0dce2b",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "まあるい耳のゾウに魅せられて　解き放たれた「自分は何者か」の呪縛 動画：朝日新聞",
+      "discovery_title": "まあるい耳のゾウに魅せられて　解き放たれた「自分は何者か」の呪縛",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD24F4XVD2UHMC00RM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD24F4XVD2UHMC00RM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T18:04:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T18:04:17+09:00"
+    },
+    {
       "id": "a8111266dab455d667063d5f8dd09b444b2e21b453bd3f927921067aafc9bd0a",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -15079,6 +15168,37 @@
       "collected_at": "2026-11-29T12:36:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:26+09:00"
+    },
+    {
+      "id": "b6344086d7ee35440499dd8537283acf82212b5cf902a2f92686a081c40513e4",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "第9回食物アレルギー表示に関するアドバイザー会議の開催について",
+      "discovery_title": "第9回食物アレルギー表示に関するアドバイザー会議の開催について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048373/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048373/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T18:02:02+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T18:02:02+09:00"
     },
     {
       "id": "b7b063ce9b9e1980bfaaefe13af7033d7d20b06acab2a72b78f7402ec05badd2",
@@ -16217,12 +16337,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:01:59+09:00",
+      "collected_at": "2026-12-11T18:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T18:01:59+09:00"
     },
@@ -16758,6 +16878,37 @@
       "collected_at": "2026-11-29T12:37:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:33+09:00"
+    },
+    {
+      "id": "ccf687dddcfdfe6263fa275b7dc42ac1821b67bc5adcba3e15c8b821038dd34e",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "堀井消費者庁長官記者会見要旨 (2026年12月10日(木) 11:00～11:25 於:中央合同庁舎第4号館6階消費者庁記者会見室/オンライン開催)",
+      "discovery_title": "堀井長官記者会見要旨(12月10日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/statement/horii/048490.html",
+      "discovered_url": "https://www.caa.go.jp/notice/statement/horii/048490.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T18:02:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T18:02:00+09:00"
     },
     {
       "id": "ce7ba306a2cc8ac9ad33a78f2bcf68c995400311cdb0cfd1b4be2c7f08649856",
@@ -20340,12 +20491,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:02:01+09:00",
+      "collected_at": "2026-12-11T18:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T18:02:01+09:00"
     },

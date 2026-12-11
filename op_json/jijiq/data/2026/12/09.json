@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "count": 897,
+  "count": 898,
   "articles": [
     {
       "id": "00128417e1650b856738e3e89934c7f63b362bfa167a102eca538dd4dbadbb0b",
@@ -1676,7 +1676,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-10T01:53:48+09:00",
       "url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html?iref=comtop_Obituaries_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD93TS0VD9UCVL021M.html?iref=comtop_Obituaries_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1687,7 +1687,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:03:20+09:00",
+      "collected_at": "2026-12-11T18:02:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:16+09:00"
     },
@@ -3483,6 +3483,34 @@
       "collected_at": "2026-12-10T12:03:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:37+09:00"
+    },
+    {
+      "id": "2407efbb3fb00715055a7160e222cf01025c4fb96cefb3515391a212700b7aca",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "滋賀：ミナミヌマエビ　淡水域で一生暮らす　：地域ニュース",
+      "discovery_title": "ミナミヌマエビ　淡水域で一生暮らす",
+      "published_at": "2026-12-09T05:00:00+09:00",
+      "publication_day": "2026-12-09",
+      "updated_at": "2026-12-09T05:00:00+09:00",
+      "url": "https://www.yomiuri.co.jp/local/shiga/feature/20261211-GYTAT00027/",
+      "discovered_url": "https://www.yomiuri.co.jp/local/shiga/feature/20261211-GYTAT00027/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T18:02:40+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T18:02:40+09:00"
     },
     {
       "id": "2483f4714dd5ac1e7797695143e5853d1d2201daf4daf181222c4db4ccb3ba16",
@@ -13530,7 +13558,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-08T22:03:56+09:00",
       "url": "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html?iref=comtop_Obituaries_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD8443KVD8UCVL032M.html?iref=comtop_Obituaries_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -13541,7 +13569,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:03:25+09:00",
+      "collected_at": "2026-12-11T18:02:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:03:16+09:00"
     },
@@ -14536,7 +14564,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-      "discovery_title": "6 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "discovery_title": "2 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
       "published_at": "2026-12-09T15:27:09+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-10T06:50:24+09:00",
@@ -14552,7 +14580,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T12:02:04+09:00",
+      "collected_at": "2026-12-11T18:01:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:49+09:00"
     },
@@ -24747,7 +24775,7 @@
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T17:17:25+09:00",
       "url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html?iref=comtop_Obituaries_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD92JHHVD9UCVL02CM.html?iref=comtop_Obituaries_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -24758,7 +24786,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:03:22+09:00",
+      "collected_at": "2026-12-11T18:02:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:03:14+09:00"
     },
