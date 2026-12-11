@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -85,6 +85,29 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_society/articles/000554551.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-005",
+      "related": [
+        {
+          "id": "20261211-005-R01",
+          "relation_type": "question",
+          "title": "都・道・府・県を合わせて都道府県",
+          "description": "都・道・府・県は、名前はちがいますが、どれも都道府県の一つです。日本には、1都（東京都）、1道（北海道）、2府（大阪府（おおさかふ）と京都府）、43県があり、全部で47都道府県です。",
+          "relationship": "元問題のニュースに出てくる「8道県」は、北海道と7つの県を合わせた数です。",
+          "keywords": [
+            "都道府県",
+            "北海道",
+            "1都1道2府43県"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90251"
             }
           ]
         }
