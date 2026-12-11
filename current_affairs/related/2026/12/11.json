@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -204,6 +204,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261211de90260"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-010",
+      "related": [
+        {
+          "id": "20261211-010-R01",
+          "relation_type": "question",
+          "title": "石炭火力発電で電気ができるまで",
+          "description": "石炭火力発電所では、石炭を燃やした熱で水をあたため、蒸気（じょうき）にします。蒸気の勢いで、タービンという羽根の付いた車を回します。タービンが発電機を回すと、電気ができます。",
+          "relationship": "ニュースで運転を早めに終える取り組みの対象となった石炭火力発電所が、どのように電気をつくるのかを学びます。",
+          "keywords": [
+            "石炭火力発電",
+            "蒸気",
+            "タービン",
+            "発電機"
+          ],
+          "sources": [
+            {
+              "name": "日経GX",
+              "url": "https://www.nikkei.com/prime/gx/article/DGXZQOUC026Y40S6A201C2000000"
             }
           ]
         }
