@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -155,6 +155,30 @@
             {
               "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261211de89915"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-008",
+      "related": [
+        {
+          "id": "20261211-008-R01",
+          "relation_type": "question",
+          "title": "防衛省（ぼうえいしょう）の仕事",
+          "description": "内閣（ないかく）は、法律にもとづいて国の仕事を進める行政を受け持ちます。内閣のもとで、国の役所は仕事を分けて受け持ちます。たとえば、文部科学省は学校教育などを担当し、防衛省は日本の安全を守るための防衛を担当します。防衛大臣は防衛省の長です。内閣総理大臣は自衛隊の最高の指揮監督権を持ち、防衛大臣は自衛隊の隊務を統括する。",
+          "relationship": "北海道でのミサイル配備のニュースに登場する防衛省を手がかりに、国の役所の役割分担を学びます。",
+          "keywords": [
+            "防衛省",
+            "内閣",
+            "行政",
+            "自衛隊"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89865"
             }
           ]
         }
