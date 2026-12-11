@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 1,
-  "image_count": 10,
+  "question_count": 10,
+  "related_count": 2,
+  "image_count": 11,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -195,6 +195,30 @@
         }
       ],
       "related": []
+    },
+    {
+      "question_id": "20261211-002",
+      "images": [],
+      "related": [
+        {
+          "related_id": "20261211-002-R01",
+          "images": [
+            {
+              "id": "20261211-002-R01-I01",
+              "type": "diagram",
+              "title": "恭仁京と恭仁宮の位置づけ",
+              "caption": "都全体を指す恭仁京と、その一画にあった恭仁宮の関係を示すAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261211-002-R01-327ab5888cf1a9ea0dab.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261211-002-R01-327ab5888cf1a9ea0dab.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
