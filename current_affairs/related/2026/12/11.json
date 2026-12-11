@@ -3,7 +3,7 @@
   "date": "2026-12-11",
   "language": "ja",
   "question_count": 10,
-  "related_count": 18,
+  "related_count": 19,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -335,6 +335,25 @@
           "sources": [
             {
               "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90260"
+            }
+          ]
+        },
+        {
+          "id": "20261211-009-R02",
+          "relation_type": "question",
+          "title": "熱を利用して電気をつくるしくみ",
+          "description": "熱で水を温めて、水蒸気（すいじょうき）にします。水蒸気のいきおいで、羽根のついたタービンという装置（そうち）を回します。タービンにつながった発電機が回ると、電気ができます。",
+          "relationship": "ニュースでは、太陽の内部で起きる反応をエネルギー源として利用するため、研究開発や実用化を進める法律が成立しました。このしくみを知ると、反応で生まれる熱を発電にどう役立てられるかが分かります。",
+          "keywords": [
+            "発電",
+            "水蒸気",
+            "タービン",
+            "発電機"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261211de90260"
             }
           ]
