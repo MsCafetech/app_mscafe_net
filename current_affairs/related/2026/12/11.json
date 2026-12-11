@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -179,6 +179,31 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261210de89865"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-009",
+      "related": [
+        {
+          "id": "20261211-009-R01",
+          "relation_type": "question",
+          "title": "法律をつくる国会と二院制",
+          "description": "国会には、衆議院（しゅうぎいん）と参議院の二つの議院があります。このしくみを二院制といいます。国会は、法律の案について話し合い、賛成か反対かを投票などで決めます。原則として、両方の議院が法律の案に賛成すると、法律が成立します。",
+          "relationship": "ニュースでは、参議院の本会議で法律の案が認められ、法律が成立しました。参議院が国会の二つの議院の一つだと知ると、このニュースを法律ができる流れの中でとらえられます。",
+          "keywords": [
+            "国会",
+            "二院制",
+            "衆議院",
+            "参議院",
+            "法律案"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90260"
             }
           ]
         }
