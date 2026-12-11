@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "count": 970,
+  "count": 971,
   "articles": [
     {
       "id": "01036f941ab516c54de68b4dbe92c909639d6ad83c29999d8528018b9c4b6f6c",
@@ -11,7 +11,7 @@
       "role": "discovery",
       "category": "news",
       "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す（1/2 ページ）",
-      "discovery_title": "1 緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
+      "discovery_title": "8 緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
       "published_at": "2026-12-10T15:52:38+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T16:14:22+09:00",
@@ -27,7 +27,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T12:01:55+09:00",
+      "collected_at": "2026-12-12T06:01:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:40+09:00"
     },
@@ -6818,7 +6818,7 @@
       "role": "discovery",
       "category": "news",
       "title": "陸上自衛隊金沢駐屯地の30代陸士長が同僚から「親族の治療費必要」と現金だまし取って懲戒免職処分",
-      "discovery_title": "4 陸上自衛隊金沢駐屯地の30代陸士長が同僚から「親族の治療費必要」と現金だまし取っ…",
+      "discovery_title": "5 陸上自衛隊金沢駐屯地の30代陸士長が同僚から「親族の治療費必要」と現金だまし取っ…",
       "published_at": "2026-12-10T18:46:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T18:46:00+09:00",
@@ -6834,7 +6834,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T00:01:42+09:00",
+      "collected_at": "2026-12-12T06:01:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T06:01:40+09:00"
     },
@@ -18457,10 +18457,10 @@
       "role": "discovery",
       "category": "news",
       "title": "【日本列島が“真っ赤”に】12月16日頃～「10年に一度程度しか起きないような著しい高温の可能性」東北・北陸・関東甲信・東海・近畿・中国・四国・九州・沖縄地方の広い範囲で 全国各地の12月26日までの予報も掲載（気象庁10日午後2時半発表・早期天候情報）",
-      "discovery_title": "1 【日本列島が“真っ赤”に】12月16日頃～「10年に一度程度しか起きないような著しい…",
+      "discovery_title": "2 【日本列島が“真っ赤”に】12月16日頃～「10年に一度程度しか起きないような著しい…",
       "published_at": "2026-12-10T14:41:00+09:00",
       "publication_day": "2026-12-10",
-      "updated_at": "2026-12-11T00:10:00+09:00",
+      "updated_at": "2026-12-11T21:36:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3147437",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3147437?display=1",
       "summary": null,
@@ -18473,7 +18473,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T06:01:38+09:00",
+      "collected_at": "2026-12-12T06:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T06:01:38+09:00"
     },
@@ -18672,6 +18672,36 @@
       "collected_at": "2026-12-11T00:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:38+09:00"
+    },
+    {
+      "id": "af6575b2f4dfd7125e4e7b15164651700ab4e797b8a8e2f542465f00f6a8270e",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "関文科相の辞職求める決議　豊島区議会が可決　「閣僚の資格がない」：東京新聞デジタル",
+      "discovery_title": "関文科相の辞職求める決議　豊島区議会が可決　「閣僚の資格がない」",
+      "published_at": "2026-12-10T07:18:48+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-12-10T07:18:50+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/533946",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/533946",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T06:02:13+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T06:02:13+09:00"
     },
     {
       "id": "b030d4b472c6e0d50782cab5efc80da9db410fb83fd2c8d974c12881cb6c8df8",
@@ -26501,9 +26531,9 @@
       "discovery_title": "不同意わいせつ容疑で生徒逮捕の実習船、来年1月に再び長期航海へ",
       "published_at": "2026-12-10T12:00:00+09:00",
       "publication_day": "2026-12-10",
-      "updated_at": "2026-12-09T22:05:57+09:00",
+      "updated_at": "2026-12-11T17:06:26+09:00",
       "url": "https://www.asahi.com/articles/ASVD93WHMVD9UJUB00DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD93WHMVD9UJUB00DM.html?iref=comtop_AcsRank_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVD93WHMVD9UJUB00DM.html?iref=comtop_AcsRank_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -26514,7 +26544,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T12:04:55+09:00",
+      "collected_at": "2026-12-12T06:03:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:04:45+09:00"
     },
