@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -63,6 +63,30 @@
             "分布図"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-004",
+      "related": [
+        {
+          "id": "20261211-004-R01",
+          "relation_type": "question",
+          "title": "エルニーニョ現象では、どこの海が温かくなる？",
+          "description": "エルニーニョ現象では、赤道に沿う太平洋の中央部から、南アメリカに近い東部にかけて、海面水温が平年より高くなります。海面水温とは、海の表面近くの水の温度です。",
+          "relationship": "世界の平均気温の予測に関わる現象として元問題に出てきたエルニーニョ現象を、太平洋の地図と結び付けて学びます。",
+          "keywords": [
+            "エルニーニョ現象",
+            "太平洋",
+            "赤道",
+            "海面水温"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_society/articles/000554551.html"
+            }
+          ]
         }
       ]
     }
