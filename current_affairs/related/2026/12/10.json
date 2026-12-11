@@ -3,7 +3,7 @@
   "date": "2026-12-10",
   "language": "ja",
   "question_count": 10,
-  "related_count": 21,
+  "related_count": 22,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -180,6 +180,25 @@
             "アメリカ合衆国",
             "西海岸",
             "太平洋"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554069.html"
+            }
+          ]
+        },
+        {
+          "id": "20261210-004-R03",
+          "relation_type": "question",
+          "title": "プランクトンからアシカへつながる食物連鎖（しょくもつれんさ）",
+          "description": "カリフォルニア沖（カリフォルニアおき）では、カタクチイワシのなかまがプランクトンを食べ、カリフォルニアアシカがその小魚を食べます。このように、生き物が食べる・食べられる関係でつながることを食物連鎖といいます。",
+          "relationship": "アシカの食べ物が不足したというニュースをきっかけに、アシカが食べる小魚は何を食べているのかを考えます。",
+          "keywords": [
+            "食物連鎖",
+            "プランクトン",
+            "カタクチイワシ",
+            "カリフォルニアアシカ"
           ],
           "sources": [
             {
