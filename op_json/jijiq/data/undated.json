@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 701,
+  "count": 702,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -14286,35 +14286,6 @@
       "first_collected_at": "2026-11-27T15:36:36+09:00"
     },
     {
-      "id": "a75744ada61df5ce8cff07f44124e9ab4e850ead2fe51c9d3640a7fbfd0dce2b",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "まあるい耳のゾウに魅せられて　解き放たれた「自分は何者か」の呪縛 動画：朝日新聞",
-      "discovery_title": "まあるい耳のゾウに魅せられて　解き放たれた「自分は何者か」の呪縛",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVD24F4XVD2UHMC00RM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVD24F4XVD2UHMC00RM.html?iref=comtop_Movie_01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-11T18:04:17+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-11T18:04:17+09:00"
-    },
-    {
       "id": "a8111266dab455d667063d5f8dd09b444b2e21b453bd3f927921067aafc9bd0a",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -15201,6 +15172,37 @@
       "first_collected_at": "2026-12-11T18:02:02+09:00"
     },
     {
+      "id": "b69454a3b0477f7fc5ef49586197540e9c3aae649b8c64fed397159ab3a63065",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "北海道でフグ急増、高級魚が1キロ70円　さばく資格者の育成急ぐ（LBS）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409413658112",
+      "discovered_url": "https://www.nikkei.com/video/6409413658112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T00:03:11+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T00:03:11+09:00"
+    },
+    {
       "id": "b7b063ce9b9e1980bfaaefe13af7033d7d20b06acab2a72b78f7402ec05badd2",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -15260,6 +15262,37 @@
       "collected_at": "2026-11-29T12:28:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:58+09:00"
+    },
+    {
+      "id": "b80284c7659650af4d46d7928e87fe7fd71fff7b8d3979fad554d9e48244bf41",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "マッスルマネー！インフレに勝つ資産の「筋力」アップ大作戦 - 日本経済新聞",
+      "discovery_title": "インフレに勝つ資産の「筋力」アップ作戦　17日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261201004",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00011_T01C26A2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T00:02:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T00:02:28+09:00"
     },
     {
       "id": "b82b1d3dd787631be78cf7fb420587ac33c88f0fea2b22f171bd7c01f7f71f3b",
@@ -18945,11 +18978,11 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:04:53+09:00",
+      "collected_at": "2026-12-12T00:04:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T18:04:53+09:00"
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "count": 943,
+  "count": 940,
   "articles": [
     {
       "id": "001d463f34c00691544f3b981a6e7954093316281d6a62fe96263ee7f048b551",
@@ -1321,36 +1321,6 @@
       "collected_at": "2026-12-05T00:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:01:27+09:00"
-    },
-    {
-      "id": "0c0e24c3c72d99c4db9e0ab5e4aa0fdca6761c0d36dd7bda0f8463de5e658ad2",
-      "source_id": "caa",
-      "publisher_id": "caa",
-      "source_name": "消費者庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "事故防止の豆知識",
-      "discovery_title": "事故防止の豆知識",
-      "published_at": "2026-12-04",
-      "publication_day": "2026-12-04",
-      "updated_at": null,
-      "url": "https://www.caa.go.jp/notice/caution/child/",
-      "discovered_url": "https://www.caa.go.jp/notice/caution/child/",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified",
-        "article_identity_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-05T00:02:32+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:02+09:00"
     },
     {
       "id": "0c2b9de79c29eaee4a902cd2c6a2c3f61ea44423ff9848514e4231d55971fc65",
@@ -20145,35 +20115,6 @@
       "first_collected_at": "2026-12-05T00:01:42+09:00"
     },
     {
-      "id": "c52a850310ea33d5a9746dd42e00c91eeaa9c3b373fdd48eb4a039e84dee249c",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "マイナンバーカード・インフォ（民間事業者向け情報）｜デジタル庁",
-      "discovery_title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.168を掲載しました",
-      "published_at": "2026-12-04",
-      "publication_day": "2026-12-04",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/policies/mynumber/private-business/info",
-      "discovered_url": "https://www.digital.go.jp/policies/mynumber/private-business/info",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-05T00:02:35+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-01T00:02:32+09:00"
-    },
-    {
       "id": "c5374f1a5801af3bf2341b585556cd07e4d5061edf0a79647957cada10f89e03",
       "source_id": "ntv",
       "publisher_id": "ntv",
@@ -23805,37 +23746,6 @@
       "collected_at": "2026-12-05T06:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T00:01:50+09:00"
-    },
-    {
-      "id": "e5f58389f90a4912b6eafc7c411124771424c6f508ea4d93fb6603197f2f565c",
-      "source_id": "mhlw",
-      "publisher_id": "mhlw",
-      "source_name": "厚生労働省",
-      "role": "discovery",
-      "category": "government",
-      "title": "新型コロナウイルス感染症に関する報道発表資料（発生状況）2026年",
-      "discovery_title": "2026年12月4日 報道発表 新型コロナウイルス感染症に関する報道発表資料を更新しました NEW",
-      "published_at": "2026-12-04",
-      "publication_day": "2026-12-04",
-      "updated_at": null,
-      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-      "discovered_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-05T00:02:32+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:32:34+09:00"
     },
     {
       "id": "e62b3cb562a0f4b10ca976490dfc31455a8892c59b04500ba06c61096a6f301b",

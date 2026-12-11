@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "count": 972,
+  "count": 970,
   "articles": [
     {
       "id": "01036f941ab516c54de68b4dbe92c909639d6ad83c29999d8528018b9c4b6f6c",
@@ -320,7 +320,7 @@
       "role": "discovery",
       "category": "news",
       "title": "200人超の「AI上司」導入で、部下の働き方はどう変わった？　見えてきたメリットと限界　NTTドコモビジネスに狙いを聞いた（1/2 ページ）",
-      "discovery_title": "9 200人超の「AI上司」導入で、部下の働き方はどう変わった？　見えてきたメリットと限界　NTTドコモビジネスに狙いを聞いた",
+      "discovery_title": "5 200人超の「AI上司」導入で、部下の働き方はどう変わった？　見えてきたメリットと限界　NTTドコモビジネスに狙いを聞いた",
       "published_at": "2026-12-10T21:07:34+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T21:07:34+09:00",
@@ -336,7 +336,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T18:01:47+09:00",
+      "collected_at": "2026-12-12T00:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:50+09:00"
     },
@@ -884,7 +884,7 @@
       "role": "discovery",
       "category": "news",
       "title": "AI新世紀：「事務職から建設現場に」　突然の配置転換、問われる新たな価値 - 毎日新聞",
-      "discovery_title": "6 「事務職から建設現場に」　突然の配置転換、問われる新たな価値 12/10 06:00 深掘り",
+      "discovery_title": "7 「事務職から建設現場に」　突然の配置転換、問われる新たな価値 12/10 06:00 深掘り",
       "published_at": "2026-12-10T06:00:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T06:00:18+09:00",
@@ -900,7 +900,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T18:01:56+09:00",
+      "collected_at": "2026-12-12T00:02:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T18:01:56+09:00"
     },
@@ -3171,6 +3171,34 @@
       "first_collected_at": "2026-12-11T00:02:55+09:00"
     },
     {
+      "id": "22585e8e6f25e515644198c3e503d39e42dca64b895072d2b4c4ad3863025f68",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "前立腺がん病巣のみ狙い撃ち　京都府立医大の新治療、QOLも維持 - 毎日新聞",
+      "discovery_title": "11 前立腺がん病巣のみ狙い撃ち　京都府立医大の新治療、QOLも維持 12/10 17:45",
+      "published_at": "2026-12-10T17:45:48+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-12-10T17:45:55+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/100/210000c",
+      "discovered_url": "https://mainichi.jp/articles/20261210/k00/00m/100/210000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T00:02:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T00:02:18+09:00"
+    },
+    {
       "id": "228ab89102728bd6522ccab90f5964c617dd1de5014bf255c6d88f31ed911a96",
       "source_id": "env",
       "publisher_id": "env",
@@ -4515,6 +4543,34 @@
       "collected_at": "2026-12-11T00:04:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:04:32+09:00"
+    },
+    {
+      "id": "2fe55142b558aa7abf7d4e12fb5788727bf9cdb0ed2fe9f53861ccff275177fd",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "AI新世紀：「事務職から建設現場に」　突然の配置転換、問われる新たな価値 - 毎日新聞",
+      "discovery_title": "「事務職から建設現場に」　突然の配置転換、問われる新たな価値 12/10 06:00 深掘り",
+      "published_at": "2026-12-10T06:00:00+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-12-10T06:00:18+09:00",
+      "url": "https://mainichi.jp/articles/20261208/k00/00m/020/242000c",
+      "discovered_url": "https://mainichi.jp/articles/20261208/k00/00m/020/242000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T00:02:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T00:02:12+09:00"
     },
     {
       "id": "2feebdb415cea705b2fd7bf4211e6b2e841d19972b73ebb0d6ec89aec9c8ff25",
@@ -6762,7 +6818,7 @@
       "role": "discovery",
       "category": "news",
       "title": "陸上自衛隊金沢駐屯地の30代陸士長が同僚から「親族の治療費必要」と現金だまし取って懲戒免職処分",
-      "discovery_title": "3 陸上自衛隊金沢駐屯地の30代陸士長が同僚から「親族の治療費必要」と現金だまし取っ…",
+      "discovery_title": "4 陸上自衛隊金沢駐屯地の30代陸士長が同僚から「親族の治療費必要」と現金だまし取っ…",
       "published_at": "2026-12-10T18:46:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T18:46:00+09:00",
@@ -6778,7 +6834,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T06:01:40+09:00",
+      "collected_at": "2026-12-12T00:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T06:01:40+09:00"
     },
@@ -7917,32 +7973,6 @@
       "first_collected_at": "2026-12-11T00:01:38+09:00"
     },
     {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-10T20:38:37+09:00",
-      "publication_day": "2026-12-10",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-11T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
-    },
-    {
       "id": "4ef19efb59e5098bc0b018d7adbed20e49fdf6117466095f72111494274a7792",
       "source_id": "mof",
       "publisher_id": "mof",
@@ -8572,7 +8602,7 @@
       "category": "government",
       "title": "先端研究開発基盤強化委員会（第7回）の開催について：文部科学省",
       "discovery_title": "先端研究開発基盤強化委員会（第7回）の開催について",
-      "published_at": "2026-12-10T17:30:00+09:00",
+      "published_at": "2026-12-10T18:00:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": null,
       "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu28/002/kaisai/mext_0005_00002.html",
@@ -8587,7 +8617,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T00:02:06+09:00",
+      "collected_at": "2026-12-12T00:02:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T00:02:12+09:00"
     },
@@ -8926,6 +8956,34 @@
       "collected_at": "2026-12-11T00:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:03:02+09:00"
+    },
+    {
+      "id": "581bcce954717a0bbf40749217e47070fc9c52ee297faeaf73abd1361ac5e706",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "石川：[学校に戻す～飯田高のケース～]（下）　諦めず　受験生徒後押し：地域ニュース",
+      "discovery_title": "[学校に戻す～飯田高のケース～]（下）　諦めず　受験生徒後押し",
+      "published_at": "2026-12-10T05:00:00+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-12-10T05:00:00+09:00",
+      "url": "https://www.yomiuri.co.jp/local/ishikawa/feature/CO075720/20261211-GYTAT00042/",
+      "discovered_url": "https://www.yomiuri.co.jp/local/ishikawa/feature/CO075720/20261211-GYTAT00042/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T00:03:15+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T00:03:15+09:00"
     },
     {
       "id": "58776bde0dc13ecb4fbc390b0e3e5b4eaf7edb004a4d77d2e0c4999fedb9e292",
@@ -9416,7 +9474,7 @@
       "role": "discovery",
       "category": "news",
       "title": "国税庁のサイトが停止中　「e-Taxホームページ」も",
-      "discovery_title": "4 国税庁のサイトが停止中　「e-Taxホームページ」も",
+      "discovery_title": "10 国税庁のサイトが停止中　「e-Taxホームページ」も",
       "published_at": "2026-12-10T07:21:28+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T10:49:24+09:00",
@@ -9432,7 +9490,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T06:01:30+09:00",
+      "collected_at": "2026-12-12T00:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:02:06+09:00"
     },
@@ -9925,7 +9983,7 @@
       "role": "discovery",
       "category": "news",
       "title": "またもスーパーのしらす干しに『フグの稚魚』混入か　「ロピア五所川原店で購入のしらす干しにフグの稚魚と思われる小魚」販売数量は計410パックで店が自主回収　フグは稚魚でも毒蓄積の可能性あり　有毒部位を食べるとどうなる？　青森県五所川原市",
-      "discovery_title": "2 またもスーパーのしらす干しに『フグの稚魚』混入か　「ロピア五所川原店で購入のし…",
+      "discovery_title": "3 またもスーパーのしらす干しに『フグの稚魚』混入か　「ロピア五所川原店で購入のし…",
       "published_at": "2026-12-10T14:17:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T15:07:00+09:00",
@@ -9941,7 +9999,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T00:01:41+09:00",
+      "collected_at": "2026-12-12T00:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:41+09:00"
     },
@@ -9972,35 +10030,6 @@
       "collected_at": "2026-12-11T06:02:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T06:02:55+09:00"
-    },
-    {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "意見招請：令和9年度法令編集・管理機能等に係る共通情報検索システムの機能向上開発を掲載しました",
-      "published_at": "2026-12-10",
-      "publication_day": "2026-12-10",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-11T00:02:40+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
     },
     {
       "id": "652231ffa1e30dd8aa10c8c25783066258883a721a0eff806b8e80e4d317e50c",
@@ -12453,7 +12482,7 @@
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T20:54:39+09:00",
       "url": "https://www.asahi.com/articles/ASVDB3CSGVDBOXIE01FM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDB3CSGVDBOXIE01FM.html?iref=comtop_Apital_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDB3CSGVDBOXIE01FM.html?iref=comtop_Apital_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -12464,7 +12493,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T12:03:10+09:00",
+      "collected_at": "2026-12-12T00:03:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:23+09:00"
     },
@@ -15877,36 +15906,6 @@
       "collected_at": "2026-12-11T00:04:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:04:44+09:00"
-    },
-    {
-      "id": "95ea57ad3248808b837b86c563a6e8d96fb35093ec7aac531ef6645ef4040f01",
-      "source_id": "tbs",
-      "publisher_id": "tbs",
-      "source_name": "TBS NEWS DIG",
-      "role": "discovery",
-      "category": "news",
-      "title": "東京都港区の天気・防災情報 | TBS NEWS DIG",
-      "discovery_title": "最高　14℃",
-      "published_at": "2026-12-10T20:02:00+09:00",
-      "publication_day": "2026-12-10",
-      "updated_at": null,
-      "url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "discovered_url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "publication_date_unverified",
-        "article_identity_unverified",
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-11T06:01:57+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:25:41+09:00"
     },
     {
       "id": "963280422441e47e4a92a440231761b59d5272371cad13fb825024888b1aa1f8",
@@ -20127,7 +20126,7 @@
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T20:55:21+09:00",
       "url": "https://www.asahi.com/articles/ASVDB332DVDBTIPE00LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDB332DVDBTIPE00LM.html?iref=comtop_Apital_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDB332DVDBTIPE00LM.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -20138,7 +20137,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T12:03:12+09:00",
+      "collected_at": "2026-12-12T00:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:02:56+09:00"
     },
@@ -21715,32 +21714,6 @@
       "collected_at": "2026-12-11T00:03:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:03:16+09:00"
-    },
-    {
-      "id": "c8c836d83b9ffabfcc563369e89df2572a891021d8d2f9bcca867e2ea1a9a3e0",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【ライブ配信】ノーベル賞 授賞式 午前0時から",
-      "discovery_title": "【ライブ配信】ノーベル賞 授賞式 午前0時から",
-      "published_at": "2026-12-10T21:13:42+09:00",
-      "publication_day": "2026-12-10",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-11T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-11T00:01:27+09:00"
     },
     {
       "id": "c921558c0cab9d63e64a87d598c83dc46a272edc07de51fa9565e98e99026bcb",
@@ -24382,32 +24355,6 @@
       "first_collected_at": "2026-12-11T00:01:29+09:00"
     },
     {
-      "id": "e4844943c0c05c47deabed46f014ce95eda18bfd6ad57038a33e22297cbd73a5",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "米消費者物価指数 上昇率3.7％ 市場予想どおり",
-      "discovery_title": "米消費者物価指数 上昇率3.7％ 市場予想どおり",
-      "published_at": "2026-12-10T23:07:53+09:00",
-      "publication_day": "2026-12-10",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89884",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261210de89884",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-11T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-11T00:01:27+09:00"
-    },
-    {
       "id": "e4ddbfd3db12b30574d971aa8a25ba22a97862c6d69da0b904e0319eb9cbbb64",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -26970,7 +26917,7 @@
       "role": "discovery",
       "category": "news",
       "title": "緊迫する中東情勢：退陣ネタニヤフ氏の命運は　「アイゼンコット新政権」にも弱点 - 毎日新聞",
-      "discovery_title": "7 退陣ネタニヤフ氏の命運は　「アイゼンコット新政権」にも弱点 12/10 18:00 深掘り",
+      "discovery_title": "退陣ネタニヤフ氏の命運は　「アイゼンコット新政権」にも弱点 12/10 18:00 深掘り",
       "published_at": "2026-12-10T18:00:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-11T06:20:19+09:00",
@@ -26986,7 +26933,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T18:01:58+09:00",
+      "collected_at": "2026-12-12T00:03:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:20+09:00"
     },

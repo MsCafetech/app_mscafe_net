@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-07",
-  "count": 852,
+  "count": 850,
   "articles": [
     {
       "id": "000f937f6e9e8ea555e219272c0be776e4ba1d8efa3fd0d183d0ad9ad4265ace",
@@ -2331,37 +2331,6 @@
       "first_collected_at": "2026-12-08T00:03:12+09:00"
     },
     {
-      "id": "13f96d6671f48b555119132ea3cb54c56452996495564e123c03597ace2a62ae",
-      "source_id": "mhlw",
-      "publisher_id": "mhlw",
-      "source_name": "厚生労働省",
-      "role": "discovery",
-      "category": "government",
-      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
-      "discovery_title": "2026年12月7日 審議会等 第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について NEW",
-      "published_at": "2026-12-07",
-      "publication_day": "2026-12-07",
-      "updated_at": null,
-      "url": "https://www.mhlw.go.jp/stf/newpage_77411.html",
-      "discovered_url": "https://www.mhlw.go.jp/stf/newpage_77411.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T00:02:29+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-08T00:02:29+09:00"
-    },
-    {
       "id": "1496d801b787178cd575bec48ffb1c4f6613995862d1d079240ddea5dcdee1d0",
       "source_id": "tvasahi",
       "publisher_id": "tvasahi",
@@ -2978,34 +2947,6 @@
       "collected_at": "2026-12-08T00:03:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:12+09:00"
-    },
-    {
-      "id": "1d99c16be976892b5f15250a1fb145c5d1c692c6e1640003d25a0ad86f659536",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "【まとめてわかる】福岡県議会の海外視察で不正　何が問題？今後は？",
-      "discovery_title": "【まとめてわかる】福岡県議会の海外視察で不正　何が問題？今後は？",
-      "published_at": "2026-12-07T12:00:00+09:00",
-      "publication_day": "2026-12-07",
-      "updated_at": "2026-12-07T10:59:31+09:00",
-      "url": "https://www.asahi.com/articles/ASVD64D43VD6TIPE00GM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD64D43VD6TIPE00GM.html?iref=comtop_AcsRank_05",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-08T18:04:28+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-08T18:04:11+09:00"
     },
     {
       "id": "1e6f002a23e827959c50839666628a7d4870028abfa1e99fc3d722182cd06041",
