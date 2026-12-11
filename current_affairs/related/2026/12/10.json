@@ -3,7 +3,7 @@
   "date": "2026-12-10",
   "language": "ja",
   "question_count": 10,
-  "related_count": 29,
+  "related_count": 30,
   "questions": [
     {
       "question_id": "20261210-001",
@@ -561,6 +561,28 @@
             "高速鉄道"
           ],
           "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89335"
+            }
+          ]
+        },
+        {
+          "id": "20261210-010-R03",
+          "relation_type": "question",
+          "title": "高速列車の先頭の形と空気抵抗（くうきていこう）",
+          "description": "風のないところで列車が走ると、空気から進む向きと反対向きの力を受けます。これを空気抵抗といいます。同じ列車なら、速く走るほど空気抵抗は大きくなります。先頭を細くし、後ろに向かってなめらかに広がる形にすると、空気が車体にそって流れやすくなり、空気抵抗を小さくできます。",
+          "relationship": "台湾（たいわん）の高速鉄道が新型車両を追加すると発表したニュースをきっかけに、高速で走る列車の形の工夫を学びます。",
+          "keywords": [
+            "高速列車",
+            "空気抵抗",
+            "車体の形"
+          ],
+          "sources": [
+            {
+              "name": "鉄道総合技術研究所",
+              "url": "https://www.rtri.or.jp/sales/gijutu/pdf/20131030-03.pdf"
+            },
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261210de89335"
