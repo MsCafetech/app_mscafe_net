@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 693,
+  "count": 696,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4778,6 +4778,35 @@
       "collected_at": "2026-11-29T12:30:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:27+09:00"
+    },
+    {
+      "id": "3348b4ba77e8ea7a05fa2150fe3604d1b343cdb1967fe18a9f4b12d70ffcdfe4",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "世界遺産・仁和寺で書道を披露　香寳さん「新しい表現生み出したい」 動画：朝日新聞",
+      "discovery_title": "世界遺産・仁和寺で書道を披露　香寳さん「新しい表現生み出したい」",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD92PT0VD9PTIL009M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD92PT0VD9PTIL009M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T12:04:51+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T12:04:51+09:00"
     },
     {
       "id": "33ca36b2013a1a0ef4b52b87c5114de77f0b0c676c2894f7751d2a19d095c88c",
@@ -11093,12 +11122,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T12:01:34+09:00",
+      "collected_at": "2026-12-11T12:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:34+09:00"
     },
@@ -14449,12 +14478,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T12:01:52+09:00",
+      "collected_at": "2026-12-11T12:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:52+09:00"
     },
@@ -16371,6 +16400,37 @@
       "collected_at": "2026-11-29T12:35:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:46+09:00"
+    },
+    {
+      "id": "c79f87d88ac600ee939fd5b8b44365efeb9c90f389f81f5ea4f6f5176fd4b18c",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "中国がロボット兵士を初披露、ほふく前進実演　爆発物処理など想定",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409416472112",
+      "discovered_url": "https://www.nikkei.com/video/6409416472112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T12:02:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T12:02:30+09:00"
     },
     {
       "id": "c7e8a8fbd20704f8e73b4ef2c98caf5e9c2e84aba0e01d566bc31f552cd9a9e3",
@@ -19065,6 +19125,35 @@
       "first_collected_at": "2026-11-27T15:38:22+09:00"
     },
     {
+      "id": "ef63a4366ed97fea44ce999aa3d324d24252fba2b28fa9640b761787375a9dc6",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ホンダ、四竈取締役の社長昇格を発表　半世紀ぶりに40代がトップに 動画：朝日新聞",
+      "discovery_title": "ホンダ、四竈取締役の社長昇格を発表　半世紀ぶりに40代がトップに",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD9046SVD9ULFA013M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD9046SVD9ULFA013M.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T12:04:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T12:04:49+09:00"
+    },
+    {
       "id": "ef86cc1511503b182eebd1d2a04cb7fba879831844d9ed677c1c50e2203cdcd3",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -19405,12 +19494,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T12:01:56+09:00",
+      "collected_at": "2026-12-11T12:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:56+09:00"
     },

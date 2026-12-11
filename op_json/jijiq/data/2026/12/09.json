@@ -6589,6 +6589,34 @@
       "first_collected_at": "2026-12-10T00:01:24+09:00"
     },
     {
+      "id": "4346c02b7d807c2d06f4bac1438d0191b30b0532c19ed2666fac03406fa6686f",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国庫短期証券（第1425回）の入札発行 : 財務省",
+      "discovery_title": "国債 国庫短期証券（第1425回）の入札発行",
+      "published_at": "2026-12-09",
+      "publication_day": "2026-12-09",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-11T12:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-11T12:01:47+09:00"
+    },
+    {
       "id": "4380f96e2c0fb5adc5b463356d7eb74d3db907c630d65124e985758e3d60d944",
       "source_id": "mext",
       "publisher_id": "mext",
@@ -13779,7 +13807,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
-      "discovery_title": "3 ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+      "discovery_title": "5 ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
       "published_at": "2026-12-09T12:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T12:00:00+09:00",
@@ -13795,7 +13823,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T18:01:49+09:00",
+      "collected_at": "2026-12-11T12:02:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:50+09:00"
     },
@@ -14508,7 +14536,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-      "discovery_title": "7 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "discovery_title": "6 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
       "published_at": "2026-12-09T15:27:09+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-10T06:50:24+09:00",
@@ -14524,7 +14552,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T06:01:34+09:00",
+      "collected_at": "2026-12-11T12:02:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:49+09:00"
     },
@@ -17264,37 +17292,6 @@
       "collected_at": "2026-12-10T00:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:27+09:00"
-    },
-    {
-      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
-      "source_id": "mof",
-      "publisher_id": "mof",
-      "source_name": "財務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "国債 国債金利情報(令和8年12月9日)(CSV:1KB)",
-      "discovery_title": "国債 国債金利情報(令和8年12月9日)(CSV:1KB)",
-      "published_at": "2026-12-09",
-      "publication_day": "2026-12-09",
-      "updated_at": null,
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-10T12:01:48+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:59:35+09:00"
     },
     {
       "id": "b4c3426ea0a017631075661b6e4f5a66d8a013dc29939d965f28361d8240a4ab",
@@ -21055,7 +21052,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【進化するアンテナショップ】日本酒ソムリエAIから絶品おにぎりまで、コメを味わう3店：新潟県/富山県/山形県飯豊町",
-      "discovery_title": "【進化するアンテナショップ】日本酒ソムリエAIから絶品おにぎりまで、コメを味わう3店：新潟県/富山県/山形県飯豊町 東京のアンテナショップは各地の特色を競い合う地方自治体のパビリオンとして進化を続けている。日本の食の原点であるコメと、そのコメから生まれる日本酒を存分に楽しめる体験型の店も登場。「銀座・新潟情報館 THE NIIGATA」はその筆頭だ。富山県と山形県飯豊町を加えた3店を紹介する。 T",
+      "discovery_title": "【進化するアンテナショップ】日本酒ソムリエAIから絶品おにぎりまで、コメを味わう3店：新潟県/富山県/山形県飯豊町 TRAVEL  |  2026. 12. 09  |  田中 瑠衣子",
       "published_at": "2026-12-09T06:00:00+09:00",
       "publication_day": "2026-12-09",
       "updated_at": "2026-12-09T16:00:18+09:00",
@@ -21071,7 +21068,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-10T00:01:16+09:00",
+      "collected_at": "2026-12-11T12:01:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:01:16+09:00"
     },
