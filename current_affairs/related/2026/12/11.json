@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -45,6 +45,24 @@
               "url": "https://www.asahi.com/articles/ASVDC2JSTVDCUCVL02LM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261211-003",
+      "related": [
+        {
+          "id": "20261211-003-R01",
+          "relation_type": "question",
+          "title": "人工衛星（じんこうえいせい）で調べる海面水温",
+          "description": "人工衛星の観測（かんそく）から分かる海面水温は、海の表面近くの温度です。海の深いところの水温とは同じとは限りません。人工衛星を使うと、陸から遠い場所もふくめて、広い海の海面水温を調べられます。水温の分布図（ぶんぷず）では、どこが温かく、どこが冷たいかを見比べられます。",
+          "relationship": "エルニーニョ現象（エルニーニョげんしょう）の強さを調べる手がかりの一つは、太平洋の赤道近くで海面水温が平年よりどれだけ高いかです。",
+          "keywords": [
+            "人工衛星",
+            "海面水温",
+            "分布図"
+          ],
+          "sources": []
         }
       ]
     }
