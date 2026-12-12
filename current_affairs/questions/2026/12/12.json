@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "language": "ja",
+  "questions": [
+    {
+      "news_date": "2026-12-12",
+      "category": "medicine",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "日本、ワクチン開発を支える国際基金へ資金提供",
+      "news_summary": "厚生労働省は、世界のワクチン開発・製造を支える国際基金に資金を出すと国際会議で発表した。",
+      "question": "厚生労働省は、国際会議で、ワクチンの開発や製造を支える国際基金に資金を出すと発表しました。\n\n日本政府や世界銀行と共にこの会議を開いた、保健や医療（いりょう）を専門とする国連の機関はどれですか。",
+      "choices": [
+        "WHO",
+        "UNICEF",
+        "UNESCO",
+        "FAO"
+      ],
+      "correct_index": 0,
+      "explanation": "WHOは世界保健機関の略です。感染症（かんせんしょう）の流行に関する情報を各国に伝えるなど、世界の人々の健康を守る取り組みを進めます。ユニセフは子どもの支援（しえん）、ユネスコは教育・科学・文化、FAOは食料や農業を主に担当します。",
+      "keywords": [
+        "ワクチン開発",
+        "厚生労働省",
+        "国際基金",
+        "世界銀行"
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA121S20S6A211C2000000/"
+        }
+      ],
+      "id": "20261212-001"
+    }
+  ],
+  "question_count": 1
+}
