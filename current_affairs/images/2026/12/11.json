@@ -4,7 +4,7 @@
   "language": "ja",
   "question_count": 10,
   "related_count": 39,
-  "image_count": 48,
+  "image_count": 49,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -818,7 +818,21 @@
     },
     {
       "question_id": "20261211-002",
-      "images": [],
+      "images": [
+        {
+          "id": "20261211-002-I01",
+          "type": "illustration",
+          "title": "発掘区画のイメージ",
+          "caption": "イメージ図（実物とは異なります）：掘り下げた地面を斜め上から描いた、AI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261211-002-22345aa7067c2545667a.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261211-002-22345aa7067c2545667a.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
       "related": [
         {
           "related_id": "20261211-002-R01",
