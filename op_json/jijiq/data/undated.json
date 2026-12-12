@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 702,
+  "count": 703,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -12301,6 +12301,35 @@
       "collected_at": "2026-11-29T12:32:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:40+09:00"
+    },
+    {
+      "id": "8cfff5b3dd2d6d29ba0eed48d53d686d4107398ba07bf530187fd7cbc3271a42",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "楽天証券が漏洩後初の会見　271万人におわび2千円「気持ちを形」 動画：朝日新聞",
+      "discovery_title": "楽天証券が漏洩後初の会見　271万人におわび2千円「気持ちを形」",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDC1Q9JVDCULFA02BM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDC1Q9JVDCULFA02BM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T12:04:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T12:04:39+09:00"
     },
     {
       "id": "8dbcb0cf6d0671f6ec7cc1d958ee02dc1d89ce7ac233b61dc1ce15519b05c3af",

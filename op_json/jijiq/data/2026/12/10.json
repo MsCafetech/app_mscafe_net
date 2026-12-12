@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "count": 971,
+  "count": 974,
   "articles": [
     {
       "id": "01036f941ab516c54de68b4dbe92c909639d6ad83c29999d8528018b9c4b6f6c",
@@ -11,7 +11,7 @@
       "role": "discovery",
       "category": "news",
       "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す（1/2 ページ）",
-      "discovery_title": "8 緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
+      "discovery_title": "10 緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
       "published_at": "2026-12-10T15:52:38+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-10T16:14:22+09:00",
@@ -27,7 +27,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T06:01:34+09:00",
+      "collected_at": "2026-12-12T12:01:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:01:40+09:00"
     },
@@ -2610,6 +2610,35 @@
       "collected_at": "2026-12-11T00:03:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:03:24+09:00"
+    },
+    {
+      "id": "1bfb07780cf1dadd306831e98cfece29f0814ece5fb5df0e98444afc2fd89610",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "インフレ圧力増に危機感　ＡＩブーム、「タカ派」強まる―来年も利上げ継続・米ＦＲＢ",
+      "discovery_title": "インフレ圧力増に危機感　ＡＩブーム、「タカ派」強まる―来年も利上げ継続・米ＦＲＢ 2026年12月10日",
+      "published_at": "2026-12-10T16:44:00+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-12-10T18:02:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121001029&g=cyr",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2026121001029&g=cyr",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T12:01:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T12:01:18+09:00"
     },
     {
       "id": "1c506f1a2fcc34d5c8e62956a1678a3f836f30137a80d394bde59440db988458",
@@ -7074,7 +7103,7 @@
       "publication_day": "2026-12-10",
       "updated_at": null,
       "url": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
-      "discovered_url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "discovered_url": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7085,7 +7114,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T00:02:44+09:00",
+      "collected_at": "2026-12-12T12:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:02:44+09:00"
     },
@@ -9917,6 +9946,34 @@
       "collected_at": "2026-12-11T00:02:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:02:14+09:00"
+    },
+    {
+      "id": "63cf14e83fa3c913616543960cced479378cc181cb3e2c6f03805295763d7797",
+      "source_id": "nippon",
+      "publisher_id": "nippon",
+      "source_name": "nippon.com",
+      "role": "discovery",
+      "category": "news",
+      "title": "「円山応挙 リアルの先へ 空間革命」：傑作120点超が国内外から一堂に─江戸東京博物館で特別展",
+      "discovery_title": "「円山応挙 リアルの先へ 空間革命」：傑作120点超が国内外から一堂に─江戸東京博物館で特別展 TRAVEL  |  2026. 12. 10  |  ニッポンドットコム編集部",
+      "published_at": "2026-12-10T06:00:00+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-12-10T11:44:25+09:00",
+      "url": "https://www.nippon.com/ja/articles/-/58128",
+      "discovered_url": "https://www.nippon.com/ja/articles/-/58128",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T12:01:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T12:01:18+09:00"
     },
     {
       "id": "63dbd06aa32bce35c6eaa4546490cd76ea995d7896da1c46d61836380565019d",
@@ -15207,6 +15264,34 @@
       "first_collected_at": "2026-12-11T00:03:03+09:00"
     },
     {
+      "id": "8f68680fe1e175677411add95e32e62edb170475e9f83deefed65b5bd52c6c51",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "皇后さまが気づいた「両陛下！」の声　笑顔で手を振る人に歩み寄った",
+      "discovery_title": "皇后さまが気づいた「両陛下！」の声　笑顔で手を振る人に歩み寄った",
+      "published_at": "2026-12-10T13:00:00+09:00",
+      "publication_day": "2026-12-10",
+      "updated_at": "2026-11-25T14:03:34+09:00",
+      "url": "https://www.asahi.com/articles/ASVCS2QBJVCSUTIL028M.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVCS2QBJVCSUTIL028M.html?iref=comtop_AcsRank_05",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T12:04:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T12:04:47+09:00"
+    },
+    {
       "id": "8f9189ae1205294504f0a8296823fa4581e3f06762f31228f482357f2b62eed4",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -16283,7 +16368,7 @@
       "publication_day": "2026-12-10",
       "updated_at": null,
       "url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "discovered_url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "discovered_url": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16294,7 +16379,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T00:02:52+09:00",
+      "collected_at": "2026-12-12T12:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:02:52+09:00"
     },
@@ -18457,7 +18542,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【日本列島が“真っ赤”に】12月16日頃～「10年に一度程度しか起きないような著しい高温の可能性」東北・北陸・関東甲信・東海・近畿・中国・四国・九州・沖縄地方の広い範囲で 全国各地の12月26日までの予報も掲載（気象庁10日午後2時半発表・早期天候情報）",
-      "discovery_title": "2 【日本列島が“真っ赤”に】12月16日頃～「10年に一度程度しか起きないような著しい…",
+      "discovery_title": "5 【日本列島が“真っ赤”に】12月16日頃～「10年に一度程度しか起きないような著しい…",
       "published_at": "2026-12-10T14:41:00+09:00",
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-11T21:36:00+09:00",
@@ -18473,7 +18558,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T06:01:52+09:00",
+      "collected_at": "2026-12-12T12:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T06:01:38+09:00"
     },
@@ -24397,7 +24482,7 @@
       "publication_day": "2026-12-10",
       "updated_at": null,
       "url": "https://www.boj.or.jp/research/imes/dps/dps261210.htm",
-      "discovered_url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "discovered_url": "https://www.boj.or.jp/research/imes/dps/dps261210.htm",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -24408,7 +24493,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T00:02:48+09:00",
+      "collected_at": "2026-12-12T12:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:02:48+09:00"
     },
@@ -26533,7 +26618,7 @@
       "publication_day": "2026-12-10",
       "updated_at": "2026-12-11T17:06:26+09:00",
       "url": "https://www.asahi.com/articles/ASVD93WHMVD9UJUB00DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD93WHMVD9UJUB00DM.html?iref=comtop_AcsRank_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD93WHMVD9UJUB00DM.html?iref=comtop_AcsRank_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -26544,7 +26629,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T06:03:11+09:00",
+      "collected_at": "2026-12-12T12:04:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:04:45+09:00"
     },
