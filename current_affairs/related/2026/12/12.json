@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-12",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261212-001",
@@ -156,6 +156,30 @@
             "パスポート"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261212-008",
+      "related": [
+        {
+          "id": "20261212-008-R01",
+          "relation_type": "question",
+          "title": "震源（しんげん）と震央（しんおう）のちがい",
+          "description": "地震（じしん）が地下で始まった場所を震源といいます。震源の真上にあたる地表の地点が震央です。地面を横から見た断面図で、地下にある震源から真上に線をのばすと、地表の線と交わるところが震央です。",
+          "relationship": "校庭に地面のずれが現れたニュースを入り口に、地震が始まった地下の場所と、その真上にある地表の地点を区別してみましょう。",
+          "keywords": [
+            "震源",
+            "震央",
+            "地震",
+            "断面図"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15370150.html"
+            }
+          ]
         }
       ]
     }
