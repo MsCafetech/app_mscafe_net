@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-12",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261212-001",
@@ -24,6 +24,30 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUA121S20S6A211C2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261212-002",
+      "related": [
+        {
+          "id": "20261212-002-R01",
+          "relation_type": "question",
+          "title": "造船所で大型クレーンが果たす役割",
+          "description": "大きな船を造るときは、船の本体をいくつもの部分に分けて造り、あとでつなぎ合わせる方法があります。この一つ一つの部分を「ブロック」とよびます。大型クレーンは、重いブロックをつり上げ、組み立てる場所まで運びます。そこで、となりのブロックとつなげられる位置にゆっくり下ろします。",
+          "relationship": "長崎市（ながさきし）の造船所でクレーンの一部が調査のために取り外されたニュースをきっかけに、造船所でクレーンがどんな仕事をするのかを学びます。",
+          "keywords": [
+            "造船所",
+            "大型クレーン",
+            "ブロック",
+            "組み立て"
+          ],
+          "sources": [
+            {
+              "name": "NIB NEWS NNN",
+              "url": "https://news.ntv.co.jp/n/nib/category/society/nib6e309f724ff44519ff0999381bd05b9"
             }
           ]
         }
