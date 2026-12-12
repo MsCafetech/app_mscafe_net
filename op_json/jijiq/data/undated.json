@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 704,
+  "count": 705,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -6230,12 +6230,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T18:02:04+09:00",
+      "collected_at": "2026-12-13T00:02:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T18:02:04+09:00"
     },
@@ -11223,6 +11223,37 @@
       "first_collected_at": "2026-12-10T12:01:34+09:00"
     },
     {
+      "id": "80184e6cbba6093896f3a5480569b151c0ab12580a4e886fb45ac10775d6d313",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "あの会社、本当に強い？ 数値で読み解く企業価値 - 日本経済新聞",
+      "discovery_title": "あの会社、本当に強い？ 数値で読み解く企業価値　15日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261109003",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00003_S6A201C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-13T00:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-13T00:01:57+09:00"
+    },
+    {
       "id": "8048f1684c359b41d4051194a03c63b94348fc7861eb37252c71b4671bab58f7",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -15222,12 +15253,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T18:02:02+09:00",
+      "collected_at": "2026-12-13T00:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T18:02:02+09:00"
     },
@@ -16994,12 +17025,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T18:02:00+09:00",
+      "collected_at": "2026-12-13T00:02:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T18:02:00+09:00"
     },
