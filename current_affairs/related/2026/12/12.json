@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-12",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261212-001",
@@ -198,6 +198,31 @@
             "ちりの帯"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261212-010",
+      "related": [
+        {
+          "id": "20261212-010-R01",
+          "relation_type": "question",
+          "title": "温室で育てる施設園芸（しせつえんげい）",
+          "description": "施設園芸とは、ビニールハウスなどの温室を使って、野菜や果物、花などを育てることです。イチゴをハウスで育てるときは、寒い日に暖房（だんぼう）で温度が下がりすぎるのを防ぎ、暑い日には窓を開けて熱を外に逃（に）がせます。こうした工夫で、外の気温が変わっても、イチゴが育ちやすい温度を保ちやすくなります。",
+          "relationship": "栃木県（とちぎけん）のイチゴをきっかけに、品種を変える工夫とは別の、育つ場所の温度を調整する工夫を学びます。",
+          "keywords": [
+            "施設園芸",
+            "温室",
+            "ビニールハウス",
+            "イチゴ",
+            "温度調整"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554676.html"
+            }
+          ]
         }
       ]
     }
