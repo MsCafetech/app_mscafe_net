@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 703,
+  "count": 704,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -2665,6 +2665,37 @@
       "collected_at": "2026-11-29T12:30:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:17+09:00"
+    },
+    {
+      "id": "1d26d6fe9df087e057341bc029bc3a6f33a6e493e6d0f12bbd96e87c4cc87bbf",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "成田ー羽田の移動時間短縮へ　JR東日本がルート最終調整　動画でクイック解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409496059112",
+      "discovered_url": "https://www.nikkei.com/video/6409496059112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-12T18:01:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-12T18:01:56+09:00"
     },
     {
       "id": "1d8a4550154f74b62dce4e1e89999cca8f7b4ba3f1ca29cd1b61077fb4d60c91",
