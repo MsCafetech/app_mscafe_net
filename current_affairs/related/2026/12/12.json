@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-12",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261212-001",
@@ -98,6 +98,24 @@
               "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261212-005",
+      "related": [
+        {
+          "id": "20261212-005-R01",
+          "relation_type": "question",
+          "title": "木版画はなぜ同じ絵を何枚も作れるの？",
+          "description": "木版画（もくはんが）では、絵を彫（ほ）った木の板を版木（はんぎ）といいます。彫らずに残した高い部分に色をつけ、紙を重ねてこすると、その部分の色が紙に写ります。紙を取りかえ、同じ版木にまた色をつけて刷（す）れば、同じ絵を何枚も作れます。",
+          "relationship": "「神奈川沖浪裏（かながわおきなみうら）」は木版画です。この作品をきっかけに、木の板から紙に絵を写す仕組みを学べます。",
+          "keywords": [
+            "木版画",
+            "版木",
+            "神奈川沖浪裏"
+          ],
+          "sources": []
         }
       ]
     }
