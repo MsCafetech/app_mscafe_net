@@ -3,7 +3,7 @@
   "date": "2026-12-11",
   "language": "ja",
   "question_count": 10,
-  "related_count": 35,
+  "related_count": 36,
   "questions": [
     {
       "question_id": "20261211-001",
@@ -594,6 +594,24 @@
             "配電線"
           ],
           "sources": []
+        },
+        {
+          "id": "20261211-009-R04",
+          "relation_type": "question",
+          "title": "太陽光発電は光を電気に変える",
+          "description": "太陽電池は、受けた光のエネルギーを直接電気に変えます。水蒸気（すいじょうき）で発電機を回す発電方法とちがい、太陽電池は発電機を回さずに電気をつくります。",
+          "relationship": "元の問題で取り上げた研究は、太陽の内部で起きる反応を地上で利用しようとするものです。一方、太陽光発電では、太陽から地上にとどいた光を使います。",
+          "keywords": [
+            "太陽光発電",
+            "太陽電池",
+            "光のエネルギー"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90260"
+            }
+          ]
         }
       ]
     },
