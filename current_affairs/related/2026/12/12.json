@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-12",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261212-001",
@@ -73,6 +73,29 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOCB120B10S6A211C2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261212-004",
+      "related": [
+        {
+          "id": "20261212-004-R01",
+          "relation_type": "question",
+          "title": "マグニチュードと震度（しんど）のちがい",
+          "description": "マグニチュードは、地震（じしん）そのものの規模（きぼ）を表します。これに対して、震度は、ある場所でのゆれの強さを表します。同じ地震でも、地震が起きた場所からのきょりや、地面の下にある土や岩の性質によって、震度は場所ごとにちがうことがあります。",
+          "relationship": "昔の地震の手がかりが見つかったニュースを入り口に、地震そのものの大きさと、場所ごとのゆれの強さを区別して考えます。",
+          "keywords": [
+            "マグニチュード",
+            "震度",
+            "地震"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
             }
           ]
         }
