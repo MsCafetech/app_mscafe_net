@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-12",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261212-001",
@@ -48,6 +48,31 @@
             {
               "name": "NIB NEWS NNN",
               "url": "https://news.ntv.co.jp/n/nib/category/society/nib6e309f724ff44519ff0999381bd05b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261212-003",
+      "related": [
+        {
+          "id": "20261212-003-R01",
+          "relation_type": "question",
+          "title": "地図で見るヨルダン川西岸",
+          "description": "ヨルダン川西岸は、西アジアにある地域です。「西岸」という名のとおり、ヨルダン川の西側にあります。北を上にした地図で見ると、この地域の左（西）にはイスラエルがあり、右（東）にはヨルダン川や死海をはさんでヨルダンがあります。",
+          "relationship": "ニュースの舞台（ぶたい）がどこにあるかを、川と周りの国を目印にして確かめます。",
+          "keywords": [
+            "ヨルダン川西岸",
+            "ヨルダン川",
+            "イスラエル",
+            "ヨルダン",
+            "西アジア"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOCB120B10S6A211C2000000/"
             }
           ]
         }
