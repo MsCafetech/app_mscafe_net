@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-13",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -66,6 +66,30 @@
             "東京都"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261213-004",
+      "related": [
+        {
+          "id": "20261213-004-R01",
+          "relation_type": "question",
+          "title": "半導体（はんどうたい）チップはどうやって計算する？",
+          "description": "コンピューターで計算を受け持つ半導体チップには、電気の流れを切りかえる小さなスイッチのような部品がたくさん入っています。チップの中では、電気信号の二つの状態を「0」と「1」に対応させて数などの情報を表します。スイッチのような部品を組み合わせた回路が、この信号を受け取って計算し、答えも電気信号で出します。",
+          "relationship": "アメリカが輸出規制を強めた人工知能（じんこうちのう）向けの半導体を入口に、計算を受け持つチップの基本の仕組みを学びます。",
+          "keywords": [
+            "半導体チップ",
+            "電気信号",
+            "回路",
+            "計算"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261213-EPU4DU2275NX3BBCF4BHBAG4WI/"
+            }
+          ]
         }
       ]
     }
