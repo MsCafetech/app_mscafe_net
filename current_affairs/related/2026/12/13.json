@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-13",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -88,6 +88,30 @@
             {
               "name": "産経新聞",
               "url": "https://www.sankei.com/article/20261213-EPU4DU2275NX3BBCF4BHBAG4WI/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261213-005",
+      "related": [
+        {
+          "id": "20261213-005-R01",
+          "relation_type": "question",
+          "title": "陸上・海上・航空の三つの自衛隊",
+          "description": "自衛隊には、陸上自衛隊、海上自衛隊、航空自衛隊の三つがあります。名前が表すように、陸上自衛隊は陸、海上自衛隊は海、航空自衛隊は空を中心に活動します。",
+          "relationship": "元問題に出てくる陸上自衛隊をきっかけに、三つの自衛隊が主にどこで活動するかを学びます。",
+          "keywords": [
+            "自衛隊",
+            "陸上自衛隊",
+            "海上自衛隊",
+            "航空自衛隊"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90802"
             }
           ]
         }
