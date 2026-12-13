@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-13",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -114,6 +114,23 @@
               "url": "https://news.web.nhk/newsweb/na/nd-20261213de90802"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261213-006",
+      "related": [
+        {
+          "id": "20261213-006-R01",
+          "relation_type": "question",
+          "title": "抗体（こうたい）は特定の目印に結びつく",
+          "description": "抗体が結びつく相手を抗原（こうげん）といい、抗体は抗原全体ではなく、その一部分を目印にして結びつきます。図にするなら、抗体のくぼみと、抗原の目印となる出っぱりがかみ合うようにかくと、結びつく場所が分かります。これはしくみを表すための図で、本物の形をそのままかいたものではありません。",
+          "relationship": "がんの治療（ちりょう）に抗体が使われるという話題から、抗体が相手のどこに結びつくのかを学びます。",
+          "keywords": [
+            "抗体",
+            "抗原"
+          ],
+          "sources": []
         }
       ]
     }
