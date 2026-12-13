@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-13",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -153,6 +153,28 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3667101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261213-008",
+      "related": [
+        {
+          "id": "20261213-008-R01",
+          "relation_type": "question",
+          "title": "外敵から身を守る保護色",
+          "description": "体の色やもようがまわりの風景にまぎれ、敵に見つかりにくくなる色を保護色といいます。たとえば、緑色のバッタが緑の葉の上にいると、体と葉の色が似ているため、敵に体の形を見分けられにくくなります。",
+          "relationship": "「死んだふり」が動きを止める行動なのに対し、保護色は体の色やもようで敵に見つかりにくくするしくみです。",
+          "keywords": [
+            "保護色",
+            "バッタ"
+          ],
+          "sources": [
+            {
+              "name": "大日本図書",
+              "url": "https://www.dainippon-tosho.co.jp/digital_databank/rikatama/omake/grade3-2.html"
             }
           ]
         }
