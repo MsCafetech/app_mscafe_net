@@ -3,7 +3,7 @@
   "date": "2026-12-13",
   "language": "ja",
   "question_count": 10,
-  "related_count": 19,
+  "related_count": 20,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -387,6 +387,19 @@
               "url": "https://www.asahi.com/articles/ASVDB1F5LVDBOXIE002M.html"
             }
           ]
+        },
+        {
+          "id": "20261213-010-R02",
+          "relation_type": "answer",
+          "title": "木版印刷で本を作るしくみ",
+          "description": "木の板に、紙に写したい文字が左右逆の形で出っぱるように、文字のまわりを彫（ほ）ります。この板を版木といいます。版木の出っぱった部分にすみをぬり、紙を重ねて上からこすると、紙には正しい向きの文字が写ります。同じ版木を使えば、同じページを何枚も印刷できます。",
+          "relationship": "写本では手で文字を書き写しますが、木版印刷では板から紙に文字を写します。",
+          "keywords": [
+            "木版印刷",
+            "版木",
+            "写本"
+          ],
+          "sources": []
         }
       ]
     }
