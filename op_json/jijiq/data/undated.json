@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 706,
+  "count": 707,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -17418,6 +17418,37 @@
       "collected_at": "2026-11-29T12:28:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:34+09:00"
+    },
+    {
+      "id": "d460a4fbd4facea37b6211e452d43059f32700a0d42bf1c5595204dd8ff51239",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "ＡＩ需要で脚光の「ＳＭＲ」、次世代原発の期待と課題",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409260918112",
+      "discovered_url": "https://www.nikkei.com/video/6409260918112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-13T18:01:35+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-13T18:01:35+09:00"
     },
     {
       "id": "d516198a9930d1c7b207ba1ed63535f4413ebfdd0f86104c194000f57e0781be",
