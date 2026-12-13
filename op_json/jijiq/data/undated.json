@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 708,
+  "count": 709,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -11260,7 +11260,7 @@
       "role": "discovery",
       "category": "news",
       "title": "あの会社、本当に強い？ 数値で読み解く企業価値 - 日本経済新聞",
-      "discovery_title": "あの会社、本当に強い？ 数値で読み解く企業価値　15日生配信",
+      "discovery_title": "あの会社、本当に強い？ 数値で読み解く企業価値　あす午後6時から生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -11274,12 +11274,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-13T00:01:57+09:00",
+      "collected_at": "2026-12-14T06:02:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:57+09:00"
     },
@@ -13332,6 +13332,35 @@
       "collected_at": "2026-11-29T12:33:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:06+09:00"
+    },
+    {
+      "id": "9827943be50554d92da7f06afd16433b05639a00b7e9e1504c2070b54907b3bf",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "8時間前 ベルギーで内閣総辞職　財政再建策が与党内で決裂　総選挙の可能性も",
+      "discovery_title": "8時間前 ベルギーで内閣総辞職　財政再建策が与党内で決裂　総選挙の可能性も",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDF3PY4VDFSFVU1GQM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDF3PY4VDFSFVU1GQM.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-14T06:02:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T06:02:20+09:00"
     },
     {
       "id": "98889ef095b0450194e2bb91b11f2d8c1baa679a1b388554bd3841d16ac1ed7a",

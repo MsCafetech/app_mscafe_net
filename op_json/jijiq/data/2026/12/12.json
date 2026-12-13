@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "count": 723,
+  "count": 727,
   "articles": [
     {
       "id": "0014f9e93135f7161cc2ad0291e91a9b5de10a30c0b4ab5126f47c2df1f6c07b",
@@ -450,6 +450,36 @@
       "first_collected_at": "2026-12-12T00:01:27+09:00"
     },
     {
+      "id": "05a190bdecb7459e55322d117a1368cd4c066570493818e4be91379d300d233a",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "防衛費迷走「高市首相は4日間電卓たたいただけ」　増税ダメ、兵器は爆買い…身内から「指導力欠如」の声：東京新聞デジタル",
+      "discovery_title": "防衛費迷走「高市首相は4日間電卓たたいただけ」　増税ダメ、兵器は爆買い…身内から「指導力欠如」の声",
+      "published_at": "2026-12-12T05:00:00+09:00",
+      "publication_day": "2026-12-12",
+      "updated_at": "2026-12-12T05:00:28+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/534405",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/534405",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T06:02:13+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T06:02:13+09:00"
+    },
+    {
       "id": "05eaae44ce0b23d079538f28afee0ca82fda9b6d077c035910487f50d119eb50",
       "source_id": "tvasahi",
       "publisher_id": "tvasahi",
@@ -821,7 +851,7 @@
       "role": "discovery",
       "category": "news",
       "title": "北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 - 毎日新聞",
-      "discovery_title": "1 北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 12/12 22:21",
+      "discovery_title": "5 北朝鮮、日本を「重要標的」に　12月の重要会議で決定と表明 12/12 22:21",
       "published_at": "2026-12-12T22:21:56+09:00",
       "publication_day": "2026-12-12",
       "updated_at": "2026-12-12T23:01:53+09:00",
@@ -837,7 +867,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-13T12:01:52+09:00",
+      "collected_at": "2026-12-14T06:01:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:33+09:00"
     },
@@ -2896,7 +2926,7 @@
       "publication_day": "2026-12-12",
       "updated_at": "2026-12-11T15:57:24+09:00",
       "url": "https://www.asahi.com/articles/ASVDC045CVDCUCVL003M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDC045CVDCUCVL003M.html?iref=comtop_Opinion_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDC045CVDCUCVL003M.html?iref=comtop_Opinion_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -2907,7 +2937,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-13T12:04:27+09:00",
+      "collected_at": "2026-12-14T06:03:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:04:23+09:00"
     },
@@ -8284,7 +8314,7 @@
       "role": "discovery",
       "category": "news",
       "title": "映画『キセキの第九』：世界的指揮者・佐渡裕が中高生オーケストラと起こした奇跡とは",
-      "discovery_title": "映画『キセキの第九』：世界的指揮者・佐渡裕が中高生オーケストラと起こした奇跡とは 日本を代表する指揮者、佐渡裕が中高生オーケストラを率い、プロでも難しいとされる『第九』に挑んだドキュメンタリー映画が公開。世界的マエストロと監督の臼井賢一郎にドラマチックな6年間を振り返ってもらった。（文中敬称略） CULTURE  |  2026. 12. 12",
+      "discovery_title": "映画『キセキの第九』：世界的指揮者・佐渡裕が中高生オーケストラと起こした奇跡とは CULTURE  |  2026. 12. 12",
       "published_at": "2026-12-12T09:00:00+09:00",
       "publication_day": "2026-12-12",
       "updated_at": "2026-12-12T09:00:00+09:00",
@@ -8300,7 +8330,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-13T00:01:13+09:00",
+      "collected_at": "2026-12-14T06:01:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:13+09:00"
     },
@@ -11306,7 +11336,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「指導役」が死亡の陸自隊員を脅迫　「家族の居場所知っている」 - 毎日新聞",
-      "discovery_title": "8 「指導役」が死亡の陸自隊員を脅迫　「家族の居場所知っている」 12/12 05:00",
+      "discovery_title": "「指導役」が死亡の陸自隊員を脅迫　「家族の居場所知っている」 12/12 05:00",
       "published_at": "2026-12-12T05:00:00+09:00",
       "publication_day": "2026-12-12",
       "updated_at": "2026-12-12T07:42:23+09:00",
@@ -11322,7 +11352,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T00:02:02+09:00",
+      "collected_at": "2026-12-14T06:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:42+09:00"
     },
@@ -13448,6 +13478,34 @@
       "first_collected_at": "2026-12-13T00:01:20+09:00"
     },
     {
+      "id": "a731715580d010cc679cd430af6d69d643427b0ad5b5d6b20b7fe0ef60a15163",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「友情・努力・勝利」見えてくるか　朝ドラ「ブラッサム」今後は - 毎日新聞",
+      "discovery_title": "6 「友情・努力・勝利」見えてくるか　朝ドラ「ブラッサム」今後は 12/12 06:30",
+      "published_at": "2026-12-12T06:30:00+09:00",
+      "publication_day": "2026-12-12",
+      "updated_at": "2026-12-12T06:30:08+09:00",
+      "url": "https://mainichi.jp/articles/20261209/k00/00m/200/166000c",
+      "discovered_url": "https://mainichi.jp/articles/20261209/k00/00m/200/166000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T06:01:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T06:01:26+09:00"
+    },
+    {
       "id": "a7f8e790e9723a8e48c2ba953bd8f613af30d5e18acbebd884cc96303e8b8d31",
       "source_id": "tokyo_np",
       "publisher_id": "tokyo_np",
@@ -15497,6 +15555,35 @@
       "first_collected_at": "2026-12-13T00:02:52+09:00"
     },
     {
+      "id": "c7f2b157e305c3b8a629a3f5ee5e072975715453fc38d3fdaf4276eb7b1de2ea",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "安川電機の久保田取締役「中国ロボ、低コストでも高い実用性」",
+      "discovery_title": "安川電機の久保田取締役「中国ロボ、低コストでも高い実用性」",
+      "published_at": "2026-12-12T04:00:00+09:00",
+      "publication_day": "2026-12-12",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUB040OZ0U6A201C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUB040OZ0U6A201C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T06:02:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T06:02:30+09:00"
+    },
+    {
       "id": "c8d36036ce2de2bd72290ad713a891b424deb872019048a902675dc5eec36ea0",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -16023,6 +16110,35 @@
       "collected_at": "2026-12-13T00:02:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:02:38+09:00"
+    },
+    {
+      "id": "cd65f72259a3cfaef8804ba5e0d210b78f6f54d3824ea7561f16252359a869e6",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "わかりやすい経済ニュース解説まとめ　資産形成、ビジネススキルも - 日本経済新聞",
+      "discovery_title": "FRB利上げ「来年さらに2〜3回」　基礎からニュース解説",
+      "published_at": "2026-12-11T20:00:00+00:00",
+      "publication_day": "2026-12-12",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/special/contentsnavi",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQODL16DNF0W2A310C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "visible_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T06:02:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T06:02:21+09:00"
     },
     {
       "id": "cda964c5925776b0fc4a696564c4f7ccdcd3faadcb8451304e0ef97e0b468f40",
@@ -16850,7 +16966,7 @@
       "publication_day": "2026-12-12",
       "updated_at": "2026-12-10T14:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVD73CD3VD7ULLI00HM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD73CD3VD7ULLI00HM.html?iref=comtop_Opinion_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD73CD3VD7ULLI00HM.html?iref=comtop_Opinion_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16861,7 +16977,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T00:04:24+09:00",
+      "collected_at": "2026-12-14T06:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:04:25+09:00"
     },
@@ -17547,7 +17663,7 @@
       "role": "discovery",
       "category": "news",
       "title": "韓国で脚光浴びる日本就職　「つまらない天国」の魅力とは - 毎日新聞",
-      "discovery_title": "7 韓国で脚光浴びる日本就職　「つまらない天国」の魅力とは 12/12 11:00 深掘り",
+      "discovery_title": "9 韓国で脚光浴びる日本就職　「つまらない天国」の魅力とは 12/12 11:00 深掘り",
       "published_at": "2026-12-12T11:00:00+09:00",
       "publication_day": "2026-12-12",
       "updated_at": "2026-12-12T15:19:03+09:00",
@@ -17563,7 +17679,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T00:01:57+09:00",
+      "collected_at": "2026-12-14T06:01:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:56+09:00"
     },
