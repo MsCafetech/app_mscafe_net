@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 707,
+  "count": 708,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -20566,6 +20566,35 @@
       "collected_at": "2026-11-29T12:34:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:29+09:00"
+    },
+    {
+      "id": "fb832955812b1a5da629812e13c41c711ffb70be8af0f0d73a83ba7bf5b31353",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ウクライナ製ドローンで進む「脱中国」　依存に潜む二つのリスク 動画：朝日新聞",
+      "discovery_title": "ウクライナ製ドローンで進む「脱中国」　依存に潜む二つのリスク",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDC03W2VDCUTFK007M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDC03W2VDCUTFK007M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T00:04:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T00:04:37+09:00"
     },
     {
       "id": "fbf4f43aaf4dc035d39de609af389e37b1c96d797cb9e49b57340057877283e4",
