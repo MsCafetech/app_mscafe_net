@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-13",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -46,6 +46,26 @@
               "url": "https://www.tokyo-np.co.jp/article/534599"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261213-003",
+      "related": [
+        {
+          "id": "20261213-003-R01",
+          "relation_type": "question",
+          "title": "小笠原諸島（おがさわらしょとう）はどこにある？",
+          "description": "小笠原諸島は、本州の南に広がる太平洋にあります。本州から遠くはなれていますが、東京都の一部です。",
+          "relationship": "ニュースに出てきた硫黄島（いおうとう）は、小笠原諸島の島の一つです。",
+          "keywords": [
+            "小笠原諸島",
+            "硫黄島",
+            "本州",
+            "太平洋",
+            "東京都"
+          ],
+          "sources": []
         }
       ]
     }
