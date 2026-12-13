@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "count": 968,
+  "count": 971,
   "articles": [
     {
       "id": "00004129a1f577a508e0dd4e141a9e5720e8c44e467dd20d8c0ec1701068dada",
@@ -784,6 +784,34 @@
       "collected_at": "2026-12-12T00:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:14+09:00"
+    },
+    {
+      "id": "07f64fac6bad9099a6b7c47878b8272c422a8113b8ace8b26203c2798a52a416",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "子ザル「パンチ」死ぬ　千葉・市川市動植物園",
+      "discovery_title": "子ザル「パンチ」死ぬ　千葉・市川市動植物園",
+      "published_at": "2026-12-11T19:20:00+09:00",
+      "publication_day": "2026-12-11",
+      "updated_at": "2026-12-11T19:20:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121101232&g=soc",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2026121101232&g=soc&m=rss",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-13T12:01:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-13T12:01:18+09:00"
     },
     {
       "id": "0835ae6eaf2fb16a564e9a1d4663856b7dfec56d1cbc11a2faf46d707b4b34ca",
@@ -7859,6 +7887,35 @@
       "first_collected_at": "2026-12-12T00:04:14+09:00"
     },
     {
+      "id": "44ae6b6c51ff352c9b3b79a67945b5ea5f4d407f6c4d110c58cf5552c5d26cf1",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "イスラエル新首相、国際協調に軸足　対米関係修復も―イラン攻撃再開、現時点では慎重",
+      "discovery_title": "イスラエル新首相、国際協調に軸足　対米関係修復も―イラン攻撃再開、現時点では慎重 2026年12月11日",
+      "published_at": "2026-12-11T15:07:00+09:00",
+      "publication_day": "2026-12-11",
+      "updated_at": "2026-12-11T18:09:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121100943&g=cyr",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2026121100943&g=cyr",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-13T12:01:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-13T12:01:21+09:00"
+    },
+    {
       "id": "45003c0296b8c0d25fde4fc01e6e1631d744b04f5ffc5aff2f6b58894cb94721",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -9834,7 +9891,7 @@
       "role": "discovery",
       "category": "news",
       "title": "『ガチアクタ』ゴミを武器に荒野から立ち上がる少年：世界が熱狂する異能力バトル",
-      "discovery_title": "『ガチアクタ』ゴミを武器に荒野から立ち上がる少年：世界が熱狂する異能力バトル 「ゴミはまだ輝ける」──。廃棄物の荒野に落とされた少年が、ガラクタを己の力に変えて世界に挑む、裏那圭のマンガ『ガチアクタ』（graffiti design晏童秀吉、既刊19巻、講談社）。圧倒的な画力とグラフィティアートを融合させた世界観で国内外のファンを魅了している。格差と矛盾に満ちた現代社会を映し出す本作は、ポスト「進",
+      "discovery_title": "『ガチアクタ』ゴミを武器に荒野から立ち上がる少年：世界が熱狂する異能力バトル CULTURE  |  2026. 12. 11  |  石田 汗太",
       "published_at": "2026-12-11T06:00:00+09:00",
       "publication_day": "2026-12-11",
       "updated_at": "2026-12-11T12:03:39+09:00",
@@ -9850,7 +9907,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T00:01:15+09:00",
+      "collected_at": "2026-12-13T12:01:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:01:15+09:00"
     },
@@ -13238,7 +13295,7 @@
       "role": "discovery",
       "category": "news",
       "title": "三浦佳生、見せた「魂の連続リカバリー」　GPファイナル男子 - 毎日新聞",
-      "discovery_title": "三浦佳生、見せた「魂の連続リカバリー」　GPファイナル男子 12/11 23:03",
+      "discovery_title": "万全でなくとも…三浦佳生が見せた「魂の連続リカバリー」 12/11 23:03",
       "published_at": "2026-12-11T23:03:54+09:00",
       "publication_day": "2026-12-11",
       "updated_at": "2026-12-11T23:04:01+09:00",
@@ -13254,7 +13311,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T12:03:34+09:00",
+      "collected_at": "2026-12-13T12:02:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:33+09:00"
     },
@@ -23320,6 +23377,34 @@
       "first_collected_at": "2026-12-12T00:01:27+09:00"
     },
     {
+      "id": "df4cf441887f677db9980abac807749fb498fff4640e5cb6c5edbea60bd8d5e2",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "京都府立医大が前立腺がんで新治療法を確立　「国内の聖地に」 - 毎日新聞",
+      "discovery_title": "9 京都府立医大が前立腺がんで新治療法を確立　「国内の聖地に」 12/11 10:00",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "publication_day": "2026-12-11",
+      "updated_at": "2026-12-11T10:00:09+09:00",
+      "url": "https://mainichi.jp/articles/20261210/k00/00m/310/362000c",
+      "discovered_url": "https://mainichi.jp/articles/20261210/k00/00m/310/362000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-13T12:02:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-13T12:02:09+09:00"
+    },
+    {
       "id": "df5955f429b79b9385efe72152b495404bd452f05aac65df2130102b9337afae",
       "source_id": "cnn_jp",
       "publisher_id": "cnn_jp",
@@ -27143,7 +27228,7 @@
       "role": "discovery",
       "category": "news",
       "title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か - 毎日新聞",
-      "discovery_title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か 12/11 21:05",
+      "discovery_title": "11 タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か 12/11 21:05",
       "published_at": "2026-12-11T21:05:38+09:00",
       "publication_day": "2026-12-11",
       "updated_at": "2026-12-11T21:05:49+09:00",
@@ -27159,7 +27244,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-13T06:01:52+09:00",
+      "collected_at": "2026-12-13T12:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:03:08+09:00"
     }
