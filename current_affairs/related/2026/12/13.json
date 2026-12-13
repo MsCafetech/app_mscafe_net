@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-13",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261213-001",
@@ -199,6 +199,31 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3667091"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261213-010",
+      "related": [
+        {
+          "id": "20261213-010-R01",
+          "relation_type": "question",
+          "title": "伊賀（いが）と甲賀（こうか）はどこにある？",
+          "description": "伊賀市は三重県の北西部にあり、甲賀市は滋賀県（しがけん）の南部にあります。地図で見ると、甲賀市は伊賀市の北にあり、二つの市は県の境をはさんでとなり合っています。",
+          "relationship": "忍術書（にんじゅつしょ）が三重大学に寄贈（きぞう）されたニュースをきっかけに、三重県と滋賀県の県境に注目します。",
+          "keywords": [
+            "伊賀市",
+            "甲賀市",
+            "三重県",
+            "滋賀県",
+            "県境"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDB1F5LVDBOXIE002M.html"
             }
           ]
         }
