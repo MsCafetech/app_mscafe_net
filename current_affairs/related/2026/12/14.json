@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -148,6 +148,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDG4668VDGUQIP03SM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-008",
+      "related": [
+        {
+          "id": "20261214-008-R01",
+          "relation_type": "question",
+          "title": "サンプルリターン：宇宙（うちゅう）の物を地球で調べる",
+          "description": "月などの天体で砂や石を集め、地球に持ち帰る探査（たんさ）方法を「サンプルリターン」といいます。地球の実験室では、探査機（たんさき）に積みにくい大きな装置（そうち）を使って、砂つぶにごくわずかにふくまれる成分まで調べられます。持ち帰った砂や石の一部を取っておけば、将来、新しい装置で調べ直すこともできます。",
+          "relationship": "小惑星（しょうわくせい）ベンヌから持ち帰った砂を調べたニュースを手がかりに、地球の実験室で調べる利点を学べます。",
+          "keywords": [
+            "サンプルリターン",
+            "宇宙探査（うちゅうたんさ）",
+            "実験室"
+          ],
+          "sources": [
+            {
+              "name": "下野新聞（47NEWS）",
+              "url": "https://www.47news.jp/15374716.html"
             }
           ]
         }
