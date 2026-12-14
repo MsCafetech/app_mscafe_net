@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -20,6 +20,30 @@
             "税の負担"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-002",
+      "related": [
+        {
+          "id": "20261214-002-R01",
+          "relation_type": "question",
+          "title": "電波を集めるパラボラアンテナ",
+          "description": "パラボラアンテナには、おわんのような形をした反射面があります。遠くからほぼ平行に届く電波におわんの正面を向けると、電波は反射して一か所に集まります。そこに受信部を置くことで、遠くから届く弱い電波を受け取りやすくなります。",
+          "relationship": "水星探査機（すいせいたんさき）「みお」からの電波が受信されたニュースをきっかけに、遠くから届く電波を集める仕組みを学びます。",
+          "keywords": [
+            "パラボラアンテナ",
+            "電波",
+            "反射",
+            "受信"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15377894.html"
+            }
+          ]
         }
       ]
     }
