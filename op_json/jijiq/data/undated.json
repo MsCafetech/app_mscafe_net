@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 710,
+  "count": 713,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -12599,6 +12599,36 @@
       "first_collected_at": "2026-11-27T15:37:45+09:00"
     },
     {
+      "id": "8fb8ec4e2ede80a9d22933f4e9c0fb53b3b3d8d3a7371fa769472fe163a60821",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "「消防力の整備指針に関する検討会（第2回）」の開催について",
+      "discovery_title": "「消防力の整備指針に関する検討会（第２回）」の開催について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/pressrelease/info/items/20261214_shoukyuu.pdf",
+      "discovered_url": "https://www.fdma.go.jp/pressrelease/info/items/20261214_shoukyuu.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T18:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T18:01:57+09:00"
+    },
+    {
       "id": "8fd04405746ea09a9057e27edbccfcb010b110e785721440c283a5d4e8df2fc3",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -14727,6 +14757,36 @@
       "collected_at": "2026-12-11T12:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T12:01:52+09:00"
+    },
+    {
+      "id": "aa8bb028624da68823cc5cc9c0be9db96adbbba85261a26e337a38ba14835977",
+      "source_id": "cas",
+      "publisher_id": "cas",
+      "source_name": "内閣官房",
+      "role": "discovery",
+      "category": "government",
+      "title": "「防災・減災のための国土強靱化ワークショップ（第２回、川崎）」を開催します。（PDF／754KB）",
+      "discovery_title": "「防災・減災のための国土強靱化ワークショップ（第２回、川崎）」を開催します。（PDF／754KB）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/pdf/bousai_gensai_ws_20261210.pdf",
+      "discovered_url": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/pdf/bousai_gensai_ws_20261210.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T18:01:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T18:01:37+09:00"
     },
     {
       "id": "aaf16dc20def4671d655f556c3a0e2a9a74b29bc297a6d37e69de96fd5f06244",
@@ -17501,12 +17561,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-13T18:01:35+09:00",
+      "collected_at": "2026-12-14T18:02:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T18:01:35+09:00"
     },
@@ -17887,6 +17947,35 @@
       "collected_at": "2026-11-29T12:35:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:06+09:00"
+    },
+    {
+      "id": "d8c2a2ee362a27ac8d2da163e51edda55a5734f38d300375667a2a31a3b4244d",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "罵声や暴力におびえ、命を絶つ生徒たち　部活動で何が起きているのか 動画：朝日新聞",
+      "discovery_title": "罵声や暴力におびえ、命を絶つ生徒たち　部活動で何が起きているのか",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD70GT2VD7UTQP00QM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVD70GT2VD7UTQP00QM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T18:04:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T18:04:29+09:00"
     },
     {
       "id": "d972d0d6b9560476756bf713a30614fc1d90e493c7c788d78dd7f83a401dedc7",
