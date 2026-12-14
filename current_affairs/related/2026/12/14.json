@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -85,6 +85,24 @@
               "url": "https://www.asahi.com/articles/ASVD70GT2VD7UTQP00QM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-005",
+      "related": [
+        {
+          "id": "20261214-005-R01",
+          "relation_type": "answer",
+          "title": "水道の水が家庭に届くまで",
+          "description": "川や湖など、水道に使う水を取り入れるもとを水源といいます。水源から取り入れた水は、浄水場（じょうすいじょう）で、にごりを取りのぞき、消毒（しょうどく）して、飲める水にします。こうしてきれいになった水は、水道管を通って家庭に届きます。",
+          "relationship": "世界銀行が資金を貸す事業の例に、水道を整える事業があります。そこから、水道の水が家庭に届く仕組みを学びます。",
+          "keywords": [
+            "水源",
+            "浄水場",
+            "水道管"
+          ],
+          "sources": []
         }
       ]
     }
