@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -195,6 +195,31 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261214de91512"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-010",
+      "related": [
+        {
+          "id": "20261214-010-R01",
+          "relation_type": "answer",
+          "title": "なぜ石炭と鉄鋼（てっこう）を共同で管理したのか",
+          "description": "第二次世界大戦の後、フランスや西ドイツなど6か国は、石炭と鉄鋼を共同で管理するしくみを作りました。石炭は工場を動かす燃料になり、鉄鋼は機械や兵器の材料になります。戦争にも使われる資源をいっしょに管理することで、国どうしが再び戦うのを防ぐねらいがありました。",
+          "relationship": "EUがロシアへの対応を共同で決めたニュースをきっかけに、今のEUにつながる戦後の協力を学びます。",
+          "keywords": [
+            "石炭",
+            "鉄鋼",
+            "共同管理",
+            "第二次世界大戦",
+            "EU"
+          ],
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15379033.html"
             }
           ]
         }
