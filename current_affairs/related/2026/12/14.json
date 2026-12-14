@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -125,6 +125,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15379004.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-007",
+      "related": [
+        {
+          "id": "20261214-007-R01",
+          "relation_type": "question",
+          "title": "韓国の非常戒厳（ひじょうかいげん）とは",
+          "description": "韓国の非常戒厳は、戦争などで社会の安全や秩序（ちつじょ）をいつもの仕組みでは守ることが難しいときに備えた制度です。この制度のもとでは、軍が、ふだんは警察（けいさつ）が行うような、社会の安全や秩序を守る仕事を担うことがあります。",
+          "relationship": "元問題のニュースでは、韓国で非常戒厳をめぐる裁判の判決が確定しました。制度を知ると、その裁判の背景が分かります。",
+          "keywords": [
+            "韓国",
+            "非常戒厳",
+            "軍"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDG4668VDGUQIP03SM.html"
             }
           ]
         }
