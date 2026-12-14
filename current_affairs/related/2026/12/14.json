@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -62,6 +62,29 @@
             "病原体"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-004",
+      "related": [
+        {
+          "id": "20261214-004-R01",
+          "relation_type": "question",
+          "title": "学校で体罰（たいばつ）が禁止されている理由",
+          "description": "子どもの体を守るため、学校では体罰が禁止されています。たとえば、先生が注意を聞かなかった子どもを罰（ばつ）としてたたくことは、指導のためであっても体罰にあたります。言葉だけで子どもを傷つける行為（こうい）は体罰とは区別されますが、それも問題のある指導です。",
+          "relationship": "運動部での問題のある指導をきっかけに、学校で禁止されている体罰と、言葉で子どもを傷つける指導の違（ちが）いを学びます。",
+          "keywords": [
+            "体罰",
+            "学校",
+            "指導"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD70GT2VD7UTQP00QM.html"
+            }
+          ]
         }
       ]
     }
