@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -171,6 +171,30 @@
             {
               "name": "下野新聞（47NEWS）",
               "url": "https://www.47news.jp/15374716.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-009",
+      "related": [
+        {
+          "id": "20261214-009-R01",
+          "relation_type": "question",
+          "title": "ペルシャ湾（ぺるしゃわん）とイラン・クウェートの位置",
+          "description": "ペルシャ湾は西アジアにあります。地図で見ると、イランは湾の北東側にあり、クウェートは湾の北西のはしにあります。",
+          "relationship": "ニュースに登場するイランとクウェートは、どちらもペルシャ湾に面しています。",
+          "keywords": [
+            "ペルシャ湾",
+            "イラン",
+            "クウェート",
+            "西アジア"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91512"
             }
           ]
         }
