@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -44,6 +44,24 @@
               "url": "https://www.47news.jp/15377894.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-003",
+      "related": [
+        {
+          "id": "20261214-003-R01",
+          "relation_type": "question",
+          "title": "ワクチンと免疫（めんえき）の記憶（きおく）",
+          "description": "免疫とは、病原体などから体を守る仕組みです。ワクチンを受けると、免疫を受け持つ細胞（さいぼう）の一部が、病原体の目じるしを覚えます。あとでその病原体が体に入ると、免疫は初めて出会ったときよりすばやく反応できます。こうして、病気にかかりにくくなったり、かかっても重くなりにくくなったりします。",
+          "relationship": "おたふくかぜのワクチンをきっかけに、ワクチンが体を病気から守る仕組みを学ぶ。",
+          "keywords": [
+            "ワクチン",
+            "免疫",
+            "病原体"
+          ],
+          "sources": []
         }
       ]
     }
