@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 713,
+  "count": 715,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -2523,6 +2523,37 @@
       "first_collected_at": "2026-11-27T15:38:00+09:00"
     },
     {
+      "id": "1a6f7eb047097569858bf4cabaa7829c722ac1d85f11e06c43102bcb41c43de3",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "日産、次期スカイラインを公開",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409677979112",
+      "discovered_url": "https://www.nikkei.com/video/6409677979112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-15T00:03:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-15T00:03:20+09:00"
+    },
+    {
       "id": "1a7650786e688668cc1ed6a8fbecb5878b7c8bcba6fbab4e0ec9c02c3fc584cb",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -3013,6 +3044,35 @@
       "collected_at": "2026-11-29T12:33:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:22+09:00"
+    },
+    {
+      "id": "21086d6b7d469b078e40253367838c7454ef239d01b3c7981208b834d3c12df5",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「今年の漢字」は「嵐」に決定　京都の清水寺で発表　全国から公募 動画：朝日新聞",
+      "discovery_title": "「今年の漢字」は「嵐」に決定　京都の清水寺で発表　全国から公募",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDC358HVDCPLZB00VM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDC358HVDCPLZB00VM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-15T00:04:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-15T00:04:37+09:00"
     },
     {
       "id": "214c61b520e04411d9eeca1052aab136f5fce8f55baa65dc3df3c388c04b0ffe",
@@ -17949,35 +18009,6 @@
       "first_collected_at": "2026-11-27T15:38:06+09:00"
     },
     {
-      "id": "d8c2a2ee362a27ac8d2da163e51edda55a5734f38d300375667a2a31a3b4244d",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "罵声や暴力におびえ、命を絶つ生徒たち　部活動で何が起きているのか 動画：朝日新聞",
-      "discovery_title": "罵声や暴力におびえ、命を絶つ生徒たち　部活動で何が起きているのか",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVD70GT2VD7UTQP00QM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVD70GT2VD7UTQP00QM.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-14T18:04:29+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-14T18:04:29+09:00"
-    },
-    {
       "id": "d972d0d6b9560476756bf713a30614fc1d90e493c7c788d78dd7f83a401dedc7",
       "source_id": "aist",
       "publisher_id": "aist",
@@ -19228,6 +19259,35 @@
       "collected_at": "2026-11-29T12:32:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:16+09:00"
+    },
+    {
+      "id": "eacf5003b0f8101f86bdec597668fd83e2cfccced392fc2e0f2379c097d5a035",
+      "source_id": "ap_yahoo",
+      "publisher_id": "ap",
+      "source_name": "AP通信（Yahoo!ニュース配信）",
+      "role": "discovery",
+      "category": "news",
+      "title": "3 ホリエモン、経営者が絶対にやめた方がいいこととは？「俺は2005年からやってないよ」 スポニチアネックス 12/14(月) 19:50",
+      "discovery_title": "3 ホリエモン、経営者が絶対にやめた方がいいこととは？「俺は2005年からやってないよ」 スポニチアネックス 12/14(月) 19:50",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://news.yahoo.co.jp/articles/853336febfc6a5c3a4684da23ce41cec8d8987e4",
+      "discovered_url": "https://news.yahoo.co.jp/articles/853336febfc6a5c3a4684da23ce41cec8d8987e4",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-15T00:03:06+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-15T00:03:06+09:00"
     },
     {
       "id": "eb3262f1ec463873c112cdba49f1faa3f208228e1aaa1ad017ad97b37f86eda6",

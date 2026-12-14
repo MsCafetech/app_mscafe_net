@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "count": 971,
+  "count": 966,
   "articles": [
     {
       "id": "00004129a1f577a508e0dd4e141a9e5720e8c44e467dd20d8c0ec1701068dada",
@@ -2183,34 +2183,6 @@
       "collected_at": "2026-12-12T00:02:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:40+09:00"
-    },
-    {
-      "id": "16cae7477445e2b6ff098b33f0a1c052f936391a72c5507ede048e5954d988c3",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "古川大臣記者会見（令和8年12月11日）｜デジタル庁",
-      "discovery_title": "古川大臣記者会見（令和8年12月11日）動画を掲載しました",
-      "published_at": "2026-12-11T13:34:06+09:00",
-      "publication_day": "2026-12-11",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/speech/minister-261211-01",
-      "discovered_url": "https://www.digital.go.jp/speech/minister-261211-01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-12T00:02:51+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-12T00:02:51+09:00"
     },
     {
       "id": "16d55ad117e6ae9ff430f70b2d19f92f4476efcc15a384954e5dfa3e88c59953",
@@ -8993,32 +8965,6 @@
       "first_collected_at": "2026-12-12T00:02:49+09:00"
     },
     {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-11T13:00:48+09:00",
-      "publication_day": "2026-12-11",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-12T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
-    },
-    {
       "id": "4f89563cb75761970ce99fa7740490faefab974e0633c4bdc88017bdcda8dde1",
       "source_id": "fnn",
       "publisher_id": "fnn",
@@ -11149,35 +11095,6 @@
       "collected_at": "2026-12-12T00:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:00+09:00"
-    },
-    {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "企画競争：防災分野のデータ流通促進に関する調査研究を掲載しました",
-      "published_at": "2026-12-11",
-      "publication_day": "2026-12-11",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-12T00:02:45+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
     },
     {
       "id": "6542cfeba85d0c068b7cd1bd91d352e888ba91662af3c417e9089536699b4fb9",
@@ -13677,34 +13594,6 @@
       "first_collected_at": "2026-12-12T00:03:01+09:00"
     },
     {
-      "id": "8155b38fe7f123a6d1484680adefb594fd220489e70764cdcb76727c56633ff5",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "マンション地下にデータセンター　住民が室温・水温上昇を業者に訴え",
-      "discovery_title": "14時間前 マンション地下にデータセンター　住民が室温・水温上昇を業者に訴え",
-      "published_at": "2026-12-11T21:02:12+09:00",
-      "publication_day": "2026-12-11",
-      "updated_at": "2026-12-12T08:56:08+09:00",
-      "url": "https://www.asahi.com/articles/ASVDC3FX8VDCOXIE02XM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDC3FX8VDCOXIE02XM.html?iref=comtop_BreakingNews_list",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-12T12:03:40+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-12T00:04:39+09:00"
-    },
-    {
       "id": "816aeeb7bd1f1f8c5cd368c7f3d9b1649b077dd8f96165c49f2d9972eb586941",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -15747,34 +15636,6 @@
       "collected_at": "2026-12-12T00:03:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:03:27+09:00"
-    },
-    {
-      "id": "974f337a48b868db263936f7b761cceec58c60134919a5874b833a95e4f10dc5",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【情報まとめ】「国王からメダルを直接いただき非常に感激」ノーベル化学賞・硤合憲三さんが授賞式に出席　「Soai（そあい）反応」と呼ばれる不斉自己触媒反応を発見＜画像多数＞",
-      "discovery_title": "【情報まとめ】「国王からメダルを直接いただき非常に感激」ノーベル化学賞・硤合憲三さんが授賞式に出席　「Soai（そあい）反応」と呼ばれる不斉自己触媒反応を発見＜画像多数＞ 2026 年 12 月 11 日 06:00",
-      "published_at": "2026-12-11T06:00:00+09:00",
-      "publication_day": "2026-12-11",
-      "updated_at": "2026-12-11T19:00:47+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/900201362.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_international/articles/900201362.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-12T00:04:11+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-08T00:03:24+09:00"
     },
     {
       "id": "97df9b59f9130382f8ed6075ec1395f7a902b2e222a859ab89f1e3331e9ca0a2",
