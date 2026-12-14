@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 709,
+  "count": 710,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -11924,6 +11924,37 @@
       "collected_at": "2026-11-29T12:32:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:47+09:00"
+    },
+    {
+      "id": "8522a1d74ae159bffb047e4ae5cfffa482c9856b9ce33a4f7f09b40c5ee322c4",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談を現地速報解説 - 日本経済新聞",
+      "discovery_title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談を16日現地速報解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261211002",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00001_U6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-14T12:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-14T12:01:58+09:00"
     },
     {
       "id": "85950d6da31cfd32feaea391f9fb9995cf4661dcfb979c6f1c62246a43ade89b",
