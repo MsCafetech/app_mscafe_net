@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -103,6 +103,30 @@
             "水道管"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261214-006",
+      "related": [
+        {
+          "id": "20261214-006-R01",
+          "relation_type": "question",
+          "title": "ウクライナとロシアの位置",
+          "description": "ウクライナはヨーロッパの東部にあります。ロシアはヨーロッパの東部からアジアの北部にかけて広がる国です。国際（こくさい）的に認（みと）められている国境では、ウクライナは北東から東にかけてロシアと陸続きです。",
+          "relationship": "ニュースに出てくるロシアとウクライナが、地図上でどのような位置関係にあるかを学びます。",
+          "keywords": [
+            "ウクライナ",
+            "ロシア",
+            "東ヨーロッパ",
+            "国境"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15379004.html"
+            }
+          ]
         }
       ]
     }
