@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -146,6 +146,29 @@
             {
               "name": "Yahoo!ニュース（AP通信）",
               "url": "https://news.yahoo.co.jp/articles/5ec6ec5c9f3756ab326a8c0bb25868357a1fec93"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261215-007",
+      "related": [
+        {
+          "id": "20261215-007-R01",
+          "relation_type": "question",
+          "title": "国際社会で使われる制裁（せいさい）",
+          "description": "国際社会では、問題とみなした行動をやめるよう相手に求めるため、取り引きなどを制限することがあります。こうした手段を制裁といいます。その一つが資産凍結（しさんとうけつ）です。たとえば、対象となった人や組織（そしき）は、凍結された銀行口座のお金を引き出したり、別の口座に移したりできなくなります。",
+          "relationship": "イギリス政府は、ロシアの治安機関の一部の組織に制裁を科したと発表しました。この発表をきっかけに、制裁の目的と仕組みを学べます。",
+          "keywords": [
+            "国際社会",
+            "制裁",
+            "資産凍結"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91562"
             }
           ]
         }
