@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -169,6 +169,29 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261215de91562"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261215-008",
+      "related": [
+        {
+          "id": "20261215-008-R01",
+          "relation_type": "question",
+          "title": "断層（だんそう）のずれで地震（じしん）が起こるしくみ",
+          "description": "断層とは、両側の岩盤が互いにずれ動いた割れ目のことです。断層の両側の岩に力がかかり続けると、岩は少しずつ変形します。岩が断層にそって急にずれると、たまっていたエネルギーの一部が地震波となって周りに伝わります。この波が地表に届くと、地面がゆれます。",
+          "relationship": "中国の甘粛省（かんしゅくしょう）で起きた地震をきっかけに、地下で生まれた波が地面をゆらすしくみを学びます。",
+          "keywords": [
+            "断層",
+            "地震波",
+            "地面のゆれ"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1172212"
             }
           ]
         }
