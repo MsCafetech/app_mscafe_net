@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -212,6 +212,30 @@
             "労働条件"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261215-010",
+      "related": [
+        {
+          "id": "20261215-010-R01",
+          "relation_type": "question",
+          "title": "生ハムはなぜ塩を使って作るのか",
+          "description": "生ハムは、ぶた肉を塩漬け（しおづけ）にするなどして作る加工食品です。肉に塩がしみこむと、肉をくさらせる細菌（さいきん）が水分を利用しにくくなります。そのため、細菌が増えにくくなり、肉を保存しやすくなります。",
+          "relationship": "日本とイタリアが輸入再開の条件に合意した品物は、イタリア産の生ハムです。",
+          "keywords": [
+            "生ハム",
+            "塩漬け",
+            "加工食品",
+            "食品の保存"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDH1PKPVDHUTFK006M.html"
+            }
+          ]
         }
       ]
     }
