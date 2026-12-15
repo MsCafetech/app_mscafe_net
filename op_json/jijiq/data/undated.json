@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 718,
+  "count": 719,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -7439,6 +7439,35 @@
       "collected_at": "2026-11-29T12:31:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:38+09:00"
+    },
+    {
+      "id": "500cff9eab1bcacc06e49ebac3e7ec40f49fa1143d96c53af65da54ace9d7f21",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "9時間前 日本製紙が旭川で新聞用紙を代替生産　熊本地震の被災で4年半ぶり",
+      "discovery_title": "9時間前 日本製紙が旭川で新聞用紙を代替生産　熊本地震の被災で4年半ぶり",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDH3K1KVDHULFA015M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDH3K1KVDHULFA015M.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-16T06:02:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T06:02:20+09:00"
     },
     {
       "id": "5011c9f057f84e17fa5dc21a4d0f0bf774540e3c9f8204f30946b1ff27e85342",
