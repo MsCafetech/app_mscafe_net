@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "language": "ja",
   "question_count": 10,
-  "related_count": 11,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -55,6 +55,25 @@
             "国勢調査",
             "人口",
             "国籍"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91527"
+            }
+          ]
+        },
+        {
+          "id": "20261215-002-R02",
+          "relation_type": "question",
+          "title": "市町村の人口密度を比べる",
+          "description": "人口密度は、1平方キロメートルあたりに平均で何人住んでいるかを表します。人口を、平方キロメートルで表した面積で割って求めます。人口が同じなら、面積が小さい市町村のほうが人口密度は高くなります。",
+          "relationship": "ニュースは、前年より人口が増えた市区町村に注目しています。人口の増え方ではなく、面積あたりの人口を比べるときに使うのが人口密度です。",
+          "keywords": [
+            "人口密度",
+            "人口",
+            "面積",
+            "平方キロメートル"
           ],
           "sources": [
             {
