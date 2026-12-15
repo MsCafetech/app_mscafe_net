@@ -3,7 +3,7 @@
   "date": "2026-12-14",
   "language": "ja",
   "question_count": 10,
-  "related_count": 42,
+  "related_count": 43,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -332,6 +332,24 @@
             "心の健康",
             "心と体",
             "ストレス"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD70GT2VD7UTQP00QM.html"
+            }
+          ]
+        },
+        {
+          "id": "20261214-004-R05",
+          "relation_type": "question",
+          "title": "学校の運動部と体育の授業の違い",
+          "description": "高校の体育は、部活動に入っているかどうかに関係なく、生徒が受ける授業です。一方、運動部は授業とは別の活動で、希望する生徒が参加します。",
+          "relationship": "問題のある指導が報じられた高校の運動部について、体育の授業と比べて参加のしかたを学びます。",
+          "keywords": [
+            "体育",
+            "運動部",
+            "部活動"
           ],
           "sources": [
             {
