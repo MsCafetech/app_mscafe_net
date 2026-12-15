@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 717,
+  "count": 718,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -12428,6 +12428,37 @@
       "first_collected_at": "2026-11-27T15:35:02+09:00"
     },
     {
+      "id": "8bc5d05b605262675d1ddb70f7b43438a81e6208cc2afdfec7c66d2d1f204dec",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "ChatGPT新機能　「声の指示」でメールや動画編集",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409713243112",
+      "discovered_url": "https://www.nikkei.com/video/6409713243112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T00:02:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T00:02:58+09:00"
+    },
+    {
       "id": "8c275e3a095f0d5c8c3ca3f4bb38015c8bdf37f5bb3464bf263b296021d8ec0d",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -12679,12 +12710,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T18:01:57+09:00",
+      "collected_at": "2026-12-16T00:02:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-14T18:01:57+09:00"
     },
@@ -14839,12 +14870,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T18:01:37+09:00",
+      "collected_at": "2026-12-16T00:01:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-14T18:01:37+09:00"
     },
