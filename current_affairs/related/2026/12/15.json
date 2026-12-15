@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "language": "ja",
   "question_count": 10,
-  "related_count": 15,
+  "related_count": 16,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -228,6 +228,25 @@
           "sources": [
             {
               "name": "Yahoo!ニュース（AP通信）",
+              "url": "https://news.yahoo.co.jp/articles/5ec6ec5c9f3756ab326a8c0bb25868357a1fec93"
+            }
+          ]
+        },
+        {
+          "id": "20261215-006-R02",
+          "relation_type": "question",
+          "title": "調査委員会と裁判所の役割のちがい",
+          "description": "イスラエルの政府は、2023年10月7日のハマスの襲撃（しゅうげき）をめぐる対応にどんな問題があったかを調べるため、国家調査委員会を設けることを決めました。一方、裁判所は、たとえば「お金を返す約束があったか」で争いが起きたとき、証拠（しょうこ）を調べ、法律に基づいてお金を返す義務があるかを判断します。どちらも事実を調べますが、この委員会は対応の問題点を明らかにするために、裁判所は法律に基づく判断を下すために調べます。",
+          "relationship": "対応の問題点を調べる委員会を入り口に、裁判所がなぜ事実を調べるのかを学びます。",
+          "keywords": [
+            "国家調査委員会",
+            "裁判所",
+            "証拠",
+            "法律"
+          ],
+          "sources": [
+            {
+              "name": "AP通信（Yahoo!ニュース配信）",
               "url": "https://news.yahoo.co.jp/articles/5ec6ec5c9f3756ab326a8c0bb25868357a1fec93"
             }
           ]
