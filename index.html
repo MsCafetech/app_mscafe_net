@@ -18,6 +18,17 @@
 <body>
 <noscript>このサイトの表示にはJavaScriptが必要です。 / This site requires JavaScript.</noscript>
 <div id="app"></div>
+<aside class="ad-slot wrap" aria-label="広告 / Advertisement">
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-format="autorelaxed"
+     data-ad-client="ca-pub-7306127770048632"
+     data-ad-slot="5034824813"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</aside>
+<div id="app-foot"></div>
 <script>
 window.addEventListener('error', function (e) {
   var a = document.getElementById('app');
@@ -29,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 582,152 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 582,602 バイト）。</pre>';
   }
 });
 </script>
@@ -47,7 +58,7 @@ let LANG = firstLang();
 const L = (ja, en) => (LANG === 'en' ? en : ja);
 let DEMO_I = -1;
 let AC = null, RO = null;
-const ANCHORS = '#app header, #app section, #app h2, #app h4, #app .card, #app .steps li, #app .dl > div, #app .demo, #app .pn-top, #app footer';
+const ANCHORS = '#app header, #app section, #app h2, #app h4, #app .card, #app .steps li, #app .dl > div, #app .demo, #app .pn-top, #app-foot footer';
 const boot = (keep = {}) => {
 AC && AC.abort(); AC = new AbortController();
 const SIG = { signal: AC.signal };
@@ -548,6 +559,8 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .admin h3{font:900 24px/1.3 var(--f-mono);letter-spacing:.04em}
 .admin p{color:var(--muted);max-width:34em}
 .admin .small{font-size:14px;margin-top:6px}
+.ad-slot{padding-block:8px 32px}
+.ad-slot:has(ins:empty){padding:0}
 .foot{background:var(--deep);color:var(--on-deep-muted);font-size:13px;padding-block:30px}
 .foot .wrap{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
 .foot a{color:var(--on-deep);text-decoration:none}
@@ -3172,8 +3185,8 @@ const render = () => {
       ${langSw('')}</div>
     <div class="accs legal">${LEGAL.map(legalItem).join('')}</div>
   </section>
-</main>
-<footer class="foot"><div class="wrap">
+</main>`;
+  $('#app-foot').innerHTML = `<footer class="foot"><div class="wrap">
   <nav class="foot-links" aria-label="${L('ポリシーとお問い合わせ', 'Policies and contact')}">${LEGAL.map(d => `<a href="#${d.id}">${L(d.title, d.en.title)}</a>`).join('')}${L('<a href="#privacy-en" lang="en">Privacy Policy</a><a href="#terms-en" lang="en">Terms of Use</a>', '<a href="#privacy-ja" lang="ja">プライバシーポリシー（日本語）</a><a href="#terms-ja" lang="ja">利用規約（日本語）</a>')}</nav>
   <span>\u00A9 ${SITE.year} ${SITE.name}${SITE.tld} / ${SITE.admin}</span><a href="#top">${L('ページの先頭へ', 'Back to top')}</a></div></footer>`;
 };
