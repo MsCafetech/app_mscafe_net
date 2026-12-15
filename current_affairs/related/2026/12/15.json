@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -24,6 +24,29 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3667500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261215-002",
+      "related": [
+        {
+          "id": "20261215-002-R01",
+          "relation_type": "question",
+          "title": "国勢調査ではだれを数える？",
+          "description": "国勢調査では、国籍（こくせき）にかかわらず、日本にふだん住んでいる人を調べます。たとえば、日本にふだん住んでいる外国人は、外国の外交使節団の構成員や外国軍隊の軍人とその家族など、一部の例外を除いて国勢調査の対象ですが、外国から日本に短い旅行に来ただけの人は対象になりません。",
+          "relationship": "ニュースでは、日本人住民と外国人住民を合わせて地域の人口を見ています。国勢調査でも、日本にふだん住む人を国籍で分けへだてずに数えます。",
+          "keywords": [
+            "国勢調査",
+            "人口",
+            "国籍"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91527"
             }
           ]
         }
