@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -47,6 +47,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261214de91527"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261215-003",
+      "related": [
+        {
+          "id": "20261215-003-R01",
+          "relation_type": "question",
+          "title": "刑事裁判（けいじさいばん）での検察官の役割",
+          "description": "検察官は、集めた証拠（しょうこ）などをもとに、事件を起訴（きそ）するかどうかを決めます。起訴とは、裁判所に事件の裁判を求めることです。起訴した事件の裁判では、検察官が、起訴された人が罪を犯したと考える根拠（こんきょ）として証拠を示します。有罪かどうかを判断するのは、検察官ではなく裁判所です。",
+          "relationship": "ニュースでは、男性が検察の取り調べで容疑を否定しました。この記事では、取り調べの場面から、裁判での検察官の役割に目を向けます。",
+          "keywords": [
+            "検察官",
+            "起訴",
+            "証拠",
+            "刑事裁判"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de92148"
             }
           ]
         }
