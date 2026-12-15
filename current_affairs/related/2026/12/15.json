@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-15",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -71,6 +71,31 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261215de92148"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261215-004",
+      "related": [
+        {
+          "id": "20261215-004-R01",
+          "relation_type": "question",
+          "title": "ジブチとバブ・エル・マンデブ海峡（バブ・エル・マンデブかいきょう）",
+          "description": "ジブチはアフリカ大陸の東部にあり、バブ・エル・マンデブ海峡に面しています。海峡とは、陸と陸の間にあるせまい海のことです。地図では、この海峡のアフリカ側にジブチ、アラビア半島側にイエメンがあります。海峡の北西には紅海（こうかい）、南東にはアデン湾（アデンわん）が広がっています。二つの海を行き来する船は、この海峡を通ります。",
+          "relationship": "日本政府が港の整備を計画しているジブチを地図で見つけ、その近くにある船の通り道を確かめます。",
+          "keywords": [
+            "ジブチ",
+            "バブ・エル・マンデブ海峡",
+            "紅海",
+            "アデン湾",
+            "イエメン"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15382864.html"
             }
           ]
         }
