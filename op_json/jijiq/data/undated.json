@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 715,
+  "count": 716,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1126,7 +1126,7 @@
       "role": "discovery",
       "category": "news",
       "title": "第3次世界大戦の足音?　秋田コメンテーターがリトアニア図上演習参加 - 日本経済新聞",
-      "discovery_title": "第3次世界大戦の足音？　秋田コメンテーターがリトアニア図上演習参加　16日生配信",
+      "discovery_title": "第3次世界大戦の足音？　秋田コメンテーターがリトアニア図上演習参加　あす午後6時生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -1145,7 +1145,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-11T06:02:09+09:00",
+      "collected_at": "2026-12-15T12:02:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:39+09:00"
     },
@@ -11320,7 +11320,7 @@
       "role": "discovery",
       "category": "news",
       "title": "あの会社、本当に強い？ 数値で読み解く企業価値 - 日本経済新聞",
-      "discovery_title": "あの会社、本当に強い？ 数値で読み解く企業価値　あす午後6時から生配信",
+      "discovery_title": "あの会社、本当に強い？ 数値で読み解く企業価値　午後6時から生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -11339,7 +11339,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T06:02:17+09:00",
+      "collected_at": "2026-12-15T12:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:57+09:00"
     },
@@ -11993,7 +11993,7 @@
       "role": "discovery",
       "category": "news",
       "title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談を現地速報解説 - 日本経済新聞",
-      "discovery_title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談を16日現地速報解説",
+      "discovery_title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談をあす正午速報解説",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -12007,12 +12007,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-14T12:01:58+09:00",
+      "collected_at": "2026-12-15T12:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-14T12:01:58+09:00"
     },
@@ -18852,6 +18852,35 @@
       "collected_at": "2026-11-29T12:30:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:14+09:00"
+    },
+    {
+      "id": "e5c3fe6b39363f39a4a8c2828f97ca00824dc6c67bb30705de53461e801738e7",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "トランプ氏のゴルフリゾートでG20　晩餐会は私邸　公私混同と批判",
+      "discovery_title": "トランプ氏のゴルフリゾートでG20　晩餐会は私邸　公私混同と批判",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDG0QR4VDGUHBI00JM.html?iref=comtop_ThemeLeftS_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDG0QR4VDGUHBI00JM.html?iref=comtop_ThemeLeftS_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-15T12:04:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-15T12:04:30+09:00"
     },
     {
       "id": "e6519788920217d4f7ab3d049cbc024273f008a98c8bcc6a658c7bc703af1b49",
