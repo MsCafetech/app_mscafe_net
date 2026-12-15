@@ -3,7 +3,7 @@
   "date": "2026-12-14",
   "language": "ja",
   "question_count": 10,
-  "related_count": 40,
+  "related_count": 41,
   "questions": [
     {
       "question_id": "20261214-001",
@@ -79,6 +79,25 @@
             "所得税",
             "買い物",
             "給料"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/politics/21678fcfb63341da9ec8bdff9ab5bdfe"
+            }
+          ]
+        },
+        {
+          "id": "20261214-001-R05",
+          "relation_type": "question",
+          "title": "選挙（せんきょ）で選ぶ参議院議員",
+          "description": "参議院議員は、選挙で投票できる人たちの投票で選ばれます。選ばれた議員は国民の代表として、国会で法律の案について話し合い、採決（さいけつ）に参加します。採決とは、案に賛成（さんせい）か反対かを確かめ、案を通すかどうかを決めることです。",
+          "relationship": "税の決まりを変える案を参議院が可決したニュースを手がかりに、国民が投票で代表を選び、政治に関わる仕組みを学びます。",
+          "keywords": [
+            "参議院議員",
+            "選挙",
+            "国民の代表",
+            "採決"
           ],
           "sources": [
             {
