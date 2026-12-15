@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 716,
+  "count": 717,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -19057,6 +19057,37 @@
       "collected_at": "2026-11-29T12:30:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:43+09:00"
+    },
+    {
+      "id": "e8b7b2235297a364bc5f1cc231fb06e1ce0dd6f521c7b770e06554be6705f30c",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)",
+      "discovery_title": "消費生活用製品の重大製品事故:リチウム電池内蔵充電器で火災等(12月15日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048506/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048506/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-15T18:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-15T18:01:47+09:00"
     },
     {
       "id": "e8d3d47827b779ed5b6072a35c0bd70c7457aee61da4f8aaac367acd1eb6e939",
