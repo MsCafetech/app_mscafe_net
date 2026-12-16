@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 719,
+  "count": 721,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -2148,6 +2148,36 @@
       "first_collected_at": "2026-11-27T15:39:16+09:00"
     },
     {
+      "id": "139f377f33ab34ad6be63053e5fcc6f99825f35a84930bcbbb3bb35e80f1d6a1",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "【速報】日本製紙、八代工場の300人超に異動提示 11時27分",
+      "discovery_title": "【速報】日本製紙、八代工場の300人超に異動提示 11時27分",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.47news.jp/15386221.html",
+      "discovered_url": "https://www.47news.jp/15386221.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-16T12:01:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T12:01:33+09:00"
+    },
+    {
       "id": "14b3a64ff9753352a9799d0e753b2cf3010da12ec989d4f6b7510c8f2b548a55",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -2348,6 +2378,37 @@
       "collected_at": "2026-11-29T12:34:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:39+09:00"
+    },
+    {
+      "id": "17cc8cff2bfc01740a4ca50f6051c23eb401f81523fa415943547e6557acaa70",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "2027年、激動の中国経済を読む - 日本経済新聞",
+      "discovery_title": "2027年、激動の中国経済を読む　23日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261215002",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00001_W6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T12:02:05+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T12:02:05+09:00"
     },
     {
       "id": "17de60f35381c5d82057ca8d18f8acc04b0788f230a2dc53d7762dad7b649208",

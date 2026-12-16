@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "count": 816,
+  "count": 817,
   "articles": [
     {
       "id": "003b16e6e1c87e94a4478420e29ebca380c32da7c915406289c9bed3f827eed3",
@@ -65,7 +65,7 @@
       "role": "discovery",
       "category": "news",
       "title": "GMO系「お名前.com レンタルサーバー」全サーバ停止　サイト表示できず……不正アクセスの可能性",
-      "discovery_title": "9 GMO系「お名前.com レンタルサーバー」全サーバ停止　サイト表示できず……不正アクセスの可能性",
+      "discovery_title": "10 GMO系「お名前.com レンタルサーバー」全サーバ停止　サイト表示できず……不正アクセスの可能性",
       "published_at": "2026-12-14T12:13:17+09:00",
       "publication_day": "2026-12-14",
       "updated_at": "2026-12-14T12:13:17+09:00",
@@ -81,7 +81,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T06:01:38+09:00",
+      "collected_at": "2026-12-16T12:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T00:02:04+09:00"
     },
@@ -4396,7 +4396,7 @@
       "publication_day": "2026-12-14",
       "updated_at": "2026-12-14T21:55:04+09:00",
       "url": "https://www.asahi.com/articles/ASVDC1BVXVDCUTIL025M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDC1BVXVDCUTIL025M.html?iref=comtop_Rensai2_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDC1BVXVDCUTIL025M.html?iref=comtop_Rensai1_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4404,10 +4404,11 @@
       "body_method": null,
       "date_method": "structured_metadata",
       "quality_flags": [
+        "possible_paywall",
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-15T00:05:03+09:00",
+      "collected_at": "2026-12-16T12:05:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T00:05:03+09:00"
     },
@@ -6914,7 +6915,7 @@
       "role": "discovery",
       "category": "news",
       "title": "今年の漢字 は「嵐」―1年の世相を1文字で : 26年半の活動に終止符、千葉豪雨など災害多発",
-      "discovery_title": "今年の漢字 は「嵐」―1年の世相を1文字で : 26年半の活動に終止符、千葉豪雨など災害多発 2026年の世相を表す「今年の漢字」は「嵐」。国民的アイドルグループ「嵐」の活動終了に加え、記録的な豪雨や台風、値上げラッシュなど、社会を揺るがす出来事が相次いだ嵐のような1年も残りわずか。来年は平穏な年になりますように！ CULTURE  |  2026. 12. 14  |  ニッポンドットコム編集部",
+      "discovery_title": "今年の漢字 は「嵐」―1年の世相を1文字で : 26年半の活動に終止符、千葉豪雨など災害多発 CULTURE  |  2026. 12. 14  |  ニッポンドットコム編集部",
       "published_at": "2026-12-14T15:58:00+09:00",
       "publication_day": "2026-12-14",
       "updated_at": "2026-12-14T16:45:05+09:00",
@@ -6930,7 +6931,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-15T00:01:15+09:00",
+      "collected_at": "2026-12-16T12:01:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T00:01:15+09:00"
     },
@@ -12183,7 +12184,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
-      "discovery_title": "7 ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
+      "discovery_title": "8 ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
       "published_at": "2026-12-14T13:31:00+09:00",
       "publication_day": "2026-12-14",
       "updated_at": "2026-12-14T13:31:00+09:00",
@@ -12199,7 +12200,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T06:01:36+09:00",
+      "collected_at": "2026-12-16T12:01:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T00:02:00+09:00"
     },
@@ -14318,6 +14319,35 @@
       "first_collected_at": "2026-12-15T00:01:33+09:00"
     },
     {
+      "id": "9f1e961107019c6cc96f515cdba580cb36baf6bad90cc05f5cbcb86b9a8ab864",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "物価高、消費冷え込みに懸念　ＡＩ特需変調？―広がる不透明感・日銀短観",
+      "discovery_title": "物価高、消費冷え込みに懸念　ＡＩ特需変調？―広がる不透明感・日銀短観 2026年12月14日",
+      "published_at": "2026-12-14T19:42:00+09:00",
+      "publication_day": "2026-12-14",
+      "updated_at": "2026-12-14T19:48:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121401136&g=cyr",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2026121401136&g=cyr",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T12:01:20+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T12:01:20+09:00"
+    },
+    {
       "id": "9f91c44c80a5386bc529d44c4549ea42430d3dfe96257be5b577b262e1029c07",
       "source_id": "tbs",
       "publisher_id": "tbs",
@@ -15524,6 +15554,35 @@
       "first_collected_at": "2026-12-15T00:01:37+09:00"
     },
     {
+      "id": "ad957145e2e6868e8efe9d52f7f459ad1237e7b5897ec155fed8f398e986d965",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "消費減税、僅差の成立　高市首相悲願、「小出し」戦略は不発―物価抑制効果、政権を左右",
+      "discovery_title": "消費減税、僅差の成立　高市首相悲願、「小出し」戦略は不発―物価抑制効果、政権を左右 2026年12月14日",
+      "published_at": "2026-12-14T19:52:00+09:00",
+      "publication_day": "2026-12-14",
+      "updated_at": "2026-12-14T20:00:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2026121401142&g=cyr",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2026121401142&g=cyr",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T12:01:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T12:01:18+09:00"
+    },
+    {
       "id": "ade5e49c9bc242bdb493b329e1ba4959c0eb1c929d93f0175a78b95b3a982516",
       "source_id": "kantei",
       "publisher_id": "kantei",
@@ -16116,37 +16175,6 @@
       "collected_at": "2026-12-15T00:01:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T00:01:16+09:00"
-    },
-    {
-      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
-      "source_id": "mof",
-      "publisher_id": "mof",
-      "source_name": "財務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "国債 国債金利情報(令和8年12月14日)(CSV:2KB)",
-      "discovery_title": "国債 国債金利情報(令和8年12月14日)(CSV:2KB)",
-      "published_at": "2026-12-14",
-      "publication_day": "2026-12-14",
-      "updated_at": null,
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-15T12:01:53+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:59:35+09:00"
     },
     {
       "id": "b4416efcbf3f07e2c6aad123d7be1e64f3f1857deceee61ab716e8af752bbd34",
@@ -19772,7 +19800,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「税」のカタチ：「客足遠のく」400円均一デカ盛り居酒屋　店主憂える消費減税 - 毎日新聞",
-      "discovery_title": "10 「客足遠のく」400円均一デカ盛り居酒屋　店主憂える消費減税 12/14 14:10 現場ルポ",
+      "discovery_title": "7 「客足遠のく」400円均一デカ盛り居酒屋　店主憂える消費減税 12/14 14:10 現場ルポ",
       "published_at": "2026-12-14T14:10:32+09:00",
       "publication_day": "2026-12-14",
       "updated_at": "2026-12-15T16:45:16+09:00",
@@ -19788,7 +19816,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T06:01:46+09:00",
+      "collected_at": "2026-12-16T12:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T00:01:51+09:00"
     },
@@ -22343,7 +22371,7 @@
       "role": "discovery",
       "category": "news",
       "title": "元TOKIO山口達也さん 酩酊状態でバイク事故…初めて叫んだ「助けてください」講演「アルコール依存症と共に生きる」参加者に伝えたこと【第4回／全5回】",
-      "discovery_title": "5 元TOKIO山口達也さん 酩酊状態でバイク事故…初めて叫んだ「助けてください」講演「…",
+      "discovery_title": "1 元TOKIO山口達也さん 酩酊状態でバイク事故…初めて叫んだ「助けてください」講演「…",
       "published_at": "2026-12-14T21:07:00+09:00",
       "publication_day": "2026-12-14",
       "updated_at": "2026-12-15T19:24:00+09:00",
@@ -22359,7 +22387,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T06:01:46+09:00",
+      "collected_at": "2026-12-16T12:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T06:01:42+09:00"
     },
