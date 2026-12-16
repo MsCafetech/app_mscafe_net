@@ -3,7 +3,7 @@
   "date": "2026-12-16",
   "language": "ja",
   "question_count": 10,
-  "related_count": 13,
+  "related_count": 14,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -204,6 +204,24 @@
             "地震"
           ],
           "sources": []
+        },
+        {
+          "id": "20261216-006-R02",
+          "relation_type": "question",
+          "title": "地震（じしん）の被害想定（ひがいそうてい）と予知のちがい",
+          "description": "被害想定では、地震の大きさや起きる時刻などの条件を決めて、その場合にどれくらいの被害（ひがい）が出るかを見積もります。条件が変わると、見積もりも変わることがあります。地震がいつ起きるかを前もって示す「予知」とは別のものです。",
+          "relationship": "東京都が公表した死者数は、地震が起きた場合の見積もりです。",
+          "keywords": [
+            "地震",
+            "被害想定",
+            "予知"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_society/articles/000555703.html"
+            }
+          ]
         }
       ]
     },
