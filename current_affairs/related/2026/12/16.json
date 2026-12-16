@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -51,6 +51,33 @@
             {
               "name": "AP通信（Yahoo!ニュース配信）",
               "url": "https://news.yahoo.co.jp/articles/012dfc24df6c01b268412362e7eb873b81519604"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-003",
+      "related": [
+        {
+          "id": "20261216-003-R01",
+          "relation_type": "question",
+          "title": "城の石垣（いしがき）は何を支えたのか",
+          "description": "城を建てるときには、坂の途中に石を積み、その内側に土を入れて、上を平らにすることがありました。石垣が土を横から押（お）さえるので、土がくずれにくくなります。こうして保たれた平らな場所に、建物を建てることができました。",
+          "relationship": "安土城跡（あづちじょうあと）で石材が見つかったことをきっかけに、城の石垣が平らな土地を保つ仕組みを学びます。",
+          "keywords": [
+            "石垣",
+            "城",
+            "土地"
+          ],
+          "sources": [
+            {
+              "name": "長崎市",
+              "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/27277.pdf"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDJ1VNLVDJPTJB00CM.html"
             }
           ]
         }
