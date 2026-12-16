@@ -3,8 +3,8 @@
   "date": "2026-07-10",
   "language": "ja",
   "question_count": 6,
-  "related_count": 2,
-  "image_count": 8,
+  "related_count": 3,
+  "image_count": 9,
   "questions": [
     {
       "question_id": "20260710-001",
@@ -118,7 +118,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20260710-004-R01",
+          "images": [
+            {
+              "id": "20260710-004-R01-I01",
+              "type": "illustration",
+              "title": "山の低い場所の広葉樹と高い場所の針葉樹",
+              "caption": "山の低い場所に紅葉した広葉樹、高い場所に緑の針葉樹が生える様子を描いたAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/07/20260710-004-R01-ab6547fcbf92b8266d4f.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/07/20260710-004-R01-ab6547fcbf92b8266d4f.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20260710-005",
