@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -128,6 +128,24 @@
               "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-006",
+      "related": [
+        {
+          "id": "20261216-006-R01",
+          "relation_type": "question",
+          "title": "震度（しんど）とマグニチュードの違い",
+          "description": "マグニチュードは、地震（じしん）そのものの大きさを表します。震度は、ある場所でのゆれの強さを表します。同じ地震でも、観測する場所によって震度が異なることがあります。",
+          "relationship": "首都直下地震の被害（ひがい）を考えるときは、地震そのものの大きさと、東京のそれぞれの場所でのゆれの強さを分けて考えます。",
+          "keywords": [
+            "震度",
+            "マグニチュード",
+            "地震"
+          ],
+          "sources": []
         }
       ]
     }
