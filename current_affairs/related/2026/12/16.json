@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -146,6 +146,29 @@
             "地震"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-007",
+      "related": [
+        {
+          "id": "20261216-007-R01",
+          "relation_type": "question",
+          "title": "人の活動で運ばれる外来生物",
+          "description": "外来生物とは、人の活動によって、もともとすんでいた地域の外へ運ばれた生き物です。国境をこえなくても、日本のある地域から、その生き物がもともといなかった別の地域に運ばれれば、運ばれた先では外来生物です。たとえば、荷物を入れる木箱に虫がまぎれこみ、人が気づかないうちに荷物といっしょに運ばれることがあります。",
+          "relationship": "日本でヒアリが見つかったニュースをきっかけに、生き物が人の活動でもともとのすみかの外へ移動することを学びます。",
+          "keywords": [
+            "外来生物",
+            "人の活動",
+            "荷物"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/534244"
+            }
+          ]
         }
       ]
     }
