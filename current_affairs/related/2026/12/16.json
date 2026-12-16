@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -167,6 +167,32 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/534244"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-008",
+      "related": [
+        {
+          "id": "20261216-008-R01",
+          "relation_type": "question",
+          "title": "日本海と東シナ海で見る日本と周りの国々",
+          "description": "日本海は、日本列島と朝鮮半島（ちょうせんはんとう）やロシアの東部との間にあります。朝鮮半島の北部にあるのが北朝鮮（きたちょうせん）です。日本海より南にある東シナ海は、九州の西、中国の東に広がっています。",
+          "relationship": "国の守り方を見直すニュースに出てきた中国、ロシア、北朝鮮が、日本から見てどこにあるかを、二つの海を目印に確かめます。",
+          "keywords": [
+            "日本海",
+            "東シナ海",
+            "朝鮮半島",
+            "中国",
+            "ロシア",
+            "北朝鮮"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15388165.html"
             }
           ]
         }
