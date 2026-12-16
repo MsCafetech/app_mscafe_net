@@ -3,8 +3,8 @@
   "date": "2026-10-02",
   "language": "ja",
   "question_count": 4,
-  "related_count": 2,
-  "image_count": 6,
+  "related_count": 3,
+  "image_count": 7,
   "questions": [
     {
       "question_id": "20261002-001",
@@ -79,7 +79,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261002-002-R01",
+          "images": [
+            {
+              "id": "20261002-002-R01-I01",
+              "type": "diagram",
+              "title": "西之島と新しい陸地のつながり",
+              "caption": "イメージ図（実物とは異なります）：2013年に西之島の南に現れた新しい陸地が、2014年に元の島とつながった様子を示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/10/20261002-002-R01-e7f013af144a95fe53a3.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/10/20261002-002-R01-e7f013af144a95fe53a3.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261002-003",
