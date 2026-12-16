@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-08-22",
   "language": "ja",
-  "question_count": 1,
+  "question_count": 2,
   "related_count": 0,
-  "image_count": 1,
+  "image_count": 2,
   "questions": [
     {
       "question_id": "20260822-002",
@@ -21,6 +21,25 @@
           "license": "CC BY-SA 3.0",
           "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
           "usage_notes": "撮影者・出典ページ・ライセンスへのリンクを表示。変更があれば明記し、提供者の推奨を示唆しない。 加工画像を配布する場合は同一または互換ライセンスを適用。 元画像は複数写真の合成。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20260822-001",
+      "images": [
+        {
+          "id": "20260822-001-I01",
+          "type": "illustration",
+          "title": "畑での農作業",
+          "caption": "畑の苗に手を伸ばす人を描いた、AI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/08/20260822-001-6c42e3ad26402b455906.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/08/20260822-001-6c42e3ad26402b455906.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
       "related": []
