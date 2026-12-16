@@ -3,8 +3,8 @@
   "date": "2026-12-16",
   "language": "ja",
   "question_count": 10,
-  "related_count": 6,
-  "image_count": 16,
+  "related_count": 7,
+  "image_count": 17,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -251,7 +251,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261216-007-R01",
+          "images": [
+            {
+              "id": "20261216-007-R01-I01",
+              "type": "diagram",
+              "title": "木箱にまぎれて運ばれる虫",
+              "caption": "木箱に入り込んだ虫が、人に運ばれ、別の場所で箱から出る様子を示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261216-007-R01-56c7b66e0efde3635d3f.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261216-007-R01-56c7b66e0efde3635d3f.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261216-008",
