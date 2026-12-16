@@ -3,8 +3,8 @@
   "date": "2026-09-25",
   "language": "ja",
   "question_count": 8,
-  "related_count": 0,
-  "image_count": 8,
+  "related_count": 1,
+  "image_count": 9,
   "questions": [
     {
       "question_id": "20260925-001",
@@ -23,7 +23,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20260925-001-R01",
+          "images": [
+            {
+              "id": "20260925-001-R01-I01",
+              "type": "illustration",
+              "title": "水辺で見つけた生き物を大人に知らせる",
+              "caption": "水辺で小さな生き物を見つけた子どもが、持ち帰らずに大人に知らせる様子を描いたAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/09/20260925-001-R01-0e768b5e255f4ee2bad1.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/09/20260925-001-R01-0e768b5e255f4ee2bad1.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20260925-002",
