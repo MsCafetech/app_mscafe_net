@@ -3,8 +3,8 @@
   "date": "2026-09-30",
   "language": "ja",
   "question_count": 6,
-  "related_count": 3,
-  "image_count": 9,
+  "related_count": 4,
+  "image_count": 10,
   "questions": [
     {
       "question_id": "20260930-001",
@@ -137,7 +137,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20260930-004-R01",
+          "images": [
+            {
+              "id": "20260930-004-R01-I01",
+              "type": "diagram",
+              "title": "車内カメラと運転者の目の動き",
+              "caption": "イメージ図（実物とは異なります）：車内カメラが運転者の顔をとらえる様子と、まばたきや視線の変化を示したAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/09/20260930-004-R01-358b6ab23c02310dd64b.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/09/20260930-004-R01-358b6ab23c02310dd64b.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20260930-005",
