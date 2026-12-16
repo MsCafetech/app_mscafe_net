@@ -3,8 +3,8 @@
   "date": "2026-10-02",
   "language": "ja",
   "question_count": 4,
-  "related_count": 4,
-  "image_count": 8,
+  "related_count": 5,
+  "image_count": 9,
   "questions": [
     {
       "question_id": "20261002-001",
@@ -135,7 +135,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261002-003-R01",
+          "images": [
+            {
+              "id": "20261002-003-R01-I01",
+              "type": "illustration",
+              "title": "ナスとナスビ",
+              "caption": "同じ野菜の二つの呼び方「ナス」と「ナスビ」を示す、AI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/10/20261002-003-R01-6718b6a8b34adb4ec69d.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/10/20261002-003-R01-6718b6a8b34adb4ec69d.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261002-004",
