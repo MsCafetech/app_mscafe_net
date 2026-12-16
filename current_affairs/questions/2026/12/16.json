@@ -245,7 +245,37 @@
         }
       ],
       "id": "20261216-008"
+    },
+    {
+      "news_date": "2026-12-16",
+      "category": "international",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "G20閉幕（へいまく）、AIの国際ルールに意見の違（ちが）い",
+      "news_summary": "G20サミットが閉幕した。人工知能（AI）の安全を守るために国際的なルールをどこまで設けるかをめぐり、アメリカと多くの国の首脳の意見が分かれた。",
+      "question": "G20サミットでは、人工知能（AI）の安全を守るための国際ルールをめぐり、国によって意見が分かれました。\n\nG20に参加する国のうち、G7には入っていない国はどこですか。",
+      "choices": [
+        "中国",
+        "日本",
+        "ドイツ",
+        "カナダ"
+      ],
+      "correct_index": 0,
+      "explanation": "中国はG20に参加していますが、G7には入っていません。日本、ドイツ、カナダはどちらにも参加しています。G20では、G7の国々だけでなく、中国なども加わり、AIの安全対策のような国境をこえる課題を話し合います。",
+      "keywords": [
+        "G20サミット",
+        "人工知能",
+        "AIの安全対策",
+        "国際ルール"
+      ],
+      "sources": [
+        {
+          "name": "テレ朝news",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/900206819.html"
+        }
+      ],
+      "id": "20261216-009"
     }
   ],
-  "question_count": 8
+  "question_count": 9
 }
