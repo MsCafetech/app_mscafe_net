@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 721,
+  "count": 728,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1125,8 +1125,8 @@
       "source_name": "日本経済新聞",
       "role": "discovery",
       "category": "news",
-      "title": "第3次世界大戦の足音?　秋田コメンテーターがリトアニア図上演習参加 - 日本経済新聞",
-      "discovery_title": "第3次世界大戦の足音？　秋田コメンテーターがリトアニア図上演習参加　あす午後6時生配信",
+      "title": "第3次世界大戦の足音?　秋田コメンテーターがリトアニア図上演習参加　配信中 - 日本経済新聞",
+      "discovery_title": "【LIVE】第3次世界大戦の足音？　秋田コメンテーターがリトアニア図上演習参加",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -1140,12 +1140,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
+        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown",
-        "body_extraction_deferred"
+        "publication_date_unknown"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-15T12:02:25+09:00",
+      "collected_at": "2026-12-16T18:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:02:39+09:00"
     },
@@ -4431,6 +4431,37 @@
       "collected_at": "2026-11-29T12:35:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:41:14+09:00"
+    },
+    {
+      "id": "2f53b22f51d274d455dca9b727d3082c22aa58f01e21ae973f7311d1bff65406",
+      "source_id": "aist",
+      "publisher_id": "aist",
+      "source_name": "産業技術総合研究所",
+      "role": "discovery",
+      "category": "science",
+      "title": "ニュース",
+      "discovery_title": "令和8年度産業標準化事業表彰を受賞",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.aist.go.jp/aist_j/news/prz20261015",
+      "discovered_url": "https://www.aist.go.jp/aist_j/news/prz20261015",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T18:02:03+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:02:03+09:00"
     },
     {
       "id": "2f923b7ee7424e1f6e54b2b712d7821585cac9d1733d6123c795eeebcdb4c1f1",
@@ -7858,6 +7889,37 @@
       "first_collected_at": "2026-11-27T15:34:51+09:00"
     },
     {
+      "id": "556b02764581ffc00e52e2b4de7b24a16f1e58bf4ec48e2b73cdd54171fdfaf3",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "大学改革シンポジウム　大学のグローバル化を考える - 日本経済新聞",
+      "discovery_title": "大学改革シンポジウム「大学のグローバル化を考える」　1月29日に日経ホールで開催",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261111001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00008_Q6A131C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T18:02:10+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:02:10+09:00"
+    },
+    {
       "id": "55c952e32c776c7fb2e74ddfd9ab69f7a80f1a7bf240f0e8633388e0096883b0",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -10484,6 +10546,36 @@
       "collected_at": "2026-11-29T12:30:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:10+09:00"
+    },
+    {
+      "id": "735d4ba3a95bb3a0c29f84b40eb7ba0f9825958c67d1c56408da36fd5721eff5",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "【速報】米中首脳会談で日本について協議と新華社 13時18分 共同通信",
+      "discovery_title": "【速報】米中首脳会談で日本について協議と新華社 13時18分 共同通信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.47news.jp/15386785.html",
+      "discovered_url": "https://www.47news.jp/15386785.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-16T18:04:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:04:34+09:00"
     },
     {
       "id": "737c170aac7d8194ec921730e656b54426d0e73306b2bba4f7442113109091c1",
@@ -15693,7 +15785,7 @@
       "role": "discovery",
       "category": "news",
       "title": "マッスルマネー！インフレに勝つ資産の「筋力」アップ大作戦 - 日本経済新聞",
-      "discovery_title": "インフレに勝つ資産の「筋力」アップ作戦　17日生配信",
+      "discovery_title": "インフレに勝つ資産の「筋力」アップ作戦　あす午後7時生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -15707,12 +15799,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-12T00:02:28+09:00",
+      "collected_at": "2026-12-16T18:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:28+09:00"
     },
@@ -15949,6 +16041,35 @@
       "collected_at": "2026-11-29T12:37:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:31+09:00"
+    },
+    {
+      "id": "b9e41e20b8e7560f9cbe34568b9661717793a86edb992039d39c82a493b22f37",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「頑張ったら幸せになれるとか、ウソ」　スラムで抱いたリスペクト",
+      "discovery_title": "「頑張ったら幸せになれるとか、ウソ」　スラムで抱いたリスペクト",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVD32JZYVD3UHMC00QM.html?iref=comtop_Topic_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD32JZYVD3UHMC00QM.html?iref=comtop_Topic_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-16T18:04:35+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:04:35+09:00"
     },
     {
       "id": "ba3bbefcf0fdf897f8a4bb7bfd0332a514ebe8e76f9a249455d4c577d557130e",
@@ -17752,6 +17873,37 @@
       "first_collected_at": "2026-12-13T18:01:35+09:00"
     },
     {
+      "id": "d469619732b1f00628bc620b038ec9611fb0582b36a5a279e9c3744ca55267eb",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "愛知で「皮ごと食べられる」バナナ栽培、地域ブランド目指し企業と連携（LBS）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409413303112",
+      "discovered_url": "https://www.nikkei.com/video/6409413303112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T18:02:44+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:02:44+09:00"
+    },
+    {
       "id": "d516198a9930d1c7b207ba1ed63535f4413ebfdd0f86104c194000f57e0781be",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -19201,12 +19353,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-15T18:01:47+09:00",
+      "collected_at": "2026-12-16T18:01:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-15T18:01:47+09:00"
     },
@@ -19266,6 +19418,37 @@
       "collected_at": "2026-11-29T12:28:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:20+09:00"
+    },
+    {
+      "id": "e9cc71cbc838d31337b9ff18099cfd51cc91564af6cca7ba9b841136066ba9b3",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について",
+      "discovery_title": "電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048305/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048305/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T18:01:51+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:01:51+09:00"
     },
     {
       "id": "e9d021ef1f659af2f976499deb1211f32ebeb51c3207ac7464668bd9eef2ad6e",
@@ -19353,6 +19536,35 @@
       "collected_at": "2026-11-29T12:34:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:57+09:00"
+    },
+    {
+      "id": "ea79967bad7a32050b21be3c37aa785b5ea0288a233cd4fb7640d45a9f3e9ba7",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "高市首相、習近平国家主席と1分半の立ち話　G20会場で連日の接触 動画：朝日新聞",
+      "discovery_title": "高市首相、習近平国家主席と1分半の立ち話　G20会場で連日の接触",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDH5SYFVDHUTFK01MM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDH5SYFVDHUTFK01MM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-16T18:04:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-16T18:04:38+09:00"
     },
     {
       "id": "ea86bf8f801a16ad3ff51351f8f761d53124ea251d444463691aaa30d4e10db2",
