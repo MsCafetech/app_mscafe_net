@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 729,
+  "count": 730,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -12206,7 +12206,7 @@
       "role": "discovery",
       "category": "news",
       "title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談を現地速報解説 - 日本経済新聞",
-      "discovery_title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談をあす正午速報解説",
+      "discovery_title": "米中、建前の融和と水面下の攻防　今年4度目首脳会談を現地映像解説",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -12225,7 +12225,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-15T12:02:16+09:00",
+      "collected_at": "2026-12-17T06:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-14T12:01:58+09:00"
     },
@@ -20502,6 +20502,35 @@
       "collected_at": "2026-12-11T06:02:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T06:02:40+09:00"
+    },
+    {
+      "id": "f35baf0ec39ea96e6e948387af38ef6c2cfa7353593102f0c504e8ecd4b4fb41",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "8時間前 宗教法人の不正利用、判断基準示す　令状なしで情報提供　文化庁指針",
+      "discovery_title": "8時間前 宗教法人の不正利用、判断基準示す　令状なしで情報提供　文化庁指針",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDJ3S8KVDJUCVL04QM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ3S8KVDJUCVL04QM.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-17T06:02:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T06:02:34+09:00"
     },
     {
       "id": "f49dbdcdf6f225a46e806bfdecd3ee07f63f77cd7df78d0b9dcf3bddc9043bdf",
