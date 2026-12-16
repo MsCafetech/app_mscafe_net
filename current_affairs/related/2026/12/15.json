@@ -3,7 +3,7 @@
   "date": "2026-12-15",
   "language": "ja",
   "question_count": 10,
-  "related_count": 35,
+  "related_count": 36,
   "questions": [
     {
       "question_id": "20261215-001",
@@ -640,6 +640,24 @@
             "イタリア半島",
             "地中海",
             "ヨーロッパ"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDH1PKPVDHUTFK006M.html"
+            }
+          ]
+        },
+        {
+          "id": "20261215-010-R04",
+          "relation_type": "question",
+          "title": "食料自給率が表すもの",
+          "description": "食料自給率は、国内で使われる食料のうち、国内の生産でまかなわれる分がどれくらいあるかを示す割合です。",
+          "relationship": "日本とイタリアは、生ハムの輸入を再開するための条件に合意しました。外国から食料を取り入れるニュースをきっかけに、国内で作った食料がどれだけ使われているかを割合で考えます。",
+          "keywords": [
+            "食料自給率",
+            "国内生産",
+            "食料の輸入"
           ],
           "sources": [
             {
