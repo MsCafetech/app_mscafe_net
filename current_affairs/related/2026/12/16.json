@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -102,6 +102,30 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3667558"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-005",
+      "related": [
+        {
+          "id": "20261216-005-R01",
+          "relation_type": "question",
+          "title": "G20首脳（しゅのう）会議では何を話し合う？",
+          "description": "G20首脳会議は、参加する国や地域の代表が集まり、世界の経済について話し合う場です。国どうしの貿易をどう進めるかや、世界の景気が悪くなったときにどう協力するかなどを話し合います。首脳宣言は、会議で共有した考えや、これから取り組む方針をまとめ、世界に伝える文書です。",
+          "relationship": "元のニュースで、重要鉱物（じゅうようこうぶつ）の輸出を必要以上に制限しないよう各国に求めた文書が、G20の首脳宣言です。",
+          "keywords": [
+            "G20",
+            "首脳会議",
+            "首脳宣言",
+            "世界経済"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176"
             }
           ]
         }
