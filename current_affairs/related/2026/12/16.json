@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -25,6 +25,32 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/535232"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-002",
+      "related": [
+        {
+          "id": "20261216-002-R01",
+          "relation_type": "question",
+          "title": "ホルムズ海峡（ホルムズかいきょう）の位置",
+          "description": "海峡とは、陸地の間にある、二つの海を結ぶせまい水路です。ホルムズ海峡は、西のペルシャ湾（ペルシャわん）と東のオマーン湾（オマーンわん）を結びます。海峡の北側はイラン、南側はアラビア半島の先にあるオマーンの領土です。",
+          "relationship": "船が足止めされた場所を地図で見ると、ペルシャ湾から外の海へ向かう船が通る出入り口にあたります。",
+          "keywords": [
+            "ホルムズ海峡",
+            "ペルシャ湾",
+            "オマーン湾",
+            "イラン",
+            "アラビア半島",
+            "オマーン"
+          ],
+          "sources": [
+            {
+              "name": "AP通信（Yahoo!ニュース配信）",
+              "url": "https://news.yahoo.co.jp/articles/012dfc24df6c01b268412362e7eb873b81519604"
             }
           ]
         }
