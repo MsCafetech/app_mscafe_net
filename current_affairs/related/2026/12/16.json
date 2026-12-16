@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -78,6 +78,30 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDJ1VNLVDJPTJB00CM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-004",
+      "related": [
+        {
+          "id": "20261216-004-R01",
+          "relation_type": "question",
+          "title": "子どもの権利条約と教育を受ける権利",
+          "description": "子どもの権利条約は、すべての子どもに教育を受ける権利があると定めています。この条約では、小学校にあたる初等教育を、すべての子どもが受けられるようにすることを国に求めています。そのために、初等教育を義務とし、授業料を取らずに受けられるようにすることを定めています。",
+          "relationship": "ウクライナの学校教育についての国連報告を入り口に、教育を受けることがすべての子どもの権利だと学びます。",
+          "keywords": [
+            "子どもの権利条約",
+            "教育を受ける権利",
+            "初等教育",
+            "義務教育"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667558"
             }
           ]
         }
