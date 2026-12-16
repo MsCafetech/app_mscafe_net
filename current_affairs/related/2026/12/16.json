@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -216,6 +216,29 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/900206819.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-010",
+      "related": [
+        {
+          "id": "20261216-010-R01",
+          "relation_type": "question",
+          "title": "半導体チップは何をするのか",
+          "description": "スマートフォンには、計算や判断をして情報を処理（しょり）する半導体チップが入っています。たとえば、画面のボタンにふれると、チップはどこにふれたかを表す情報を受け取り、アプリの指示にそって、次に何を表示するかを決めるための処理をします。",
+          "relationship": "アメリカと中国の取引で話題になった半導体を手がかりに、スマートフォンの中でチップが果たす役割を学びます。",
+          "keywords": [
+            "半導体チップ",
+            "スマートフォン",
+            "情報処理"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000555648.html"
             }
           ]
         }
