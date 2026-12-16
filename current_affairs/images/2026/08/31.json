@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-08-31",
   "language": "ja",
-  "question_count": 1,
+  "question_count": 2,
   "related_count": 0,
-  "image_count": 1,
+  "image_count": 2,
   "questions": [
     {
       "question_id": "20260831-001",
@@ -17,6 +17,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/08/20260831-001-837a87ca68c4c3305d4a.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/08/20260831-001-837a87ca68c4c3305d4a.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20260831-002",
+      "images": [
+        {
+          "id": "20260831-002-I01",
+          "type": "illustration",
+          "title": "円卓を囲む会合",
+          "caption": "イメージ図（実物とは異なります）：円卓を囲む参加者を記号で表したAI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/08/20260831-002-3a25c9886812deed730f.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/08/20260831-002-3a25c9886812deed730f.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
