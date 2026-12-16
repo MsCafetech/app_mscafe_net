@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -193,6 +193,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15388165.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261216-009",
+      "related": [
+        {
+          "id": "20261216-009-R01",
+          "relation_type": "question",
+          "title": "G20はなぜ生まれたのか",
+          "description": "1997年、タイで通貨（つうか）の値打ちが急に下がり、経済（けいざい）の混乱（こんらん）がアジアのほかの国々にも広がりました。これをアジア通貨危機（アジアつうかきき）といいます。こうした混乱を背景に、世界経済を安定させるため、G7の国々だけでなく、より多くの国や地域（ちいき）が話し合う場として、1999年にG20が発足しました。最初に集まったのは、各国の財務大臣（ざいむだいじん）や中央銀行の代表です。",
+          "relationship": "元問題では人工知能（じんこうちのう）の安全が話題でしたが、G20ができたときの目的は、世界経済の安定について話し合うことでした。",
+          "keywords": [
+            "G20",
+            "アジア通貨危機",
+            "世界経済"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/900206819.html"
             }
           ]
         }
