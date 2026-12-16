@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "count": 943,
+  "count": 940,
   "articles": [
     {
       "id": "004f9a7661b4516d1297bd9fbf84b660689bbac7ae841ed271a65a7ea4b760e7",
@@ -3008,7 +3008,7 @@
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-11T18:20:51+09:00",
       "url": "https://www.asahi.com/articles/ASVDC2WDSVDCUCVL02BM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDC2WDSVDCUCVL02BM.html?iref=comtop_IgoShougi_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDC2WDSVDCUCVL02BM.html?iref=comtop_IgoShougi_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3016,10 +3016,11 @@
       "body_method": null,
       "date_method": "structured_metadata",
       "quality_flags": [
+        "possible_paywall",
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T00:03:06+09:00",
+      "collected_at": "2026-12-17T00:03:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:03:06+09:00"
     },
@@ -5018,7 +5019,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高市政権に抗議デモ　新たなスタイル模索の「近畿ペンライト勢」 - 毎日新聞",
-      "discovery_title": "高市政権に抗議デモ　新たなスタイル模索の「近畿ペンライト勢」 12/15 10:45",
+      "discovery_title": "8 高市政権に抗議デモ　新たなスタイル模索の「近畿ペンライト勢」 12/15 10:45",
       "published_at": "2026-12-15T10:45:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T10:45:15+09:00",
@@ -5034,7 +5035,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:32+09:00",
+      "collected_at": "2026-12-17T00:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:12+09:00"
     },
@@ -5150,6 +5151,36 @@
       "collected_at": "2026-12-16T00:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:10+09:00"
+    },
+    {
+      "id": "3639adad0428424cac4a7b67d8f2a03cde4de5aad258b8eddf161c2a80039f9a",
+      "source_id": "kantei",
+      "publisher_id": "kantei",
+      "source_name": "首相官邸",
+      "role": "discovery",
+      "category": "government",
+      "title": "Ｇ２０マイアミ・サミット-２日目- | 総理の一日 | 首相官邸",
+      "discovery_title": "Ｇ２０マイアミ・サミット-２日目- 令和8年12月15日",
+      "published_at": "2026-12-15",
+      "publication_day": "2026-12-15",
+      "updated_at": null,
+      "url": "https://www.kantei.go.jp/jp/105/actions/202612/15summit.html",
+      "discovered_url": "https://www.kantei.go.jp/jp/105/actions/202612/15summit.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "visible_date_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T00:01:54+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T00:01:54+09:00"
     },
     {
       "id": "3646f7556b212445025f797268e729c76d8cf99860cc709056f52d405d644318",
@@ -5683,7 +5714,7 @@
       "role": "discovery",
       "category": "news",
       "title": "自閉症の弟のために女子中学生の姉が作った“仮想お風呂リモコン”　感動した本家メーカーからプレゼント",
-      "discovery_title": "自閉症の弟のために女子中学生の姉が作った“仮想お風呂リモコン”　感動した本家メーカーからプレゼント 22時間前",
+      "discovery_title": "自閉症の弟のために女子中学生の姉が作った“仮想お風呂リモコン”　感動した本家メーカーからプレゼント 2026/12/15",
       "published_at": "2026-12-15T19:15:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-16T13:08:00+09:00",
@@ -5699,7 +5730,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:33+09:00",
+      "collected_at": "2026-12-17T00:01:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T12:01:32+09:00"
     },
@@ -7632,32 +7663,6 @@
       "collected_at": "2026-12-16T00:04:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:04:28+09:00"
-    },
-    {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-15T19:53:04+09:00",
-      "publication_day": "2026-12-15",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-16T00:01:26+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
     },
     {
       "id": "4f221b52708379c232773017fd48323785e7e53b9a17fdca617be871a9fea27d",
@@ -9661,7 +9666,7 @@
       "role": "discovery",
       "category": "news",
       "title": "横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀喜監督との初対面で心境に変化も",
-      "discovery_title": "3 横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀…",
+      "discovery_title": "5 横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀…",
       "published_at": "2026-12-15T23:33:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T23:59:00+09:00",
@@ -9677,7 +9682,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:39+09:00",
+      "collected_at": "2026-12-17T00:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:37+09:00"
     },
@@ -10522,34 +10527,6 @@
       "collected_at": "2026-12-16T00:02:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:35+09:00"
-    },
-    {
-      "id": "6a117fa6dc4c1d5f919ebe7b05821ce850d357585d640fa62cffaf96ba48eb64",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "古川大臣記者会見（令和8年12月15日）｜デジタル庁",
-      "discovery_title": "古川大臣記者会見（令和8年12月15日）動画を掲載しました",
-      "published_at": "2026-12-15T10:21:18+09:00",
-      "publication_day": "2026-12-15",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/speech/minister-261215-01",
-      "discovered_url": "https://www.digital.go.jp/speech/minister-261215-01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-16T00:02:36+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-16T00:02:36+09:00"
     },
     {
       "id": "6a5e9e245eed545783642e791155843ffadd2115740a52998a7df6034a943f3e",
@@ -14495,36 +14472,6 @@
       "first_collected_at": "2026-12-16T00:02:20+09:00"
     },
     {
-      "id": "95ea57ad3248808b837b86c563a6e8d96fb35093ec7aac531ef6645ef4040f01",
-      "source_id": "tbs",
-      "publisher_id": "tbs",
-      "source_name": "TBS NEWS DIG",
-      "role": "discovery",
-      "category": "news",
-      "title": "東京都港区の天気・防災情報 | TBS NEWS DIG",
-      "discovery_title": "最高　10℃",
-      "published_at": "2026-12-15T19:56:21+09:00",
-      "publication_day": "2026-12-15",
-      "updated_at": null,
-      "url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "discovered_url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "publication_date_unverified",
-        "article_identity_unverified",
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-16T06:01:56+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:25:41+09:00"
-    },
-    {
       "id": "95f2081705980266c5455fdbf0faea172e00e221d1a75996206715bfb48bb52b",
       "source_id": "nhk",
       "publisher_id": "nhk",
@@ -14672,7 +14619,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ふざける子は帰ってくれ」元巨人・桑田真澄さんが小学生に見せた凄み…「自分で考える力」",
-      "discovery_title": "2 「ふざける子は帰ってくれ」元巨人・桑田真澄さんが小学生に見せた凄み…「自分で考…",
+      "discovery_title": "3 「ふざける子は帰ってくれ」元巨人・桑田真澄さんが小学生に見せた凄み…「自分で考…",
       "published_at": "2026-12-15T21:00:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-16T09:04:00+09:00",
@@ -14688,7 +14635,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:37+09:00",
+      "collected_at": "2026-12-17T00:01:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:41+09:00"
     },
@@ -15567,7 +15514,7 @@
       "role": "discovery",
       "category": "news",
       "title": "20代男性が麻しん＝はしかに感染　列車で移動しスーパーも利用　不特定の人と接触している可能性　麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ　長野",
-      "discovery_title": "5 20代男性が麻しん＝はしかに感染　列車で移動しスーパーも利用　不特定の人と接触し…",
+      "discovery_title": "4 20代男性が麻しん＝はしかに感染　列車で移動しスーパーも利用　不特定の人と接触し…",
       "published_at": "2026-12-15T18:28:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-16T15:40:00+09:00",
@@ -15583,7 +15530,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:43+09:00",
+      "collected_at": "2026-12-17T00:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:39+09:00"
     },
@@ -16206,8 +16153,8 @@
       "source_name": "テレ東BIZ",
       "role": "discovery",
       "category": "news",
-      "title": "闇サイトの個人情報 実体は セキュリティー企業が公開",
-      "discovery_title": "闇サイトの個人情報 実体は セキュリティー企業が公開",
+      "title": "闇サイトの個人情報 実態は セキュリティー企業が公開",
+      "discovery_title": "闇サイトの個人情報 実態は セキュリティー企業が公開",
       "published_at": "2026-12-15T22:00:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": null,
@@ -16223,7 +16170,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T06:01:23+09:00",
+      "collected_at": "2026-12-17T00:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:23+09:00"
     },
@@ -17558,7 +17505,7 @@
       "role": "discovery",
       "category": "news",
       "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 - 毎日新聞",
-      "discovery_title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 12/15 21:16 図解あり",
+      "discovery_title": "3 陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 12/15 21:16",
       "published_at": "2026-12-15T21:16:46+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T21:16:51+09:00",
@@ -17574,7 +17521,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T12:01:28+09:00",
+      "collected_at": "2026-12-17T00:01:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:20+09:00"
     },
@@ -18232,7 +18179,7 @@
       "role": "discovery",
       "category": "news",
       "title": "新潟の地域航空トキエアが民事再生法申請　負債93億円、雇用・運航は継続",
-      "discovery_title": "新潟の地域航空トキエアが民事再生法申請　負債93億円、雇用・運航は継続 15日 19:20",
+      "discovery_title": "新潟の地域航空トキエアが民事再生法申請　負債93億円、雇用・運航は継続 15日",
       "published_at": "2026-12-15T19:20:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": null,
@@ -18249,7 +18196,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T00:03:09+09:00",
+      "collected_at": "2026-12-17T00:03:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:03:09+09:00"
     },
@@ -21259,7 +21206,7 @@
       "role": "discovery",
       "category": "news",
       "title": "読む政治：高市内閣支持率安定のからくり　識者の見方　日本の世論2026 - 毎日新聞",
-      "discovery_title": "3 高市内閣支持率安定のからくり　識者の見方　日本の世論2026 12/15 10:03",
+      "discovery_title": "4 高市内閣支持率安定のからくり　識者の見方　日本の世論2026 12/15 10:03",
       "published_at": "2026-12-15T10:03:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T10:03:08+09:00",
@@ -21275,7 +21222,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:37+09:00",
+      "collected_at": "2026-12-17T00:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:07+09:00"
     },
@@ -22843,7 +22790,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【テレビの“ふるさと”】静岡県でのTV映像技術誕生から100年…“生みの親”浜松市出身の高柳健次郎氏の功績",
-      "discovery_title": "6:53 【テレビの“ふるさと”】静岡県でのTV映像技術誕生から100年…“生みの親”浜松市出身の高柳健次郎氏の功績 12月15日 17:14",
+      "discovery_title": "6:53 【テレビの“ふるさと”】静岡県でのTV映像技術誕生から100年…“生みの親”浜松市出身の高柳健次郎氏の功績 12月15日",
       "published_at": "2026-12-15T17:14:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T18:45:00+09:00",
@@ -22859,7 +22806,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T00:01:59+09:00",
+      "collected_at": "2026-12-17T00:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:59+09:00"
     },
@@ -23082,34 +23029,6 @@
       "collected_at": "2026-12-16T00:01:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:54+09:00"
-    },
-    {
-      "id": "e1a1c44cea9078782f37f17c70f780994952f0c269abcf90e6ec144d9f1da10f",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【更新中】小泉防衛大臣「報告体制に課題」特別監察実施へ　「私的な訓練」後に陸自隊員死亡　陸幕長 死因は「格闘技イベントではない」可能性認識求",
-      "discovery_title": "【更新中】小泉防衛大臣「報告体制に課題」特別監察実施へ　「私的な訓練」後に陸自隊員死亡　陸幕長 死因は「格闘技イベントではない」可能性認識求 2026 年 12 月 15 日 20:00",
-      "published_at": "2026-12-15T20:00:00+09:00",
-      "publication_day": "2026-12-15",
-      "updated_at": "2026-12-15T20:56:19+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_society/articles/900206157.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_society/articles/900206157.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-16T00:02:41+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-16T00:02:41+09:00"
     },
     {
       "id": "e1b5ab46d3bf6d05e395f1ae32ece3f251f1d2f1c45ecc92c7a57304de168294",
@@ -23651,7 +23570,7 @@
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T20:53:47+09:00",
       "url": "https://www.asahi.com/articles/ASVDH3CXYVDHUCVL019M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDH3CXYVDHUCVL019M.html?iref=comtop_Topic_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDH3CXYVDHUCVL019M.html?iref=comtop_IgoShougi_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -23663,7 +23582,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T12:04:48+09:00",
+      "collected_at": "2026-12-17T00:03:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:03:04+09:00"
     },
