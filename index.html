@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 630,014 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 632,928 バイト）。</pre>';
   }
 });
 </script>
@@ -71,7 +71,7 @@ const SITE = {
 const NEWS = [
   { date: '2026/12/17', tag: L('自然言語Terminal', 'NLTerminal'), text: L('Android 版のクローズドテストを始めました。', 'Closed testing of the Android version has started.') },
   { date: '2026/12/17', tag: L('機器みみリーダー', 'Kikimimi Reader'), text: L('新しいアプリ「機器みみリーダー」を仕込み中です。話した声をその場で文字にして、話者ごとに整理する Android の文字起こしアプリです。', 'We are brewing a new app, “Kikimimi Reader”: an Android transcription app that turns speech into text on the spot and sorts it by speaker.') },
-  { date: '2026/12/17', tag: 'HAKAi', text: L('「HAKAi」は店長の個人利用向けのため、リリースを延期します。', '“HAKAi” is built for the Manager’s personal use, so its release is postponed.') },
+  { date: '2026/12/17', tag: 'HAKAi', text: L('新しいアプリ「HAKAi」の紹介を載せました。AI と Kali Linux が連携して脆弱性を調べる診断アプリです。リリースは延期しています。', 'We added “HAKAi”, a diagnostic app where AI and Kali Linux work together to look for vulnerabilities. Its release is postponed.') },
   { date: '2026/12/17', tag: L('規約・ポリシー', 'Policies'), text: L('利用規約・プライバシーポリシー・著作権を、共通事項とアプリごとの事項に分けて見やすくしました。', 'We reorganized the Terms of Use, Privacy Policy and Copyright pages into common provisions and provisions for each app.') },
   { date: '2026/12/06', tag: L('自然言語Terminal', 'NLTerminal'), text: L('新しいアプリ「自然言語Terminal」を仕込み中です。したいことを言葉で書くと、AI がコマンドにしてサーバーで実行する、Android のターミナルです。',
       'We are brewing a new app, “NLTerminal”: an Android terminal that turns what you want to do, written in plain words, into a command and runs it on your server.') },
@@ -2174,21 +2174,23 @@ const APPS = [
   },
   {
     id: 'hakai', name: 'HAKAi', genre: L('アプリ', 'App'), gcls: 'app', icon: hkIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
-    one: L('自宅のサーバーで動く AI エージェントに、スマホから言葉で作業を頼み、結果を受け取る Android アプリ。', 'An Android app for asking an AI agent on your own server to do tasks in plain words, and getting the results on your phone.'),
-    headline: L('<span class="nb">頼んで、</span><span class="nb">任せて、</span><span class="nb"><span class="hl">受け取る</span>。</span>', '<span class="nb">Ask,</span> <span class="nb">hand it off,</span> <span class="nb">get the <span class="hl">result</span>.</span>'),
-    lead: L('注文を伝えたら、あとは待つだけ。HAKAi は、自宅のサーバーで動かしている AI エージェントに、外出先のスマホから言葉で作業を頼むアプリです。頼んだ作業はサーバーで進み、アプリを閉じても止まりません。'
-        + 'チャットごとに会話の流れを覚えるので、翌日も続きから頼めます。店長の個人利用向けに作っているため、一般向けのリリースは延期しています。',
-        'Place your order, then just wait. HAKAi lets you ask an AI agent running on your own server at home to do tasks, in plain words, from your phone while you are out. The work runs on the server and keeps going even if you close the app. '
-        + 'Each chat remembers the conversation, so you can pick up where you left off the next day. It is built for the Manager’s personal use, so its public release is postponed.'),
+    one: L('スマホから指示するだけで、AI と Kali Linux が連携して脆弱性を調べる、脆弱性診断の Android アプリ。深く調べる DeepScan と、広く調べる ASM があります。', 'An Android vulnerability assessment app: just give instructions from your phone, and AI and Kali Linux work together to look for weaknesses. DeepScan goes deep; ASM goes wide.'),
+    headline: L('<span class="nb">指示するだけで、</span><span class="nb"><span class="hl">脆弱性</span>を調べる。</span>', '<span class="nb">Just give the order,</span> <span class="nb">and <span class="hl">find weaknesses</span>.</span>'),
+    lead: L('お店の戸締まりを、閉店後にひとつずつ確かめるように。HAKAi は、スマホから調べたい対象を指示するだけで、AI と Kali Linux が連携して脆弱性を調べる診断アプリです。調べ方は2つ。特定の対象をじっくり調べる「DeepScan（深く調査）」と、許可されたドメインの公開資産と露出の状況を広く見渡す「ASM（広く調査）」です。'
+        + 'AI は調べた結果から次に確かめることを考え、実際の調査はサーバー側の Kali Linux が行います。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。'
+        + 'ただいま仕込み中のうえ、リリースは延期しているため、ここでご紹介している機能は予定を含み、変わることがあります。',
+        'Like checking every lock in the shop after closing. HAKAi is a diagnostic app: just tell it from your phone what to examine, and AI and Kali Linux work together to look for vulnerabilities. There are two ways to look. “DeepScan” examines one target thoroughly, and “ASM” takes a wide view of the public assets and exposure of a domain you are allowed to check. '
+        + 'The AI decides what to check next from the results, and the actual probing is done by Kali Linux on the server. Only examine targets that you manage or that their administrator has allowed you to check. '
+        + 'The app is still brewing and its release is postponed, so the features here include plans and may change.'),
     os: L('対応OS　Android 10 以上', 'OS: Android 10 or later'), store: { label: L('リリース延期', 'Release postponed'), url: '' },
     features: [
-      [null, L('言葉で頼む', 'Ask in words'), L('文章で指示を送ると、サーバーの AI エージェントが調べものやコマンドの操作、画像の生成などを行い、結果を返します。', 'Send instructions as text, and the AI agent on the server looks things up, runs commands, generates images and more, then sends back the results.')],
-      [null, L('チャットごとに覚える', 'Each chat remembers'), L('チャットは10個まで。チャットごとに会話の流れや決めたことを覚え、ほかのチャットとは混ぜません。名前は最初の質問から自動で付きます。', 'Up to 10 chats. Each remembers its own conversation and decisions, never mixed with other chats, and is named automatically from its first question.')],
-      [null, L('閉じても続く', 'Keeps going when closed'), L('作業はサーバーで進むので、アプリを閉じても止まりません。通信が切れても、戻ったときに結果を受け取れます。同じ依頼の二重送信も防ぎます。', 'The work runs on the server, so closing the app does not stop it. If the connection drops, you get the results when you are back. The same request is never sent twice.')],
-      [null, L('使った量がわかる', 'See what you used'), L('AI の利用枠と、作業ごとに使った量（トークン）を表示します。利用枠が残り少なくなると、新しい依頼を控えます。', 'Shows how much of the AI quota is left and how many tokens each task used. When the quota runs low, new requests are held back.')],
+      [null, L('深く調査（DeepScan）', 'DeepScan: look deep'), L('明示した1つのホストまたは Web サービスを、狭く深く調べます。つながるかどうか・DNS・HTTP ヘッダーなどの基本の確認から始め、構成や設定の問題と脆弱性のおそれを、証拠つきで評価します。調べる範囲を勝手に広げることはありません。', 'Examines one host or web service you name, narrowly and in depth. Starting from basics such as connectivity, DNS and HTTP headers, it assesses configuration problems and possible vulnerabilities, with evidence. It never widens the range on its own.')],
+      [null, L('広く調査（ASM）', 'ASM: look wide'), L('許可されたドメインについて、公開されている資産（サブドメインやサービスなど）を洗い出し、どこがどれだけ外から見えているかを広く浅く把握します。見つけた資産は候補として記録し、さらに詳しく調べるときは、あらためて許可を確かめます。', 'For a domain you are allowed to check, it lists the public assets (subdomains, services and so on) and gives a broad, shallow view of what is visible from outside. Assets it finds are recorded as candidates, and permission is checked again before examining any of them further.')],
+      [null, L('AI と Kali Linux が連携', 'AI and Kali Linux together'), L('AI が結果を読んで次の調べ方を提案し、サーバー側が、許可された調査かどうか、対象の範囲内かどうかを確かめてから Kali Linux で実行します。AI が直接コマンドを実行することはありません。', 'The AI reads the results and suggests what to check next, and the server checks that each step is permitted and within the target’s range before running it on Kali Linux. The AI never runs commands directly.')],
+      [null, L('結果は証拠つきの報告に', 'Reports with evidence'), L('調査が終わると、見つかった点・その根拠・確からしさ・影響・対策、そして調べきれていない範囲をまとめて報告します。いつでも調査を止められます。', 'When the scan ends, it reports what was found, the evidence, how certain it is, the impact and the fix, and what was not checked. You can stop a scan at any time.')],
     ],
-    info: [[L('アプリ名', 'App name'), 'HAKAi'], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')], [L('配布', 'Available on'), L('未公開（リリース延期）', 'Not available (release postponed)')], [L('言語', 'Languages'), L('日本語', 'Japanese')]],
-    note: L('店長の個人利用向けに作っているアプリです。一般向けに公開するときは、お知らせでご案内します。', 'This app is built for the Manager’s personal use. If it is released to the public, we will announce it in the news.'),
+    info: [[L('アプリ名', 'App name'), 'HAKAi'], [L('種類', 'Type'), L('脆弱性診断（DeepScan・ASM）', 'Vulnerability assessment (DeepScan, ASM)')], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')], [L('配布', 'Available on'), L('未公開（リリース延期）', 'Not available (release postponed)')], [L('言語', 'Languages'), L('日本語', 'Japanese')]],
+    note: L('設計の途中のため、機能・名称・画面は変わることがあります。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。許可のない対象への診断は、法令で罰せられることがあります。', 'The design is still in progress, so features, names and screens may change. Only examine targets that you manage or that their administrator has allowed you to check. Probing a target without permission may be punishable by law.'),
   },
 ];
 function initPdf(root) {
@@ -3006,13 +3008,14 @@ const LG = [
   ] },
 { n: ['HAKAi', 'HAKAi'],
   privacy: [
-    ['店長の個人利用向けのアプリで、一般には公開していません（リリース延期）。公開するときは、取り扱う情報をここに記載します。', 'This app is for the Manager’s personal use and is not available to the public (release postponed). If it is released, how it handles information will be described here.'],
+    ['リリースを延期しており、まだ公開していません。公開するときは、取り扱う情報（調査の対象・結果の扱いなど）をここに記載します。', 'The app is not yet available because its release is postponed. If it is released, how it handles information (such as scan targets and results) will be described here.'],
   ],
   copyright: [
     ['文字には、IBM Plex Sans JP と JetBrains Mono（SIL Open Font License 1.1）を利用しています。', 'HAKAi uses the IBM Plex Sans JP and JetBrains Mono fonts (SIL Open Font License 1.1).'],
   ],
   terms: [
-    ['店長の個人利用向けのアプリで、一般には公開していません（リリース延期）。公開するときは、利用の条件をここに記載します。', 'This app is for the Manager’s personal use and is not available to the public (release postponed). If it is released, its conditions of use will be described here.'],
+    ['禁止事項：許可を得ていない対象を調べる行為。調べてよいのは、ご自身が管理している、または管理者から許可を得たホスト・ドメイン・サービスだけです。診断の結果を悪用することも禁止します。', 'Prohibited: examining targets you have no permission to check. You may examine only hosts, domains and services that you manage or whose administrator has allowed you to check. Misusing scan results is also prohibited.'],
+    ['診断の結果は、機械による参考情報で、見落としや誤検出があることがあります。脆弱性がないことを保証するものではありません。診断によって対象に影響が出る可能性があるため、実施はご自身の責任で行ってください。リリースを延期しており、公開するときに条件をあらためて記載します。', 'Scan results are reference information produced by machine and may contain misses and false alarms. They do not guarantee that there are no vulnerabilities. Scanning can affect the target, so do so at your own responsibility. The release is postponed, and the conditions will be described again if it is released.'],
   ] },
 ];
 const PART = s => `<h3 class="dpart">${s}</h3>`;
