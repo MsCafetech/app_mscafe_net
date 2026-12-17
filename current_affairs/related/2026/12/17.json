@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -144,6 +144,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15389839.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-007",
+      "related": [
+        {
+          "id": "20261217-007-R01",
+          "relation_type": "question",
+          "title": "国会の委員会は何をするところ？",
+          "description": "国会には、教育や外交など、分野を分けて話し合う委員会があります。委員会では、国会議員が担当分野の課題について大臣などに説明を求め、答えを聞いたうえでさらに質問することができます。こうした質問と答えのやり取りを質疑といいます。",
+          "relationship": "防衛大臣が自衛隊の内部報告の問題について国会で説明したニュースから、国会が政府の対応を確かめる仕組みに目を向けます。",
+          "keywords": [
+            "国会",
+            "委員会",
+            "質疑"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA176440X11C26A2000000/"
             }
           ]
         }
