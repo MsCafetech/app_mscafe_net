@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 635,092 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 635,353 バイト）。</pre>';
   }
 });
 </script>
@@ -2178,10 +2178,10 @@ const APPS = [
     headline: L('<span class="nb">指示するだけで、</span><span class="nb"><span class="hl">脆弱性</span>を調べる。</span>', '<span class="nb">Just give the order,</span> <span class="nb">and <span class="hl">find weaknesses</span>.</span>'),
     lead: L('お店の戸締まりを、閉店後にひとつずつ確かめるように。HAKAi は、スマホから調べたい対象を指示するだけで、AI と調査サーバーが連携して脆弱性を調べる診断アプリです。調べ方は2つ。特定の対象をじっくり調べる「DeepScan（深く調査）」と、許可されたドメインの公開資産と露出の状況を広く見渡す「ASM（広く調査）」です。'
         + 'AI は調べた結果から次に確かめることを考え、実際の調査は調査サーバーが行います。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。'
-        + 'いまのところ、使えるのは店長が自分で用意した調査サーバーだけで、ほかの方が使える形になっていないため、リリースは延期しています。ここでご紹介している機能は予定を含み、変わることがあります。',
+        + '脆弱性を調べる道具は、使い方によっては他人のサーバーへの攻撃にも使えてしまい、危険です。悪用を防げる形にできていないため、リリースは延期しています（いまは店長自身の調査サーバーでしか使っていません）。ここでご紹介している機能は予定を含み、変わることがあります。',
         'Like checking every lock in the shop after closing. HAKAi is a diagnostic app: just tell it from your phone what to examine, and AI and an investigation server work together to look for vulnerabilities. There are two ways to look. “DeepScan” examines one target thoroughly, and “ASM” takes a wide view of the public assets and exposure of a domain you are allowed to check. '
         + 'The AI decides what to check next from the results, and the actual probing is done by the investigation server. Only examine targets that you manage or that their administrator has allowed you to check. '
-        + 'For now it works only with an investigation server that the Manager set up personally and is not yet usable by anyone else, so the release is postponed. The features here include plans and may change.'),
+        + 'A tool that finds vulnerabilities can also be used to attack other people’s servers, which makes it dangerous. We have not yet found a way to prevent misuse, so the release is postponed (for now it is used only with the Manager’s own investigation server). The features here include plans and may change.'),
     os: L('対応OS　Android 10 以上', 'OS: Android 10 or later'), store: { label: L('リリース延期', 'Release postponed'), url: '' },
     features: [
       [null, L('深く調査（DeepScan）', 'DeepScan: look deep'), L('明示した1つのホストまたは Web サービスを、狭く深く調べます。つながるかどうか・DNS・HTTP ヘッダーなどの基本の確認から始め、構成や設定の問題と脆弱性のおそれを、証拠つきで評価します。調べる範囲を勝手に広げることはありません。', 'Examines one host or web service you name, narrowly and in depth. Starting from basics such as connectivity, DNS and HTTP headers, it assesses configuration problems and possible vulnerabilities, with evidence. It never widens the range on its own.')],
@@ -2190,7 +2190,7 @@ const APPS = [
       [null, L('結果は証拠つきの報告に', 'Reports with evidence'), L('調査が終わると、見つかった点・その根拠・確からしさ・影響・対策、そして調べきれていない範囲をまとめて報告します。いつでも調査を止められます。', 'When the scan ends, it reports what was found, the evidence, how certain it is, the impact and the fix, and what was not checked. You can stop a scan at any time.')],
     ],
     info: [[L('アプリ名', 'App name'), 'HAKAi'], [L('種類', 'Type'), L('脆弱性診断（DeepScan・ASM）', 'Vulnerability assessment (DeepScan, ASM)')], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')], [L('配布', 'Available on'), L('未公開（リリース延期）', 'Not available (release postponed)')], [L('言語', 'Languages'), L('日本語', 'Japanese')]],
-    note: L('いまは店長自身の調査サーバーでしか使えないため、リリースを延期しています。設計の途中で、機能・名称・画面は変わることがあります。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。許可のない対象への診断は、法令で罰せられることがあります。', 'It currently works only with the Manager’s own investigation server, so the release is postponed. The design is still in progress, so features, names and screens may change. Only examine targets that you manage or that their administrator has allowed you to check. Probing a target without permission may be punishable by law.'),
+    note: L('攻撃にも使えてしまい危険なため、リリースを延期しています（いまは店長自身の調査サーバーでしか使っていません）。設計の途中で、機能・名称・画面は変わることがあります。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。許可のない対象への診断は、法令で罰せられることがあります。', 'Because it could also be used for attacks and is dangerous, the release is postponed (for now it is used only with the Manager’s own investigation server). The design is still in progress, so features, names and screens may change. Only examine targets that you manage or that their administrator has allowed you to check. Probing a target without permission may be punishable by law.'),
   },
 ];
 function initPdf(root) {
@@ -3010,14 +3010,14 @@ const LG = [
   ] },
 { n: ['HAKAi', 'HAKAi'],
   privacy: [
-    ['現在は店長自身の調査サーバーでしか使えないため、リリースを延期しており、まだ公開していません。公開するときは、取り扱う情報（調査の対象・結果の扱いなど）をここに記載します。', 'The app is not yet available: it currently works only with the Manager’s own investigation server, so its release is postponed. If it is released, how it handles information (such as scan targets and results) will be described here.'],
+    ['攻撃にも使えてしまい危険なため、リリースを延期しており、まだ公開していません。公開するときは、取り扱う情報（調査の対象・結果の扱いなど）をここに記載します。', 'The app is not yet available: it could also be used for attacks and is dangerous, so its release is postponed. If it is released, how it handles information (such as scan targets and results) will be described here.'],
   ],
   copyright: [
     ['文字には、IBM Plex Sans JP と JetBrains Mono（SIL Open Font License 1.1）を利用しています。', 'HAKAi uses the IBM Plex Sans JP and JetBrains Mono fonts (SIL Open Font License 1.1).'],
   ],
   terms: [
     ['禁止事項：許可を得ていない対象を調べる行為。調べてよいのは、ご自身が管理している、または管理者から許可を得たホスト・ドメイン・サービスだけです。診断の結果を悪用することも禁止します。', 'Prohibited: examining targets you have no permission to check. You may examine only hosts, domains and services that you manage or whose administrator has allowed you to check. Misusing scan results is also prohibited.'],
-    ['診断の結果は、機械による参考情報で、見落としや誤検出があることがあります。脆弱性がないことを保証するものではありません。診断によって対象に影響が出る可能性があるため、実施はご自身の責任で行ってください。現在は店長自身の調査サーバーでしか使えないためリリースを延期しており、公開するときに条件をあらためて記載します。', 'Scan results are reference information produced by machine and may contain misses and false alarms. They do not guarantee that there are no vulnerabilities. Scanning can affect the target, so do so at your own responsibility. The release is postponed, and the conditions will be described again if it is released.'],
+    ['診断の結果は、機械による参考情報で、見落としや誤検出があることがあります。脆弱性がないことを保証するものではありません。診断によって対象に影響が出る可能性があるため、実施はご自身の責任で行ってください。攻撃にも使えてしまい危険なためリリースを延期しており、公開するときに条件をあらためて記載します。', 'Scan results are reference information produced by machine and may contain misses and false alarms. They do not guarantee that there are no vulnerabilities. Scanning can affect the target, so do so at your own responsibility. The release is postponed, and the conditions will be described again if it is released.'],
   ] },
 ];
 const PART = s => `<h3 class="dpart">${s}</h3>`;
