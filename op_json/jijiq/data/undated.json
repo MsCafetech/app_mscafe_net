@@ -2529,35 +2529,6 @@
       "first_collected_at": "2026-11-27T15:34:16+09:00"
     },
     {
-      "id": "199800652d91577f297c97356daef7844a3890eb8f4c67d0e53ab68d8179f8ad",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "陸自隊員ら逮捕、なぜ傷害容疑？　警察は死亡隊員への暴行の動画入手 動画：朝日新聞",
-      "discovery_title": "陸自隊員ら逮捕、なぜ傷害容疑？　警察は死亡隊員への暴行の動画入手",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVDJ7VTNVDJUTIL003M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDJ7VTNVDJUTIL003M.html?iref=comtop_Movie_01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-17T18:04:45+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-17T18:04:45+09:00"
-    },
-    {
       "id": "19d928adf654d3c180d7630670ecddf980a9f73ae81c5cdd7af092a87afa8bfc",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -4544,12 +4515,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:02:03+09:00",
+      "collected_at": "2026-12-18T00:02:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T18:02:03+09:00"
     },
@@ -8661,7 +8632,7 @@
       "role": "discovery",
       "category": "news",
       "title": "植田日銀、物価安定に向け追加利上げへ　18日元理事と徹底解説 - 日本経済新聞",
-      "discovery_title": "植田日銀、物価安定に向け追加利上げへ　18日元理事と徹底解説",
+      "discovery_title": "植田日銀、物価安定に向け追加利上げへ　元理事と午後6時20分徹底解説",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -8675,12 +8646,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T00:02:26+09:00",
+      "collected_at": "2026-12-18T00:02:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T00:02:26+09:00"
     },
@@ -16055,7 +16026,7 @@
       "role": "discovery",
       "category": "news",
       "title": "マッスルマネー！インフレに勝つ資産の「筋力」アップ大作戦 - 日本経済新聞",
-      "discovery_title": "インフレに勝つ資産の「筋力」アップ作戦　あす午後7時生配信",
+      "discovery_title": "インフレに勝つ資産の「筋力」アップ作戦",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -16074,7 +16045,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:02:16+09:00",
+      "collected_at": "2026-12-18T00:02:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:28+09:00"
     },
@@ -16369,6 +16340,37 @@
       "collected_at": "2026-11-29T12:28:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:14+09:00"
+    },
+    {
+      "id": "bb3f54bdd56f86ddfb53e276dd449a17d83a40102a1b4f5097b8c018b4fbc089",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "新安保3文書で日本の防衛どう変わる　元防衛次官に聞く - 日本経済新聞",
+      "discovery_title": "新安保3文書で日本の防衛どう変わる　元防衛次官に聞く　22日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261216002",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00025_W6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T00:02:29+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T00:02:29+09:00"
     },
     {
       "id": "bb46e25c21a64e65ae3a72eb6960bb29860dd2e7326ffac927f208c427f7f7ec",
