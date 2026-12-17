@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -167,6 +167,29 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUA176440X11C26A2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-009",
+      "related": [
+        {
+          "id": "20261217-009-R01",
+          "relation_type": "question",
+          "title": "住所はなぜ個人情報なのか",
+          "description": "特定の生存する個人を識別できる情報は、個人情報に当たります。同じ名前の人がいても、名前とくわしい住所を合わせると、どの人のことか分かる場合があります。一つの情報だけでは特定の生存する個人を識別できなくても、ほかの情報と容易に照合して識別できる場合は、個人情報に当たります。",
+          "relationship": "特許庁（とっきょちょう）が特許権（とっきょけん）を持つ人の住所をどこまで公開するか検討（けんとう）していることから、住所が個人情報になる理由を考えます。",
+          "keywords": [
+            "個人情報",
+            "名前",
+            "住所"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA1624X0W6A211C2000000/"
             }
           ]
         }
