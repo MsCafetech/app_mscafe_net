@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -24,6 +24,29 @@
             {
               "name": "テレビ朝日",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000556076.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-002",
+      "related": [
+        {
+          "id": "20261217-002-R01",
+          "relation_type": "question",
+          "title": "国際刑事裁判所（こくさいけいじさいばんしょ）はだれを裁く？",
+          "description": "国際刑事裁判所（ICC）は、戦争犯罪などの重大な罪について、国そのものではなく、一人ひとりの人を裁く裁判所です。罪を問われた人がその罪を犯したかどうかは、裁判で証拠（しょうこ）を調べて判断します。",
+          "relationship": "ベネズエラをめぐる事件で、逮捕状（たいほじょう）の対象は国ではなく2人の個人でした。",
+          "keywords": [
+            "国際刑事裁判所",
+            "ICC",
+            "個人の責任"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261217-YSSL4XVGEZKYBPHND2ZGXZ4KUY/"
             }
           ]
         }
