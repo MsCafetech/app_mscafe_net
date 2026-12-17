@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -47,6 +47,30 @@
             {
               "name": "産経新聞",
               "url": "https://www.sankei.com/article/20261217-YSSL4XVGEZKYBPHND2ZGXZ4KUY/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-003",
+      "related": [
+        {
+          "id": "20261217-003-R01",
+          "relation_type": "question",
+          "title": "国連事務総長は何をする人か",
+          "description": "国連事務総長は、国連の日々の仕事を支える事務局の長です。たとえば、国連の会議に向けて、事務局の職員が資料を用意します。事務総長は、こうした仕事をする職員をまとめます。",
+          "relationship": "次の事務総長を選ぶニュースをきっかけに、その役職が国連の活動をどう支えているかを学べます。",
+          "keywords": [
+            "国連",
+            "事務総長",
+            "事務局",
+            "会議"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15392119.html"
             }
           ]
         }
