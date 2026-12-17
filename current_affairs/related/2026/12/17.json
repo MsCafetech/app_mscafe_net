@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -212,6 +212,38 @@
             "金融政策"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-010",
+      "related": [
+        {
+          "id": "20261217-010-R01",
+          "relation_type": "question",
+          "title": "生成AIとウェブ検索（ウェブけんさく）の違い（ちがい）",
+          "description": "ウェブ検索は、入力した言葉に関係のあるページを探し、そのページを開くためのリンクを示します。一方、生成AIは、質問に合わせて答えの文章を作ることができます。AIが作った文章にはまちがいが入ることもあるので、大切な情報は、情報を出した人や機関のページを開いて確かめましょう。",
+          "relationship": "ニュースでは、グーグルの検索サービスの中でAIが使えることが話題になりました。同じサービスの中でも、ページを探すことと答えの文章を作ることは別の働きです。",
+          "keywords": [
+            "生成AI",
+            "ウェブ検索",
+            "リンク",
+            "情報の確認（かくにん）"
+          ],
+          "sources": [
+            {
+              "name": "神戸学院大学",
+              "url": "https://www.kobegakuin.ac.jp/~ipc/top/textbook/03.pdf"
+            },
+            {
+              "name": "総務省",
+              "url": "https://www.soumu.go.jp/use_the_internet_wisely/special/generativeai/data/file01.pdf"
+            },
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93203"
+            }
+          ]
         }
       ]
     }
