@@ -3,7 +3,7 @@
   "date": "2026-12-16",
   "language": "ja",
   "question_count": 10,
-  "related_count": 26,
+  "related_count": 27,
   "questions": [
     {
       "question_id": "20261216-001",
@@ -41,6 +41,25 @@
             "食生活"
           ],
           "sources": []
+        },
+        {
+          "id": "20261216-001-R03",
+          "relation_type": "answer",
+          "title": "溶岩（ようがん）は冷えると岩石になる",
+          "description": "地下にある、岩石がとけたものをマグマといいます。マグマが地表に流れ出たものを溶岩といいます。溶岩は冷えると固まり、岩石になります。",
+          "relationship": "石器の材料になった黒曜石（こくようせき）も、溶岩が冷えてできた岩石の一つです。",
+          "keywords": [
+            "火山",
+            "マグマ",
+            "溶岩",
+            "岩石"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/535232"
+            }
+          ]
         }
       ]
     },
