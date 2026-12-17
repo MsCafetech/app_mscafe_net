@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MsCafe.tech">
 <meta property="og:title" content="MsCafe.tech｜アプリを紹介する喫茶店">
-<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal を紹介しています。">
+<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi を紹介しています。">
 <meta property="og:locale" content="ja_JP">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7306127770048632"
      crossorigin="anonymous"></script>
@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 582,602 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 635,754 バイト）。</pre>';
   }
 });
 </script>
@@ -69,6 +69,10 @@ const SITE = {
   lead: L('アプリを紹介する喫茶店です。気になるアプリを開いて、ゆっくりご覧ください。', 'Welcome to a caf\u00E9 that serves apps. Open any app that catches your eye and take your time.'),
 };
 const NEWS = [
+  { date: '2026/12/17', tag: L('自然言語Terminal', 'NLTerminal'), text: L('Android 版のクローズドテストを始めました。', 'Closed testing of the Android version has started.') },
+  { date: '2026/12/17', tag: L('機器みみリーダー', 'Kikimimi Reader'), text: L('新しいアプリ「機器みみリーダー」を仕込み中です。話した声をその場で文字にして、話者ごとに整理する Android の文字起こしアプリです。', 'We are brewing a new app, “Kikimimi Reader”: an Android transcription app that turns speech into text on the spot and sorts it by speaker.') },
+  { date: '2026/12/17', tag: 'HAKAi', text: L('新しいアプリ「HAKAi」の紹介を載せました。AI と調査サーバーが連携して脆弱性を調べる診断アプリです。リリースは延期しています。', 'We added “HAKAi”, a diagnostic app where AI and an investigation server work together to look for vulnerabilities. Its release is postponed.') },
+  { date: '2026/12/17', tag: L('規約・ポリシー', 'Policies'), text: L('利用規約・プライバシーポリシー・著作権を、共通事項とアプリごとの事項に分けて見やすくしました。', 'We reorganized the Terms of Use, Privacy Policy and Copyright pages into common provisions and provisions for each app.') },
   { date: '2026/12/06', tag: L('自然言語Terminal', 'NLTerminal'), text: L('新しいアプリ「自然言語Terminal」を仕込み中です。したいことを言葉で書くと、AI がコマンドにしてサーバーで実行する、Android のターミナルです。',
       'We are brewing a new app, “NLTerminal”: an Android terminal that turns what you want to do, written in plain words, into a command and runs it on your server.') },
   { date: '2026/12/06', tag: L('MP3変換', 'MP3 Converter'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
@@ -155,7 +159,7 @@ const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   'BSoRQhKhFKFGajNFOSAgKURAERMkAREQBERAEQIgGaIiAIiIAiIgCZoiAKETJCBTmijJATmoUqEBOahMkVB//9k=',
 ].join('');
 const LEGAL_DATE = '2026年10月11日';
-const LEGAL_UPDATED = '2026年12月6日';
+const LEGAL_UPDATED = '2026年12月17日';
 const MAIL_R = '==QbvNmLslWYtdGQ5JXZ25SeuFWbukncyVWb';
 const TEAM = [
   { cls: 'pm',     role: 'PM',      name: 'M.A.C.Y', kind: 'human', desc: L('企画と優先順位を決める', 'Plans the menu and sets priorities') },
@@ -252,6 +256,24 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 @media (max-width:560px){.acc-h{padding:16px 16px;gap:12px}.pn{padding-inline:16px}}
 .pn-top{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:36px;align-items:center}
 @media (max-width:880px){.pn-top{grid-template-columns:minmax(0,1fr)}}
+.pn-ico{display:grid;place-items:center;background:var(--tint);border-radius:22px;padding:40px 18px}
+.pn-ico img{box-shadow:0 22px 40px -20px rgba(0,0,0,.45)}
+.kk-scr{background:#0E1830;color:#EAF0FF;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;height:440px}
+.kk-top{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#16234A;font:700 12.5px/1.2 var(--f-body)}
+.kk-top i{width:9px;height:9px;border-radius:50%;background:#5C6B8F;flex:none}
+.kk-top.on i{background:#FF5A5A;animation:kkb 1s infinite}
+@keyframes kkb{50%{opacity:.3}}
+.kk-top small{margin-left:auto;font:600 12px/1 var(--f-mono);color:#9FB0D8}
+.kk-log{padding:12px;display:flex;flex-direction:column;gap:9px;overflow-y:auto;font-size:12.5px;line-height:1.55}
+.kk-b{max-width:84%;border-radius:14px;padding:7px 11px;background:#1E2C57}
+.kk-b small{display:block;font:700 10px/1.3 var(--f-body);color:#9FB0D8;margin-bottom:2px}
+.kk-b.s2{align-self:flex-end;background:#2B4FA8}
+.kk-b.tmp{color:#9FB0D8;font-style:italic;background:transparent;border:1px dashed #3A4A78}
+.kk-wave{display:flex;gap:3px;align-items:center;justify-content:center;height:46px;padding:0 14px 6px;background:#16234A}
+.kk-wave span{width:4px;height:6px;border-radius:2px;background:#6FD3FF;transition:height .12s}
+.kk-ctl{display:flex;gap:8px;justify-content:center}
+.kk-btn{appearance:none;border:0;border-radius:999px;padding:10px 18px;font:700 13px/1.2 var(--f-body);cursor:pointer;background:#E5484D;color:#fff}
+.kk-btn:disabled{opacity:.5;cursor:default}
 .pn-h{font:900 clamp(26px,4.2vw,40px)/1.28 var(--f-display);text-wrap:balance}
 .pn-lead{margin-top:14px;color:var(--muted);max-width:32em;font-size:16.5px}
 .pn-os{margin-top:18px;font:500 12px/1.4 var(--f-mono);color:var(--muted);letter-spacing:.04em}
@@ -375,6 +397,7 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .tpd-bars i{flex:1;background:var(--mask);border-radius:3px 3px 0 0;min-height:2px}
 .tpd-cap{font-size:12px;color:var(--muted)}
 .genre{display:inline-block;vertical-align:middle;margin-left:10px;padding:2px 10px;border-radius:999px;background:var(--ok);color:#fff;font:700 12px/1.6 var(--f-body);white-space:nowrap}
+.genre.app{background:#f5c400;color:#3b2f00}
 .mtd-langs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
 .mtd-l{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 13px/1 var(--f-mono);padding:8px 12px;border-radius:999px;cursor:pointer}
 .mtd-l[aria-pressed="true"]{background:var(--mask);border-color:var(--mask);color:var(--mask-ink)}
@@ -413,7 +436,7 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .nlt-field:empty::before{content:attr(data-ph);color:#5D6878;font-family:var(--f-body)}
 .nlt-send{width:34px;height:34px;border-radius:50%;background:#2A323D;color:#8A95A5;display:grid;place-content:center;font-size:14px;flex:none}
 .nlt-asks{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:360px}
-.nlt-q{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 12px;font:700 12px/1.2 var(--f-body);cursor:pointer}
+.nlt-q{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 12px;font:700 12px/1.2 var(--f-body);cursor:pointer}
 .nlt-q:disabled{opacity:.5;cursor:default}
 .m2d-scr{background:#F2FAFC;color:#173042;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;min-height:440px}
 .m2d-ad{height:66px;margin:10px 10px 0;border-radius:12px;background:#E4EEF1;display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:11px;line-height:1.35;min-width:0}
@@ -586,6 +609,10 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .doc-body .dm{color:var(--muted);font-size:13px}
 .dh{font:900 17px/1.5 var(--f-display);margin:30px 0 8px;padding-left:12px;border-left:5px solid var(--mask)}
 .dh:first-of-type{margin-top:6px}
+.dpart{font:900 19px/1.5 var(--f-display);margin:34px 0 10px;padding:8px 14px;border-radius:12px;background:var(--tint);color:var(--ink)}
+.dpart:first-of-type{margin-top:6px}
+.dapp{font:900 16px/1.5 var(--f-display);margin:22px 0 6px;color:var(--ink)}
+.dapp::before{content:'■ ';color:var(--mask)}
 .doc-body ul,.doc-body ol{margin:0 0 12px;padding-left:1.4em}
 .doc-body li{margin-bottom:4px}
 .doc-body a{color:var(--mask);text-underline-offset:3px;overflow-wrap:anywhere}
@@ -901,14 +928,150 @@ const BB_ICON = 'data:image/webp;base64,' + [
 ].join('');
 const bbIcon = (s = 48) => `<img src="${BB_ICON}" width="${s}" height="${s}" alt="${L('BOMBOM のアイコン', 'BOMBOM icon')}" style="display:block;border-radius:22%">`;
 const M2A_ICON = 'data:image/webp;base64,' + [
-  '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',
+  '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',
 ].join('');
 const m2aIcon = (s = 48) => `<img src="${M2A_ICON}" width="${s}" height="${s}" alt="${L('MP3変換のアイコン', 'MP3 Converter icon')}" style="display:block;border-radius:22%">`;
+const KK_ICON = 'data:image/webp;base64,' + [
+  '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',
+].join('');
+const kkIcon = (s = 48) => `<img src="${KK_ICON}" width="${s}" height="${s}" alt="${L('機器みみリーダーのアイコン', 'Kikimimi Reader icon')}" style="display:block;border-radius:22%">`;
+const HK_ICON = 'data:image/webp;base64,' + [
+  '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',
+].join('');
+const hkIcon = (s = 48) => `<img src="${HK_ICON}" width="${s}" height="${s}" alt="${L('HAKAi のアイコン', 'HAKAi icon')}" style="display:block;border-radius:22%">`;
 const NLT_ICON = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">'
   + '<rect x="18" y="18" width="72" height="72" fill="#111418"/>'
   + '<path fill="#4C8DFF" d="M32,34h44a6,6 0,0 1,6 6v24a6,6 0,0 1,-6 6H52l-10,9v-9H32a6,6 0,0 1,-6 -6V40a6,6 0,0 1,6 -6z"/>'
@@ -998,8 +1161,8 @@ const ILL = {
     ${[54, 90, 130, 170].map(x => `<ellipse cx="${x}" cy="44" rx="8" ry="10" fill="#7FA36A"/>`).join('')}<text x="120" y="30" text-anchor="middle" style="font:900 11px sans-serif;fill:#FF8A8A">FENCE HP 5,000</text>
     <rect x="40" y="100" width="160" height="12" rx="6" fill="#1E2A3A"/><rect x="40" y="100" width="108" height="12" rx="6" fill="#3AD7FF"/>
     <text x="120" y="132" text-anchor="middle" style="font:700 11px sans-serif;fill:#E8FDFF">${L('撃つと1秒で空、離すと2秒で満タン', 'Empty in 1 s of fire, full 2 s after you stop')}</text></svg>`,
-  rayItem: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('爆弾・エネルギー無限・鈍足・ダブルビーム', 'Bomb, infinite energy, slow and double beam')}"><rect x="10" y="8" width="220" height="134" rx="14" fill="#0F1420"/>
-    ${[['\uD83D\uDCA3', L('爆弾', 'Bomb')], ['\u26A1', L('無限', 'Infinite')], ['\uD83D\uDC22', L('鈍足', 'Slow')], ['\u270C', L('ダブル', 'Double')]].map(([e, t], i) => `<rect x="${22 + i * 52}" y="34" width="44" height="50" rx="8" fill="#1E2A3A" stroke="#4A5A70"/><text x="${44 + i * 52}" y="64" text-anchor="middle" style="font-size:20px">${e}</text><text x="${44 + i * 52}" y="100" text-anchor="middle" style="font:700 10px sans-serif;fill:#E8FDFF">${t}</text>`).join('')}
+  rayItem: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('肉・エネルギー無限・鈍足・ダブルビーム', 'Meat, infinite energy, slow and double beam')}"><rect x="10" y="8" width="220" height="134" rx="14" fill="#0F1420"/>
+    ${[['\uD83C\uDF56', L('肉', 'Meat')], ['\u26A1', L('無限', 'Infinite')], ['\uD83D\uDC22', L('鈍足', 'Slow')], ['\u270C', L('ダブル', 'Double')]].map(([e, t], i) => `<rect x="${22 + i * 52}" y="34" width="44" height="50" rx="8" fill="#1E2A3A" stroke="#4A5A70"/><text x="${44 + i * 52}" y="64" text-anchor="middle" style="font-size:20px">${e}</text><text x="${44 + i * 52}" y="100" text-anchor="middle" style="font:700 10px sans-serif;fill:#E8FDFF">${t}</text>`).join('')}
     <text x="120" y="130" text-anchor="middle" style="font:700 11px sans-serif;fill:#E8FDFF">${L('倒した敵が落として、砲台へ飛んでくる', 'Dropped by enemies, flown to the cannon')}</text></svg>`,
   rayWeapon: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('累計撃破数で解放する6種類のビーム', 'Six beams unlocked by total kills')}"><rect x="10" y="8" width="220" height="134" rx="14" fill="#0F1420"/>
     ${[[4, '#3AD7FF'], [12, '#3AD7FF'], [2, '#FFC8F0'], [4, '#7CFFB0'], [8, '#FF6A6A']].map(([w, c], i) => `<path d="M${36 + i * 34} 104L${48 + i * 34} 30" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-opacity=".85"/>`).join('')}<circle cx="210" cy="62" r="14" fill="none" stroke="#3AD7FF" stroke-width="4"/>
@@ -1079,7 +1242,7 @@ ${[['128', 22, 0], ['192', 73, 1], ['256', 124, 0], ['320', 175, 0]].map(([t, x,
 <text class="t" x="160" y="37" text-anchor="middle" style="fill:#fff">${L('ディスクの空きは？', 'Free disk space?')}</text><path class="s-ink" d="M120 60v14m-6 -6l6 6 6-6"/>
 <rect x="16" y="86" width="208" height="36" rx="10" fill="#111418"/><text class="t-ans" x="30" y="109" style="fill:#8FC1FF">$ df -h /</text><text class="t" x="214" y="109" text-anchor="end" style="fill:#8A95A5">${L('1コマンド', '1 command')}</text></svg>`,
   nltSafe: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('コマンドを読み取りと変更に仕分ける様子', 'Sorting commands into read-only and changes')}">${[[L('読み取り', 'Read-only'), L('自動で実行', 'Runs'), 'f-ok', 26], [L('変更', 'Change'), L('入力欄まで', 'To input'), 'f-warn', 66], [L('禁止', 'Blocked'), L('作らない', 'Never made'), 'f-ng', 106]].map(([a, b, c, y]) => `<rect class="${c}" x="22" y="${y}" width="80" height="26" rx="13"/>
-<text class="t" x="62" y="${y + 17}" text-anchor="middle" style="fill:#fff">${a}</text><path class="s-ink" d="M112 ${y + 13}h22"/><text class="t-ans" x="144" y="${y + 17}">${b}</text>`).join('')}</svg>`,
+<text class="t" x="62" y="${y + 17}" text-anchor="middle" style="fill:#fff">${a}</text><path class="s-ink" d="M112 ${y + 13}h22"/><text class="t-ans" x="144" y="${y + 17}" style="fill:var(--ink)">${b}</text>`).join('')}</svg>`,
   nltMask: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('送る前にホスト名やパスワードを伏せた中身を見せる様子', 'Showing the content with host names and passwords hidden before sending')}"><rect class="f-paper" x="30" y="14" width="180" height="96" rx="10"/>
 <text class="t" x="44" y="34">${L('送る中身', 'To be sent')}</text><text class="t-ans" x="44" y="56">host: HOST_1</text><text class="t-ans" x="44" y="74">user: USER_1</text><text class="t-ans" x="44" y="92">pass: ********</text>
 <rect class="f-mask" x="70" y="118" width="100" height="24" rx="12"/><text class="t" x="120" y="134" text-anchor="middle" style="fill:#fff">${L('確かめて送信', 'Check, then send')}</text></svg>`,
@@ -1565,6 +1728,24 @@ const nltDemo = () => `<div class="demo">
   <div class="nlt-asks">${NLT_ASKS.map(([q], i) => `<button type="button" class="nlt-q" data-i="${i}">${q}</button>`).join('')}</div>
   <p class="demo-note">${L('依頼を選ぶと、AI の作ったコマンドを仕分けて、読み取りだけを実行します。変更のコマンドは入力欄に入るだけで、デモでは送信しません。サーバーと結果は架空です。', 'Pick a request to see the AI’s command sorted: only read-only commands run. A change goes into the input field only and is not sent in the demo. The server and results are made up.')}</p>
 </div>`;
+const KK_TALK = [
+  [1, L('いらっしゃいませ。ご注文はお決まりですか。', 'Welcome. Are you ready to order?')],
+  [2, L('えー、ブレンドをひとつ、ホットでお願いします。', 'Um, one house blend, hot, please.')],
+  [1, L('かしこまりました。店内でお召し上がりですか。', 'Certainly. Will you be having it here?')],
+  [2, L('はい、店内で。あと、チーズケーキも。', 'Yes, here. And a cheesecake too.')],
+  [1, L('ブレンドとチーズケーキですね。少々お待ちください。', 'A blend and a cheesecake. Just a moment, please.')],
+];
+const kkDemo = () => `<div class="demo">
+  <div class="phone" role="group" aria-label="${L('操作デモ', 'Interactive demo')}">
+    <div class="kk-scr">
+      <div class="kk-top"><i aria-hidden="true"></i><span class="kk-st">${L('録音', 'Record')}</span><small class="kk-t">00:00</small></div>
+      <div class="kk-log" aria-live="polite"></div>
+      <div class="kk-wave" aria-hidden="true">${'<span></span>'.repeat(24)}</div>
+    </div>
+  </div>
+  <div class="kk-ctl"><button type="button" class="kk-btn">${L('● 録音を始める', '● Start recording')}</button></div>
+  <p class="demo-note">${L('録音中は灰色で途中の文字を出し、話し終わると確定します。録音のあと、声の似ている人ごとに「話者」を分けます。会話は架空のもので、デモでは実際に録音しません。', 'While recording, unconfirmed text appears in gray and is confirmed when each sentence ends. After recording, the app groups the voices into speakers. The conversation is made up, and the demo does not actually record.')}</p>
+</div>`;
 const MT_SAMPLES = [
   [L('英語', 'English'), 'EN', 'Machine translation converts text from one language into another. Recent models learn from large parallel corpora.'],
   [L('中国語', 'Chinese'), '中', '机器翻\u8BD1将文本从一\u79CD\u8BED言\u8F6C\u6362\u4E3A\u53E6一\u79CD\u8BED言。近年来的模型从大量平行\u8BED料中学\u4E60。'],
@@ -1702,8 +1883,8 @@ const APPS = [
           + 'WAVE 19 からはエネルギーの充電装置がときどき故障し、点滅する「TAP!!!」を目印にハンマーを連打して修理。WAVE 28 からはスライムゾンビが、湧き出したとき・2秒ごと・倒されたときに画面へペンキのような液を吐きかけるので、スワイプで拭き取ります。',
           'Hazards join in as the stages go on. From wave 10, humanoid zombies throw cans, steel pipes and rubble at the fence (beams cannot stop them). '
           + 'From wave 19, the energy charger sometimes breaks down; follow the flashing “TAP!!!” and tap the hammer over and over to fix it. From wave 28, slime zombies spit paint-like goo onto the screen when they rise up, every 2 seconds, and when they are defeated; swipe to wipe it off.')],
-      [ILL.rayItem, L('4つのアイテム', 'Four items'), L('周りを吹き飛ばす爆弾・エネルギー無限・ゾンビ鈍足・ダブルビームの4種類。倒したゾンビが落とし、砲台へ飛んできて画面の下のアイテムボックスに入ります。'
-          + '拾っただけでは発動せず、好きなときにタップして使います。', 'A bomb that blows zombies back, infinite energy, slow zombies and a double beam. Defeated zombies drop them, and they fly to the cannon and into the item boxes at the bottom. '
+      [ILL.rayItem, L('4つのアイテム', 'Four items'), L('ゾンビをおびき寄せる肉・エネルギー無限・ゾンビ鈍足・ダブルビームの4種類。倒したゾンビが落とし、砲台へ飛んできて画面の下のアイテムボックスに入ります。'
+          + '拾っただけでは発動せず、好きなときにタップして使います。', 'Meat that lures zombies, infinite energy, slow zombies and a double beam. Defeated zombies drop them, and they fly to the cannon and into the item boxes at the bottom. '
           + 'They do not go off when picked up; tap one to use it when you like.')],
       [ILL.rayWeapon, L('6種類のビームと強化', 'Six beams and upgrades'), L('累計撃破数で、標準・ワイド・細い高火力・省エネ・超高火力・円形軌道のビームが順に解放され、戦いながらボタンで切り替えられます。'
           + '撃破数100体ごとにビーム威力が、1,000体ごとにエネルギー容量が上がります。遊ばない日が続くと、強化した分は1日ごとに半分になります。',
@@ -1730,7 +1911,7 @@ const APPS = [
         'The game is in closed testing, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
   },
   {
-    id: 'jijiq', name: L('時事Q', 'JijiQ'), icon: jqIcon, stage: 'test', status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
+    id: 'jijiq', name: L('時事Q', 'JijiQ'), genre: L('アプリ', 'App'), gcls: 'app', icon: jqIcon, stage: 'test', status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
     one: L('毎日のニュースから出題する4択クイズ。背景と関連知識まで学べる、学生の日々の学習向け時事問題アプリ。', 'A four-choice quiz made from each day’s news. A current-affairs app for students’ everyday learning, with background and related knowledge.'),
     headline: L('<span class="nb">今朝のニュースで、</span><span class="nb"><span class="hl">一問</span>。</span>', '<span class="nb">This morning’s news,</span> <span class="nb">in <span class="hl">one question</span>.</span>'),
     lead: L('モーニングのお供に、今日の一問はいかがですか。時事Q は、学生の日々の学習向けの時事問題アプリです。毎日のニュースから作った問題を、ニュースの背景を読んでから4択で解き、'
@@ -1779,7 +1960,7 @@ const APPS = [
         'The app is in testing, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
   },
   {
-    id: 'furush', name: 'FuRUSH', icon: frIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_FR,
+    id: 'furush', name: 'FuRUSH', genre: L('アプリ', 'App'), gcls: 'app', icon: frIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_FR,
     one: L('答えが一瞬だけ出るフラッシュカードで、年号や化学式を考える前に答えが出るまで刻む暗記アプリ。', 'A memorization app with flashcards that show the answer for just an instant, drilling dates and chemical formulas until the answer comes before you think.'),
     headline: L('<span class="nb">脳に刻め。</span><span class="nb"><span class="hl">脊髄</span>に刻め。</span>', '<span class="nb">Carve it into your brain.</span> <span class="nb">Into your <span class="hl">spine</span>.</span>'),
     lead: L('こんなレベルは、知識じゃない。年号・化学式・山手線・国旗・地図などを、答えが一瞬だけ出るフラッシュカードで、考える前に答えが出るまで繰り返します。THINK LESS. KNOW INSTANTLY. ただいま Android 版のクローズドテスト中です。モードは全部で14、いまは社会の略語・日本地図・日本の地形・化学式の4つが使えます（ほかは仕込み中）。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1806,7 +1987,7 @@ const APPS = [
     note: L('クローズドテスト中のため、内容は変わることがあります。デモの問題は例で、実際のアプリとは異なります。', 'The app is in closed testing, so details may change. The demo questions are only examples and differ from the real app.'),
   },
   {
-    id: 'pdf-marker', name: L('PDF暗記マーカー', 'PDF Memorization Marker'), icon: pdfIcon, status: L('リリース ／ Android版', 'Released / Android'),
+    id: 'pdf-marker', name: L('PDF暗記マーカー', 'PDF Memorization Marker'), genre: L('アプリ', 'App'), gcls: 'app', icon: pdfIcon, status: L('リリース ／ Android版', 'Released / Android'),
     one: L('問題集PDFの答えをマスクして、タップで確かめる暗記アプリ。現役東大生監修。', 'A study app that masks the answers in your workbook PDFs so you can check them with a tap. Supervised by a current University of Tokyo student.'),
     headline: L('<span class="nb"><span class="hl">答え</span>を隠して、</span><span class="nb">タップで確かめる。</span>', '<span class="nb">Hide the <span class="hl">answers</span>,</span> <span class="nb">check with a tap.</span>'),
     lead: L('お手持ちの問題集PDFが、そのまま自分専用の暗記帳になります。答えにマスクをかけてタップで見え隠れ。ハイライト・書き込み・チェック・栞から、見直したいページだけの印刷まで、勉強に要るものをひとつのアプリにそろえました。紙の問題集も、写真から PDF にできます。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。', 'The workbook PDFs you already have become your own flashcard books. Mask the answers and show or hide them with a tap. From highlights, handwriting, checks and bookmarks to printing just the pages you want to review, everything you need for studying is in one app. Paper workbooks can be turned into PDFs from photos, too. The screens on this site differ in detail from the real app.'),
@@ -1835,7 +2016,7 @@ const APPS = [
         'Masks, checks, highlights, doodles and bookmarks are saved for each PDF. No copies of PDF files are made.')], [L('操作説明', 'How-to'), L('初回に動く絵で説明します。PDFを開いた画面のメニュー（\u2630）から、いつでも見直せます。', 'Animated guides are shown the first time. You can see them again any time from the menu (\u2630) on the PDF screen.')]],
   },
   {
-    id: 'mp3-convert', name: L('MP3変換', 'MP3 Converter'), icon: m2aIcon, status: L('リリース ／ Android版', 'Released / Android'),
+    id: 'mp3-convert', name: L('MP3変換', 'MP3 Converter'), genre: L('アプリ', 'App'), gcls: 'app', icon: m2aIcon, status: L('リリース ／ Android版', 'Released / Android'),
     one: L('動画から音声だけを取り出して、MP3・AAC(M4A)・WAV に変換する Android アプリ。広告はあっても邪魔にならず、広告を見ながら手軽に変換。', 'An Android app that takes just the audio from a video and converts it to MP3, AAC (M4A) or WAV. The ads stay out of your way, so you can convert with ease while they sit quietly on screen.'),
     headline: L('<span class="nb">動画の音だけ、</span><span class="nb"><span class="hl">手軽に</span>MP3に。</span>', '<span class="nb">Just the sound,</span> <span class="nb"><span class="hl">easily</span> to MP3.</span>'),
     lead: L('コーヒーを一杯淹れるくらいの手軽さで、動画から音声だけを取り出します。動画を選んで、形式と音質を決めて、ボタンをひとつ押すだけ。MP3・AAC(M4A)・WAV に変換できます。広告は画面の上の決まった枠にだけ出して、操作の邪魔をしません。広告を眺めながら、手軽に変換できます。変換は端末の中だけで行い、動画や音声をサーバーへ送りません。Google Play で公開中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1864,7 +2045,7 @@ const APPS = [
         'Details may change with updates. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original.'),
   },
   {
-    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), icon: amIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
+    id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), genre: L('アプリ', 'App'), gcls: 'app', icon: amIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
     one: L('不正な通信をするアプリを見つけて、アンインストールをすすめる Android の警告アプリ。', 'An Android alert app that finds apps with suspicious network traffic and recommends uninstalling them.'),
     headline: L('<span class="nb">怪しいアプリに、</span><span class="nb"><span class="hl">気づける</span>。</span>', '<span class="nb">Spot the</span> <span class="nb"><span class="hl">suspicious</span> apps.</span>'),
     lead: L('スマホのアプリが、知らないうちに怪しい通信をしていないか。店長が店内を見回るように、アプリごとの通信を端末の中で記録して、Bot 化や不正利用の兆候を見つけたら警告します。不正な通信をするアプリは、アンインストールを検討してください。記録は端末の中だけに保存し、外部へは送りません。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
@@ -1893,7 +2074,7 @@ const APPS = [
         'Risk levels are reference information rated mechanically by fixed rules. Please make the final decision yourself. On networks with a firewall, such as at work or school, traffic may be blocked or altered, which can cause false alarms. Before use, set “Private DNS” in Settings to “Automatic” or “Off”. It cannot be used at the same time as other VPN apps. Traffic with devices on your home LAN, such as printers and TVs, is not monitored.'),
   },
   {
-    id: 'mt-pdf', name: L('マルチ翻訳PDFビューワー', 'Multi-Translation PDF Viewer'), icon: mtIcon, stage: 'dev', status: L('開発中', 'In development'), test: TEST_URL_MT,
+    id: 'mt-pdf', name: L('マルチ翻訳PDFビューワー', 'Multi-Translation PDF Viewer'), genre: L('アプリ', 'App'), gcls: 'app', icon: mtIcon, stage: 'dev', status: L('開発中', 'In development'), test: TEST_URL_MT,
     one: L('論文や技術文書のPDFを、枠で囲んで日本語に訳せるPDFビューワー。現役東大生立案・監修。', 'A PDF viewer that translates any part of a paper or technical document into Japanese when you draw a frame around it. Planned and supervised by a current University of Tokyo student.'),
     headline: L('<span class="nb">読めない所を、</span><span class="nb"><span class="hl">囲む</span>だけ。</span>', '<span class="nb">Can’t read it?</span> <span class="nb">Just <span class="hl">frame</span> it.</span>'),
     lead: L('海外の論文や資料も、コーヒー片手にゆっくり読めるように。英語・中国語・韓国語・ドイツ語・フランス語のPDFを、指でなぞって囲んだ所だけ日本語に訳すビューワーを仕込み中です。翻訳は端末の中で行うので、文章を外に送りません。まだまだ開発中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。', 'So you can read papers and documents from abroad slowly, with a coffee in hand. We are still brewing a viewer that translates just the part of an English, Chinese, Korean, German or French PDF you trace a frame around into Japanese. Translation runs on the device, so your text is never sent anywhere. The app is still in development, so the features described here include plans and may change. The screens on this site differ in detail from the real app.'),
@@ -1918,14 +2099,14 @@ const APPS = [
     note: L('開発中のため、機能や対応言語は変わることがあります。翻訳は機械翻訳のため、誤訳がある場合があります。デモの文章は例で、実際のアプリとは異なります。', 'The app is in development, so its features and languages may change. Translations are machine translations and may contain mistakes. The demo text is only an example and differs from the real app.'),
   },
   {
-    id: 'nlterminal', name: L('自然言語Terminal', 'NLTerminal'), icon: nltIcon, stage: 'dev', status: L('開発中', 'In development'),
+    id: 'nlterminal', name: L('自然言語Terminal', 'NLTerminal'), genre: L('アプリ', 'App'), gcls: 'app', icon: nltIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'),
     one: L('「やりたいこと」を言葉で書くと、AI がコマンドにして SSH のサーバーで実行する Android のターミナル。読み取りは自動、変更は確かめてから。', 'An Android terminal that turns what you want to do, written in plain words, into a command and runs it on your SSH server. Read-only commands run automatically; changes wait for you.'),
     headline: L('<span class="nb">サーバーの操作を、</span><span class="nb"><span class="hl">言葉</span>で。</span>', '<span class="nb">Run your server</span> <span class="nb">in <span class="hl">plain words</span>.</span>'),
     lead: L('喫茶店で注文するように、「ディスクの空きは？」と書くだけ。AI（Google の Gemini）がサーバーの OS に合ったコマンドを1つ作り、読み取りだけのコマンドならそのまま実行して結果を見せます。'
-        + 'サーバーを変えるコマンドは入力欄に入れるところまでで、送信するかはご自身で決めます。AI に送る中身は、送る前に必ず見せます。ただいま仕込み中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
+        + 'サーバーを変えるコマンドは入力欄に入れるところまでで、送信するかはご自身で決めます。AI に送る中身は、送る前に必ず見せます。ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
         'Just write “Free disk space?” the way you would order at a caf\u00E9. The AI (Google Gemini) makes one command that suits your server’s OS, and if the command only reads, it runs it and shows the result. '
-        + 'Commands that change the server stop at the input field, and you decide whether to send them. Anything sent to the AI is always shown to you first. The app is still brewing, so the features here include plans and may change. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 10 以上（Android 版）　　料金　無料（広告なし）', 'OS: Android 10 or later (Android version)　　Price: Free (no ads)'), store: { label: L('開発中', 'In development'), url: '' },
+        + 'Commands that change the server stop at the input field, and you decide whether to send them. Anything sent to the AI is always shown to you first. The Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 10 以上（Android 版）　　料金　無料（広告なし）', 'OS: Android 10 or later (Android version)　　Price: Free (no ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
     demo: nltDemo, init: initNlt,
     features: [
       [ILL.nltAsk, L('言葉で頼むとコマンドに', 'Ask in words, get a command'), L('「ディスクの空きは？」のように書くと、AI がそのサーバーの OS に合ったコマンドを1つ作ります。パイプでつなぐ検索や集計も1行にまとめます。先頭に $ を付ければ、いつものようにコマンドを直接打てます。', 'Write something like “Free disk space?” and the AI makes one command that suits the server’s OS, folding searches and counts into a single piped line. Start with $ to type a command directly, as usual.')],
@@ -1945,12 +2126,71 @@ const APPS = [
       [L('言葉で頼む', 'Ask in words'), L('ターミナルに、したいことを書きます。読み取りのコマンドはそのまま実行され、変更のコマンドは入力欄に入るので、確かめてから送信します。', 'Write what you want to do. Read-only commands run right away; a change goes into the input field so you can check it before sending.')],
     ],
     info: [[L('アプリ名', 'App name'), L('自然言語Terminal（NLTerminal）', '自然言語Terminal (NLTerminal)')], [L('対応OS', 'OS'), L('Android 10 以上（Android 版）', 'Android 10 or later (Android version)')], [L('料金', 'Price'),
-        L('無料（広告なし）。Gemini API の料金は、ご自身の API キーの契約によります。', 'Free (no ads). Gemini API charges depend on your own API key’s plan.')], [L('配布', 'Available on'), L('Google Play（開発中）', 'Google Play (in development)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
+        L('無料（広告なし）。Gemini API の料金は、ご自身の API キーの契約によります。', 'Free (no ads). Gemini API charges depend on your own API key’s plan.')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (closed testing)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
       [L('AI', 'AI'), L('Google の Gemini API（ご自身の API キー）。AI なしの SSH ターミナルとしても使えます。', 'Google Gemini API (your own API key). Also works as a plain SSH terminal without AI.')],
       [L('外部との通信', 'External connections'), L('登録したサーバーへの SSH、AI を使うときの Gemini API（Google）、AI の出力を「報告」するときの店長の受付窓口だけ。', 'Only SSH to your servers, the Gemini API (Google) when you use AI, and the Manager’s inbox when you report an AI output.')],
       [L('保存', 'Storage'), L('接続先・API キー・送信ログ・実行の記録は、端末の中に暗号化して保存します。バックアップや機種変更の引き継ぎには含めません。', 'Servers, API keys, the send log and the run record are encrypted and saved on the device, and are not included in backups or device transfers.')]],
-    note: L('開発中のため、機能は変わることがあります。AI が作るコマンドは間違っていることがあります。実行する前に内容を確かめ、本番のサーバーでは特に注意してください。全画面・対話型のコマンド（vim・top・less など）には、まだ対応していません。Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。デモのサーバーと結果は架空です。',
-        'The app is in development, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
+    note: L('クローズドテスト中のため、機能は変わることがあります。AI が作るコマンドは間違っていることがあります。実行する前に内容を確かめ、本番のサーバーでは特に注意してください。全画面・対話型のコマンド（vim・top・less など）には、まだ対応していません。Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。デモのサーバーと結果は架空です。',
+        'The app is in closed testing, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
+  },
+  {
+    id: 'kikimimi', name: L('機器みみリーダー', 'Kikimimi Reader'), genre: L('アプリ', 'App'), gcls: 'app', icon: kkIcon, stage: 'dev', status: L('開発中', 'In development'),
+    one: L('話した声をその場で文字にし、録音のあとで精度を上げて話者ごとに整理する、Android の文字起こしアプリ。音声も文字も端末の外へ送りません。', 'An Android transcription app: it turns speech into text as you record, then improves the text and sorts it by speaker afterwards. Neither voice nor text leaves your device.'),
+    headline: L('<span class="nb">聞いて、</span><span class="nb"><span class="hl">文字</span>にする。</span>', '<span class="nb">Listen,</span> <span class="nb">and turn it into <span class="hl">text</span>.</span>'),
+    lead: L('喫茶店での打ち合わせも、あとから読み返せるように。録音しながら、話した言葉をその場で文字にして表示します。録音のあとは、残しておいた元の音声で文字起こしをやり直して精度を上げ、声の似ている人ごとに話者を分けます。'
+        + '文字にした会話は、端末の声で読み上げて聞き直すこともできます。声は、話した人を特定できる個人情報です。声の特徴（声紋）から本人だと分かってしまううえ、録音には会話の内容や、そばにいた人の声も入ります。だからこのアプリは、音声の認識を端末の中だけで行い、音声も文字も、店長を含む外部へ送りません。'
+        + 'ただいま仕込み中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
+        'So you can read back that meeting at the caf\u00E9 later. While you record, what people say appears on screen as text. After recording, the app transcribes the saved original audio again for better accuracy and groups the voices into speakers. '
+        + 'You can also have the conversation read aloud with your device’s voice. A voice is personal information: it can identify the speaker through its voiceprint, and a recording also captures what was said and the voices of people nearby. That is why this app runs speech recognition only on your device, and sends neither voice nor text anywhere, including to the Manager. '
+        + 'The app is still brewing, so the features here include plans and may change. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
+    demo: kkDemo, init: initKk,
+    features: [
+      [null, L('録音しながら文字に', 'Text while you record'), L('話している間は途中の文字を灰色で出し、話し終わると1行に確定します。認識が追いつかないときも、録音は欠けません。1回の録音は最長120分です。',
+          'While someone is speaking, unconfirmed text appears in gray, and each sentence is confirmed when they finish. Even if recognition falls behind, the recording never skips. Each recording can be up to 120 minutes.')],
+      [null, L('録音のあとで精度アップ', 'Better accuracy after recording'), L('録音を止めると、残しておいた元の音声を区切り直して、ていねいに文字起こしをやり直します。より大きな高精度モデル（ダウンロードは任意）も選べます。',
+          'When you stop recording, the app splits the saved original audio again and carefully transcribes it once more. You can also choose a larger high-accuracy model (an optional download).')],
+      [null, L('話者ごとに整理', 'Sorted by speaker'), L('声の似ている人ごとに話者を分けて、吹き出しで表示します。途中で話者が替わるなど、はっきりしないところには「要確認」を付けます。声の特徴は保存しません。',
+          'Voices that sound alike are grouped into speakers and shown as speech bubbles. Unclear parts, such as where the speaker changes mid-sentence, are marked “Check”. Voice features are never saved.')],
+      [null, L('読み上げで聞き直す', 'Listen again with read-aloud'), L('アーカイブした会話を、端末の音声合成で読み上げます。「えー」「あの」などの言いよどみは読み上げだけ省き、読んでいる吹き出しを枠で示します。吹き出しをタップすると、そこから読みます。',
+          'Archived conversations are read aloud with your device’s text-to-speech. Fillers like “um” are skipped in the reading only, and a frame shows the bubble being read. Tap a bubble to start reading from there.')],
+      [null, L('音声も文字も端末の中だけ', 'Voice and text stay on your device'), L('声は、声の特徴（声紋）から本人が分かってしまう個人情報で、録音には会話の内容や周りの人の声も入ります。そのため、音声の認識はクラウドに頼らず、端末の中で行います。通信するのは、認識モデルのダウンロードと広告の表示だけで、音声と文字は送りません。録音中は広告を読み込みません。',
+          'A voice can identify a person through its voiceprint, and a recording also holds what was said and the voices of people nearby. So speech recognition does not rely on the cloud and runs on your device. The app connects only to download recognition models and to show ads, and never sends voice or text. Ads are not loaded while recording.')],
+      [null, L('モデルは必要なときに', 'Models when you need them'), L('認識モデルは、アプリを入れたあと「モデル」の画面でダウンロードします（標準は約170MB、高精度は約656MB。Wi-Fi をおすすめします）。途中で止めても、続きから再開できます。',
+          'Download recognition models from the “Models” screen after installing (about 170 MB for the standard model and 656 MB for the high-accuracy one; Wi-Fi is recommended). If a download stops, it resumes where it left off.')],
+    ],
+    steps: [
+      [L('モデルを入れる', 'Get a model'), L('「モデル」の画面で、標準の認識モデルをダウンロードします。', 'Download the standard recognition model on the “Models” screen.')],
+      [L('録音する', 'Record'), L('録音を始めると、話した言葉がその場で文字になります。終わったら停止します。', 'Start recording and the speech turns into text as it happens. Stop when you are done.')],
+      [L('読み返す・聞き直す', 'Read it back, listen again'), L('確定した文章と話者を記録の画面で確かめます。アーカイブすれば、読み上げで聞き直せます。', 'Check the confirmed text and speakers on the records screen. Archive it to listen again with read-aloud.')],
+    ],
+    info: [[L('アプリ名', 'App name'), L('機器みみリーダー（Kikimimi Reader）', '機器みみリーダー (Kikimimi Reader)')], [L('対応OS', 'OS'), L('Android 10 以上（64ビットの端末）', 'Android 10 or later (64-bit devices)')],
+      [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('未公開（開発中）', 'Not available yet (in development)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
+      [L('外部との通信', 'External connections'), L('認識モデルのダウンロードと、広告の表示（Google AdMob）だけ。異常終了の報告（Firebase Crashlytics）は、オプションでオンにしたときだけ送ります。音声と文字は送りません。',
+        'Only to download recognition models and to show ads (Google AdMob). Crash reports (Firebase Crashlytics) are sent only if you turn them on in the options. Voice and text are never sent.')],
+      [L('保存', 'Storage'), L('録音・文字・話者の情報は、端末の中のアプリ内に保存します。バックアップや機種変更の引き継ぎには含めません。', 'Recordings, text and speaker information are saved inside the app on your device, and are not included in backups or device transfers.')]],
+    note: L('開発中のため、機能は変わることがあります。文字起こしと話者の分け方は機械によるもので、誤りがあることがあります。録音するときは、周りの方の了解を得るなど、法令やマナーを守ってお使いください。',
+        'The app is in development, so features may change. Transcription and speaker grouping are done by machine and may contain mistakes. When recording, follow the law and good manners, for example by getting the consent of the people around you.'),
+  },
+  {
+    id: 'hakai', name: 'HAKAi', genre: L('アプリ', 'App'), gcls: 'app', icon: hkIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
+    one: L('スマホから指示するだけで、AI と調査サーバーが連携して脆弱性を調べる、脆弱性診断の Android アプリ。深く調べる DeepScan と、広く調べる ASM があります。', 'An Android vulnerability assessment app: just give instructions from your phone, and AI and an investigation server work together to look for weaknesses. DeepScan goes deep; ASM goes wide.'),
+    headline: L('<span class="nb">指示するだけで、</span><span class="nb"><span class="hl">脆弱性</span>を調べる。</span>', '<span class="nb">Just give the order,</span> <span class="nb">and <span class="hl">find weaknesses</span>.</span>'),
+    lead: L('お店の戸締まりを、閉店後にひとつずつ確かめるように。HAKAi は、スマホから調べたい対象を指示するだけで、AI と調査サーバーが連携して脆弱性を調べる診断アプリです。調べ方は2つ。特定のサイトの構造を集め、ソースを読んで分析し、じっくり調べる「DeepScan（深く調査）」と、許可されたドメインの公開資産と露出の状況を広く見渡す「ASM（広く調査）」です。'
+        + 'AI は調べた結果から次に確かめることを考え、実際の調査は調査サーバーが行います。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。'
+        + '脆弱性を調べる道具は、使い方によっては他人のサーバーへの攻撃にも使えてしまい、危険です。悪用を防げる形にできていないため、リリースは延期しています（いまは店長自身の調査サーバーでしか使っていません）。ここでご紹介している機能は予定を含み、変わることがあります。',
+        'Like checking every lock in the shop after closing. HAKAi is a diagnostic app: just tell it from your phone what to examine, and AI and an investigation server work together to look for vulnerabilities. There are two ways to look. “DeepScan” collects a site’s structure, reads and analyzes its source, and examines it thoroughly, and “ASM” takes a wide view of the public assets and exposure of a domain you are allowed to check. '
+        + 'The AI decides what to check next from the results, and the actual probing is done by the investigation server. Only examine targets that you manage or that their administrator has allowed you to check. '
+        + 'A tool that finds vulnerabilities can also be used to attack other people’s servers, which makes it dangerous. We have not yet found a way to prevent misuse, so the release is postponed (for now it is used only with the Manager’s own investigation server). The features here include plans and may change.'),
+    os: L('対応OS　Android 10 以上', 'OS: Android 10 or later'), store: { label: L('リリース延期', 'Release postponed'), url: '' },
+    features: [
+      [null, L('深く調査（DeepScan）', 'DeepScan: look deep'), L('明示した1つのホストまたは Web サイトを、狭く深く調べます。まずサイトの構造（どんなページや入口があるか）を集め、次にそのソース（HTML や設定の見える部分など）を読んで分析し、そこから見つかった怪しい点を狙って調べます。構成や設定の問題と脆弱性のおそれを、証拠つきで評価します。調べる範囲を勝手に広げることはありません。', 'Examines one host or website you name, narrowly and in depth. It first collects the site’s structure (which pages and entry points exist), then reads and analyzes the site’s source (such as the visible HTML and settings), and investigates the suspicious points it finds. It assesses configuration problems and possible vulnerabilities, with evidence, and never widens the range on its own.')],
+      [null, L('広く調査（ASM）', 'ASM: look wide'), L('許可されたドメインについて、公開されている資産（サブドメインやサービスなど）を洗い出し、どこがどれだけ外から見えているかを広く浅く把握します。見つけた資産は候補として記録し、さらに詳しく調べるときは、あらためて許可を確かめます。', 'For a domain you are allowed to check, it lists the public assets (subdomains, services and so on) and gives a broad, shallow view of what is visible from outside. Assets it finds are recorded as candidates, and permission is checked again before examining any of them further.')],
+      [null, L('AI と調査サーバーが連携', 'AI and the investigation server together'), L('AI が結果を読んで次の調べ方を提案し、サーバー側が、許可された調査かどうか、対象の範囲内かどうかを確かめてから 調査サーバーで実行します。AI が直接コマンドを実行することはありません。', 'The AI reads the results and suggests what to check next, and the server checks that each step is permitted and within the target’s range before running it on the investigation server. The AI never runs commands directly.')],
+      [null, L('結果は証拠つきの報告に', 'Reports with evidence'), L('調査が終わると、見つかった点・その根拠・確からしさ・影響・対策、そして調べきれていない範囲をまとめて報告します。いつでも調査を止められます。', 'When the scan ends, it reports what was found, the evidence, how certain it is, the impact and the fix, and what was not checked. You can stop a scan at any time.')],
+    ],
+    info: [[L('アプリ名', 'App name'), 'HAKAi'], [L('種類', 'Type'), L('脆弱性診断（DeepScan・ASM）', 'Vulnerability assessment (DeepScan, ASM)')], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')], [L('配布', 'Available on'), L('未公開（リリース延期）', 'Not available (release postponed)')], [L('言語', 'Languages'), L('日本語', 'Japanese')]],
+    note: L('攻撃にも使えてしまい危険なため、リリースを延期しています（いまは店長自身の調査サーバーでしか使っていません）。設計の途中で、機能・名称・画面は変わることがあります。調べてよいのは、ご自身が管理している、または管理者から許可を得た対象だけです。許可のない対象への診断は、法令で罰せられることがあります。', 'Because it could also be used for attacks and is dangerous, the release is postponed (for now it is used only with the Manager’s own investigation server). The design is still in progress, so features, names and screens may change. Only examine targets that you manage or that their administrator has allowed you to check. Probing a target without permission may be punishable by law.'),
   },
 ];
 function initPdf(root) {
@@ -2501,12 +2741,12 @@ const dateLine = `<p class="dm">制定：${LEGAL_DATE}　最終更新：${LEGAL_
 const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last updated: ${enDate(LEGAL_UPDATED)}</p>`;
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
-const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り';
-const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal';
-const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter) and アプリ見守り (App Monitor)';
-const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer) and 自然言語Terminal (NLTerminal)';
-const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal';
-const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer) and 自然言語Terminal (NLTerminal)';
+const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、機器みみリーダー';
+const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
+const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and 機器みみリーダー (Kikimimi Reader)';
+const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
+const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi';
+const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), 機器みみリーダー (Kikimimi Reader) and HAKAi';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
 const L_GOOGLE_ADS = 'https://policies.google.com/technologies/ads';
 const L_GOOGLE_PRIV = 'https://policies.google.com/privacy';
@@ -2523,9 +2763,269 @@ const L_LGPL3 = 'https://www.gnu.org/licenses/lgpl-3.0.html';
 const L_GEMINI_TERMS = 'https://ai.google.dev/gemini-api/terms';
 const L_SSHJ = 'https://github.com/hierynomus/sshj';
 const L_BC = 'https://www.bouncycastle.org/';
+const PT1 = ['第1部　共通事項', 'Part 1: Common provisions'];
+const PT2 = ['第2部　アプリごとの事項', 'Part 2: Provisions for each app'];
+const PT2N = ['ここからは、アプリごとに異なる事項を、紹介の順に載せています。第1部の共通事項と合わせてご覧ください。', 'Below are the provisions that differ from app to app, in the same order as the app list. Please read them together with the common provisions in Part 1.'];
+const LG = [
+{ n: ['タップる？', 'TaPru (タップる？)'],
+  privacy: [
+    ['タップの時刻と位置を端末の中で記録・分析し、結果を店長を含む外部へは送信しません。HOME のあいさつの読み上げには、端末の音声合成を使います。',
+      'TaPru records and analyzes the time and position of your taps on your device and does not send the results outside the device, including to the Manager. The greeting on the HOME screen is read aloud using the device’s text-to-speech.'],
+    ['起動時などに、エフェクトの表示の設定（ゲームのデータ）を GitHub（GitHub, Inc.）の公開リポジトリから取得します（raw.githubusercontent.com）。このとき、IP アドレスと、アプリの通信に必要な情報（端末の種類を含む場合があります）が GitHub に送られます。店長は GitHub からこれらの情報を受け取りません。取得できなかったときは、前回取得した内容かアプリに入っている設定で動きます。',
+      'At startup and at similar times, TaPru downloads its effect display settings (game data) from a public repository on GitHub (GitHub, Inc.) at raw.githubusercontent.com. At that time, your IP address and the information needed for the connection (which may include the device type) are sent to GitHub. The Manager does not receive this information from GitHub. If the download fails, the app uses the settings it last downloaded or the ones built into it.'],
+    ['広告：AdMob を子ども向けとして扱う設定にし、パーソナライズ広告を表示せず、全年齢向け（G）の広告だけを表示します。',
+      'Ads: AdMob is configured to treat the app as child-directed: personalized ads are not shown, and only ads suitable for all ages (rated G) are shown.'],
+  ],
+  copyright: [
+    ['ロゴの文字には、M PLUS Rounded 1c（SIL Open Font License 1.1）の一部を利用しています。', 'The TaPru logo uses part of the M PLUS Rounded 1c font (SIL Open Font License 1.1).'],
+  ],
+  terms: [
+    ['起動時などに、ゲームのデータを取得するため通信することがあります。', 'The app may connect to the network at startup and similar times to download game data.'],
+    ['計測結果・分析・称号は、遊びとして楽しむためのもので、医学的・科学的な評価ではありません。計測値は、端末の性能やタッチパネルによって変わることがあります。連打による指や手首の痛み、端末の故障・破損について、店長は責任を負いません。適度に休憩しながらお楽しみください。',
+      'TaPru’s measurements, analyses and titles are for fun and are not medical or scientific evaluations. Measured values may vary depending on device performance and touch screen. The Manager is not responsible for finger or wrist pain from rapid tapping, or for device failure or damage. Please take breaks as you play.'],
+  ] },
+{ n: ['BOMBOM', 'BOMBOM'],
+  privacy: [
+    ['プレイ履歴（ステージの記録、アイテム、ログインボーナスの受け取り、設定など）は、端末内に保存し、店長には送信しません。',
+      'BOMBOM’s play history (stage records, items, login bonus claims, settings, etc.) is stored on your device and is not sent to the Manager.'],
+    ['アプリの起動時に、ステージ情報（ゲームのデータ）を GitHub（GitHub, Inc.）の公開リポジトリから取得することがあります（raw.githubusercontent.com）。このとき、IP アドレスと、アプリの通信に必要な情報（端末の種類を含む場合があります）が GitHub に送られます。店長は GitHub からこれらの情報を受け取りません。取得できなかったときは、アプリに入っているデータで動きます。',
+      'When BOMBOM starts, it may download stage information (game data) from a public repository on GitHub (GitHub, Inc.) at raw.githubusercontent.com. At that time, your IP address and the information needed for the connection (which may include the device type) are sent to GitHub. The Manager does not receive this information from GitHub. If the download fails, the app runs with the data built into it.'],
+    ['プレイ履歴は、端末の Android のバックアップ機能（Google のバックアップ）が有効な場合、利用者の Google アカウントのバックアップに含まれ、機種変更のときに新しい端末へ移せます。バックアップに含めるのはプレイ履歴だけで、広告や Firebase のデータは含めません。',
+      'If Android’s backup feature (Google backup) is turned on for your device, BOMBOM’s play history is included in your Google Account backup and can be moved to a new device when you switch devices. Only the play history is included in the backup, not ad or Firebase data.'],
+    ['プレイ履歴は、アプリのメニュー →「設定」→「データ初期化」で消せます（サウンドなどの設定は残ります）。消したデータは元に戻せません。アンインストールの前に消すこともできます。',
+      'You can erase BOMBOM’s play history from the app’s Menu → Settings → “Reset data” (settings such as sound are kept). Erased data cannot be restored. You can also do this before uninstalling.'],
+    ['広告：画面の上部などにネイティブ広告を表示します。また、アイテムがなくなったときに利用者が選んだ場合だけ、動画などの広告（リワード広告・インタースティシャル広告）を表示し、見終わるとアイテムを受け取れます。',
+      'Ads: BOMBOM shows native ads, for example at the top of the screen. When you run out of items, and only if you choose to, it also shows video or full-screen ads (rewarded and interstitial ads); you receive items after watching.'],
+  ],
+  copyright: [
+    ['文字には、Dela Gothic One・Kaisei Decol・M PLUS 1p・M PLUS Rounded 1c・Russo One（SIL Open Font License 1.1）と Luckiest Guy（Apache License 2.0）の一部を利用しています。',
+      'BOMBOM uses parts of the Dela Gothic One, Kaisei Decol, M PLUS 1p, M PLUS Rounded 1c and Russo One fonts (SIL Open Font License 1.1) and the Luckiest Guy font (Apache License 2.0).'],
+    ['キャラクターや背景の絵の制作には、生成AIを利用しています。音楽などの音源は、店長が Flow Music（生成AI）で作成したもので、著作権は店長に帰属します。',
+      'Generative AI is used in creating BOMBOM’s character and background art. BOMBOM’s music and other audio were created by the Manager with Flow Music (generative AI), and their copyright belongs to the Manager.'],
+  ],
+  terms: [
+    ['アイテムやログインボーナスは、ゲームの中だけで使える無料のものです。お金や他のものと交換したり、他の人に譲ったりすることはできません。アイテムには使用期限があり、期限が過ぎたものや、「データ初期化」で消したものは戻りません。',
+      'Items and login bonuses in BOMBOM are free and can be used only within the game. They cannot be exchanged for money or anything else, or transferred to others. Items have an expiration period, and expired items or items erased with “Reset data” cannot be restored.'],
+    ['起動時に、ゲームのデータを取得するため通信することがあります。', 'The app may connect to the network at startup to download game data.'],
+    ['広告を見てアイテムを受け取る機能は、広告の在庫や通信の状態によって、広告が表示されず使えないことがあります。',
+      'The feature that gives items for watching an ad may be unavailable when no ad can be shown, depending on ad inventory or network conditions.'],
+    ['開発中のゲームで、ステージ・得点・アイテムの内容は予告なく変わることがあります。進み具合やアイテムは端末の中に保存しているため、店長は復元できません。',
+      'BOMBOM is a game still in development, and its stages, scores and items may change without notice. Progress and items are saved on your device, and the Manager cannot restore them.'],
+    ['バックアップと機種変更時の移行は、Android と Google の機能によるもので、端末の設定や状況によっては行われないことがあります。プレイ履歴が必ず復元されることは保証しません。「データ初期化」で消したプレイ履歴は、元に戻せません。',
+      'BOMBOM’s backup and transfer to a new device rely on Android and Google features and may not take place depending on your device settings and circumstances. The Manager does not guarantee that play history will be restored. Play history erased with “Reset data” cannot be restored.'],
+  ] },
+{ n: ['RAY', 'RAY'],
+  privacy: [
+    ['記録（進み具合、敵の強さ、累計撃破数、強化、解放したビーム、最高 WAVE など）は、端末内に保存し、店長には送信しません。端末の Android のバックアップ機能（Google のバックアップ）が有効な場合は、利用者の Google アカウントのバックアップに含まれ、機種変更のときに新しい端末へ移せます。',
+      'RAY’s records (progress, enemy strength, total kills, upgrades, unlocked beams, best wave, etc.) are stored on your device and are not sent to the Manager. If Android’s backup feature (Google backup) is turned on for your device, they are included in your Google Account backup and can be moved to a new device when you switch devices.'],
+    ['通信は、広告の表示と広告の同意の確認（Google AdMob、Google の User Messaging Platform）と、不具合の調査・利用状況の分析（Firebase Crashlytics / Analytics）だけです。',
+      'RAY connects to the network only to show ads and check ad consent (Google AdMob and Google’s User Messaging Platform) and for bug reports and usage analytics (Firebase Crashlytics / Analytics).'],
+    ['広告：HOME とゲーム中の画面の上の決まった枠に表示するネイティブ広告です。動画を見てアイテムを受け取る広告（リワード広告）は使っていません。',
+      'Ads: RAY shows native ads in fixed frames at the top of the HOME screen and of the screen during play. RAY does not use rewarded video ads (ads you watch in exchange for items).'],
+  ],
+  copyright: [
+    ['WAVE・WARNING・GAME OVER などの表示の文字には、Black Ops One（SIL Open Font License 1.1）の一部を利用しています。背景や画面の部品の絵の制作には、生成AIを利用しています。BGM は、店長が Flow Music（生成AI）で作成したもので、著作権は店長に帰属します。',
+      'RAY’s on-screen titles such as WAVE, WARNING and GAME OVER use part of the Black Ops One font (SIL Open Font License 1.1). Generative AI is used in creating RAY’s background and on-screen artwork. RAY’s BGM was made by the Manager with Flow Music (generative AI), and its copyright belongs to the Manager.'],
+  ],
+  terms: [
+    ['クローズドテスト中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
+      'RAY is a game in closed testing, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.'],
+  ] },
+{ n: ['時事Q', 'JijiQ (時事Q)'],
+  privacy: [
+    ['回答の記録（回答履歴、正答率、お気に入り）と設定（テーマカラーなど）は、端末内に保存し、店長には送信しません。回答履歴（回答数・正答率・学習履歴）は、アプリのオプションの「回答データの初期化」で消せます（お気に入りと設定は残ります）。Android 版では、端末の Android のバックアップ機能（Google のバックアップ）が有効な場合、これらの記録と設定が利用者の Google アカウントのバックアップに含まれます。',
+      'JijiQ’s records (answer history, accuracy and favorites) and settings (such as the theme color) are stored on your device and are not sent to the Manager. You can erase your answer history (answers, accuracy and learning history) with “Reset answer data” in the app’s options (favorites and settings are kept). On Android, if the device’s Android backup (Google backup) is turned on, these records and settings are included in the backup of your Google account.'],
+    ['問題・関連知識・写真の情報（教材データ）と、店長が生成AIで作った資料イラストを、店長の配信用サーバー（本サイトの app.mscafe.net と app-data.mscafe.net。同じ内容を置いた2か所）から取得します。'
+      + '初めて起動したとき、起動時に更新があったとき、問題の一覧を見ていて画面に戻ったときに更新があったとき（前回の確認から1時間以上たっているとき）、利用者が「教材データ更新」で「更新する」を押したとき、「回答データの初期化」のあと、端末の仕組みによる1日1回ほどの自動更新（Android の WorkManager、iOS のバックグラウンド更新）で取得します。'
+      + 'また、起動している間は1時間ごとに、更新データがあるかどうかだけを確かめます（教材データの一覧だけを見る軽い通信です）。'
+      + 'このとき、IP アドレスと、アプリの通信に必要な情報（アプリの版を含みます）が配信用サーバーに送られ、本サイトのアクセスログと同じく、ホスティング側で記録されて約90日間保存されます。',
+      'JijiQ downloads question, related-knowledge and photo information (learning data), and reference illustrations the Manager made with generative AI, from the Manager’s delivery servers (app.mscafe.net, this website, and app-data.mscafe.net, which hold the same content). '
+      + 'It downloads them at first launch, at startup when updates are available, when you return to the app while viewing the question list and updates are available (if an hour or more has passed since the last check), when you choose “Update” under “Update learning data”, after “Reset answer data”, and in automatic updates about once a day run by the device (WorkManager on Android, background refresh on iOS). '
+      + 'While the app is running, it also checks every hour only whether new data is available (a light request that reads only the list of learning data). '
+      + 'At that time, your IP address and the information needed for the connection (including the app version) are sent to the delivery servers and, like this website’s access logs, are recorded by the hosting provider and kept for about 90 days.'],
+    ['そのほかの写真（資料写真など）は、掲載元（Wikimedia Commons など）のサーバーから直接読み込んで表示します。写真とイラストは、端末内に一時的に保存（キャッシュ）します。掲載元から読み込むとき、IP アドレスとアプリの通信に必要な情報が掲載元に送られます。',
+      'JijiQ loads its other photos (such as reference photos) directly from their sources’ servers (such as Wikimedia Commons). Photos and illustrations are kept temporarily on your device (cache). When loading from a source, your IP address and the information needed for the connection are sent to that source.'],
+    ['「間違い連絡」は、利用者が理由を選んで「送信」を押したときだけ、問題の番号、問題データの版、選んだ理由（正しい答え・問題文・解説・その他）の3つを、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。名前・メールアドレス・自由記述・端末の識別子は送りません。'
+      + '受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、問題の確認と修正のために店長が管理し、必要な間だけ保存して、不要になったものは削除します。自動で送り直すことはありません。',
+      'JijiQ’s “Report a mistake” sends three items, the question number, the version of the question data and the reason you chose (answer, question, explanation or other), to the Manager’s reception service (which runs on services of Cloudflare, Inc.), only when you choose a reason and press “Send”. No name, email address, free text or device identifier is sent. '
+      + 'To prevent excessive sending, the reception service uses the sender’s IP address to check how many reports are sent. The Manager handles the reports to check and fix questions, keeps them only as long as needed, and deletes them when no longer needed. Reports are never re-sent automatically.'],
+    ['不具合の調査とアプリの改善のため、Firebase（Crashlytics / Analytics）を利用します。ユーザー ID は設定せず、広告 ID などの端末の識別子も集めません。送るのは、クラッシュ情報と、画面の表示、回答（問題の番号・分野・正誤・難易度）、絞り込みの条件、間違い連絡やデータ更新の結果などの利用状況です。',
+      'JijiQ uses Firebase (Crashlytics / Analytics) to investigate bugs and improve the app. No user ID is set, and device identifiers such as the advertising ID are not collected. What is sent is crash information and usage such as screens viewed, answers (question number, subject, right or wrong, and difficulty), filter settings, and the results of mistake reports and data updates.'],
+    ['広告：AdMob を子ども向けとして扱い、同意できる年齢に達していない利用者として扱う設定にして、パーソナライズ広告を表示せず、全年齢向け（G）の広告だけを表示します。Android 版は広告 ID を使う権限を外しています。広告は、画面の上（横向きではヘッダーの右端）の決まった枠に表示するネイティブ広告だけです。',
+      'Ads: AdMob is configured to treat JijiQ as child-directed and its users as under the age of consent: personalized ads are not shown, and only ads suitable for all ages (rated G) are shown. The Android version does not have the permission to use the advertising ID. Ads are only native ads in a fixed frame at the top of the screen (at the right end of the header in landscape).'],
+  ],
+  copyright: [
+    ['問題・解説・関連知識は、報道や公的機関などの資料をもとに、店長が独自の文章で作成したもので（作成には生成AIを活用しています）、参考にした資料はアプリ内に出典として表示します。'
+      + '問題づくりで話題さがしや内容の確認に使う報道機関・官公庁・研究機関・国際機関などは、アプリのオプションの「時事情報収集先」に一覧で載せています。ニュースの記事や各資料の内容・著作権は、それぞれの報道機関・運営者に帰属します。',
+      'JijiQ’s questions, explanations and related knowledge are written by the Manager in original wording based on news reports and materials from public bodies and others (with the help of generative AI), and the materials used are shown as sources in the app. '
+      + 'The news organizations, government offices, research institutes, international organizations and others used to find topics and check facts are listed under “News sources” in the app’s options. The content and copyright of news articles and other materials belong to their news organizations and operators.'],
+    ['写真は、Wikimedia Commons など、利用の条件を確かめた掲載元のものを、それぞれのライセンス（CC BY-SA など）の条件に従って表示しています。写真を長押しすると、撮影者・出典・ライセンスを確認できます。写真の著作権は、それぞれの撮影者・権利者に帰属します。',
+      'JijiQ’s photos come from sources whose terms of use have been checked, such as Wikimedia Commons, and are shown under the terms of their licenses (such as CC BY-SA). Long-press a photo to see its author, source and license. The copyright of each photo belongs to its author or owner.'],
+    ['資料イラストの一部は、店長が生成AI（OpenAI の画像生成）で作成し、本サイトから配信しているもので、実際の写真ではありません。アプリでは赤い「AI」の印を付けています。生成したイラストは、OpenAI の利用規約に従って利用しています。',
+      'Some of JijiQ’s reference illustrations were made by the Manager with generative AI (OpenAI’s image generation) and are delivered from this website; they are not real photos and carry a red “AI” mark in the app. The generated illustrations are used in accordance with OpenAI’s Terms of Use.'],
+  ],
+  terms: [
+    ['毎日の問題データを取得するため通信します。', 'The app connects to the network to download new question data every day.'],
+    ['問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。AI で作ったイラストは、内容を分かりやすく示すためのもので、実際の様子と細かな点が異なることがあります。',
+      'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news. Illustrations made with AI are meant to make the content easier to understand, and details may differ from the real thing.'],
+  ] },
+{ n: ['FuRUSH', 'FuRUSH'],
+  privacy: [
+    ['問題のデータを GitHub（GitHub, Inc.）の公開リポジトリから取得します（raw.githubusercontent.com）。アプリの起動時に更新の有無を確かめ、モードを開いたときにデータをダウンロードします。このとき、IP アドレスと、アプリの通信に必要な情報（端末の種類を含む場合があります）が GitHub に送られます。店長は GitHub からこれらの情報を受け取りません。',
+      'FuRUSH downloads its question data from a public repository on GitHub (GitHub, Inc.) at raw.githubusercontent.com. It checks for updates when the app starts and downloads data when you open a mode. At that time, your IP address and the information needed for the connection (which may include the device type) are sent to GitHub. The Manager does not receive this information from GitHub.'],
+  ],
+  terms: [
+    ['問題のデータを取得するため通信します。', 'The app connects to the network to download question data.'],
+  ] },
+{ n: ['PDF暗記マーカー', 'PDF Memorization Marker (PDF暗記マーカー)'],
+  privacy: [
+    ['アプリで作成したマスク、チェック、ハイライト、落書き、栞、学習の履歴、設定は、端末内に保存し、店長には送信しません。取り込んだ PDF を店長が受け取ることもありません。',
+      'Masks, check marks, highlights, drawings, bookmarks, learning history and settings you create in the app are stored on your device and are not sent to the Manager. The Manager never receives the PDFs you open in the app.'],
+    ['「写真から問題集を作る」で撮影・選択した写真は、端末内で PDF にして、端末の Download フォルダに保存します。写真や作成した PDF を店長が受け取ることはありません。',
+      'Photos you take or select with “Make a workbook from photos” are converted to a PDF on your device and saved in the device’s Download folder. The Manager never receives the photos or the PDF.'],
+    ['BGM は、端末の中で再生します。利用者が選んだ曲は、Android のファイル選択で選んだファイルだけを読み込み、曲の場所とファイル名を設定として端末内に保存します。曲を店長を含む外部へ送信することはありません。',
+      'Background music is played on your device. For a song you choose, the app reads only the file you pick with the Android file picker, and saves its location and file name as a setting on your device. The song is never sent to anyone, including the Manager.'],
+    [`英文翻訳機能は、Google の ML Kit（端末内で処理する文字の読み取りとオンデバイス翻訳）を利用します。読み取る画像や翻訳する文章が外部に送信されることはありません。ただし、翻訳に使う言語データは、初回などに Google のサーバーからダウンロードされる場合があります。ML Kit については、${A(L_MLKIT, 'ML Kit の利用規約')}もご覧ください。`,
+      `The English translation feature uses Google ML Kit (on-device text recognition and on-device translation). The images it reads and the text it translates are never sent outside the device. However, language data for translation may be downloaded from Google’s servers, for example on first use. See also the ${A(L_MLKIT, 'ML Kit Terms of Service')}.`],
+  ],
+  copyright: [
+    ['取り込む PDF の著作権は、それぞれの権利者に帰属します。権利者の許諾なく取り込んだり、印刷・配布したりしないでください。',
+      'The copyright of PDFs you open in the app belongs to their respective owners. Please do not import, print or distribute them without the owner’s permission.'],
+    ['デフォルトの BGM「Midnight Study - Cool Jazz Trio」は、店長が Flow Music（生成AI）で作成した音源で、著作権は店長に帰属します。アプリの外で使ったり、取り出して配布したりしないでください。利用者が選んで流す曲の著作権は、それぞれの権利者に帰属します。',
+      'The default background music, “Midnight Study - Cool Jazz Trio”, was created by the Manager with Flow Music (generative AI), and its copyright belongs to the Manager. Please do not use it outside the app or extract and distribute it. The copyright of songs you choose to play belongs to their respective owners.'],
+    [`ML Kit の利用にあたっては、${A(L_MLKIT, 'ML Kit の利用規約')}に従います。`, `ML Kit is used in accordance with the ${A(L_MLKIT, 'ML Kit Terms of Service')}.`],
+  ],
+  terms: [
+    [`英文翻訳機能には、Google の ML Kit を利用します。ML Kit の${A(L_MLKIT, '利用規約')}も適用されます。`, `The English translation feature uses Google ML Kit. The ${A(L_MLKIT, 'ML Kit Terms of Service')} also apply.`],
+  ] },
+{ n: ['MP3変換', 'MP3 Converter (MP3変換)'],
+  privacy: [
+    ['利用者が選んだ動画を端末の中で読み込み、音声を取り出して変換します。動画、変換した音声、ファイル名を、店長を含む外部へ送信することはありません。試聴や変換の途中で作る一時ファイルはアプリの中に置き、使い終わると削除します。変換した音声は、利用者が選んだ保存先（音楽フォルダ、ダウンロードフォルダ、元の動画と同じフォルダ、指定したフォルダ）に保存します。フォルダを使うときは、Android のフォルダ選択で利用者が許可したフォルダにだけアクセスします。形式・音質・保存先などの設定は端末内に保存します。',
+      'MP3 Converter reads the video you choose on your device and extracts and converts its audio there. Videos, converted audio and file names are never sent outside the device, including to the Manager. Temporary files made during previews and conversion are kept inside the app and deleted when no longer needed. Converted audio is saved to the location you choose (the Music folder, the Downloads folder, the same folder as the video, or a folder you choose). When a folder is used, the app accesses only folders you have allowed through Android’s folder picker. Settings such as format, quality and save location are stored on your device.'],
+    ['通信は、広告の表示と広告の同意の確認（Google AdMob、Google の User Messaging Platform）だけです。Firebase などの利用状況の分析やクラッシュ報告は使っていません。',
+      'MP3 Converter connects to the network only to show ads and to check ad consent (Google AdMob and Google’s User Messaging Platform). It does not use Firebase or any other usage analytics or crash reporting.'],
+    ['広告：画面の上の決まった枠に表示するネイティブ広告だけです。同意が必要な地域では、アプリのメニューの「プライバシー設定」から、広告に関する同意をいつでも変更できます。',
+      'Ads: only native ads in a fixed frame at the top of the screen. In regions where consent is required, you can change your ad consent at any time from “Privacy options” in the app’s menu.'],
+  ],
+  copyright: [
+    [`音声の変換に ${A(L_FFMPEG, 'FFmpeg')}（LGPL 2.1 以降）と ${A(L_FFMPEGKIT, 'FFmpegKit')}（LGPL 3.0。アプリに組み込んでいるのは、その後継として公開されている com.antonkarpenko:ffmpeg-kit-audio 2.2.3 で、FFmpeg 8.1 を含みます）を、MP3 の作成に ${A(L_LAME, 'LAME')}（LGPL）を利用しています。`
+      + `これらは店長が改変せず、LGPL の条件に従って、置き換えのできるライブラリとして組み込んでいます。ソースコードは各プロジェクトの公開ページから入手でき、ライセンスの全文は ${A(L_LGPL21, 'GNU LGPL 2.1')}・${A(L_LGPL3, 'GNU LGPL 3.0')} でご覧いただけます。FFmpegKit の audio 版に含まれるそのほかの音声ライブラリも、それぞれのライセンスに従って利用しています。アプリのメニューの「アプリについて」にも、使用しているソフトウェアを表示しています。`,
+      `MP3 Converter uses ${A(L_FFMPEG, 'FFmpeg')} (LGPL 2.1 or later) and ${A(L_FFMPEGKIT, 'FFmpegKit')} (LGPL 3.0; the app includes com.antonkarpenko:ffmpeg-kit-audio 2.2.3, a successor release that contains FFmpeg 8.1) for audio conversion, and ${A(L_LAME, 'LAME')} (LGPL) for creating MP3 files.`
+      + ` The Manager has not modified them, and they are included as replaceable libraries under the terms of the LGPL. Their source code is available from each project’s website, and the full license texts are at ${A(L_LGPL21, 'GNU LGPL 2.1')} and ${A(L_LGPL3, 'GNU LGPL 3.0')}. The other audio libraries included in the audio edition of FFmpegKit are also used under their respective licenses. The software used is also listed under “About” in the app’s menu.`],
+    ['変換する動画と、変換した音声の著作権は、それぞれの権利者に帰属します。変換は、ご自身で撮影した動画など、使ってよい動画に限ってください。権利者の許諾なく、変換した音声を配布・公開しないでください。',
+      'The copyright of videos you convert, and of the converted audio, belongs to their respective owners. Please convert only videos you are allowed to use, such as ones you filmed yourself. Do not distribute or publish converted audio without the owner’s permission.'],
+  ],
+  terms: [
+    ['禁止事項：コピー防止（DRM）などの技術的な保護を外して、動画を変換する行為。', 'Prohibited: removing copy protection (DRM) or other technical protection measures to convert videos.'],
+    ['端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。',
+      'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use.'],
+  ] },
+{ n: ['アプリ見守り', 'App Monitor (アプリ見守り)'],
+  privacy: [
+    ['VPN の仕組みを使って、アプリごとの通信の宛先・通信量・時刻を端末の中で記録します。記録は端末の中に25時間分だけ保存し、店長を含む外部へは送信しません。脅威リストと国データを取得するときは、配布元（urlhaus.abuse.ch、feodotracker.abuse.ch、raw.githubusercontent.com、www.spamhaus.org、download.db-ip.com）に接続します。このほかの通信は、広告の表示（Google AdMob）と、異常終了したときのクラッシュ報告（Firebase Crashlytics）だけです。',
+      'App Monitor uses the Android VPN mechanism to record, on your device, the destination, amount and time of each app’s network traffic. The records are kept on the device for 25 hours only and are not sent outside the device, including to the Manager. The app connects to the distributors of threat lists and country data (urlhaus.abuse.ch, feodotracker.abuse.ch, raw.githubusercontent.com, www.spamhaus.org, download.db-ip.com) to download them. Its only other connections are for showing ads (Google AdMob) and sending crash reports when the app stops unexpectedly (Firebase Crashlytics).'],
+    ['「回線の持ち主を調べる」を利用者が押して同意したときだけ、その通信先の IP アドレスを、インターネットの住所を管理する登録機関（APNIC・ARIN・RIPE NCC・LACNIC・AFRINIC の RDAP）に問い合わせ、どの登録機関に聞くかを決めるため IANA（data.iana.org）の一覧を取得します。送るのは調べる IP アドレスだけで、どのアプリの通信か・通信の中身・端末の情報は送りません。通信の仕組み上、登録機関には利用者の接続元 IP アドレスが届き、その取り扱いは各登録機関の方針に従います。結果は端末の中に30日間保存し、店長は受け取りません。同意はアプリのメニューからいつでも取り消せ、取り消すと保存した結果も削除します。'
+      + 'この照会は、利用者ご自身の操作と同意により端末から直接行うもので、店長が情報を提供するものではありません。',
+      'Only when you tap “Look up the network owner” and agree, the app sends that destination’s IP addresses to the registries that manage internet addresses (the RDAP services of APNIC, ARIN, RIPE NCC, LACNIC and AFRINIC), and fetches the IANA list (data.iana.org) used to choose the registry. Only the IP addresses being looked up are sent; which app made the connection, its content and your device details are not. As with any request, the registry receives your public IP address and handles it under its own policy. Results are kept on the device for 30 days and are not received by the Manager. You can withdraw consent at any time from the app’s menu, which also deletes the saved results. '
+      + 'These lookups are made directly from your device by your own action and consent; the Manager does not provide your information to anyone.'],
+    ['使っていない時間の通信を見分けるために各アプリの使用時間を、アプリ名を表示するために端末のアプリの一覧を参照します。これらも端末の外には送りません。',
+      'App Monitor reads each app’s usage time to tell apart traffic while an app is not in use, and the list of installed apps to show app names. This information is not sent outside the device either.'],
+  ],
+  copyright: [
+    ['国データは、DB-IP Lite（db-ip.com、CC BY 4.0）を利用しています。脅威リストは、URLhaus・HaGeZi・Feodo Tracker・Spamhaus DROP の各配布元の条件に従って利用します。',
+      'Country data in App Monitor is from DB-IP Lite (db-ip.com, CC BY 4.0). Threat lists are used under the terms of their distributors: URLhaus, HaGeZi, Feodo Tracker and Spamhaus DROP.'],
+  ],
+  terms: [
+    ['危険度は、決めたルールに当てはめて機械的に判定した参考情報です。アプリが正常かどうかの最終的な判断は、利用者ご自身で行ってください。判定をもとに行ったアンインストールなどの操作の結果について、店長は責任を負いません。',
+      'The risk levels in App Monitor are reference information determined mechanically by fixed rules. You must make the final decision on whether an app is safe. The Manager is not responsible for the results of actions such as uninstalling an app based on these levels.'],
+    ['表示する運営会社と回線の持ち主は、内蔵の一覧とインターネットの登録機関（RDAP）の登録情報による参考情報です。登録情報は古いことがあり、回線の持ち主とサービスの運営者が別のこともあります（クラウドや CDN など）。「個人向け回線」などの種類は名前からの推定です。店長はこれらの正確さと、これをもとに行った操作の結果について責任を負いません。照会の結果を、特定の人や会社への嫌がらせなど不正な目的に使わないでください。',
+      'The operators and network owners shown in App Monitor are reference information from a built-in list and from internet registry (RDAP) records. Records may be out of date, and the network owner may differ from the service operator (for example, cloud and CDN providers). Types such as “home line” are guesses from names. The Manager is not responsible for their accuracy or for the results of actions taken based on them. Do not use lookup results for improper purposes such as harassing a person or company.'],
+  ] },
+{ n: ['マルチ翻訳PDFビューワー', 'Multi-Translation PDF Viewer (マルチ翻訳PDFビューワー)'],
+  privacy: [
+    ['翻訳は、Google の ML Kit のオンデバイス翻訳で端末の中で行い、開いた PDF や翻訳する文章を外部へ送信することはありません。通信は、翻訳に使う言語データ（翻訳モデル）を Google のサーバーからダウンロードするときだけです。',
+      'Translation runs on your device with Google ML Kit’s on-device translation, and the PDFs you open and the text you translate are never sent outside the device. The app connects to the network only to download language data (translation models) from Google’s servers.'],
+  ],
+  copyright: [
+    ['開く PDF の著作権は、それぞれの権利者に帰属します。', 'The copyright of PDFs you open belongs to their respective owners.'],
+    [`ML Kit の利用にあたっては、${A(L_MLKIT, 'ML Kit の利用規約')}に従います。`, `ML Kit is used in accordance with the ${A(L_MLKIT, 'ML Kit Terms of Service')}.`],
+  ],
+  terms: [
+    [`翻訳には Google の ML Kit を利用します。ML Kit の${A(L_MLKIT, '利用規約')}も適用されます。`, `Translation uses Google ML Kit. The ${A(L_MLKIT, 'ML Kit Terms of Service')} also apply.`],
+    ['翻訳は機械翻訳のため、誤訳がある場合があります。', 'Translations are machine translations and may contain errors.'],
+  ] },
+{ n: ['自然言語Terminal', 'NLTerminal (自然言語Terminal)'],
+  privacy: [
+    ['利用者が登録した接続先（名前、ホスト、ポート、ユーザー名、パスワードまたは秘密鍵とパスフレーズ）、Gemini の API キー、送信ログ、実行の記録を、Android Keystore の鍵で暗号化して端末内に保存し、店長には送信しません。これらは Android のバックアップや機種変更の引き継ぎの対象にしていません。sudo のパスワードは保存しません。',
+      'NLTerminal stores the servers you add (name, host, port, user name, and password or private key and passphrase), your Gemini API keys, the send log and the run record on your device, encrypted with an Android Keystore key, and does not send them to the Manager. They are excluded from Android backups and device transfers. The sudo password is never saved.'],
+    ['利用者が登録したサーバーに、端末から SSH で直接接続します。サーバーとのやり取りが店長を経由することはありません。',
+      'NLTerminal connects directly from your device to the servers you add over SSH. Your traffic with the servers never passes through the Manager.'],
+    [`AI 機能は、利用者がご自身で取得した Google の Gemini API キーを使い、端末から Google（Gemini API）へ直接送信します。ふだん送るのは、依頼文とサーバーの OS の種類・版です。`
+      + `初回の同意のうえで、利用者が送る前の中身を確かめて送信を押したときだけ、コマンドの結果などのサーバーの情報も送ります。このとき、グローバル IP アドレス・ホスト名・ユーザー名は仮の名前に置き換え、パスワードや鍵などの秘密情報は伏せ字にし、秘密鍵などの送信禁止の情報は送りません（検知は完全ではありません）。`
+      + `Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。Google による取り扱いは、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}と Google のプライバシーポリシーに従います。AI を使わない設定にもできます。`,
+      `NLTerminal’s AI features use a Google Gemini API key that you obtain yourself, and send data directly from your device to Google (the Gemini API). Normally, only your request and the server’s OS type and version are sent. `
+      + `Only after your first consent, and only when you have checked the content and pressed Send, server information such as command output is also sent. Global IP addresses, host names and user names are replaced with placeholders, secrets such as passwords and keys are masked, and blocked items such as private keys are never sent (detection is not perfect). `
+      + `On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. Google handles it under the ${A(L_GEMINI_TERMS, 'Gemini API Terms of Service')} and the Google Privacy Policy. You can also use the app without AI.`],
+    ['「報告（不適切な出力）」は、利用者が理由を選んで送信を押したときだけ、依頼文と AI の出力、選んだ理由、補足、アプリの版と AI のモデル名を、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。'
+      + 'IP アドレス・ホスト名・ユーザー名・メールアドレス・秘密情報は伏せてから、送る内容を表示します。受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、AI の出力の確認と改善のために店長が管理します。自動で送り直すことはありません。',
+      'NLTerminal’s “Report (inappropriate output)” sends your request, the AI output, the reason you chose, your comment, the app version and the AI model name to the Manager’s inbox (using a service of Cloudflare, Inc.) only when you choose a reason and press Send. '
+      + 'IP addresses, host names, user names, email addresses and secrets are masked first, and you see the content before it is sent. The inbox uses the sender’s IP address to limit how often reports can be sent. Reports are managed by the Manager to check and improve AI output. Reports are never re-sent automatically.'],
+  ],
+  copyright: [
+    [`SSH の接続に ${A(L_SSHJ, 'sshj')}（Apache License 2.0）を、暗号の処理に ${A(L_BC, 'Bouncy Castle')}（MIT ライセンスと同様の Bouncy Castle License）を利用しています。Gemini は Google LLC の商標です。`,
+      `NLTerminal uses ${A(L_SSHJ, 'sshj')} (Apache License 2.0) for SSH connections and ${A(L_BC, 'Bouncy Castle')} (the Bouncy Castle License, an MIT-style license) for cryptography. Gemini is a trademark of Google LLC.`],
+  ],
+  terms: [
+    [`利用者が管理する、または管理者から使う許可を得ているサーバーに接続するためのアプリで、使うにはサーバーと通信が必要です。AI 機能には、ご自身で取得した Google の Gemini API キーが必要で、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}（利用は18歳以上）も適用されます。Gemini API の料金は、利用者と Google との契約によります。`,
+      `NLTerminal is for connecting to servers that you manage or are allowed to use by their administrator, and it needs a network connection to those servers. Its AI features need a Google Gemini API key that you obtain yourself, and the ${A(L_GEMINI_TERMS, 'Gemini API Terms of Service')} (for users aged 18 or over) also apply. Gemini API charges depend on your own agreement with Google.`],
+    ['禁止事項：自然言語Terminal を使って、使う権限のないサーバーに接続・操作する行為。', 'Prohibited: using NLTerminal to connect to or operate servers you are not authorized to use.'],
+    ['AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
+      'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.'],
+  ] },
+{ n: ['機器みみリーダー', 'Kikimimi Reader (機器みみリーダー)'],
+  privacy: [
+    ['声は、声の特徴（声紋）から話した本人を特定できる個人情報で、録音には会話の内容や周りの方の声も含まれます。そのため機器みみリーダーは、音声の認識と話者の分け方を、クラウドなどの外部のサービスには任せず、端末の中だけで行います。',
+      'A voice is personal information that can identify the speaker through its voiceprint, and a recording also contains what was said and the voices of people nearby. For that reason, Kikimimi Reader does not hand speech recognition or speaker separation to cloud or other external services, and does both only on your device.'],
+    ['録音した音声、文字起こしの文章、話者の情報、題名などは、端末の中のアプリ内に保存し、店長を含む外部へは送信しません。Android のバックアップや機種変更の引き継ぎの対象にしていません。話者を分けるときに使う声の特徴は、保存しません。',
+      'Recorded audio, transcribed text, speaker information, titles and so on are saved inside the app on your device and are not sent outside the device, including to the Manager. They are excluded from Android backups and device transfers. The voice features used to separate speakers are not saved.'],
+    ['マイクは、利用者が録音を始めたときだけ使います（録音中は通知を表示します）。音声の認識と話者の分け方は、端末の中で行います。',
+      'The microphone is used only while you are recording (a notification is shown while recording). Speech recognition and speaker separation run on your device.'],
+    ['認識モデルは、利用者が「モデル」の画面でダウンロードを押したときだけ、配布元（Hugging Face と GitHub）から取得します。このとき、IP アドレスと、アプリの通信に必要な情報が配布元に送られます。音声や文字は送りません。',
+      'Recognition models are downloaded from their distributors (Hugging Face and GitHub) only when you press download on the “Models” screen. At that time, your IP address and the information needed for the connection are sent to the distributor. No voice or text is sent.'],
+    ['異常終了の報告（Firebase Crashlytics）は、初期状態ではオフで、利用者がオプションの「異常終了の報告」でオンにしたときだけ送ります。音声や文字は含めません。Firebase Analytics は使っていません。',
+      'Crash reports (Firebase Crashlytics) are off by default and are sent only if you turn on “Crash reports” in the options. They never include voice or text. Firebase Analytics is not used.'],
+    ['広告：画面の最上部にネイティブ広告を表示します。初回は広告の同意の確認（Google の User Messaging Platform）を行います。録音中は広告を読み込まず、表示もしません。音声・文字・録音のデータを広告に渡すことはありません。',
+      'Ads: a native ad is shown at the very top of the screen. Ad consent is checked first (Google’s User Messaging Platform). Ads are not loaded or shown while recording. Voice, text and recordings are never passed to ads.'],
+  ],
+  copyright: [
+    ['音声の認識と話者の分け方に、sherpa-onnx（Apache License 2.0）、ONNX Runtime（MIT）、ReazonSpeech Zipformer（標準の認識モデル、Apache License 2.0）、Silero VAD（MIT）を利用しています。任意でダウンロードする NVIDIA Parakeet TDT-CTC 0.6B ja（高精度の認識モデル、CC BY 4.0）、pyannote segmentation 3.0（MIT）、NVIDIA TitaNet small（NVIDIA の配布条件に従います）も利用します。アプリのオプションの「ライセンス」にも一覧を表示しています。',
+      'Speech recognition and speaker separation use sherpa-onnx (Apache License 2.0), ONNX Runtime (MIT), ReazonSpeech Zipformer (the standard recognition model, Apache License 2.0) and Silero VAD (MIT). The optional downloads NVIDIA Parakeet TDT-CTC 0.6B ja (the high-accuracy recognition model, CC BY 4.0), pyannote segmentation 3.0 (MIT) and NVIDIA TitaNet small (under NVIDIA’s distribution terms) are also used. The list is also shown under “Licenses” in the app’s options.'],
+    ['録音した会話と、その文字起こしの著作権などの権利は、話した方それぞれにあります。', 'Rights such as copyright in recorded conversations and their transcripts belong to the people who spoke.'],
+  ],
+  terms: [
+    ['禁止事項：相手の了解なく会話を録音するなど、法令や他人のプライバシーを侵害する使い方。録音するときは、周りの方の了解を得てください。', 'Prohibited: uses that break the law or invade others’ privacy, such as recording conversations without consent. When recording, get the consent of the people around you.'],
+    ['文字起こしと話者の分け方は機械によるもので、誤りや聞き取れない部分があることがあります。大切な内容は、元の録音でも確かめてください。録音や文字のデータは端末の中だけにあるため、店長は復元できません。',
+      'Transcription and speaker grouping are done by machine and may contain mistakes or missing parts. Check important content against the original recording. Recordings and text exist only on your device, and the Manager cannot restore them.'],
+    ['開発中のアプリで、機能は予告なく変わることがあります。', 'The app is in development, and its features may change without notice.'],
+  ] },
+{ n: ['HAKAi', 'HAKAi'],
+  privacy: [
+    ['攻撃にも使えてしまい危険なため、リリースを延期しており、まだ公開していません。公開するときは、取り扱う情報（調査の対象・結果の扱いなど）をここに記載します。', 'The app is not yet available: it could also be used for attacks and is dangerous, so its release is postponed. If it is released, how it handles information (such as scan targets and results) will be described here.'],
+  ],
+  copyright: [
+    ['文字には、IBM Plex Sans JP と JetBrains Mono（SIL Open Font License 1.1）を利用しています。', 'HAKAi uses the IBM Plex Sans JP and JetBrains Mono fonts (SIL Open Font License 1.1).'],
+  ],
+  terms: [
+    ['禁止事項：許可を得ていない対象を調べる行為。調べてよいのは、ご自身が管理している、または管理者から許可を得たホスト・ドメイン・サービスだけです。診断の結果を悪用することも禁止します。', 'Prohibited: examining targets you have no permission to check. You may examine only hosts, domains and services that you manage or whose administrator has allowed you to check. Misusing scan results is also prohibited.'],
+    ['診断の結果は、機械による参考情報で、見落としや誤検出があることがあります。脆弱性がないことを保証するものではありません。診断によって対象に影響が出る可能性があるため、実施はご自身の責任で行ってください。攻撃にも使えてしまい危険なためリリースを延期しており、公開するときに条件をあらためて記載します。', 'Scan results are reference information produced by machine and may contain misses and false alarms. They do not guarantee that there are no vulnerabilities. Scanning can affect the target, so do so at your own responsibility. The release is postponed, and the conditions will be described again if it is released.'],
+  ] },
+];
+const PART = s => `<h3 class="dpart">${s}</h3>`;
+const AH = s => `<h5 class="dapp">${s}</h5>`;
+const appPart = (k, e) => LG.filter(x => x[k]).map(x => AH(x.n[e]) + UL(x[k].map(p => p[e]))).join('');
 const LEGAL = [
 { id: 'privacy', ic: 'shield', title: 'プライバシーポリシー', one: '取得する情報、広告（AdMob）・外部サービス、問い合わせ窓口について',
-  body: dateLine + P(`本サイト（app.mscafe.net）は、アプリを紹介する喫茶店です。店長として本サイトを運営する M.A.C.Y（以下「店長」）は、本サイトおよび店長が提供するアプリにおける、利用者の情報の取り扱いを以下のとおり定めます。`) +
+  body: dateLine + PART(PT1[0]) + P(`本サイト（app.mscafe.net）は、アプリを紹介する喫茶店です。店長として本サイトを運営する M.A.C.Y（以下「店長」）は、本サイトおよび店長が提供するアプリにおける、利用者の情報の取り扱いを以下のとおり定めます。`) +
   P(`対象のアプリ：${ALL_APPS}（Android 版、および今後提供する iOS 版）。新しいアプリを追加したときも、このポリシーが適用されます。`) +
   H('1. 運営者') +
   P(`本サイトとアプリの運営者は、店長の M.A.C.Y（個人）です。連絡先は<a href="#contact">お問い合わせ</a>をご覧ください。`) +
@@ -2535,45 +3035,10 @@ const LEGAL = [
     'Cookie は使用していません。デモの題材を毎回変えるための直前の題材名と、切替スイッチで選んだ表示言語（日本語／English）を、ブラウザの localStorage（お使いの端末内）に保存しますが、外部へは送信しません。',
     '本サイトは、文字のデザインのため Google Fonts から読み込みを行い、このとき IP アドレスやブラウザ情報などが Google に送信されます。',
     '本サイトのアクセスログ（IPアドレスなど）がホスティング側で記録され、約90日間保存します。アクセス解析ツールは使用していません。',
-    'アプリで作成したマスク、チェック、ハイライト、落書き、栞、学習の履歴、設定は、端末内に保存し、店長には送信しません。取り込んだ PDF を店長が受け取ることもありません。',
-    'アプリ見守りは、VPN の仕組みを使って、アプリごとの通信の宛先・通信量・時刻を端末の中で記録します。記録は端末の中に25時間分だけ保存し、店長を含む外部へは送信しません。脅威リストと国データを取得するときは、配布元（urlhaus.abuse.ch、feodotracker.abuse.ch、raw.githubusercontent.com、www.spamhaus.org、download.db-ip.com）に接続します。このほかの通信は、広告の表示（Google AdMob）と、異常終了したときのクラッシュ報告（Firebase Crashlytics）だけです。',
-    'アプリ見守りの「回線の持ち主を調べる」を利用者が押して同意したときだけ、その通信先の IP アドレスを、インターネットの住所を管理する登録機関（APNIC・ARIN・RIPE NCC・LACNIC・AFRINIC の RDAP）に問い合わせ、どの登録機関に聞くかを決めるため IANA（data.iana.org）の一覧を取得します。送るのは調べる IP アドレスだけで、どのアプリの通信か・通信の中身・端末の情報は送りません。通信の仕組み上、登録機関には利用者の接続元 IP アドレスが届き、その取り扱いは各登録機関の方針に従います。結果は端末の中に30日間保存し、店長は受け取りません。同意はアプリのメニューからいつでも取り消せ、取り消すと保存した結果も削除します。',
-    'アプリ見守りは、使っていない時間の通信を見分けるために各アプリの使用時間を、アプリ名を表示するために端末のアプリの一覧を参照します。これらも端末の外には送りません。',
-    'タップる？は、タップの時刻と位置を端末の中で記録・分析し、結果を店長を含む外部へは送信しません。HOME のあいさつの読み上げには、端末の音声合成を使います。',
-    'タップる？は、起動時などに、エフェクトの表示の設定（ゲームのデータ）を GitHub（GitHub, Inc.）の公開リポジトリから取得します（raw.githubusercontent.com）。このとき、IP アドレスと、アプリの通信に必要な情報（端末の種類を含む場合があります）が GitHub に送られます。店長は GitHub からこれらの情報を受け取りません。取得できなかったときは、前回取得した内容かアプリに入っている設定で動きます。',
-    'MP3変換は、利用者が選んだ動画を端末の中で読み込み、音声を取り出して変換します。動画、変換した音声、ファイル名を、店長を含む外部へ送信することはありません。試聴や変換の途中で作る一時ファイルはアプリの中に置き、使い終わると削除します。変換した音声は、利用者が選んだ保存先（音楽フォルダ、ダウンロードフォルダ、元の動画と同じフォルダ、指定したフォルダ）に保存します。フォルダを使うときは、Android のフォルダ選択で利用者が許可したフォルダにだけアクセスします。形式・音質・保存先などの設定は端末内に保存します。',
-    'BOMBOM のプレイ履歴（ステージの記録、アイテム、ログインボーナスの受け取り、設定など）は、端末内に保存し、店長には送信しません。',
-    'BOMBOM は、アプリの起動時に、ステージ情報（ゲームのデータ）を GitHub（GitHub, Inc.）の公開リポジトリから取得することがあります（raw.githubusercontent.com）。このとき、IP アドレスと、アプリの通信に必要な情報（端末の種類を含む場合があります）が GitHub に送られます。店長は GitHub からこれらの情報を受け取りません。取得できなかったときは、アプリに入っているデータで動きます。',
-    'BOMBOM のプレイ履歴は、端末の Android のバックアップ機能（Google のバックアップ）が有効な場合、利用者の Google アカウントのバックアップに含まれ、機種変更のときに新しい端末へ移せます。バックアップは Google が利用者のアカウントで管理するもので、店長は見ることも受け取ることもできません。バックアップに含めるのはプレイ履歴だけで、広告や Firebase のデータは含めません。',
-    'MP3変換の通信は、広告の表示と広告の同意の確認（Google AdMob、Google の User Messaging Platform）だけです。Firebase などの利用状況の分析やクラッシュ報告は使っていません。',
-    'RAY の記録（進み具合、敵の強さ、累計撃破数、強化、解放したビーム、最高 WAVE など）は、端末内に保存し、店長には送信しません。端末の Android のバックアップ機能（Google のバックアップ）が有効な場合は、利用者の Google アカウントのバックアップに含まれ、機種変更のときに新しい端末へ移せます。バックアップは Google が利用者のアカウントで管理するもので、店長は見ることも受け取ることもできません。',
-    'RAY の通信は、広告の表示と広告の同意の確認（Google AdMob、Google の User Messaging Platform）と、不具合の調査・利用状況の分析（Firebase Crashlytics / Analytics）だけです。',
-    '時事Q の回答の記録（回答履歴、正答率、お気に入り）と設定（テーマカラーなど）は、端末内に保存し、店長には送信しません。回答履歴（回答数・正答率・学習履歴）は、アプリのオプションの「回答データの初期化」で消せます（お気に入りと設定は残ります）。'
-      + 'Android 版では、端末の Android のバックアップ機能（Google のバックアップ）が有効な場合、これらの記録と設定が利用者の Google アカウントのバックアップに含まれます。バックアップは Google が利用者のアカウントで管理するもので、店長は見ることも受け取ることもできません。',
-    '時事Q は、問題・関連知識・写真の情報（教材データ）と、店長が生成AIで作った資料イラストを、店長の配信用サーバー（本サイトの app.mscafe.net と app-data.mscafe.net。同じ内容を置いた2か所）から取得します。'
-      + '初めて起動したとき、起動時に更新があったとき、問題の一覧を見ていて画面に戻ったときに更新があったとき（前回の確認から1時間以上たっているとき）、利用者が「教材データ更新」で「更新する」を押したとき、「回答データの初期化」のあと、端末の仕組みによる1日1回ほどの自動更新（Android の WorkManager、iOS のバックグラウンド更新）で取得します。'
-      + 'また、起動している間は1時間ごとに、更新データがあるかどうかだけを確かめます（教材データの一覧だけを見る軽い通信です）。'
-      + 'このとき、IP アドレスと、アプリの通信に必要な情報（アプリの版を含みます）が配信用サーバーに送られ、本サイトのアクセスログと同じく、ホスティング側で記録されて約90日間保存されます。',
-    '時事Q のそのほかの写真（資料写真など）は、掲載元（Wikimedia Commons など）のサーバーから直接読み込んで表示します。写真とイラストは、端末内に一時的に保存（キャッシュ）します。掲載元から読み込むとき、IP アドレスとアプリの通信に必要な情報が掲載元に送られます。',
-    '時事Q の「間違い連絡」は、利用者が理由を選んで「送信」を押したときだけ、問題の番号、問題データの版、選んだ理由（正しい答え・問題文・解説・その他）の3つを、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。名前・メールアドレス・自由記述・端末の識別子は送りません。'
-      + '受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、問題の確認と修正のために店長が管理します。自動で送り直すことはありません。',
-    '時事Q は、不具合の調査とアプリの改善のため、Firebase（Crashlytics / Analytics）を利用します。ユーザー ID は設定せず、広告 ID などの端末の識別子も集めません。送るのは、クラッシュ情報と、画面の表示、回答（問題の番号・分野・正誤・難易度）、絞り込みの条件、間違い連絡やデータ更新の結果などの利用状況です。',
-    '自然言語Terminal（NLTerminal）は、利用者が登録した接続先（名前、ホスト、ポート、ユーザー名、パスワードまたは秘密鍵とパスフレーズ）、Gemini の API キー、送信ログ、実行の記録を、Android Keystore の鍵で暗号化して端末内に保存し、店長には送信しません。'
-      + 'これらは Android のバックアップや機種変更の引き継ぎの対象にしていません。sudo のパスワードは保存しません。',
-    '自然言語Terminal は、利用者が登録したサーバーに、端末から SSH で直接接続します。サーバーとのやり取りが店長を経由することはありません。',
-    `自然言語Terminal の AI 機能は、利用者がご自身で取得した Google の Gemini API キーを使い、端末から Google（Gemini API）へ直接送信します。ふだん送るのは、依頼文とサーバーの OS の種類・版です。`
-      + `初回の同意のうえで、利用者が送る前の中身を確かめて送信を押したときだけ、コマンドの結果などのサーバーの情報も送ります。このとき、グローバル IP アドレス・ホスト名・ユーザー名は仮の名前に置き換え、パスワードや鍵などの秘密情報は伏せ字にし、秘密鍵などの送信禁止の情報は送りません（検知は完全ではありません）。`
-      + `Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。Google による取り扱いは、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}と Google のプライバシーポリシーに従います。AI を使わない設定にもできます。`,
-    '自然言語Terminal の「報告（不適切な出力）」は、利用者が理由を選んで送信を押したときだけ、依頼文と AI の出力、選んだ理由、補足、アプリの版と AI のモデル名を、店長の受付窓口（Cloudflare, Inc. のサービスを利用）へ送ります。'
-      + 'IP アドレス・ホスト名・ユーザー名・メールアドレス・秘密情報は伏せてから、送る内容を表示します。受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、AI の出力の確認と改善のために店長が管理します。自動で送り直すことはありません。',
-    'PDF暗記マーカーの BGM は、端末の中で再生します。利用者が選んだ曲は、Android のファイル選択で選んだファイルだけを読み込み、曲の場所とファイル名を設定として端末内に保存します。曲を店長を含む外部へ送信することはありません。',
-    '「写真から問題集を作る」で撮影・選択した写真は、端末内で PDF にして、端末の Download フォルダに保存します。写真や作成した PDF を店長が受け取ることはありません。',
     'アプリがサーバーと通信する際（出題データの取得など）、サーバー側でIPアドレスが記録されます。それ以外の個人を特定する情報は取得しません。',
-    'FuRUSH は、問題のデータを GitHub（GitHub, Inc.）の公開リポジトリから取得します（raw.githubusercontent.com）。アプリの起動時に更新の有無を確かめ、モードを開いたときにデータをダウンロードします。このとき、IP アドレスと、アプリの通信に必要な情報（端末の種類を含む場合があります）が GitHub に送られます。店長は GitHub からこれらの情報を受け取りません。',
     'アプリによっては、不具合の調査とアプリの改善のため、Google の Firebase（Crashlytics / Analytics）を利用します。クラッシュ情報、端末情報（機種・OSなど）、アプリの利用状況、アプリのインスタンスIDが Google に送信されます。',
     `広告を表示するアプリ（${AD_APPS}）では、広告配信のため、Google AdMob が広告IDなどを取得します（次項参照）。`,
     'テスターの募集は、Google グループ（mscafemobiletester@googlegroups.com）への参加で受け付けます。参加に使った Google アカウントのメールアドレスは、グループの管理者である店長に表示され、テストのご案内・ご連絡にのみ利用し、それ以外の目的には利用しません。グループの情報の取り扱いは、Google のプライバシーポリシーに従います。',
-    `英文翻訳機能は、Google の ML Kit（端末内で処理する文字の読み取りとオンデバイス翻訳）を利用します。読み取る画像や翻訳する文章が外部に送信されることはありません。ただし、翻訳に使う言語データは、初回などに Google のサーバーからダウンロードされる場合があります。ML Kit については、${A(L_MLKIT, 'ML Kit の利用規約')}もご覧ください。`,
     'お問い合わせのメールをいただいた場合は、メールアドレスとメールの内容を受け取ります。',
   ]) +
   H('3. 広告配信サービス（Google AdMob）') +
@@ -2584,11 +3049,6 @@ const LEGAL = [
     `パーソナライズ広告は、無効にできます。Android では、端末の「設定」→「Google」→「広告」から、広告IDを削除またはリセットできます。iOS では、「設定」→「プライバシーとセキュリティ」→「トラッキング」で、アプリからのトラッキングを許可しないようにできます。Google の${A(L_ADCENTER, 'マイ アド センター')}でも設定できます。`,
     `Google 以外の第三者配信事業者による Cookie の利用は、${A(L_ABOUTADS, 'aboutads.info')}（欧州では ${A(L_YOURCHOICES, 'youronlinechoices.eu')}）から無効にできます。`,
     '欧州経済領域（EEA）、英国、スイスなど、法令で同意が必要な地域の利用者には、同意を確認したうえで広告を配信します。同意がない場合は、パーソナライズされていない広告を表示します。',
-    'BOMBOM では、画面の上部などにネイティブ広告を表示します。また、アイテムがなくなったときに利用者が選んだ場合だけ、動画などの広告（リワード広告・インタースティシャル広告）を表示し、見終わるとアイテムを受け取れます。',
-    'タップる？では、AdMob を子ども向けとして扱う設定にし、パーソナライズ広告を表示せず、全年齢向け（G）の広告だけを表示します。',
-    '時事Q では、AdMob を子ども向けとして扱い、同意できる年齢に達していない利用者として扱う設定にして、パーソナライズ広告を表示せず、全年齢向け（G）の広告だけを表示します。Android 版は広告 ID を使う権限を外しています。広告は、画面の上（横向きではヘッダーの右端）の決まった枠に表示するネイティブ広告だけです。',
-    'MP3変換の広告は、画面の上の決まった枠に表示するネイティブ広告だけです。同意が必要な地域では、アプリのメニューの「プライバシー設定」から、広告に関する同意をいつでも変更できます。',
-    'RAY の広告は、HOME とゲーム中の画面の上の決まった枠に表示するネイティブ広告です。今後、利用者が選んだ場合だけ動画などの広告（リワード広告）を表示し、見終わるとアイテムを受け取れるようにする予定です。',
     '店長が AdMob から受け取るのは、表示回数や収益などの集計された数値だけで、利用者個人を特定できる情報は受け取りません。',
     `Google による情報の取り扱いは、${A(L_GOOGLE_PARTNER, 'Google のサイトまたはアプリを利用するときの Google によるデータの使用')}、${A(L_GOOGLE_ADS, 'Google の広告に関するポリシー')}、${A(L_GOOGLE_PRIV, 'Google プライバシーポリシー')}をご覧ください。`,
   ]) +
@@ -2603,9 +3063,7 @@ const LEGAL = [
   P('上記の目的の範囲を超えて利用することはありません。') +
   H('6. 保存期間と安全管理') +
   UL([
-    '端末内のデータは、アプリのデータ削除やアンインストールにより消去されます。ただし、端末のバックアップ機能でバックアップされたデータ（BOMBOM・RAY のプレイ履歴）は、Google アカウントのバックアップに残ることがあり、再インストールや機種変更のときに戻ることがあります。店長は端末内のデータやバックアップを確認・復元できません。',
-    'BOMBOM のプレイ履歴は、アプリのメニュー →「設定」→「データ初期化」で消せます（サウンドなどの設定は残ります）。消したデータは元に戻せません。',
-    '時事Q の間違い連絡で受け付けた内容は、問題の確認と修正に必要な間だけ保存し、不要になったものは削除します。',
+    '端末内のデータは、アプリのデータ削除やアンインストールにより消去されます。ただし、端末のバックアップ機能でバックアップされたデータ（一部のゲームのプレイ履歴など）は、Google アカウントのバックアップに残ることがあり、再インストールや機種変更のときに戻ることがあります。店長は端末内のデータやバックアップを確認・復元できません。',
     'Google（AdMob・Firebase・グループ）が取得した情報は、Google の定める期間保存されます。',
     'お問い合わせのメールは、対応のためにのみ利用し、対応が終わったあと不要になったものは削除します。',
     '店長は、取得した情報の漏えいや不正利用を防ぐため、合理的な範囲で安全管理に努めます。',
@@ -2614,13 +3072,12 @@ const LEGAL = [
   UL([
     '店長は、法令に基づく場合を除き、本人の同意なく、取得した個人情報を第三者に提供しません。また、個人情報を販売することはありません。',
     'ただし、前項までに記載した広告・外部サービスの事業者（Google LLC、GitHub, Inc.、Cloudflare, Inc.、時事Q の写真の掲載元、脅威リスト・国データの配布元など）は、それぞれ自らのポリシーに従って情報を取得・利用します。',
-    'アプリ見守りの IP アドレスの照会は、利用者ご自身の操作と同意により端末から直接行うもので、店長が情報を提供するものではありません。',
     'これらの事業者は、米国など日本以外の国にサーバーを置いており、情報はそれらの国で保存・処理されることがあります。各事業者のポリシーで、保護の取り組みをご確認ください。',
   ]) +
   H('8. 利用者の選択と、開示・訂正・削除などの請求') +
   UL([
     '広告IDの削除・リセットやトラッキングの拒否は、第3項のとおり、端末の設定からいつでも行えます。',
-    'アプリの通信や記録を止めたいときは、アプリの利用をやめ、アンインストールしてください。端末内のデータも消去されます。Google アカウントのバックアップに残ったデータは、端末の設定や Google アカウントのバックアップの管理から削除できます。BOMBOM のプレイ履歴は、アンインストールの前にアプリの「データ初期化」で消すこともできます。',
+    'アプリの通信や記録を止めたいときは、アプリの利用をやめ、アンインストールしてください。端末内のデータも消去されます。Google アカウントのバックアップに残ったデータは、端末の設定や Google アカウントのバックアップの管理から削除できます。ゲームのプレイ履歴などを消す方法は、第2部のアプリごとの事項をご覧ください。',
     'テスターをやめたいときは、いつでも Google グループから退出できます。',
     '店長が保有する個人情報（主にお問い合わせの内容とテスターのメールアドレス）について、開示・訂正・利用停止・削除などをご希望の場合は、<a href="#contact">お問い合わせ</a>の「プライバシーに関する問い合わせ」からご連絡ください。ご本人であることを確認のうえ、法令に従い合理的な範囲で対応します。',
     '端末内のデータや、Google などの事業者が保有する情報は、店長の側では特定・削除できません。各事業者の窓口や設定をご利用ください。',
@@ -2630,9 +3087,10 @@ const LEGAL = [
   H('10. 言語') +
   P('本ポリシーは日本語版を正本とします。英語版は参考のための翻訳で、内容に違いがある場合は日本語版が優先します。') +
   H('11. お問い合わせ窓口') +
-  P('本ポリシーに関するお問い合わせは、<a href="#contact">お問い合わせ</a>をご覧ください。'),
+  P('本ポリシーに関するお問い合わせは、<a href="#contact">お問い合わせ</a>をご覧ください。') +
+  PART(PT2[0]) + P(PT2N[0]) + appPart('privacy', 0),
   en: { title: 'Privacy Policy', one: 'What we collect, ads (AdMob) and other services, and how to contact us',
-  body: dateLineEn + P('This website (app.mscafe.net) is a caf\u00E9 that introduces apps. M.A.C.Y, who runs this website as the Caf\u00E9 Manager (the “Manager”), sets out below how information about users is handled on this website and in the apps provided by the Manager.') +
+  body: dateLineEn + PART(PT1[1]) + P('This website (app.mscafe.net) is a caf\u00E9 that introduces apps. M.A.C.Y, who runs this website as the Caf\u00E9 Manager (the “Manager”), sets out below how information about users is handled on this website and in the apps provided by the Manager.') +
   P(`Covered apps: ${ALL_APPS_EN} (Android versions, and iOS versions to be released in the future). This policy also applies to any apps added later.`) +
   H('1. Operator') +
   P('The operator of this website and the apps is M.A.C.Y, an individual who serves as the Caf\u00E9 Manager. For contact details, see <a href="#contact">Contact</a>.') +
@@ -2642,45 +3100,10 @@ const LEGAL = [
     'This website does not use cookies. It stores the name of the last demo topic (so the topic changes each time) and the display language you chose with the language switch (Japanese / English) in your browser’s localStorage (on your device). This is never sent anywhere.',
     'This website loads fonts from Google Fonts. When it does, your IP address and browser information are sent to Google.',
     'The hosting provider records access logs for this website (such as IP addresses), which are kept for about 90 days. We do not use any web analytics tools.',
-    'Masks, check marks, highlights, drawings, bookmarks, learning history and settings you create in the apps are stored on your device and are not sent to the Manager. The Manager never receives the PDFs you open in the apps.',
-    'App Monitor uses the Android VPN mechanism to record, on your device, the destination, amount and time of each app’s network traffic. The records are kept on the device for 25 hours only and are not sent outside the device, including to the Manager. The app connects to the distributors of threat lists and country data (urlhaus.abuse.ch, feodotracker.abuse.ch, raw.githubusercontent.com, www.spamhaus.org, download.db-ip.com) to download them. Its only other connections are for showing ads (Google AdMob) and sending crash reports when the app stops unexpectedly (Firebase Crashlytics).',
-    'Only when you tap “Look up the network owner” in App Monitor and agree, the app sends that destination’s IP addresses to the registries that manage internet addresses (the RDAP services of APNIC, ARIN, RIPE NCC, LACNIC and AFRINIC), and fetches the IANA list (data.iana.org) used to choose the registry. Only the IP addresses being looked up are sent; which app made the connection, its content and your device details are not. As with any request, the registry receives your public IP address and handles it under its own policy. Results are kept on the device for 30 days and are not received by the Manager. You can withdraw consent at any time from the app’s menu, which also deletes the saved results.',
-    'App Monitor reads each app’s usage time to tell apart traffic while an app is not in use, and the list of installed apps to show app names. This information is not sent outside the device either.',
-    'TaPru records and analyzes the time and position of your taps on your device and does not send the results outside the device, including to the Manager. The greeting on the HOME screen is read aloud using the device’s text-to-speech.',
-    'At startup and at similar times, TaPru downloads its effect display settings (game data) from a public repository on GitHub (GitHub, Inc.) at raw.githubusercontent.com. At that time, your IP address and the information needed for the connection (which may include the device type) are sent to GitHub. The Manager does not receive this information from GitHub. If the download fails, the app uses the settings it last downloaded or the ones built into it.',
-    'MP3 Converter reads the video you choose on your device and extracts and converts its audio there. Videos, converted audio and file names are never sent outside the device, including to the Manager. Temporary files made during previews and conversion are kept inside the app and deleted when no longer needed. Converted audio is saved to the location you choose (the Music folder, the Downloads folder, the same folder as the video, or a folder you choose). When a folder is used, the app accesses only folders you have allowed through Android’s folder picker. Settings such as format, quality and save location are stored on your device.',
-    'BOMBOM’s play history (stage records, items, login bonus claims, settings, etc.) is stored on your device and is not sent to the Manager.',
-    'When BOMBOM starts, it may download stage information (game data) from a public repository on GitHub (GitHub, Inc.) at raw.githubusercontent.com. At that time, your IP address and the information needed for the connection (which may include the device type) are sent to GitHub. The Manager does not receive this information from GitHub. If the download fails, the app runs with the data built into it.',
-    'If Android’s backup feature (Google backup) is turned on for your device, BOMBOM’s play history is included in your Google Account backup and can be moved to a new device when you switch devices. The backup is managed by Google in your account; the Manager can neither view nor receive it. Only the play history is included in the backup, not ad or Firebase data.',
-    'MP3 Converter connects to the network only to show ads and to check ad consent (Google AdMob and Google’s User Messaging Platform). It does not use Firebase or any other usage analytics or crash reporting.',
-    'RAY’s records (progress, enemy strength, total kills, upgrades, unlocked beams, best wave, etc.) are stored on your device and are not sent to the Manager. If Android’s backup feature (Google backup) is turned on for your device, they are included in your Google Account backup and can be moved to a new device when you switch devices. The backup is managed by Google in your account; the Manager can neither see nor receive it.',
-    'RAY connects to the network only to show ads and check ad consent (Google AdMob and Google’s User Messaging Platform) and for bug reports and usage analytics (Firebase Crashlytics / Analytics).',
-    'JijiQ’s records (answer history, accuracy and favorites) and settings (such as the theme color) are stored on your device and are not sent to the Manager. You can erase your answer history (answers, accuracy and learning history) with “Reset answer data” in the app’s options (favorites and settings are kept). '
-      + 'On Android, if the device’s Android backup (Google backup) is turned on, these records and settings are included in the backup of your Google account. The backup is managed by Google under your account, and the Manager can neither see nor receive it.',
-    'JijiQ downloads question, related-knowledge and photo information (learning data), and reference illustrations the Manager made with generative AI, from the Manager’s delivery servers (app.mscafe.net, this website, and app-data.mscafe.net, which hold the same content). '
-      + 'It downloads them at first launch, at startup when updates are available, when you return to the app while viewing the question list and updates are available (if an hour or more has passed since the last check), when you choose “Update” under “Update learning data”, after “Reset answer data”, and in automatic updates about once a day run by the device (WorkManager on Android, background refresh on iOS). '
-      + 'While the app is running, it also checks every hour only whether new data is available (a light request that reads only the list of learning data). '
-      + 'At that time, your IP address and the information needed for the connection (including the app version) are sent to the delivery servers and, like this website’s access logs, are recorded by the hosting provider and kept for about 90 days.',
-    'JijiQ loads its other photos (such as reference photos) directly from their sources’ servers (such as Wikimedia Commons). Photos and illustrations are kept temporarily on your device (cache). When loading from a source, your IP address and the information needed for the connection are sent to that source.',
-    'JijiQ’s “Report a mistake” sends three items, the question number, the version of the question data and the reason you chose (answer, question, explanation or other), to the Manager’s reception service (which runs on services of Cloudflare, Inc.), only when you choose a reason and press “Send”. No name, email address, free text or device identifier is sent. '
-      + 'To prevent excessive sending, the reception service uses the sender’s IP address to check how many reports are sent. The Manager handles the reports to check and fix questions. Reports are never re-sent automatically.',
-    'JijiQ uses Firebase (Crashlytics / Analytics) to investigate bugs and improve the app. No user ID is set, and device identifiers such as the advertising ID are not collected. What is sent is crash information and usage such as screens viewed, answers (question number, subject, right or wrong, and difficulty), filter settings, and the results of mistake reports and data updates.',
-    'NLTerminal (自然言語Terminal) stores the servers you add (name, host, port, user name, and password or private key and passphrase), your Gemini API keys, the send log and the run record on your device, encrypted with an Android Keystore key, and does not send them to the Manager. '
-      + 'They are excluded from Android backups and device transfers. The sudo password is never saved.',
-    'NLTerminal connects directly from your device to the servers you add over SSH. Your traffic with the servers never passes through the Manager.',
-    `NLTerminal’s AI features use a Google Gemini API key that you obtain yourself, and send data directly from your device to Google (the Gemini API). Normally, only your request and the server’s OS type and version are sent. `
-      + `Only after your first consent, and only when you have checked the content and pressed Send, server information such as command output is also sent. Global IP addresses, host names and user names are replaced with placeholders, secrets such as passwords and keys are masked, and blocked items such as private keys are never sent (detection is not perfect). `
-      + `On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. Google handles it under the ${A(L_GEMINI_TERMS, 'Gemini API Terms of Service')} and the Google Privacy Policy. You can also use the app without AI.`,
-    'NLTerminal’s “Report (inappropriate output)” sends your request, the AI output, the reason you chose, your comment, the app version and the AI model name to the Manager’s inbox (using a service of Cloudflare, Inc.) only when you choose a reason and press Send. '
-      + 'IP addresses, host names, user names, email addresses and secrets are masked first, and you see the content before it is sent. The inbox uses the sender’s IP address to limit how often reports can be sent. Reports are managed by the Manager to check and improve AI output. Reports are never re-sent automatically.',
-    'Background music in PDF Memorization Marker is played on your device. For a song you choose, the app reads only the file you pick with the Android file picker, and saves its location and file name as a setting on your device. The song is never sent to anyone, including the Manager.',
-    'Photos you take or select with “Make a workbook from photos” are converted to a PDF on your device and saved in the device’s Download folder. The Manager never receives the photos or the PDF.',
     'When an app communicates with a server (for example, to download question data), the server records your IP address. No other personally identifiable information is collected.',
-    'FuRUSH downloads its question data from a public repository on GitHub (GitHub, Inc.) at raw.githubusercontent.com. It checks for updates when the app starts and downloads data when you open a mode. At that time, your IP address and the information needed for the connection (which may include the device type) are sent to GitHub. The Manager does not receive this information from GitHub.',
     'Some apps use Google Firebase (Crashlytics / Analytics) to investigate bugs and improve the apps. Crash information, device information (model, OS, etc.), app usage and the app instance ID are sent to Google.',
     `In the apps that show ads (${AD_APPS_EN}), Google AdMob collects the advertising ID and other information to serve ads (see Section 3).`,
     'Testers are recruited by joining a Google Group (mscafemobiletester@googlegroups.com). The email address of the Google Account you join with is visible to the Manager as the group administrator and is used only to send you information about tests. Google handles group information under the Google Privacy Policy.',
-    `The English translation feature uses Google ML Kit (on-device text recognition and on-device translation). The images it reads and the text it translates are never sent outside the device. However, language data for translation may be downloaded from Google’s servers, for example on first use. See also the ${A(L_MLKIT, 'ML Kit Terms of Service')}.`,
     'If you email us, we receive your email address and the content of your message.',
   ]) +
   H('3. Advertising (Google AdMob)') +
@@ -2691,11 +3114,6 @@ const LEGAL = [
     `You can turn off personalized ads. On Android, delete or reset your advertising ID under Settings → Google → Ads. On iOS, turn off app tracking under Settings → Privacy &amp; Security → Tracking. You can also change your settings in Google’s ${A(L_ADCENTER, 'My Ad Center')}.`,
     `You can opt out of other third-party vendors’ use of cookies at ${A(L_ABOUTADS, 'aboutads.info')} (in Europe, ${A(L_YOURCHOICES, 'youronlinechoices.eu')}).`,
     'For users in regions where consent is required by law, such as the European Economic Area (EEA), the United Kingdom and Switzerland, ads are served after confirming consent. Without consent, only non-personalized ads are shown.',
-    'BOMBOM shows native ads, for example at the top of the screen. When you run out of items, and only if you choose to, it also shows video or full-screen ads (rewarded and interstitial ads); you receive items after watching.',
-    'In TaPru, AdMob is configured to treat the app as child-directed: personalized ads are not shown, and only ads suitable for all ages (rated G) are shown.',
-    'In JijiQ, AdMob is configured to treat the app as child-directed and its users as under the age of consent: personalized ads are not shown, and only ads suitable for all ages (rated G) are shown. The Android version does not have the permission to use the advertising ID. Ads are only native ads in a fixed frame at the top of the screen (at the right end of the header in landscape).',
-    'MP3 Converter shows only native ads in a fixed frame at the top of the screen. In regions where consent is required, you can change your ad consent at any time from “Privacy options” in the app’s menu.',
-    'RAY shows native ads in fixed frames at the top of the HOME screen and of the screen during play. We plan to add video ads (rewarded ads) that are shown only if you choose to, and give you items after watching.',
     'The Manager receives only aggregated figures from AdMob, such as impressions and revenue, and never receives information that identifies individual users.',
     `For how Google uses information, see ${A(L_GOOGLE_PARTNER, 'How Google uses information from sites or apps that use our services')}, ${A(L_GOOGLE_ADS, 'Google Advertising')} and the ${A(L_GOOGLE_PRIV, 'Google Privacy Policy')}.`,
   ]) +
@@ -2710,9 +3128,7 @@ const LEGAL = [
   P('We do not use information beyond these purposes.') +
   H('6. Retention and security') +
   UL([
-    'Data on your device is erased when you clear the app’s data or uninstall the app. However, data backed up by your device’s backup feature (BOMBOM’s and RAY’s play history) may remain in your Google Account backup and may be restored when you reinstall the app or switch devices. The Manager cannot view or restore data on your device or in backups.',
-    'You can erase BOMBOM’s play history from the app’s Menu → Settings → “Reset data” (settings such as sound are kept). Erased data cannot be restored.',
-    'Mistake reports received from JijiQ are kept only as long as needed to check and fix questions, and are deleted when no longer needed.',
+    'Data on your device is erased when you clear the app’s data or uninstall the app. However, data backed up by your device’s backup feature (such as the play history of some games) may remain in your Google Account backup and may be restored when you reinstall the app or switch devices. The Manager cannot view or restore data on your device or in backups.',
     'Information collected by Google (AdMob, Firebase, Groups) is kept for the periods set by Google.',
     'Emails are used only to respond to you and are deleted when no longer needed.',
     'The Manager takes reasonable measures to prevent leakage or misuse of the information collected.',
@@ -2721,13 +3137,12 @@ const LEGAL = [
   UL([
     'The Manager does not provide personal information to third parties without your consent, except as required by law. The Manager does not sell personal information.',
     'However, the providers of the advertising and external services described above (Google LLC, GitHub, Inc., Cloudflare, Inc., the sources of JijiQ’s photos, distributors of threat lists and country data, etc.) collect and use information under their own policies.',
-    'App Monitor’s IP lookups are made directly from your device by your own action and consent; the Manager does not provide your information to anyone.',
     'These providers have servers in countries outside Japan, such as the United States, and information may be stored and processed in those countries. Please see each provider’s policy for how they protect it.',
   ]) +
   H('8. Your choices and requests for disclosure, correction or deletion') +
   UL([
     'You can delete or reset your advertising ID or refuse tracking at any time in your device settings, as described in Section 3.',
-    'To stop an app’s communication and records, stop using the app and uninstall it. The data on your device will also be erased. Data remaining in your Google Account backup can be deleted from your device settings or your Google Account’s backup management. You can also erase BOMBOM’s play history with “Reset data” in the app before uninstalling.',
+    'To stop an app’s communication and records, stop using the app and uninstall it. The data on your device will also be erased. Data remaining in your Google Account backup can be deleted from your device settings or your Google Account’s backup management.',
     'You can stop being a tester at any time by leaving the Google Group.',
     'To request disclosure, correction, suspension of use or deletion of personal information held by the Manager (mainly inquiry emails and testers’ email addresses), contact us through <a href="#contact">Contact</a> with the subject “Privacy inquiry”. After verifying your identity, we will respond to a reasonable extent in accordance with applicable law.',
     'The Manager cannot identify or delete data on your device or information held by providers such as Google. Please use each provider’s settings or contact point.',
@@ -2737,10 +3152,11 @@ const LEGAL = [
   H('10. Language') +
   P('The Japanese version of this policy is the official version. This English version is a translation provided for reference. If there is any difference, the Japanese version prevails.') +
   H('11. Contact') +
-  P('For inquiries about this policy, see <a href="#contact">Contact</a>.') }
+  P('For inquiries about this policy, see <a href="#contact">Contact</a>.') +
+  PART(PT2[1]) + P(PT2N[1]) + appPart('privacy', 1) }
 },
 { id: 'copyright', ic: 'copy', title: '著作権・知的財産権について', one: 'サイトやアプリの権利、無断転載、権利に関する申し立て',
-  body: dateLine +
+  body: dateLine + PART(PT1[0]) +
   H('1. 本サイトの内容') +
   P(`本サイトの文章、デザイン、プログラム、ロゴ、図版などは、特に表示のない限り、${OPR}が権利を有するか、利用の許諾を受けたものです。なお、本サイトおよびアプリの文章・プログラムなどの作成には、生成AIを活用しています。`) +
   H('2. 無断転載・複製・再配布') +
@@ -2754,29 +3170,16 @@ const LEGAL = [
     'Android、Google Play、AdMob、Firebase などは Google LLC の商標です。その他の会社名・製品名は、各社の商標または登録商標です。',
     'インストールボタンの Android ロボットは、Google が作成および提供している作品から複製または変更したものであり、クリエイティブ・コモンズ表示 3.0 ライセンスに記載された条件に従って使用しています。',
     'アプリには、Android（Google）の公式ライブラリなど、第三者のソフトウェアを利用しています。それらは各ライセンスの条件に従って利用しています。',
-    'アプリ見守りの国データは、DB-IP Lite（db-ip.com、CC BY 4.0）を利用しています。脅威リストは、URLhaus・HaGeZi・Feodo Tracker・Spamhaus DROP の各配布元の条件に従って利用します。',
-    `ML Kit の利用にあたっては、${A(L_MLKIT, 'ML Kit の利用規約')}に従います。`,
-    'BOMBOM の文字には、Dela Gothic One・Kaisei Decol・M PLUS 1p・M PLUS Rounded 1c・Russo One（SIL Open Font License 1.1）と Luckiest Guy（Apache License 2.0）の一部を利用しています。BOMBOM のキャラクターや背景の絵の制作には、生成AIを利用しています。BOMBOM の音楽などの音源は、店長が Flow Music（生成AI）で作成したもので、著作権は店長に帰属します。',
-    'タップる？のロゴの文字には、M PLUS Rounded 1c（SIL Open Font License 1.1）の一部を利用しています。',
-    'RAY の WAVE・WARNING・GAME OVER などの表示の文字には、Black Ops One（SIL Open Font License 1.1）の一部を利用しています。RAY の背景や画面の部品の絵の制作には、生成AIを利用しています。RAY の BGM は、店長が Flow Music（生成AI）で作成したもので、著作権は店長に帰属します。',
-    '時事Q の問題・解説・関連知識は、報道や公的機関などの資料をもとに、店長が独自の文章で作成したもので（作成には生成AIを活用しています）、参考にした資料はアプリ内に出典として表示します。'
-      + '問題づくりで話題さがしや内容の確認に使う報道機関・官公庁・研究機関・国際機関などは、アプリのオプションの「時事情報収集先」に一覧で載せています。ニュースの記事や各資料の内容・著作権は、それぞれの報道機関・運営者に帰属します。',
-    '時事Q の写真は、Wikimedia Commons など、利用の条件を確かめた掲載元のものを、それぞれのライセンス（CC BY-SA など）の条件に従って表示しています。写真を長押しすると、撮影者・出典・ライセンスを確認できます。写真の著作権は、それぞれの撮影者・権利者に帰属します。',
-    '時事Q の資料イラストの一部は、店長が生成AI（OpenAI の画像生成）で作成し、本サイトから配信しているもので、実際の写真ではありません。アプリでは赤い「AI」の印を付けています。生成したイラストは、OpenAI の利用規約に従って利用しています。',
-    `MP3変換は、音声の変換に ${A(L_FFMPEG, 'FFmpeg')}（LGPL 2.1 以降）と ${A(L_FFMPEGKIT, 'FFmpegKit')}（LGPL 3.0。アプリに組み込んでいるのは、その後継として公開されている com.antonkarpenko:ffmpeg-kit-audio 2.2.3 で、FFmpeg 8.1 を含みます）を、MP3 の作成に ${A(L_LAME, 'LAME')}（LGPL）を利用しています。` +
     `これらは店長が改変せず、LGPL の条件に従って、置き換えのできるライブラリとして組み込んでいます。ソースコードは各プロジェクトの公開ページから入手でき、ライセンスの全文は ${A(L_LGPL21, 'GNU LGPL 2.1')}・${A(L_LGPL3, 'GNU LGPL 3.0')} でご覧いただけます。FFmpegKit の audio 版に含まれるそのほかの音声ライブラリも、それぞれのライセンスに従って利用しています。アプリのメニューの「アプリについて」にも、使用しているソフトウェアを表示しています。`,
-    `自然言語Terminal は、SSH の接続に ${A(L_SSHJ, 'sshj')}（Apache License 2.0）を、暗号の処理に ${A(L_BC, 'Bouncy Castle')}（MIT ライセンスと同様の Bouncy Castle License）を利用しています。Gemini は Google LLC の商標です。`,
     'アプリの出題データは、店長が用意したものです。第三者の権利を侵害しないよう配慮します。',
-    '利用者が取り込む PDF の著作権は、それぞれの権利者に帰属します。権利者の許諾なく取り込んだり、印刷・配布したりしないでください。',
-    'PDF暗記マーカーのデフォルトの BGM「Midnight Study - Cool Jazz Trio」は、店長が Flow Music（生成AI）で作成した音源で、著作権は店長に帰属します。アプリの外で使ったり、取り出して配布したりしないでください。利用者が選んで流す曲の著作権は、それぞれの権利者に帰属します。',
-    'MP3変換で変換する動画と、変換した音声の著作権は、それぞれの権利者に帰属します。変換は、ご自身で撮影した動画など、使ってよい動画に限ってください。権利者の許諾なく、変換した音声を配布・公開しないでください。コピー防止（DRM）などの技術的な保護を外して変換することもしないでください。',
   ]) +
   H('6. 権利に関する申し立て') +
   P('本サイトやアプリが、あなたの著作権などの権利を侵害していると思われる場合は、<a href="#contact">お問い合わせ</a>の「権利に関する申し立て」からご連絡ください。次の内容をお知らせいただくと、確認がスムーズです。') +
   UL(['権利者のお名前（または団体名）と連絡先', '権利を有する著作物など、侵害されている内容', '該当する場所（ページ・画面・アプリ名）', '権利者であることがわかる資料（可能な範囲で）']) +
-  P('内容を確認のうえ、必要に応じて修正・削除などの対応をします。'),
+  P('内容を確認のうえ、必要に応じて修正・削除などの対応をします。') +
+  PART(PT2[0]) + P(PT2N[0]) + appPart('copyright', 0),
   en: { title: 'Copyright and Intellectual Property', one: 'Rights to the website and apps, reuse, and rights claims',
-  body: dateLineEn +
+  body: dateLineEn + PART(PT1[1]) +
   H('1. Content of this website') +
   P(`Unless otherwise indicated, the text, design, programs, logos and illustrations of this website are owned by ${OPR_EN} or used with permission. Generative AI is used in creating the text and programs of this website and the apps.`) +
   H('2. Reproduction and redistribution') +
@@ -2790,42 +3193,26 @@ const LEGAL = [
     'Android, Google Play, AdMob, Firebase and related marks are trademarks of Google LLC. Other company and product names are trademarks or registered trademarks of their respective owners.',
     'The Android robot on the install button is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.',
     'The apps use third-party software, such as official Android (Google) libraries, under the terms of their respective licenses.',
-    'Country data in App Monitor is from DB-IP Lite (db-ip.com, CC BY 4.0). Threat lists are used under the terms of their distributors: URLhaus, HaGeZi, Feodo Tracker and Spamhaus DROP.',
-    `ML Kit is used in accordance with the ${A(L_MLKIT, 'ML Kit Terms of Service')}.`,
-    'BOMBOM uses parts of the Dela Gothic One, Kaisei Decol, M PLUS 1p, M PLUS Rounded 1c and Russo One fonts (SIL Open Font License 1.1) and the Luckiest Guy font (Apache License 2.0). Generative AI is used in creating BOMBOM’s character and background art. BOMBOM’s music and other audio were created by the Manager with Flow Music (generative AI), and their copyright belongs to the Manager.',
-    'The TaPru logo uses part of the M PLUS Rounded 1c font (SIL Open Font License 1.1).',
-    'RAY’s on-screen titles such as WAVE, WARNING and GAME OVER use part of the Black Ops One font (SIL Open Font License 1.1). Generative AI is used in creating RAY’s background and on-screen artwork. RAY’s BGM was made by the Manager with Flow Music (generative AI), and its copyright belongs to the Manager.',
-    'JijiQ’s questions, explanations and related knowledge are written by the Manager in original wording based on news reports and materials from public bodies and others (with the help of generative AI), and the materials used are shown as sources in the app. '
-      + 'The news organizations, government offices, research institutes, international organizations and others used to find topics and check facts are listed under “News sources” in the app’s options. The content and copyright of news articles and other materials belong to their news organizations and operators.',
-    'JijiQ’s photos come from sources whose terms of use have been checked, such as Wikimedia Commons, and are shown under the terms of their licenses (such as CC BY-SA). Long-press a photo to see its author, source and license. The copyright of each photo belongs to its author or owner.',
-    'Some of JijiQ’s reference illustrations were made by the Manager with generative AI (OpenAI’s image generation) and are delivered from this website; they are not real photos and carry a red “AI” mark in the app. The generated illustrations are used in accordance with OpenAI’s Terms of Use.',
-    `MP3 Converter uses ${A(L_FFMPEG, 'FFmpeg')} (LGPL 2.1 or later) and ${A(L_FFMPEGKIT, 'FFmpegKit')} (LGPL 3.0; the app includes com.antonkarpenko:ffmpeg-kit-audio 2.2.3, a successor release that contains FFmpeg 8.1) for audio conversion, and ${A(L_LAME, 'LAME')} (LGPL) for creating MP3 files.` +
     ` The Manager has not modified them, and they are included as replaceable libraries under the terms of the LGPL. Their source code is available from each project’s website, and the full license texts are at ${A(L_LGPL21, 'GNU LGPL 2.1')} and ${A(L_LGPL3, 'GNU LGPL 3.0')}. The other audio libraries included in the audio edition of FFmpegKit are also used under their respective licenses. The software used is also listed under “About” in the app’s menu.`,
-    `NLTerminal uses ${A(L_SSHJ, 'sshj')} (Apache License 2.0) for SSH connections and ${A(L_BC, 'Bouncy Castle')} (the Bouncy Castle License, an MIT-style license) for cryptography. Gemini is a trademark of Google LLC.`,
     'The question data in the apps is prepared by the Manager, with care not to infringe the rights of others.',
-    'The copyright of PDFs you open in the apps belongs to their respective owners. Please do not import, print or distribute them without the owner’s permission.',
-    'The default background music in PDF Memorization Marker, “Midnight Study - Cool Jazz Trio”, was created by the Manager with Flow Music (generative AI), and its copyright belongs to the Manager. Please do not use it outside the app or extract and distribute it. The copyright of songs you choose to play belongs to their respective owners.',
-    'The copyright of videos you convert with MP3 Converter, and of the converted audio, belongs to their respective owners. Please convert only videos you are allowed to use, such as ones you filmed yourself. Do not distribute or publish converted audio without the owner’s permission, and do not remove copy protection (DRM) or other technical protection measures to convert a video.',
   ]) +
   H('6. Rights claims') +
   P('If you believe that this website or an app infringes your copyright or other rights, please contact us through <a href="#contact">Contact</a> with the subject “Rights claim”. Including the following will help us check quickly:') +
   UL(['Name of the rights holder (or organization) and contact details', 'The work or other content whose rights are infringed', 'Where it appears (page, screen or app name)', 'Materials showing that you are the rights holder (where possible)']) +
-  P('We will review the claim and take action, such as correction or removal, as needed.') }
+  P('We will review the claim and take action, such as correction or removal, as needed.') +
+  PART(PT2[1]) + P(PT2N[1]) + appPart('copyright', 1) }
 },
 { id: 'terms', ic: 'doc', title: '利用規約', one: 'アプリを使うときのルール、広告、免責事項など',
-  body: dateLine +
+  body: dateLine + PART(PT1[0]) +
   H('1. 適用範囲') +
   P(`この規約は、${OPR}が提供するアプリ（${ALL_APPS}、および今後追加するアプリ）と本サイトの利用に適用されます。アプリを利用した時点で、この規約と<a href="#privacy">プライバシーポリシー</a>に同意したものとします。`) +
   H('2. 利用条件') +
   UL([
     'アプリは、オフラインでの利用を考えて作っています。主な機能は端末内で動作し、通信できない場所でも使えるよう設計しています。',
-    '一部、アプリで利用するデータの更新や広告の表示のために通信する場合があります（タップる？・BOMBOM は起動時にゲームのデータを、時事Q は毎日の問題データを取得します）。',
+    '一部、アプリで利用するデータの更新や広告の表示のために通信する場合があります（どのアプリが何のために通信するかは、第2部のアプリごとの事項をご覧ください）。',
     '動作環境は、各アプリの紹介に記載しています。通信料などは利用者の負担です。',
     'アプリの入手・更新には、Google Play の利用規約が適用されます。iOS 版を App Store で提供する場合は、App Store の利用規約と Apple の標準使用許諾契約（' + A(L_APPLE_EULA, 'Licensed Application End User License Agreement') + '）も適用されます。',
     '利用料金：アプリは無料で利用できます。',
-    'BOMBOM のアイテムやログインボーナスは、ゲームの中だけで使える無料のものです。お金や他のものと交換したり、他の人に譲ったりすることはできません。アイテムには使用期限があり、期限が過ぎたものや、「データ初期化」で消したものは戻りません。',
-    `自然言語Terminal は、利用者が管理する、または管理者から使う許可を得ているサーバーに接続するためのアプリで、使うにはサーバーと通信が必要です。AI 機能には、ご自身で取得した Google の Gemini API キーが必要で、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}（利用は18歳以上）も適用されます。Gemini API の料金は、利用者と Google との契約によります。`,
-    `英文翻訳機能には、Google の ML Kit を利用します。ML Kit の${A(L_MLKIT, '利用規約')}も適用されます。`,
   ]) +
   H('3. 未成年の方の利用') +
   P('未成年の方は、保護者の方の同意を得てからアプリを利用してください。子どもがアプリを利用するときは、保護者の方がこの規約とプライバシーポリシーを確認してください。') +
@@ -2842,14 +3229,12 @@ const LEGAL = [
   H('6. 禁止事項') +
   UL([
     '法令または公序良俗に反する行為',
-    '他人の著作権などの権利を侵害する行為（権利者の許諾なく取り込んだ PDF や、権利者の許諾なく変換した音声を配布・公開することなどを含みます）',
-    'コピー防止（DRM）などの技術的な保護を外して、動画を変換する行為',
+    '他人の著作権などの権利を侵害する行為（権利者の許諾なく取り込んだ PDF や変換した音声を、配布・公開することなどを含みます）',
     'アプリや本サイトの運営を妨げる行為、不正アクセス、サーバーへ過度な負荷をかける行為',
     '出題データなどを、店長の許諾なく大量に取得・再配布する行為',
     'アプリの解析・改変・再配布（法令で認められる範囲を除きます）',
     '広告の不正なタップなど、広告配信を妨げる行為',
     '自動化した操作などで、アプリの照会機能や間違い連絡を本来の用途を超えて大量に使う行為',
-    '自然言語Terminal を使って、使う権限のないサーバーに接続・操作する行為',
     'その他、店長が不適切と判断する行為',
   ]) +
   H('7. 知的財産権') +
@@ -2860,15 +3245,6 @@ const LEGAL = [
   UL([
     '学習のためのアプリは、学習を助けるための道具です。内容には十分な確認を行っていますが、誤っている場合はご容赦ください。また、試験の結果などをお約束するものではありません。',
     '端末内のデータは、端末の故障・初期化・アンインストールなどで失われることがあります。大切なデータは、ご自身でも控えを取っておいてください。',
-    'BOMBOM のバックアップと機種変更時の移行は、Android と Google の機能によるもので、端末の設定や状況によっては行われないことがあります。プレイ履歴が必ず復元されることは保証しません。「データ初期化」で消したプレイ履歴は、元に戻せません。',
-    'アプリ見守りの危険度は、決めたルールに当てはめて機械的に判定した参考情報です。アプリが正常かどうかの最終的な判断は、利用者ご自身で行ってください。判定をもとに行ったアンインストールなどの操作の結果について、店長は責任を負いません。',
-    'アプリ見守りが表示する運営会社と回線の持ち主は、内蔵の一覧とインターネットの登録機関（RDAP）の登録情報による参考情報です。登録情報は古いことがあり、回線の持ち主とサービスの運営者が別のこともあります（クラウドや CDN など）。「個人向け回線」などの種類は名前からの推定です。店長はこれらの正確さと、これをもとに行った操作の結果について責任を負いません。照会の結果を、特定の人や会社への嫌がらせなど不正な目的に使わないでください。',
-    'タップる？の計測結果・分析・称号は、遊びとして楽しむためのもので、医学的・科学的な評価ではありません。計測値は、端末の性能やタッチパネルによって変わることがあります。連打による指や手首の痛み、端末の故障・破損について、店長は責任を負いません。適度に休憩しながらお楽しみください。',
-    'BOMBOM は開発中のゲームで、ステージ・得点・アイテムの内容は予告なく変わることがあります。進み具合やアイテムは端末の中に保存しているため、店長は復元できません。',
-    '時事Q の問題・解説・関連知識は、ニュースや資料をもとに作り、十分な確認を行っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。その場合はご容赦ください。誤りに気づいたときは、アプリの「間違い連絡」からお知らせください。写真には、ニュースの当時のものではない資料写真が含まれることがあります。AI で作ったイラストは、内容を分かりやすく示すためのもので、実際の様子と細かな点が異なることがあります。',
-    'RAY はクローズドテスト中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
-    'MP3変換は、端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。',
-    '自然言語Terminal の AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
     '外部のサービス（広告、ストアなど）や第三者のサイトの内容・動作について、店長は責任を負いません。',
   ]) +
   P('ただし、店長に故意または重大な過失がある場合は、この項は適用されません。') +
@@ -2883,21 +3259,19 @@ const LEGAL = [
   H('14. 準拠法・管轄裁判所') +
   P(`この規約は日本法に従って解釈します。アプリや本サイトに関して紛争が生じた場合は、法令に特別の定めがある場合を除き、店長の所在地を管轄する裁判所を第一審の専属的合意管轄とします。`) +
   H('15. お問い合わせ') +
-  P('この規約に関するお問い合わせは、<a href="#contact">お問い合わせ</a>をご覧ください。'),
+  P('この規約に関するお問い合わせは、<a href="#contact">お問い合わせ</a>をご覧ください。') +
+  PART(PT2[0]) + P(PT2N[0]) + appPart('terms', 0),
   en: { title: 'Terms of Use', one: 'Rules for using the apps, ads, disclaimers and more',
-  body: dateLineEn +
+  body: dateLineEn + PART(PT1[1]) +
   H('1. Scope') +
   P(`These terms apply to the use of the apps provided by ${OPR_EN} (${ALL_APPS_EN}, and any apps added later) and this website. By using an app, you agree to these terms and the <a href="#privacy">Privacy Policy</a>.`) +
   H('2. Conditions of use') +
   UL([
     'The apps are designed for offline use. Their main features run on your device and work even where there is no network connection.',
-    'Some apps may connect to the network to update data used in the app or to show ads (TaPru and BOMBOM download game data at startup, and JijiQ downloads new question data every day).',
+    'Some apps may connect to the network to update data used in the app or to show ads (see Part 2 for which app connects for what).',
     'System requirements are listed in each app’s description. You are responsible for any data charges.',
     'The Google Play Terms of Service apply to downloading and updating the apps. If iOS versions are offered on the App Store, the App Store Terms and Apple’s ' + A(L_APPLE_EULA, 'Licensed Application End User License Agreement') + ' also apply.',
     'Fees: The apps are free to use.',
-    'Items and login bonuses in BOMBOM are free and can be used only within the game. They cannot be exchanged for money or anything else, or transferred to others. Items have an expiration period, and expired items or items erased with “Reset data” cannot be restored.',
-    `NLTerminal is for connecting to servers that you manage or are allowed to use by their administrator, and it needs a network connection to those servers. Its AI features need a Google Gemini API key that you obtain yourself, and the ${A(L_GEMINI_TERMS, 'Gemini API Terms of Service')} (for users aged 18 or over) also apply. Gemini API charges depend on your own agreement with Google.`,
-    `The English translation feature uses Google ML Kit. The ${A(L_MLKIT, 'ML Kit Terms of Service')} also apply.`,
   ]) +
   H('3. Use by minors') +
   P('If you are a minor, please obtain your parent’s or guardian’s consent before using the apps. When a child uses the apps, a parent or guardian should read these terms and the Privacy Policy.') +
@@ -2906,7 +3280,6 @@ const LEGAL = [
     `To keep them free, ${AD_APPS_EN} show third-party ads served by Google AdMob. There is no paid option to remove ads.`,
     'Ads and the products, services and websites they lead to are provided under the responsibility of the advertisers and ad networks. The Manager is not responsible for their content or for any dealings between you and advertisers.',
     'Please do not interfere with ad delivery, for example by tapping ads fraudulently or modifying an app to block ads.',
-    'The feature that gives items for watching an ad may be unavailable when no ad can be shown, depending on ad inventory or network conditions.',
     'For what information ads collect and how to turn off personalized ads, see Section 3 “Advertising” of the <a href="#privacy">Privacy Policy</a>.',
   ]) +
   H('5. Test versions') +
@@ -2914,14 +3287,12 @@ const LEGAL = [
   H('6. Prohibited conduct') +
   UL([
     'Conduct that violates laws or public order and morals',
-    'Infringing the copyright or other rights of others (including distributing or publishing PDFs, or audio converted from videos, without the owner’s permission)',
-    'Removing copy protection (DRM) or other technical protection measures to convert videos',
+    'Infringing the copyright or other rights of others (including distributing or publishing PDFs or converted audio without the owner’s permission)',
     'Interfering with the operation of the apps or this website, unauthorized access, or placing excessive load on servers',
     'Collecting or redistributing question data or similar content in bulk without the Manager’s permission',
     'Reverse engineering, modifying or redistributing the apps (except as permitted by law)',
     'Interfering with ad delivery, such as fraudulent ad taps',
     'Using an app’s lookup feature or mistake reports in bulk beyond their intended use, such as through automated operation',
-    'Using NLTerminal to connect to or operate servers you are not authorized to use',
     'Any other conduct the Manager considers inappropriate',
   ]) +
   H('7. Intellectual property') +
@@ -2932,15 +3303,6 @@ const LEGAL = [
   UL([
     'The learning apps are tools to support learning. Their content is carefully checked, but we ask for your understanding if any mistakes remain. They also do not promise any particular exam results.',
     'Data on your device may be lost due to device failure, reset or uninstallation. Please keep your own copies of important data.',
-    'BOMBOM’s backup and transfer to a new device rely on Android and Google features and may not take place depending on your device settings and circumstances. The Manager does not guarantee that play history will be restored. Play history erased with “Reset data” cannot be restored.',
-    'The risk levels in App Monitor are reference information determined mechanically by fixed rules. You must make the final decision on whether an app is safe. The Manager is not responsible for the results of actions such as uninstalling an app based on these levels.',
-    'The operators and network owners shown in App Monitor are reference information from a built-in list and from internet registry (RDAP) records. Records may be out of date, and the network owner may differ from the service operator (for example, cloud and CDN providers). Types such as “home line” are guesses from names. The Manager is not responsible for their accuracy or for the results of actions taken based on them. Do not use lookup results for improper purposes such as harassing a person or company.',
-    'TaPru’s measurements, analyses and titles are for fun and are not medical or scientific evaluations. Measured values may vary depending on device performance and touch screen. The Manager is not responsible for finger or wrist pain from rapid tapping, or for device failure or damage. Please take breaks as you play.',
-    'BOMBOM is a game still in development, and its stages, scores and items may change without notice. Progress and items are saved on your device, and the Manager cannot restore them.',
-    'JijiQ’s questions, explanations and related knowledge are made from news and reference materials and carefully checked, but they may still contain mistakes or become out of date as events move on. We ask for your understanding if this happens. If you notice a mistake, please let us know with “Report a mistake” in the app. Some photos are reference photos not taken at the time of the news. Illustrations made with AI are meant to make the content easier to understand, and details may differ from the real thing.',
-    'RAY is a game in closed testing, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.',
-    'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use.',
-    'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.',
     'The Manager is not responsible for the content or operation of external services (ads, app stores, etc.) or third-party websites.',
   ]) +
   P('However, this section does not apply where the Manager acts with intent or gross negligence.') +
@@ -2955,7 +3317,8 @@ const LEGAL = [
   H('14. Governing law and jurisdiction') +
   P('These terms are governed by the laws of Japan. Any dispute relating to the apps or this website shall be subject to the exclusive jurisdiction of the court having jurisdiction over the Manager’s location as the court of first instance, unless otherwise provided by law.') +
   H('15. Contact') +
-  P('For inquiries about these terms, see <a href="#contact">Contact</a>.') }
+  P('For inquiries about these terms, see <a href="#contact">Contact</a>.') +
+  PART(PT2[1]) + P(PT2N[1]) + appPart('terms', 1) }
 },
 { id: 'contact', ic: 'mail', title: 'お問い合わせ', one: 'お店へのご連絡先（不具合・使い方・ご感想・プライバシー・権利）',
   body: P('お店へのご連絡は、メールで受け付けています。ご意見・ご感想も、お気軽にお寄せください。') +
@@ -3104,6 +3467,37 @@ function initNlt(root) {
   }));
   add('nlt-ai', d => d.append(el('small', '', L('web01 に接続しました。したいことを書いてください。', 'Connected to web01. Tell me what you want to do.'))));
 }
+function initKk(root) {
+  const log = $('.kk-log', root), top = $('.kk-top', root), st = $('.kk-st', root), tm = $('.kk-t', root), btn = $('.kk-btn', root), bars = $$('.kk-wave span', root);
+  let timers = [], sec = 0, clock = 0, wave = 0;
+  const stop = () => { timers.forEach(clearTimeout); timers = []; clearInterval(clock); clearInterval(wave); bars.forEach(b => b.style.height = '6px'); top.classList.remove('on'); };
+  const at = (ms, f) => timers.push(setTimeout(f, ms));
+  const bubble = (cls, text, who) => { const d = document.createElement('div'); d.className = 'kk-b ' + cls; if (who) { const s = document.createElement('small'); s.textContent = who; d.append(s); } d.append(document.createTextNode(text)); log.append(d); log.scrollTop = log.scrollHeight; return d; };
+  btn.addEventListener('click', () => {
+    stop(); log.textContent = ''; sec = 0; tm.textContent = '00:00'; btn.disabled = true;
+    top.classList.add('on'); st.textContent = L('録音中', 'Recording');
+    clock = setInterval(() => { sec++; tm.textContent = `00:${String(sec).padStart(2, '0')}`; }, 1000);
+    wave = setInterval(() => bars.forEach(b => b.style.height = `${6 + Math.random() * 30}px`), 140);
+    let t = 300;
+    const done = [];
+    KK_TALK.forEach(([who, text]) => {
+      const chars = [...text];
+      let tmp;
+      at(t, () => { tmp = bubble('tmp', ''); });
+      chars.forEach((c, i) => at(t + 60 * (i + 1), () => { tmp.textContent = chars.slice(0, i + 1).join(''); log.scrollTop = log.scrollHeight; }));
+      t += 60 * chars.length + 350;
+      at(t, () => { tmp.className = 'kk-b'; done.push([tmp, who]); });
+      t += 450;
+    });
+    at(t, () => {
+      stop(); st.textContent = L('話者を分けています…', 'Separating speakers…');
+      at(900, () => {
+        done.forEach(([d, who]) => { d.classList.toggle('s2', who === 2); const s = document.createElement('small'); s.textContent = L(`話者${who}`, `Speaker ${who}`); d.prepend(s); });
+        st.textContent = L('確定しました', 'Confirmed'); btn.disabled = false; btn.textContent = L('● もう一度録音する', '● Record again');
+      });
+    });
+  });
+}
 const APP_GROUPS = () => [
   ['', L('公開中', 'Now serving'), L('Google Play で公開しているアプリです。', 'Apps available now on Google Play.')],
   ['test', L('テスト中', 'In testing'), L('クローズドテストで試していただいているアプリです。', 'Apps now being tried out in closed testing.')],
@@ -3115,10 +3509,10 @@ const panel = a => `<div class="pn">
   ${a.flag ? `<div class="pn-flag" role="note"><b>\u26A0 ${a.flag[0]}</b><span>${a.flag[1]}</span></div>` : ''}
   <div class="pn-top">
     <div><p class="pn-h">${a.headline}</p><p class="pn-lead">${a.lead}</p><p class="pn-os">${a.os}</p><div class="cta">${storeEl(a.store)}</div>${a.tester !== undefined ? L('<p class="tester-n" style="margin-top:14px"><a href="#closed-test">このアプリのテスターも募集中です（参加はこちら）</a></p>', '<p class="tester-n" style="margin-top:14px"><a href="#closed-test">We are looking for testers for this app too (join here)</a></p>') : ''}</div>
-    ${a.demo()}
+    ${a.demo ? a.demo() : `<div class="pn-ico">${a.icon(160)}</div>`}
   </div>
   ${a.modes ? `<div><h4 class="sub">${L('学習モード', 'Study modes')}</h4><div class="grid g3">${a.modes.map(([ill, h, p]) => `<article class="card">${ill()}<div class="card-body"><h5>${h}</h5><p>${p}</p></div></article>`).join('')}</div></div>` : ''}
-  <div><h4 class="sub">${a.featuresTitle || L('できること', 'What it does')}</h4><div class="grid ${a.features.length % 4 === 0 ? 'g4' : 'g3'}">${a.features.map(([ill, h, p]) => `<article class="card">${ill()}<div class="card-body"><h5>${h}</h5><p>${p}</p></div></article>`).join('')}</div></div>
+  <div><h4 class="sub">${a.featuresTitle || L('できること', 'What it does')}</h4><div class="grid ${a.features.length % 4 === 0 ? 'g4' : 'g3'}">${a.features.map(([ill, h, p]) => `<article class="card">${ill ? ill() : ''}<div class="card-body"><h5>${h}</h5><p>${p}</p></div></article>`).join('')}</div></div>
   ${a.steps ? `<div><h4 class="sub">${L('使い方', 'How to use')}</h4><ol class="steps">${a.steps.map(([h, p, extra], i) => `<li><span class="num">${i + 1}</span><h5>${h}</h5><p>${p}</p>${extra || ''}</li>`).join('')}</ol></div>` : ''}
   ${a.arch ? `<div><h4 class="sub">${L('時事Q のしくみ', 'How JijiQ is made')}</h4>${a.arch()}</div>` : ''}
   <div><h4 class="sub">${L('アプリ情報', 'App info')}</h4><div class="info"><dl class="dl">${a.info.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>${a.note ? `<p class="note">${a.note}</p>` : ''}</div>
@@ -3126,7 +3520,7 @@ const panel = a => `<div class="pn">
 const accItem = a => `<section class="acc" id="${a.id}" data-id="${a.id}">
   <h3 class="acc-hd"><button class="acc-h" type="button" aria-expanded="false" aria-controls="p-${a.id}" id="h-${a.id}">
     <span class="ico">${a.icon(60)}</span>
-    <span><span class="acc-name">${a.name}</span>${a.genre ? `<span class="genre">${a.genre}</span>` : ''}${a.flag ? `<span class="flag">\u26A0 ${a.flag[0]}</span>` : ''}<span class="acc-one">${a.one}</span><span class="st">${a.status}</span></span>
+    <span><span class="acc-name">${a.name}</span>${a.genre ? `<span class="genre${a.gcls ? ' ' + a.gcls : ''}">${a.genre}</span>` : ''}${a.flag ? `<span class="flag">\u26A0 ${a.flag[0]}</span>` : ''}<span class="acc-one">${a.one}</span><span class="st">${a.status}</span></span>
     <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
   </button></h3>
   <div class="acc-p" id="p-${a.id}" role="region" aria-labelledby="h-${a.id}" inert><div class="acc-in">${panel(a)}</div></div>
@@ -3252,7 +3646,7 @@ const initAccordions = (keep = {}) => {
 };
 render();
 if (keep.open) { $('#app').classList.add('no-anim'); requestAnimationFrame(() => requestAnimationFrame(() => $('#app').classList.remove('no-anim'))); }
-APPS.forEach(a => a.init($('#' + a.id)));
+APPS.forEach(a => a.init && a.init($('#' + a.id)));
 initNews();
 window.__siteReady = true;
 paintBg();
