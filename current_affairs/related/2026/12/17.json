@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -71,6 +71,30 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15392119.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-004",
+      "related": [
+        {
+          "id": "20261217-004-R01",
+          "relation_type": "question",
+          "title": "同じ力でおすと、面積が小さいほど圧力は大きい",
+          "description": "圧力とは、面の一定の広さあたりに、面に直角にかかる力の大きさです。同じ力でおすなら、力がかかる面積が小さいほど、圧力は大きくなります。画びょうを板にさすとき、板にふれる先の面積は、指でおす頭の面積よりずっと小さいので、先に大きな圧力がかかり、板にささりやすくなります。",
+          "relationship": "研究チームが材料に約200万気圧をかけたと発表したニュースを入り口に、圧力はおす力だけでなく、力がかかる面積でも変わることを学びます。",
+          "keywords": [
+            "圧力",
+            "力",
+            "面積",
+            "画びょう"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15390982.html"
             }
           ]
         }
