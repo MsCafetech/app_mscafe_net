@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 632,928 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 634,384 バイト）。</pre>';
   }
 });
 </script>
@@ -2138,10 +2138,10 @@ const APPS = [
     one: L('話した声をその場で文字にし、録音のあとで精度を上げて話者ごとに整理する、Android の文字起こしアプリ。音声も文字も端末の外へ送りません。', 'An Android transcription app: it turns speech into text as you record, then improves the text and sorts it by speaker afterwards. Neither voice nor text leaves your device.'),
     headline: L('<span class="nb">聞いて、</span><span class="nb"><span class="hl">文字</span>にする。</span>', '<span class="nb">Listen,</span> <span class="nb">and turn it into <span class="hl">text</span>.</span>'),
     lead: L('喫茶店での打ち合わせも、あとから読み返せるように。録音しながら、話した言葉をその場で文字にして表示します。録音のあとは、残しておいた元の音声で文字起こしをやり直して精度を上げ、声の似ている人ごとに話者を分けます。'
-        + '文字にした会話は、端末の声で読み上げて聞き直すこともできます。音声の認識は端末の中だけで行い、音声も文字も、店長を含む外部へ送りません。'
+        + '文字にした会話は、端末の声で読み上げて聞き直すこともできます。声は、話した人を特定できる個人情報です。声の特徴（声紋）から本人だと分かってしまううえ、録音には会話の内容や、そばにいた人の声も入ります。だからこのアプリは、音声の認識を端末の中だけで行い、音声も文字も、店長を含む外部へ送りません。'
         + 'ただいま仕込み中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
         'So you can read back that meeting at the caf\u00E9 later. While you record, what people say appears on screen as text. After recording, the app transcribes the saved original audio again for better accuracy and groups the voices into speakers. '
-        + 'You can also have the conversation read aloud with your device’s voice. Speech recognition runs only on your device, and neither voice nor text is sent anywhere, including to the Manager. '
+        + 'You can also have the conversation read aloud with your device’s voice. A voice is personal information: it can identify the speaker through its voiceprint, and a recording also captures what was said and the voices of people nearby. That is why this app runs speech recognition only on your device, and sends neither voice nor text anywhere, including to the Manager. '
         + 'The app is still brewing, so the features here include plans and may change. The screens on this site differ in detail from the real app.'),
     os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
     demo: kkDemo, init: initKk,
@@ -2154,8 +2154,8 @@ const APPS = [
           'Voices that sound alike are grouped into speakers and shown as speech bubbles. Unclear parts, such as where the speaker changes mid-sentence, are marked “Check”. Voice features are never saved.')],
       [null, L('読み上げで聞き直す', 'Listen again with read-aloud'), L('アーカイブした会話を、端末の音声合成で読み上げます。「えー」「あの」などの言いよどみは読み上げだけ省き、読んでいる吹き出しを枠で示します。吹き出しをタップすると、そこから読みます。',
           'Archived conversations are read aloud with your device’s text-to-speech. Fillers like “um” are skipped in the reading only, and a frame shows the bubble being read. Tap a bubble to start reading from there.')],
-      [null, L('音声も文字も端末の中だけ', 'Voice and text stay on your device'), L('音声の認識は端末の中で行います。通信するのは、認識モデルのダウンロードと広告の表示だけで、音声と文字は送りません。録音中は広告を読み込みません。',
-          'Speech recognition runs on your device. The app connects only to download recognition models and to show ads, and never sends voice or text. Ads are not loaded while recording.')],
+      [null, L('音声も文字も端末の中だけ', 'Voice and text stay on your device'), L('声は、声の特徴（声紋）から本人が分かってしまう個人情報で、録音には会話の内容や周りの人の声も入ります。そのため、音声の認識はクラウドに頼らず、端末の中で行います。通信するのは、認識モデルのダウンロードと広告の表示だけで、音声と文字は送りません。録音中は広告を読み込みません。',
+          'A voice can identify a person through its voiceprint, and a recording also holds what was said and the voices of people nearby. So speech recognition does not rely on the cloud and runs on your device. The app connects only to download recognition models and to show ads, and never sends voice or text. Ads are not loaded while recording.')],
       [null, L('モデルは必要なときに', 'Models when you need them'), L('認識モデルは、アプリを入れたあと「モデル」の画面でダウンロードします（標準は約170MB、高精度は約656MB。Wi-Fi をおすすめします）。途中で止めても、続きから再開できます。',
           'Download recognition models from the “Models” screen after installing (about 170 MB for the standard model and 656 MB for the high-accuracy one; Wi-Fi is recommended). If a download stops, it resumes where it left off.')],
     ],
@@ -2984,6 +2984,8 @@ const LG = [
   ] },
 { n: ['機器みみリーダー', 'Kikimimi Reader (機器みみリーダー)'],
   privacy: [
+    ['声は、声の特徴（声紋）から話した本人を特定できる個人情報で、録音には会話の内容や周りの方の声も含まれます。そのため機器みみリーダーは、音声の認識と話者の分け方を、クラウドなどの外部のサービスには任せず、端末の中だけで行います。',
+      'A voice is personal information that can identify the speaker through its voiceprint, and a recording also contains what was said and the voices of people nearby. For that reason, Kikimimi Reader does not hand speech recognition or speaker separation to cloud or other external services, and does both only on your device.'],
     ['録音した音声、文字起こしの文章、話者の情報、題名などは、端末の中のアプリ内に保存し、店長を含む外部へは送信しません。Android のバックアップや機種変更の引き継ぎの対象にしていません。話者を分けるときに使う声の特徴は、保存しません。',
       'Recorded audio, transcribed text, speaker information, titles and so on are saved inside the app on your device and are not sent outside the device, including to the Manager. They are excluded from Android backups and device transfers. The voice features used to separate speakers are not saved.'],
     ['マイクは、利用者が録音を始めたときだけ使います（録音中は通知を表示します）。音声の認識と話者の分け方は、端末の中で行います。',
