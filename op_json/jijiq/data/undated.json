@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 735,
+  "count": 741,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -266,6 +266,37 @@
       "collected_at": "2026-11-29T13:09:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-29T13:09:48+09:00"
+    },
+    {
+      "id": "02e4429ef59111b93c97ee95a861ec3be2519576fee6e1193d43d808292864a7",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者安全法の重大事故等に係る公表について(12月17日)",
+      "discovery_title": "消費者安全法の重大事故等に係る公表について(12月17日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048563/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048563/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T18:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:01:58+09:00"
     },
     {
       "id": "02fdc395e92caba7ee80d2bed22294d53bce2956512671d5063e8658251db000",
@@ -2498,6 +2529,35 @@
       "first_collected_at": "2026-11-27T15:34:16+09:00"
     },
     {
+      "id": "199800652d91577f297c97356daef7844a3890eb8f4c67d0e53ab68d8179f8ad",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "陸自隊員ら逮捕、なぜ傷害容疑？　警察は死亡隊員への暴行の動画入手 動画：朝日新聞",
+      "discovery_title": "陸自隊員ら逮捕、なぜ傷害容疑？　警察は死亡隊員への暴行の動画入手",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDJ7VTNVDJUTIL003M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDJ7VTNVDJUTIL003M.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T18:04:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:04:45+09:00"
+    },
+    {
       "id": "19d928adf654d3c180d7630670ecddf980a9f73ae81c5cdd7af092a87afa8bfc",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -3750,6 +3810,36 @@
       "collected_at": "2026-11-29T12:33:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:37+09:00"
+    },
+    {
+      "id": "278cede1a51e4f4ec92f34ad849c49ce863e505df9d5a6376270d71ba00a44cf",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "感染症対策と人種主義―ドイツ植民地統治における「熱帯医学」の試練―　（中央大学×大手町アカデミア　第１５回　ＹｏｕＴｕｂｅライブ配信・オンライン無料特別講座）",
+      "discovery_title": "感染症対策と人種主義―ドイツ植民地統治における「熱帯医学」の試練―　（中央大学×大手町アカデミア　第１５回　ＹｏｕＴｕｂｅライブ配信・オンライン無料特別講座）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.yomiuri.co.jp/choken/seminar/academia/20261217-GYT8T00112/",
+      "discovered_url": "https://www.yomiuri.co.jp/choken/seminar/academia/20261217-GYT8T00112/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-17T18:02:08+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:02:08+09:00"
     },
     {
       "id": "27e74017c2c0143322762c02f3baa4d1449abeac5cef1600740fbdcd78ebf79c",
@@ -6627,6 +6717,35 @@
       "first_collected_at": "2026-11-27T15:35:29+09:00"
     },
     {
+      "id": "43c5bf9eacc2a34eb660f20b1bc344722d443f1b35e048abbd90d7e6d8c14eca",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "大阪のクリニック放火殺人事件から5年　現場を訪れた人たちの思い 動画：朝日新聞",
+      "discovery_title": "大阪のクリニック放火殺人事件から5年　現場を訪れた人たちの思い",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDK0G6KVDKPTIL00JM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDK0G6KVDKPTIL00JM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T18:04:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:04:48+09:00"
+    },
+    {
       "id": "43cc151f4146e3ca4d2fa264bf3da8026e01fe40921dbc4bf73677f5751555c6",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -7240,6 +7359,37 @@
       "collected_at": "2026-12-10T00:04:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-10T00:04:55+09:00"
+    },
+    {
+      "id": "4b554ca09340c862b3cfbb4bc7b8f54b10fc7e253256457238e1ac3132e64a5b",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "あの会社、本当に強い？ 数値で読み解く企業価値 - 日本経済新聞",
+      "discovery_title": "あの会社、本当に強い？ 数値で読み解く企業価値",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261109003/live",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00003_S6A201C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T18:02:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:02:00+09:00"
     },
     {
       "id": "4b70f12b6e23654b8b52ade197ea64f573b9f199ac5f379193f62573a8477907",
@@ -13016,6 +13166,37 @@
       "collected_at": "2026-11-29T12:24:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:30:32+09:00"
+    },
+    {
+      "id": "90633d409dd00e74643cec8ef30e0f4f29d9c769cf5f1610089aa7acc3eda5f7",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "「令和8年度消費生活意識調査(第4回)」の結果について",
+      "discovery_title": "「令和8年度消費生活意識調査(第4回)」の結果について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048519/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048519/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T18:02:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:02:00+09:00"
     },
     {
       "id": "908606e44e492f0bc4362c2bdbb1d4c511a53347fc73a7b750d01ef9cb161c9b",
@@ -19592,12 +19773,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:01:51+09:00",
+      "collected_at": "2026-12-17T18:02:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T18:01:51+09:00"
     },

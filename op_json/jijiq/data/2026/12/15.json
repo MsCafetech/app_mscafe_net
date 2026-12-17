@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "count": 944,
+  "count": 945,
   "articles": [
     {
       "id": "004f9a7661b4516d1297bd9fbf84b660689bbac7ae841ed271a65a7ea4b760e7",
@@ -3037,7 +3037,7 @@
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-11T18:20:51+09:00",
       "url": "https://www.asahi.com/articles/ASVDC2WDSVDCUCVL02BM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDC2WDSVDCUCVL02BM.html?iref=comtop_IgoShougi_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDC2WDSVDCUCVL02BM.html?iref=comtop_IgoShougi_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3049,7 +3049,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T00:03:07+09:00",
+      "collected_at": "2026-12-17T18:03:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:03:06+09:00"
     },
@@ -9695,7 +9695,7 @@
       "role": "discovery",
       "category": "news",
       "title": "横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀喜監督との初対面で心境に変化も",
-      "discovery_title": "4 横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀…",
+      "discovery_title": "5 横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀…",
       "published_at": "2026-12-15T23:33:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T23:59:00+09:00",
@@ -9711,7 +9711,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T12:01:42+09:00",
+      "collected_at": "2026-12-17T18:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:37+09:00"
     },
@@ -10728,6 +10728,36 @@
       "collected_at": "2026-12-16T00:04:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:04:22+09:00"
+    },
+    {
+      "id": "6b99bbaea6ec7e0184566688839ec64aaa52c4e58cf951e69315c40e1be72abc",
+      "source_id": "moj",
+      "publisher_id": "moj",
+      "source_name": "法務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "法務大臣閣議後記者会見の概要",
+      "discovery_title": "12月16日（水） 法務大臣閣議後記者会見の概要－令和８年１２月１５日（火）",
+      "published_at": "2026-12-15",
+      "publication_day": "2026-12-15",
+      "updated_at": null,
+      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01201.html",
+      "discovered_url": "https://www.moj.go.jp/hisho/kouhou/hisho08_01201.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "heading_nearby_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T18:01:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T18:01:55+09:00"
     },
     {
       "id": "6bcf4d733e03c5e9bb82a0031b7e866339ab5e5d3dbabb4abf0bee148b864d5a",
@@ -14458,7 +14488,7 @@
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-14T10:45:04+09:00",
       "url": "https://www.asahi.com/articles/ASVDB0JFTVDBUHBI00KM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDB0JFTVDBUHBI00KM.html?iref=comtop_Rensai3_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDB0JFTVDBUHBI00KM.html?iref=comtop_Rensai1_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14466,10 +14496,11 @@
       "body_method": null,
       "date_method": "structured_metadata",
       "quality_flags": [
+        "possible_paywall",
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T00:05:32+09:00",
+      "collected_at": "2026-12-17T18:05:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:05:32+09:00"
     },
@@ -17591,7 +17622,7 @@
       "role": "discovery",
       "category": "news",
       "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 - 毎日新聞",
-      "discovery_title": "2 陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 12/15 21:16",
+      "discovery_title": "11 陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 12/15 21:16",
       "published_at": "2026-12-15T21:16:46+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T21:16:51+09:00",
@@ -17607,7 +17638,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T12:01:56+09:00",
+      "collected_at": "2026-12-17T18:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:20+09:00"
     },
@@ -23681,7 +23712,7 @@
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T20:53:47+09:00",
       "url": "https://www.asahi.com/articles/ASVDH3CXYVDHUCVL019M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDH3CXYVDHUCVL019M.html?iref=comtop_IgoShougi_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDH3CXYVDHUCVL019M.html?iref=comtop_IgoShougi_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -23693,7 +23724,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T00:03:05+09:00",
+      "collected_at": "2026-12-17T18:03:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:03:04+09:00"
     },
