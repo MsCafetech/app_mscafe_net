@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -120,6 +120,30 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000555790.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-006",
+      "related": [
+        {
+          "id": "20261217-006-R01",
+          "relation_type": "question",
+          "title": "世界保健機関（WHO）は病気の流行にどう対応する？",
+          "description": "感染症（かんせんしょう）が流行すると、世界保健機関（WHO）は各国から情報を集め、どこで病気が広がっているかを各国に伝えます。また、病気の広がりをおさえるための対策を示し、必要に応じて専門家を送って、現地の対策を手助けします。",
+          "relationship": "コンゴでエボラ出血熱への対策が進めにくくなっているとして停戦を求めたWHOに注目し、病気の流行に対応する国々を支える役割を学びます。",
+          "keywords": [
+            "世界保健機関",
+            "WHO",
+            "感染症",
+            "国際協力"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15389839.html"
             }
           ]
         }
