@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "language": "ja",
   "question_count": 10,
-  "related_count": 16,
+  "related_count": 17,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -345,6 +345,24 @@
               "name": "総務省",
               "url": "https://www.soumu.go.jp/use_the_internet_wisely/special/generativeai/data/file01.pdf"
             },
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93203"
+            }
+          ]
+        },
+        {
+          "id": "20261217-010-R02",
+          "relation_type": "question",
+          "title": "個人情報とは何か",
+          "description": "個人情報とは、だれのことかが分かる情報です。たとえば、氏名（しめい）や、だれが写っているか分かる顔写真は、個人情報です。その情報だけではだれのことか分からなくても、ほかの情報と簡単（かんたん）に照らし合わせて本人が分かるなら、個人情報に当たります。",
+          "relationship": "ニュースでは、保護者の同意なしに子どもがAIを使えることが問題になりました。子どもがインターネットを使うときに考えたいことの一つが、どんな情報から本人が分かるかです。",
+          "keywords": [
+            "個人情報",
+            "氏名",
+            "顔写真"
+          ],
+          "sources": [
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261217de93203"
