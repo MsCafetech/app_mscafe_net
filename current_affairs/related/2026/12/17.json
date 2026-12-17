@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -95,6 +95,31 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15390982.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-005",
+      "related": [
+        {
+          "id": "20261217-005-R01",
+          "relation_type": "question",
+          "title": "地図で見るフランスとウクライナ",
+          "description": "フランス本土はヨーロッパの西部にあり、ウクライナはヨーロッパの東部にあります。北を上にしたヨーロッパの地図では、ウクライナはフランス本土より右にあります。",
+          "relationship": "ニュースに登場するフランスとウクライナを、ヨーロッパの地図で西と東に注目して比べます。",
+          "keywords": [
+            "フランス",
+            "ウクライナ",
+            "ヨーロッパ",
+            "地図",
+            "方位"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000555790.html"
             }
           ]
         }
