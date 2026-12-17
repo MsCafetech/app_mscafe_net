@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 730,
+  "count": 735,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -12553,6 +12553,35 @@
       "first_collected_at": "2026-11-27T15:34:51+09:00"
     },
     {
+      "id": "899d308735b07d42d23d917c98d9140073c1153ce63fbd05f8694dcf965c8585",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "6時間前 英BBC、見なくても「受信料」全世帯の義務へ　「テレビ税」批判も",
+      "discovery_title": "6時間前 英BBC、見なくても「受信料」全世帯の義務へ　「テレビ税」批判も",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDJ5GN2VDJUHBI03HM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ5GN2VDJUHBI03HM.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-17T12:03:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:03:45+09:00"
+    },
+    {
       "id": "89ca3058c59d366af948651a90f8fb597fa00cd9f05165676fc12e0c43ec84eb",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -15748,6 +15777,35 @@
       "first_collected_at": "2026-12-12T00:03:11+09:00"
     },
     {
+      "id": "b746a4461ad23652f9773ae8db2f629a1b4ed9c28e758229de7c6cd3ad70c0b2",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "4 出退勤の打刻のためだけに役場を訪れ…実際には勤務せず　20代の女性主事を停職1か月　... 12月16日 12:17",
+      "discovery_title": "4 出退勤の打刻のためだけに役場を訪れ…実際には勤務せず　20代の女性主事を停職1か月　... 12月16日 12:17",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://news.ntv.co.jp/category/society/rad774fa7a955a4b948d124bf1324f43cd",
+      "discovered_url": "https://news.ntv.co.jp/category/society/rad774fa7a955a4b948d124bf1324f43cd",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "network_error",
+      "collected_at": "2026-12-17T12:02:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:02:12+09:00"
+    },
+    {
       "id": "b7b063ce9b9e1980bfaaefe13af7033d7d20b06acab2a72b78f7402ec05badd2",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -18313,6 +18371,37 @@
       "first_collected_at": "2026-11-27T15:38:06+09:00"
     },
     {
+      "id": "d953cf2b0b55b17a8f14c30f47744702cdd340db28fb42981877312cfbb6554c",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "津波でも｢浮かんで助かる｣防災スーツ　太陽工業、着やすさと浮力両立(LBS)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409724288112",
+      "discovered_url": "https://www.nikkei.com/video/6409724288112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:02:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:02:28+09:00"
+    },
+    {
       "id": "d972d0d6b9560476756bf713a30614fc1d90e493c7c788d78dd7f83a401dedc7",
       "source_id": "aist",
       "publisher_id": "aist",
@@ -18777,6 +18866,37 @@
       "collected_at": "2026-11-29T12:32:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:28+09:00"
+    },
+    {
+      "id": "e1fb5fbdcb0618f0c83c76d66172e35a52eaf8c490da845c372e19a294d89f0e",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "「日本版包装前面栄養表示 導入のためのハンドブック」の公表について",
+      "discovery_title": "「日本版包装前面栄養表示 導入のためのハンドブック」の公表について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048424/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048424/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:01:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:01:48+09:00"
     },
     {
       "id": "e21dc51ca0057562a08a7e3976bbef5bf8dfb42e34655f0864ad1dfc46ebc5bf",
@@ -21170,6 +21290,35 @@
       "collected_at": "2026-11-29T12:35:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:58+09:00"
+    },
+    {
+      "id": "fac5fa79f7dc094f67ae3cec221f63b4f6e8ab3ff900399eaba563b7251f6346",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "頭を占拠した核の恐怖　歴史学者が警告する経済と安保政策の結びつき",
+      "discovery_title": "頭を占拠した核の恐怖　歴史学者が警告する経済と安保政策の結びつき",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDC1BVXVDCUTIL025M.html?iref=comtop_Rensai1_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDC1BVXVDCUTIL025M.html?iref=comtop_Rensai1_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-17T12:05:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:05:12+09:00"
     },
     {
       "id": "fb2ea02a09fe487dab14cc0d7e2476996c2dfcb23f382a0c8be0a33c30073603",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "count": 940,
+  "count": 944,
   "articles": [
     {
       "id": "004f9a7661b4516d1297bd9fbf84b660689bbac7ae841ed271a65a7ea4b760e7",
@@ -393,6 +393,35 @@
       "collected_at": "2026-12-16T00:02:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:47+09:00"
+    },
+    {
+      "id": "02ca52a009c027ecaa9bf64c338b3c4dc0641094499ca482be8b2a4c717def5d",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "もし犯罪被害者遺族になったら？「おかしさ」に気づいたAさんの5年",
+      "discovery_title": "もし犯罪被害者遺族になったら？「おかしさ」に気づいたAさんの5年",
+      "published_at": "2026-12-15T10:00:00+09:00",
+      "publication_day": "2026-12-15",
+      "updated_at": "2026-12-17T10:40:12+09:00",
+      "url": "https://www.asahi.com/articles/ASVDB52GXVDBPTIL017M.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVDB52GXVDBPTIL017M.html?iref=comtop_ThemeLeftS_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:04:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:04:21+09:00"
     },
     {
       "id": "02d2c1d99a9878adbe2e39c144585d7496189039e5f32b34ca2f91bee453c6b4",
@@ -4486,7 +4515,7 @@
       "role": "discovery",
       "category": "news",
       "title": "陸幕長にも「格闘技のイベント」と報告　「私的訓練」死亡を釈明 - 毎日新聞",
-      "discovery_title": "陸幕長にも「格闘技のイベント」と報告　「私的訓練」死亡を釈明 12/15 16:21",
+      "discovery_title": "8 陸幕長にも「格闘技のイベント」と報告　「私的訓練」死亡を釈明 12/15 16:21",
       "published_at": "2026-12-15T16:21:41+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T23:30:14+09:00",
@@ -4502,7 +4531,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T00:03:42+09:00",
+      "collected_at": "2026-12-17T12:02:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:03:42+09:00"
     },
@@ -9666,7 +9695,7 @@
       "role": "discovery",
       "category": "news",
       "title": "横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀喜監督との初対面で心境に変化も",
-      "discovery_title": "5 横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀…",
+      "discovery_title": "4 横浜高・織田翔希が揺れる胸中語る「ぐさっときたというか、動かされました」松井秀…",
       "published_at": "2026-12-15T23:33:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T23:59:00+09:00",
@@ -9682,7 +9711,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T00:01:40+09:00",
+      "collected_at": "2026-12-17T12:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:37+09:00"
     },
@@ -12026,6 +12055,34 @@
       "first_collected_at": "2026-12-16T00:02:51+09:00"
     },
     {
+      "id": "793676629cf9e27ceaedf7887637b7d3d2b8c02ad849566a1317f98ae3443f97",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国庫短期証券（第1427回）の入札発行 : 財務省",
+      "discovery_title": "国債 国庫短期証券（第1427回）の入札発行",
+      "published_at": "2026-12-15",
+      "publication_day": "2026-12-15",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261217.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261217.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:01:41+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:01:41+09:00"
+    },
+    {
       "id": "797aa73c51d183859f9deeb91c602a64aee8fb785f1b4dce189601245c4d1d9f",
       "source_id": "nhk",
       "publisher_id": "nhk",
@@ -12524,6 +12581,35 @@
       "collected_at": "2026-12-16T00:04:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:04:16+09:00"
+    },
+    {
+      "id": "7efe70e05288d87214674665db38f84bd0a511e57f653afcfd51300e5195665a",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "【まとめてわかる】北新地クリニック放火殺人　社会に残した影響は",
+      "discovery_title": "【まとめてわかる】北新地クリニック放火殺人　社会に残した影響は",
+      "published_at": "2026-12-15T10:00:00+09:00",
+      "publication_day": "2026-12-15",
+      "updated_at": "2026-12-14T18:09:04+09:00",
+      "url": "https://www.asahi.com/articles/ASVDB2HCDVDBPTIL00YM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVDB2HCDVDBPTIL00YM.html?iref=comtop_ThemeLeftS_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:04:24+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:04:24+09:00"
     },
     {
       "id": "7f1db5d3cad450cdc52b462b93a358fd2cab8f675b3fbe65b63f1e8d576fbbc6",
@@ -13145,7 +13231,7 @@
       "role": "discovery",
       "category": "news",
       "title": "メルカリ社員らを「無能」と投稿　投資家に無罪判決　東京地裁 - 毎日新聞",
-      "discovery_title": "5 メルカリ社員らを「無能」と投稿　投資家に無罪判決　東京地裁 12/15 13:58",
+      "discovery_title": "メルカリ社員らを「無能」と投稿　投資家に無罪判決　東京地裁 12/15 13:58",
       "published_at": "2026-12-15T13:58:59+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T17:00:34+09:00",
@@ -13161,7 +13247,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T06:01:40+09:00",
+      "collected_at": "2026-12-17T12:03:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:48+09:00"
     },
@@ -14619,7 +14705,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ふざける子は帰ってくれ」元巨人・桑田真澄さんが小学生に見せた凄み…「自分で考える力」",
-      "discovery_title": "3 「ふざける子は帰ってくれ」元巨人・桑田真澄さんが小学生に見せた凄み…「自分で考…",
+      "discovery_title": "4 「ふざける子は帰ってくれ」元巨人・桑田真澄さんが小学生に見せた凄み…「自分で考…",
       "published_at": "2026-12-15T21:00:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-16T09:04:00+09:00",
@@ -14635,7 +14721,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T00:01:36+09:00",
+      "collected_at": "2026-12-17T12:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:41+09:00"
     },
@@ -17505,7 +17591,7 @@
       "role": "discovery",
       "category": "news",
       "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 - 毎日新聞",
-      "discovery_title": "7 陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 12/15 21:16",
+      "discovery_title": "2 陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 12/15 21:16",
       "published_at": "2026-12-15T21:16:46+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T21:16:51+09:00",
@@ -17521,7 +17607,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T06:01:45+09:00",
+      "collected_at": "2026-12-17T12:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:20+09:00"
     },
@@ -17779,37 +17865,6 @@
       "collected_at": "2026-12-16T06:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T06:01:57+09:00"
-    },
-    {
-      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
-      "source_id": "mof",
-      "publisher_id": "mof",
-      "source_name": "財務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "国債 国債金利情報(令和8年12月15日)(CSV:2KB)",
-      "discovery_title": "国債 国債金利情報(令和8年12月15日)(CSV:2KB)",
-      "published_at": "2026-12-15",
-      "publication_day": "2026-12-15",
-      "updated_at": null,
-      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-16T12:01:46+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:59:35+09:00"
     },
     {
       "id": "b454a128f264be37e36b107a188fae7916ce701ac1026f269063c25765d9a602",
@@ -18377,7 +18432,7 @@
       "category": "news",
       "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か",
       "discovery_title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か",
-      "published_at": "2026-12-15T19:04:59+09:00",
+      "published_at": "2026-12-15T19:04:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": null,
       "url": "https://news.web.nhk/newsweb/na/nd-20261215de92064",
@@ -18390,7 +18445,7 @@
       "date_method": "feed_date",
       "quality_flags": [],
       "article_status": "metadata_only",
-      "collected_at": "2026-12-16T00:01:26+09:00",
+      "collected_at": "2026-12-17T12:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:01:26+09:00"
     },
@@ -18592,6 +18647,34 @@
       "collected_at": "2026-12-16T00:02:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:52+09:00"
+    },
+    {
+      "id": "bb3151f9eae67babc418ca34c4e8e74be4bc5bf5cd6d626dc1a7965c0b2ccc5e",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "20年利付国債（第198回）の入札発行（令和8年12月17日入札） : 財務省",
+      "discovery_title": "国債 20年利付国債（第198回）の入札発行（令和8年12月17日入札）",
+      "published_at": "2026-12-15",
+      "publication_day": "2026-12-15",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261217.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261217.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:01:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:01:39+09:00"
     },
     {
       "id": "bb470eddce965d068c504ba4bf7dde1113d16f8d900232ee897bf34668a0b38d",
@@ -20944,6 +21027,34 @@
       "first_collected_at": "2026-12-16T00:01:27+09:00"
     },
     {
+      "id": "ceceab8c993f349e83f00639f34bf161d64b19356784ebe6a130214f2a2cd2bb",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "2年利付国債（1月債）の発行予定額等（令和8年12月17日公表） : 財務省",
+      "discovery_title": "国債 2年利付国債（1月債）の発行予定額等（令和8年12月17日公表）",
+      "published_at": "2026-12-15",
+      "publication_day": "2026-12-15",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+      "discovered_url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-17T12:01:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-17T12:01:36+09:00"
+    },
+    {
       "id": "cefeb851c7eef5096694f309071c00f136ebd0b0464d0b1db0d3cccc75822e28",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -21206,7 +21317,7 @@
       "role": "discovery",
       "category": "news",
       "title": "読む政治：高市内閣支持率安定のからくり　識者の見方　日本の世論2026 - 毎日新聞",
-      "discovery_title": "3 高市内閣支持率安定のからくり　識者の見方　日本の世論2026 12/15 10:03",
+      "discovery_title": "読む政治 高市内閣支持率安定のからくり　識者の見方　日本の世論2026 12/15 10:03",
       "published_at": "2026-12-15T10:03:00+09:00",
       "publication_day": "2026-12-15",
       "updated_at": "2026-12-15T10:03:08+09:00",
@@ -21222,7 +21333,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T06:01:34+09:00",
+      "collected_at": "2026-12-17T12:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T00:02:07+09:00"
     },
