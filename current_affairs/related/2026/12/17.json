@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261217-001",
@@ -192,6 +192,26 @@
               "url": "https://www.nikkei.com/article/DGXZQOUA1624X0W6A211C2000000/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261217-008",
+      "related": [
+        {
+          "id": "20261217-008-R01",
+          "relation_type": "question",
+          "title": "日本銀行と民間の銀行の役割",
+          "description": "民間の銀行は、個人や会社からお金を預かり、家を買う人や事業にお金が必要な会社などに貸し出します。一方、日本銀行は日本の中央銀行で、こうした個人向けの貸し出しは行いません。日本銀行は、物の値段（ねだん）などが全体として大きく上がったり下がったりしないように、金利などを調整します。これを金融政策（きんゆうせいさく）といいます。",
+          "relationship": "家を買う人にお金を貸すのは民間の銀行ですが、物価の安定を目指して金利を調整するのは日本銀行です。",
+          "keywords": [
+            "日本銀行",
+            "中央銀行",
+            "民間の銀行",
+            "物価",
+            "金融政策"
+          ],
+          "sources": []
         }
       ]
     }
