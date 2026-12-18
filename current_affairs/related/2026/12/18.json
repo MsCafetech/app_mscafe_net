@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "language": "ja",
   "question_count": 10,
-  "related_count": 10,
+  "related_count": 11,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -210,6 +210,24 @@
             "人口推計",
             "国勢調査",
             "人口"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93768"
+            }
+          ]
+        },
+        {
+          "id": "20261218-009-R02",
+          "relation_type": "question",
+          "title": "国勢調査は何を調べるのか",
+          "description": "国勢調査では、調査の基準となる日を決め、その時点でどこに何人が住んでいるかを調べます。国全体の人口だけでなく、地域ごとの人口も分かります。",
+          "relationship": "ニュースで人口移動の数字を発表したのは、アメリカの国勢調査局です。",
+          "keywords": [
+            "国勢調査",
+            "人口",
+            "地域"
           ],
           "sources": [
             {
