@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -48,6 +48,30 @@
             {
               "name": "共同通信",
               "url": "https://www.47news.jp/15400026.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-003",
+      "related": [
+        {
+          "id": "20261218-003-R01",
+          "relation_type": "question",
+          "title": "震度（しんど）とマグニチュードのちがい",
+          "description": "震度は、ある場所でのゆれの強さを表します。マグニチュードは、地震（じしん）そのものの大きさを表します。同じ地震でも、場所によって震度はちがうことがあります。図にするなら、地図に観測した場所を点で示し、それぞれの点の横に震度を書きます。マグニチュードは点ごとに書かず、地図のすみに一つ書くと、何を表す数字なのか区別しやすくなります。",
+          "relationship": "別海町（べつかいちょう）の「震度5強」はその町でのゆれの強さを、推定（すいてい）された「マグニチュード7.2」は地震そのものの大きさを表します。",
+          "keywords": [
+            "震度",
+            "マグニチュード",
+            "地震",
+            "観測"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/1ddc48b100fd4c699633362c715069c7"
             }
           ]
         }
