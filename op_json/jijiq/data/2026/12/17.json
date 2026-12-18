@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "count": 965,
+  "count": 967,
   "articles": [
     {
       "id": "001577b674d9736f36f2dedaf74f4e028b070e8a0dfaca3ef88a9f2b9968477b",
@@ -1660,6 +1660,36 @@
       "first_collected_at": "2026-12-18T00:01:27+09:00"
     },
     {
+      "id": "121606c238410c64cdb7d789a1d56b2ca824cc0e4478f972176700f901927227",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "熊谷で県内最古？木製扉　古墳時代前期、諏訪木遺跡から出土　観音開き構造の片側　2027年度初公開へ：東京新聞デジタル",
+      "discovery_title": "熊谷で県内最古？木製扉　古墳時代前期、諏訪木遺跡から出土　観音開き構造の片側　2027年度初公開へ",
+      "published_at": "2026-12-17T07:49:09+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": "2026-12-17T13:47:36+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/535420",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/535420",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T06:02:10+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T06:02:10+09:00"
+    },
+    {
       "id": "126a64ac5cc4e8a87fa3512b95c1da40d4e532ba77732f8545da78facabb663d",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -2983,7 +3013,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで - 毎日新聞",
-      "discovery_title": "3 高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
+      "discovery_title": "4 高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
       "published_at": "2026-12-17T16:15:12+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T20:13:05+09:00",
@@ -2999,7 +3029,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:01:59+09:00",
+      "collected_at": "2026-12-19T06:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:46+09:00"
     },
@@ -11097,10 +11127,10 @@
       "role": "discovery",
       "category": "news",
       "title": "ゴンドラつるすワイヤが切れて落下したか　東京・小岩で3人死亡 - 毎日新聞",
-      "discovery_title": "20:30 ゴンドラつるすワイヤが切れて落下したか　東京・小岩で3人死亡",
+      "discovery_title": "11 ゴンドラつるすワイヤが切れて落下したか　東京・小岩で3人死亡 12/17 20:30",
       "published_at": "2026-12-17T20:30:51+09:00",
       "publication_day": "2026-12-17",
-      "updated_at": "2026-12-17T21:28:34+09:00",
+      "updated_at": "2026-12-18T07:29:20+09:00",
       "url": "https://mainichi.jp/articles/20261217/k00/00m/040/289000c",
       "discovered_url": "https://mainichi.jp/articles/20261217/k00/00m/040/289000c",
       "summary": null,
@@ -11113,7 +11143,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:02:50+09:00",
+      "collected_at": "2026-12-19T06:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:50+09:00"
     },
@@ -14762,7 +14792,7 @@
       "role": "discovery",
       "category": "news",
       "title": "東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　「本物かどうか確認する」　金の取引の最中に犯行か　警視庁は窃盗事件として捜査",
-      "discovery_title": "5 東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　…",
+      "discovery_title": "4 東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　…",
       "published_at": "2026-12-17T22:57:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-18T12:23:00+09:00",
@@ -14778,7 +14808,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:01:49+09:00",
+      "collected_at": "2026-12-19T06:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T06:01:30+09:00"
     },
@@ -17774,6 +17804,34 @@
       "collected_at": "2026-12-18T00:02:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:33+09:00"
+    },
+    {
+      "id": "ae0f93b59714e7e52dfc5ec12d2b430d388a6098e03a29aed90ba4194c0f84a1",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "横浜高織田、巨人で５５番背負う　米球界挑戦意向も翻意、入団へ：東京新聞デジタル",
+      "discovery_title": "横浜高織田、巨人で５５番背負う　米球界挑戦意向も翻意、入団へ",
+      "published_at": "2026-12-17T12:41:08+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": "2026-12-17T13:01:20+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/535438",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/535438",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T06:02:08+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T06:02:08+09:00"
     },
     {
       "id": "af1e44a083140cc7fc6c28d2388642a268fb0d0a77bab46374f05d431c830096",
@@ -23037,7 +23095,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的訓練”ここ数年行っていたか　JNN取材に応じる",
-      "discovery_title": "3 「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的…",
+      "discovery_title": "5 「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的…",
       "published_at": "2026-12-17T11:38:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-18T17:59:00+09:00",
@@ -23053,7 +23111,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:01:47+09:00",
+      "collected_at": "2026-12-19T06:01:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:37+09:00"
     },
