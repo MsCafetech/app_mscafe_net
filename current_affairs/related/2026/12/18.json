@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -143,6 +143,31 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261218de93410"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-007",
+      "related": [
+        {
+          "id": "20261218-007-R01",
+          "relation_type": "question",
+          "title": "大雨で坂の土がくずれやすくなるわけ",
+          "description": "土には、つぶとつぶの間にすき間があり、雨水はそこにしみこみます。大雨が続いて土の中に水がたまると、水の力で土のつぶどうしの押（お）し合いが弱まり、つぶがずれやすくなることがあります。坂では、土が重力で下へ動き、土砂崩れ（どしゃくずれ）につながることがあります。",
+          "relationship": "ペルーのアンデス地方では、大雨が続く中で土砂崩れが起きました。この出来事をきっかけに、雨水が坂の土にどんな変化を起こすかを学びます。",
+          "keywords": [
+            "大雨",
+            "雨水",
+            "土のすき間",
+            "重力",
+            "土砂崩れ"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000556106.html"
             }
           ]
         }
