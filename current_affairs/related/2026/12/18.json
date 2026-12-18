@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -192,6 +192,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15395114.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-009",
+      "related": [
+        {
+          "id": "20261218-009-R01",
+          "relation_type": "question",
+          "title": "人口推計（じんこうすいけい）はなぜ必要か",
+          "description": "国勢調査（こくせいちょうさ）は毎年行われるわけではありません。調査のない年にも人口を知るため、前の国勢調査で分かった人口を出発点に、生まれた人や亡くなった人の数などの資料を使って計算します。このように、手元の資料をもとに人口を見積もることを人口推計といいます。",
+          "relationship": "ニュースで使われたアメリカの人口移動の数字も、推計で出されたものです。",
+          "keywords": [
+            "人口推計",
+            "国勢調査",
+            "人口"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93768"
             }
           ]
         }
