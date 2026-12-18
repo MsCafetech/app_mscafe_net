@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "count": 965,
+  "count": 971,
   "articles": [
     {
       "id": "001577b674d9736f36f2dedaf74f4e028b070e8a0dfaca3ef88a9f2b9968477b",
@@ -2954,7 +2954,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで - 毎日新聞",
-      "discovery_title": "10 高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
+      "discovery_title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
       "published_at": "2026-12-17T16:15:12+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T20:13:05+09:00",
@@ -2970,7 +2970,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:59+09:00",
+      "collected_at": "2026-12-18T18:02:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:46+09:00"
     },
@@ -3381,7 +3381,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕　長野県警が記者会見　“私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
-      "discovery_title": "4 【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕　長野県警が記者会見　“私的訓練”参…",
+      "discovery_title": "5 【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕　長野県警が記者会見　“私的訓練”参…",
       "published_at": "2026-12-17T11:00:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T18:12:00+09:00",
@@ -3397,7 +3397,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:41+09:00",
+      "collected_at": "2026-12-18T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:35+09:00"
     },
@@ -5950,6 +5950,34 @@
       "first_collected_at": "2026-12-18T00:05:40+09:00"
     },
     {
+      "id": "389bcce361de13ed5a83c1ee67212eb54a9bec43a0a8ea69f746e882a9bebe44",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "関税・外国為替等審議会　関税分科会（令和8年12月17日開催）配付資料 : 財務省",
+      "discovery_title": "関税制度 関税・外国為替等審議会　関税分科会（令和8年12月17日開催）配付資料",
+      "published_at": "2026-12-17",
+      "publication_day": "2026-12-17",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/material/kana20261217.html",
+      "discovered_url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/material/kana20261217.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T18:01:44+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T18:01:44+09:00"
+    },
+    {
       "id": "3945d0fb24ceda2788b69f021b692c668fba341706056b121bafbdc10ec4903a",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -7843,6 +7871,34 @@
       "first_collected_at": "2026-12-18T00:02:20+09:00"
     },
     {
+      "id": "496e625d2368367b1f4134ac60205cefc977449ce0ae3f38ff7f046d06c4172c",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日）　配付資料 : 財務省",
+      "discovery_title": "その他 第１回 プラットフォーム事業者等ワーキンググループ（令和８年12月18日）　配付資料",
+      "published_at": "2026-12-17",
+      "publication_day": "2026-12-17",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html",
+      "discovered_url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T18:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T18:01:57+09:00"
+    },
+    {
       "id": "49fe9ca7a1b4b96180eb305eeb5d7b5995c6268d015d6b83b972cdf0a4d11048",
       "source_id": "nhk",
       "publisher_id": "nhk",
@@ -8358,7 +8414,7 @@
       "role": "discovery",
       "category": "news",
       "title": "甘えん坊警察犬てっちゃん、初の不明者発見　ネクタイ姿で感謝状 - 毎日新聞",
-      "discovery_title": "2 甘えん坊警察犬てっちゃん、初の不明者発見　ネクタイ姿で感謝状 12/17 10:45",
+      "discovery_title": "4 甘えん坊警察犬てっちゃん、初の不明者発見　ネクタイ姿で感謝状 12/17 10:45",
       "published_at": "2026-12-17T10:45:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T10:45:12+09:00",
@@ -8374,7 +8430,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:48+09:00",
+      "collected_at": "2026-12-18T18:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:51+09:00"
     },
@@ -8637,6 +8693,34 @@
       "first_collected_at": "2026-12-18T00:01:33+09:00"
     },
     {
+      "id": "538d29fb62fb76c2753cc886e5d1b3c94e01ea36cc9a941e6b790ae9aaff29b6",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "冬の味覚･寒ブリ大漁　漁師の顔もほころぶ「えぇなぁ」　脂が乗って丸々と太る　美浜町･日向漁港　漁は来年1月いっ...",
+      "discovery_title": "5 0:52 冬の味覚･寒ブリ大漁　漁師の顔もほころぶ「えぇなぁ」　脂が乗って丸々と太る　美浜町･日向漁港　漁は来年1月いっぱい 12月17日 19:35",
+      "published_at": "2026-12-17T19:35:00+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": "2026-12-17T19:44:00+09:00",
+      "url": "https://news.ntv.co.jp/n/fbc/category/society/fb6e17f3a14b9d4b0698e90baf119fd236",
+      "discovered_url": "https://news.ntv.co.jp/category/society/fb6e17f3a14b9d4b0698e90baf119fd236",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T18:01:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T18:01:50+09:00"
+    },
+    {
       "id": "53a4131bbcc8b2424e2884aeb951095c2c4f7b45517677608a8591d8880467c0",
       "source_id": "yomiuri",
       "publisher_id": "yomiuri",
@@ -8775,6 +8859,34 @@
       "first_collected_at": "2026-12-18T00:02:36+09:00"
     },
     {
+      "id": "550fccfea727ea1ead9e6cd81929d2da0e347131c7a080c1ae77f60895da0daf",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日）　配付資料 : 財務省",
+      "discovery_title": "その他 第１回 通関業者・保税業者ワーキンググループ（令和８年12月18日）　配付資料",
+      "published_at": "2026-12-17",
+      "publication_day": "2026-12-17",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html",
+      "discovered_url": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T18:01:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T18:01:55+09:00"
+    },
+    {
       "id": "555ee62e760c0bff02af629959fbce99fc1cfeaa5fc3515dbd5efdf616aacc68",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -8873,7 +8985,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T21:55:11+09:00",
       "url": "https://www.asahi.com/articles/ASVDK3HW3VDKULFA021M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK3HW3VDKULFA021M.html?iref=comtop_Life_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK3HW3VDKULFA021M.html?iref=comtop_Life_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8885,7 +8997,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:02:36+09:00",
+      "collected_at": "2026-12-18T18:02:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:04:05+09:00"
     },
@@ -9790,6 +9902,34 @@
       "first_collected_at": "2026-12-18T00:02:01+09:00"
     },
     {
+      "id": "60177d37c7ed22b46e401b4844194cbfdab695ea5164363c98c7f5a529e4e6a5",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "【速報】「歩行者が車にはねられ倒れている」 歩行者はその場で死亡　車の運転手から事情聞く　北海道恵庭市",
+      "discovery_title": "4 0:20 【速報】「歩行者が車にはねられ倒れている」 歩行者はその場で死亡　車の運転手から事情聞く　北海道恵庭市 12月17日 19:39",
+      "published_at": "2026-12-17T19:39:00+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": "2026-12-17T19:39:00+09:00",
+      "url": "https://news.ntv.co.jp/n/stv/category/society/st44630e502d7c4f86ab1092bcf2c44477",
+      "discovered_url": "https://news.ntv.co.jp/category/society/st44630e502d7c4f86ab1092bcf2c44477",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T18:01:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T18:01:48+09:00"
+    },
+    {
       "id": "602e84ac4953c73fac79070312ca0fb8f063f631802de153775cc2b28c2f1396",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -9965,7 +10105,7 @@
       "role": "discovery",
       "category": "news",
       "title": "容疑者の母「親御さんに申し訳ない」　“私的訓練”自衛官ら5人逮捕…兵庫・大阪・静岡・長野で“一斉に”　遺族がコ...",
-      "discovery_title": "1 容疑者の母「親御さんに申し訳ない」　“私的訓練”自衛官ら5人逮捕…兵庫・大阪・静岡・長野で“一斉に”　遺族がコメント「息子が殺されたと思っている」 12月17日 20:15",
+      "discovery_title": "2 容疑者の母「親御さんに申し訳ない」　“私的訓練”自衛官ら5人逮捕…兵庫・大阪・静岡・長野で“一斉に”　遺族がコメント「息子が殺されたと思っている」 12月17日 20:15",
       "published_at": "2026-12-17T20:15:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T20:15:00+09:00",
@@ -9981,7 +10121,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:51+09:00",
+      "collected_at": "2026-12-18T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T12:01:51+09:00"
     },
@@ -11093,7 +11233,7 @@
       "role": "discovery",
       "category": "news",
       "title": "バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
-      "discovery_title": "バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？ 2026年12月17日 19時03分",
+      "discovery_title": "8 バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
       "published_at": "2026-12-17T19:03:13+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T19:03:13+09:00",
@@ -11109,7 +11249,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:01:52+09:00",
+      "collected_at": "2026-12-18T18:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:52+09:00"
     },
@@ -12623,8 +12763,8 @@
       "source_name": "NHK NEWS WEB",
       "role": "discovery",
       "category": "news",
-      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月17日の動き）",
-      "discovery_title": "【随時更新】ロシア ウクライナに軍事侵攻（12月17日の動き）",
+      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月17日の動き）",
+      "discovery_title": "【詳細】ロシア ウクライナに軍事侵攻（12月17日の動き）",
       "published_at": "2026-12-17T16:06:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": null,
@@ -12638,7 +12778,7 @@
       "date_method": "feed_date",
       "quality_flags": [],
       "article_status": "metadata_only",
-      "collected_at": "2026-12-18T00:01:27+09:00",
+      "collected_at": "2026-12-18T18:01:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:27+09:00"
     },
@@ -14312,7 +14452,7 @@
       "role": "discovery",
       "category": "news",
       "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
-      "discovery_title": "5 タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
+      "discovery_title": "10 タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
       "published_at": "2026-12-17T07:37:54+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T10:32:25+09:00",
@@ -14328,7 +14468,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:49+09:00",
+      "collected_at": "2026-12-18T18:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:46+09:00"
     },
@@ -14703,10 +14843,10 @@
       "role": "discovery",
       "category": "news",
       "title": "東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　「本物かどうか確認する」　金の取引の最中に犯行か　警視庁は窃盗事件として捜査",
-      "discovery_title": "東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　「本物かどうか確認する」　金の取引の最中に犯行か　警視庁は窃盗事件として捜査 12時間前",
-      "published_at": "2026-12-17T22:57:24+09:00",
+      "discovery_title": "4 東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　…",
+      "published_at": "2026-12-17T22:57:00+09:00",
       "publication_day": "2026-12-17",
-      "updated_at": "2026-12-18T04:24:00+09:00",
+      "updated_at": "2026-12-18T12:23:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3165754",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3165754?display=1",
       "summary": null,
@@ -14719,7 +14859,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:29+09:00",
+      "collected_at": "2026-12-18T18:01:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T06:01:30+09:00"
     },
@@ -15384,7 +15524,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T19:58:22+09:00",
       "url": "https://www.asahi.com/articles/ASVDK36L8VDKULFA01XM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK36L8VDKULFA01XM.html?iref=comtop_Life_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK36L8VDKULFA01XM.html?iref=comtop_Life_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15396,7 +15536,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:02:38+09:00",
+      "collected_at": "2026-12-18T18:02:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:32+09:00"
     },
@@ -15967,7 +16107,7 @@
       "role": "discovery",
       "category": "news",
       "title": "フリー記者、兵庫県を提訴　斎藤知事の定例会見への参加拒否で - 毎日新聞",
-      "discovery_title": "4 フリー記者、兵庫県を提訴　斎藤知事の定例会見への参加拒否で 12/17 17:31",
+      "discovery_title": "フリー記者、兵庫県を提訴　斎藤知事の定例会見への参加拒否で 12/17 17:31",
       "published_at": "2026-12-17T17:31:34+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T17:31:42+09:00",
@@ -15983,7 +16123,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:50+09:00",
+      "collected_at": "2026-12-18T18:02:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:14+09:00"
     },
@@ -16497,7 +16637,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
-      "discovery_title": "3 ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+      "discovery_title": "5 ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
       "published_at": "2026-12-17T18:39:01+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T18:39:01+09:00",
@@ -16513,7 +16653,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:47+09:00",
+      "collected_at": "2026-12-18T18:01:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:56+09:00"
     },
@@ -17025,7 +17165,7 @@
       "role": "discovery",
       "category": "news",
       "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも（1/2 ページ）",
-      "discovery_title": "2 PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+      "discovery_title": "3 PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
       "published_at": "2026-12-17T17:05:43+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T18:23:31+09:00",
@@ -17041,7 +17181,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:44+09:00",
+      "collected_at": "2026-12-18T18:01:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:59+09:00"
     },
@@ -17500,7 +17640,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「虎の威を借る一面も」　「私的訓練」を企画、逮捕OBの横顔 - 毎日新聞",
-      "discovery_title": "9 「虎の威を借る一面も」　「私的訓練」を企画、逮捕OBの横顔 12/17 21:11",
+      "discovery_title": "「虎の威を借る一面も」　「私的訓練」を企画、逮捕OBの横顔 12/17 21:11 図解あり",
       "published_at": "2026-12-17T21:11:31+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-18T10:55:08+09:00",
@@ -17516,7 +17656,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:57+09:00",
+      "collected_at": "2026-12-18T18:02:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:27+09:00"
     },
@@ -20298,6 +20438,34 @@
       "first_collected_at": "2026-12-18T00:01:51+09:00"
     },
     {
+      "id": "c54fbdc041427b93ec60d76eed478b88b0c4799b8597ade32f6bf98708c2f6a7",
+      "source_id": "mext",
+      "publisher_id": "mext",
+      "source_name": "文部科学省",
+      "role": "discovery",
+      "category": "government",
+      "title": "コミュニティ・スクールの在り方等に関する検討会（第2回）議事録：文部科学省",
+      "discovery_title": "コミュニティ・スクールの在り方等に関する検討会（第2回）の議事録を掲載しました",
+      "published_at": "2026-12-17T11:00:00+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": null,
+      "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/gijiroku/mext_00001.html",
+      "discovered_url": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/gijiroku/mext_00001.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "feed_date",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T18:01:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T18:01:34+09:00"
+    },
+    {
       "id": "c5937054f90a1f209d977f1ce2c0d253d83de9040876eae777c66ef22a20e122",
       "source_id": "mainichi",
       "publisher_id": "mainichi",
@@ -21210,7 +21378,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-15T16:46:44+09:00",
       "url": "https://www.asahi.com/articles/ASVDF3WDLVDFPLFA005M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDF3WDLVDFPLFA005M.html?iref=comtop_Rensai3_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDF3WDLVDFPLFA005M.html?iref=comtop_ThemeRightS_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -21222,7 +21390,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:05:06+09:00",
+      "collected_at": "2026-12-18T18:04:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:04:20+09:00"
     },
@@ -22866,7 +23034,7 @@
       "role": "discovery",
       "category": "news",
       "title": "羽田氏、新党結成表明へ　党名は「自由党」　18日に会見 - 毎日新聞",
-      "discovery_title": "6 羽田氏、新党結成表明へ　党名は「自由党」　18日に会見 12/17 11:00",
+      "discovery_title": "羽田氏、新党結成表明へ　党名は「自由党」　18日に会見 12/17 11:00",
       "published_at": "2026-12-17T11:00:58+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T15:24:28+09:00",
@@ -22882,7 +23050,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:01:52+09:00",
+      "collected_at": "2026-12-18T18:02:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:05+09:00"
     },
@@ -23034,7 +23202,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的訓練”ここ数年行っていたか　JNN取材に応じる",
-      "discovery_title": "3 「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的…",
+      "discovery_title": "2 「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的…",
       "published_at": "2026-12-17T11:38:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T14:33:00+09:00",
@@ -23050,7 +23218,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:01:37+09:00",
+      "collected_at": "2026-12-18T18:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:37+09:00"
     },
@@ -23067,7 +23235,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T16:58:50+09:00",
       "url": "https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html?iref=comtop_AcsRank_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html?iref=comtop_ThemeRightS_01",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -23079,7 +23247,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:04:38+09:00",
+      "collected_at": "2026-12-18T18:04:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:04:18+09:00"
     },
