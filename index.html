@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MsCafe.tech">
 <meta property="og:title" content="MsCafe.tech｜アプリを紹介する喫茶店">
-<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi を紹介しています。">
+<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi を紹介しています。">
 <meta property="og:locale" content="ja_JP">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7306127770048632"
      crossorigin="anonymous"></script>
@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 635,754 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 603,312 バイト）。</pre>';
   }
 });
 </script>
@@ -70,7 +70,6 @@ const SITE = {
 };
 const NEWS = [
   { date: '2026/12/17', tag: L('自然言語Terminal', 'NLTerminal'), text: L('Android 版のクローズドテストを始めました。', 'Closed testing of the Android version has started.') },
-  { date: '2026/12/17', tag: L('機器みみリーダー', 'Kikimimi Reader'), text: L('新しいアプリ「機器みみリーダー」を仕込み中です。話した声をその場で文字にして、話者ごとに整理する Android の文字起こしアプリです。', 'We are brewing a new app, “Kikimimi Reader”: an Android transcription app that turns speech into text on the spot and sorts it by speaker.') },
   { date: '2026/12/17', tag: 'HAKAi', text: L('新しいアプリ「HAKAi」の紹介を載せました。AI と調査サーバーが連携して脆弱性を調べる診断アプリです。リリースは延期しています。', 'We added “HAKAi”, a diagnostic app where AI and an investigation server work together to look for vulnerabilities. Its release is postponed.') },
   { date: '2026/12/17', tag: L('規約・ポリシー', 'Policies'), text: L('利用規約・プライバシーポリシー・著作権を、共通事項とアプリごとの事項に分けて見やすくしました。', 'We reorganized the Terms of Use, Privacy Policy and Copyright pages into common provisions and provisions for each app.') },
   { date: '2026/12/06', tag: L('自然言語Terminal', 'NLTerminal'), text: L('新しいアプリ「自然言語Terminal」を仕込み中です。したいことを言葉で書くと、AI がコマンドにしてサーバーで実行する、Android のターミナルです。',
@@ -159,7 +158,7 @@ const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   'BSoRQhKhFKFGajNFOSAgKURAERMkAREQBERAEQIgGaIiAIiIAiIgCZoiAKETJCBTmijJATmoUqEBOahMkVB//9k=',
 ].join('');
 const LEGAL_DATE = '2026年10月11日';
-const LEGAL_UPDATED = '2026年12月17日';
+const LEGAL_UPDATED = '2026年12月18日';
 const MAIL_R = '==QbvNmLslWYtdGQ5JXZ25SeuFWbukncyVWb';
 const TEAM = [
   { cls: 'pm',     role: 'PM',      name: 'M.A.C.Y', kind: 'human', desc: L('企画と優先順位を決める', 'Plans the menu and sets priorities') },
@@ -258,22 +257,6 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 @media (max-width:880px){.pn-top{grid-template-columns:minmax(0,1fr)}}
 .pn-ico{display:grid;place-items:center;background:var(--tint);border-radius:22px;padding:40px 18px}
 .pn-ico img{box-shadow:0 22px 40px -20px rgba(0,0,0,.45)}
-.kk-scr{background:#0E1830;color:#EAF0FF;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;height:440px}
-.kk-top{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#16234A;font:700 12.5px/1.2 var(--f-body)}
-.kk-top i{width:9px;height:9px;border-radius:50%;background:#5C6B8F;flex:none}
-.kk-top.on i{background:#FF5A5A;animation:kkb 1s infinite}
-@keyframes kkb{50%{opacity:.3}}
-.kk-top small{margin-left:auto;font:600 12px/1 var(--f-mono);color:#9FB0D8}
-.kk-log{padding:12px;display:flex;flex-direction:column;gap:9px;overflow-y:auto;font-size:12.5px;line-height:1.55}
-.kk-b{max-width:84%;border-radius:14px;padding:7px 11px;background:#1E2C57}
-.kk-b small{display:block;font:700 10px/1.3 var(--f-body);color:#9FB0D8;margin-bottom:2px}
-.kk-b.s2{align-self:flex-end;background:#2B4FA8}
-.kk-b.tmp{color:#9FB0D8;font-style:italic;background:transparent;border:1px dashed #3A4A78}
-.kk-wave{display:flex;gap:3px;align-items:center;justify-content:center;height:46px;padding:0 14px 6px;background:#16234A}
-.kk-wave span{width:4px;height:6px;border-radius:2px;background:#6FD3FF;transition:height .12s}
-.kk-ctl{display:flex;gap:8px;justify-content:center}
-.kk-btn{appearance:none;border:0;border-radius:999px;padding:10px 18px;font:700 13px/1.2 var(--f-body);cursor:pointer;background:#E5484D;color:#fff}
-.kk-btn:disabled{opacity:.5;cursor:default}
 .pn-h{font:900 clamp(26px,4.2vw,40px)/1.28 var(--f-display);text-wrap:balance}
 .pn-lead{margin-top:14px;color:var(--muted);max-width:32em;font-size:16.5px}
 .pn-os{margin-top:18px;font:500 12px/1.4 var(--f-mono);color:var(--muted);letter-spacing:.04em}
@@ -943,82 +926,6 @@ const M2A_ICON = 'data:image/webp;base64,' + [
   '8Qf0hyAq28d9OtqMF+skSsTMlUA5ttwMNj6N+N9g09v4ceI7AfqdAAAA',
 ].join('');
 const m2aIcon = (s = 48) => `<img src="${M2A_ICON}" width="${s}" height="${s}" alt="${L('MP3変換のアイコン', 'MP3 Converter icon')}" style="display:block;border-radius:22%">`;
-const KK_ICON = 'data:image/webp;base64,' + [
-  'UklGRgggAABXRUJQVlA4WAoAAAAQAAAAvwAAvwAAQUxQSM4EAAABoIVtt2m7+ccc8dPYNmozTmq3l7Zt28ZBbdu2bZ/atrvHGP/FscZtImIC0OqiXQQAyuDl1t3hqJrb73+8rv5Pv/3awf72U11d3Q',
-  'dvP/DgtVVH77juUsMLAEgXFbRvKQoAw1ff78rnPvubneifXz5z6f5zhwOAFmk/ogB6zTj8kR/YcHj9aJDRwTIa9PrBhn945PBVugJQaR+iAFY+4R2SDDP3YCca4WZBkq+esDIAlbYnCgzY7okgaRbs',
-  'pMOMZDyx3QBApY0pMPigT0iaBzv1cCP5yUGDAW1Loui516ekWTCBYUZ+uldPFGkzCqz5EmnONLqRL60NaNsQxdCaoDlT6UZePAwqbUAEq73HcKbTgx+uAZFWKyiHVlhhSo2VowtKKyl6X89wJtXJ63',
-  'tDW0Ux4ilaMK1hfGoEtBUUi7xLY2qN7y4CbTHFwh+xwuRW+NHC0BYqWPgjGtNr/GgStEUKhr5DY4KNLwxGaQEpvR5jhSmu8KHuRZqnOJ8VJrnCamizFFvRmGbjJtBmFCz8S0SePL6fiNIkKV0eoDHR',
-  'xvtKkaYodqYx1catoE0oMvSL8Fx5fDZISmOKY2lMtvFYNFZkzHcR2Yr4cZSUhhRn0Jhu49HQBgTDvgnPl8e3wyD1FHvRmXDnXlAAgu6vRs7i1e4QQDHHgykPnwkFCmppOTNWoUDQ+0N6zpwf9YYoZk',
-  'Uw6eGzoYrjaVkzHg8VPJK5R0Uw6BtG1oLfDwFmM5i3mA7sQUsbjbsC5+auBrg7dw+i15v0vDnfWWj8D4y8BX8YP/2/3P2xxNpM/uo70DMX3HbP3Dn3OD17O9dm79DTslfzMiN3Vcy9syrSxwX+W+Cr',
-  '6vSdmb7rkkdG+hb4fwEgI33ZD76cPOfpt9JzV31G9qqq01eVvprs1RyRvSN2zd4uO6ZvbSZ/vRX+YWSuMmvMt5kL/jKl5xv0vDk/7I97aHkzPgxU5e48YIfc7QNMJyNtwfnAoG/yFvxpOAQP0rJmfE',
-  'SkCw7P3AnoopjpkbWINaCCHm/Sc+b8rC8EipNpOTNeiQIoZkbkzLkxFBB0fzU8Y86PekMAKPanZcx4KhQABCO+ichXxL9LotSD4jhavoxXo6DBIpN+i8hWhK8MbQgFJ9CyZby/CBqToV+E5yr8/+ko',
-  'jUGxLS1XxktQ0EQpXR6gZcrj61HSJBQs/KtHooybQdF0xc6s5Ml4DRTNVVzOSpacHw6R0iyR3k/RchT+31woml8w+kNahsK4MxQtWbDwp7QEVXgSFC2rmPErLT0VXlSKtBAU876i5SaMFxcRtLhisT',
-  'pWMuPO84oIWlEx+hlapMXIIyCCVlX0vZi0nITxp01RBK1cgB1/o0VCnHxyCRS0vhQs9TBpkYww/n9CDyjapKLL/j+TFokII5+fDRS00QJMvcJJiyS4kV/u2QMqaLOiwIybnTSLTi8syK+PGgEUtOlS',
-  'gOkX/0zSLDqvcHOSr+w9HFBBWy8CTNj3sX9IhplHdDLhZk6SX1+yRjdABe2xFACL7f/gz2ww3N0jgtHBu7sHG/zztXPWHwJABe21KACMWuvAG1/97j92qv7Tm3cev+GkrgCKCtqzlC4CAN3HrLLpoT',
-  'W3Pf7++1/89msH/tundW8+cNd5R205b3JP1FcVtDZWUDggFBsAABBiAJ0BKsAAwAA+YSqRRiQioaMpM4zIgAwJbC2AaZLAGyIEGkWWmDdzl3Uvc/lF7MdffxP9v/X3sA8V+qvPp5m/5n+G/Ln4W/sB',
-  '/R/g3+ef+x7gn61fsV11/3M9Q37AftH7vP+Z9WH9x/zH/I9wD+q/4b/7+ul7GvoI/uF6bX7xfCh/Y/+d+7HwL/sf///YA9ADgiO4P/B+Kf419r/mfzH0Fv49+BP03+D9MO+/5X6hH5B/L/9rv9IAfq',
-  'x/x/655BOpl34/43uAfqn/svKK8LX7//vvYD/mn9i/6P959gz/x/zXok+nf2l+BX9c/+566XtG9Hj9vTzoN88JLKVhbjoJWnp7mcmAdfL3mgRgRpDuh7va/Tu78WC9mYyZRGYzpO9VeAVj1VnwqYEW',
-  '4DYanFzBLI74MHt9cEPpWCAm3Es3wZL4j3kS3Gw28tLwtfoPdi3/RSqzpjfGeq0zlaasj48tD06JXgI4gM//nQuG3ijFei5Wo3Wo44e4Av5WRRIMQzBLuzy9H0GPNKmw2atVWDoDjkrHvf+Sal55dp',
-  'WghznBTfOVqQouoCy9tpuEJAx+Ez7gkqxjOz7f6AYr4o16vszyRj1ni7DHkeb9d1sQdyl+/po+YjILm89XZS5GsttxxpDYk8Oih9eQxqSHqkGouKejc1QQ55ii/6eHNJpu1ibBA7gfh+6hxOCVgA5/',
-  'f+1ne75GpMvmcioNxUgdglqoevaxE9fCDn9tZLJayct+z8rULadf36pyUpgZJAyGXidPkhqjRVseFO4t+en0DDVvjoEy+IknrQAm4/LUD6VkytRQSV3ydXdWgoY3/5YO+viitpYdvteTF9U9T3sxqL',
-  'hY1a1OOV5azjsHPbi94iG/tvqkWUI5u9hup333cNKHxPvlRAUUvI1Bkv+jXCd27G8Ogupocg1HeM4GDZWoiijfxOV967G4Mix72+UIgvvBBhdJRwq0O6fVe0SnyAM5I8V/+wrNvogK+Bbuv954Kaxe',
-  'eIk74dKEf+R/PvJWu6VKIfSc/iy1rs6oq1SlX9bX/+nWoUOuZ0zs4fzBAAAA/vxQpbnR1F5c/je8y0sD4ACWhh4z/jtm1yRFyeok+8uSwWRVJuUr/wG7Ry07kpRp7Y864muN1+g8bNaZG/jxvL5WI/',
-  'XRGQ77xHUwRslnonUzpo4VgqpDvQvWPDlj5qGB1+kcDf1EncGagw6G/+vJQVgp+wWdBv+mJWno8C5cg5mvV66AbEH3nEFDK4edj3wcjsATuD9QnDNS/JtwZNKRbc/W+Ha+Bi/56pUfarpvK3y+t9UO',
-  'iEaFqYymMqELfCXRTElqiWdYeWVlNWnPbNSHVJoJReF8g4zlt60OIW8GX4Xnxt5IS2FC0nsV4zFmFqyxngdkDQ3dhLMV8Yg/8w4n3f7lRwGslEBTotFSiS2UckPhsw319UBtm3DEyeQjy8Wvx/SBuB',
-  '3YpsNJUR5H592tz1aRGQ3mCqLm26FputPW3KHFlnf+01uo8yYijANK5OuTp8PNOijGpWR8nRP/aP7kYEt/0lOABLN7qhJAmxiJJBZlLg7EKA1kfOkBL0yCCHx6G96lRt15/OAeyt8gKyQr7qj/zHVn',
-  '9Anqn2eYHvEbST1OsUjf4axlJK6nUVb20ohBG+tQRRczIidbQvRnl0/c1TqLBsOTTUcSoDloY/LmhpzFrogqGL+VM2oVckHWCpXrQHXA3HuXhazGxaftaLDrEhe5M/EXZqUqIxBgfp8PAjrctCi7sU',
-  'ASreDirbJjWb7dZ9sXoq1kLwzP3UCo/foXSStne24J3xyXoiZp5RpYaF2oArby8op6uEgdXjO7xd3ia/9B5Zb8hQ1tLglS3eNuutkSBWZcu9y7Se7nV1us5QRhv4v6fcEIEAmOBPXJeVePRCvVQRcu',
-  'ZHF/J0AWjIwXZBZ7gAATxloJK3FsrSzTaHx1DGVPu3MJRCDgCcBKeSEZrH8CallRpgtGxC296mJ8KQfuQmFcE0557gwBOuGUTA0/5tVreO5L0p2574NSNnOCK1HDpzvhBPVo+KNQmxGZpUCSw3nUhH',
-  'zDlGRet3YvH+1vAyISkw9xfXtvbFDk/8U7YeaYiId/iriwd80Ctb0gGkthRlKcp8UOTIzhmbmtD7T+yt33/84AGlKx7nmcC9id8+XF5/aKef6lFMKidV8rEeWKNOK+e4hOcnR/20WRcD2TEBLJrQm4',
-  '926HnmLjKUPS7Dy0yy1ED4zV1S0f0tHDtwoZ3WBVTE+7dsopaAUF5aZhCST6HMyoTAaXzSWEBeclkht3jta1n+nfK0rCW45srNvonps5r43trOmPREIUEjAjx1hDSdCUA0wCAuJ2e3Ry6ErvTshTtF',
-  'MaUc/UO75jHemMUZ+6Cg7CEQsyl0/wdH02Sor6YSktkO2x5+0mpzYQJqhrRbnC+u7o3KjeKbaZ5aRZ2gVznxixdSR2WdtEVzWaFHuLHyMTpP3/SX2g8rTwUD25/EsmdXo8fpx7dxCDb68n3zklPtnb',
-  'Bi8jeth9OBoEF1lEDxldiGQtZmfCfizEfoZwK8+9WXYt0G3hdPH7uGorCaVwzb+hqsi48BGu4kNJcewfgS8e3Fr+UbaBKtGOOCbOxtsKOOFXYqALRlVNnZElC30QCidslvsiTYKgI8+6YTVYZIsfRJ',
-  'fdahZRly5K1vtDm8B4BUJT9v+375ti0ryghEPTK0yCjrgrqMxkD7IDkGRbRbsPLVFtXCC06MnNJp4eIxXLKvxVHIzL0KqTq2ejLWT1qfjI87Qj1q5bxCwOxcDoXOsH9H35TKHfd1v4wJ8KHtE/tztY',
-  'ieUFoJphrZpZPI3UvFYL6FfY3kaMci//uvip3hy5R2mTdaPVYkYeZjf/AccL6BcoWpHDTPkcrEFa8+J0I4RAvuhSpL7noPh10MoGAjgjjymhJkUyAy23dF0lQBzNFVpmALk3mfd7+V5t/TCo+Vuvo4',
-  'FGM4OWXpUdUZ7h7oAtZVkE3C/XRGyNMY6W+b4WP4spyFQ1EfSKpNyoQUja64Ud6j3Ze9z9qY8OQrGfcy2t/PZR6RCMxeTqWc/y+eNEhw+kJu/h71M/vEqZ/7vQYUl2ex4IwaH0e1FwLt7iPZpBMDcM',
-  'wSiP+NZAlL0KNpafWv3KRpERgkDTmJICw/Jmz7FWZyccKz+ma4ThNAez0NfOdqrpXB5xaPg0VKM6nZMpQ+qXL82B/n3r2LfN4kPiqraat0mqMDWdRP2NyuB3k/NHo2fivpctHg9uVti817knYePxPI',
-  'xtK9oYWMbcHuFKyacjnuoqnbGx2vcPTvwTjlsEJI/GZcIRt2n7xEXZw4HACnmye4NuxMvXH8qHlC2kb96+HjFk4HLG/V5o2dY028Zs0g+zqIVfdIVeNg3gfL4Le5p/C/4abFox7joXP1TgsaEGHOex',
-  'WNb2D9K6Cu/m1WL1XZESv9AzTizSgptNUNPxVkq4jBQn3sS08/r8Yz+1dcK52LeLlnDGU3aN6o9+Ng3onxKOfeCWUeUktBDfT+cP1rFxEn+K/3UKqA8X20TmGx29xLE5tPUG1YDPNjN5wHeRGjgHZD',
-  'YBOeMu8hr/z1j2I5ffZjmz8Lts+cwFCkNAaz9cjomud7Y6tgVUryaT+QVx24vXhAclc6jbxtlZClsiVbRu7MJ7mzLhXGDmI2enk5SgaUtc29KlPz2YidCTDACYBFbGFPFuvHZmaC9Kuoa3bg0T7vxk',
-  'NcGLtMDrjgNUWbfV8eQnEVOv3XAiSCHXOCm/EvUt+EM8tdwZBVLW/ROSMQdR/vFaehls5KXXvhhfzsEdW3EMkzp//Nz8JCnJfgUizsIphYSjBY7hD/SsW94X99GUpPFLeTcyLkEq+ClehejPp2MbPc',
-  'xroDvpFBfC3vw1SxtiCqYP6XeZ8dFL7e+Mi9iWd5Hgs+ibwF9lLm+NX/p4HEatQxmNpIXYCZ1FU50jbuuZgmTG12lnq1zMEcTTQS0Bp6NVjj06Y9pQt7/2MuK94BnbfvL6HG+Hq747tpFVTGz4oHoG',
-  'Y0/a9I4xx2bEa69wcQTxptVeh9H0crKhdt2/LX3tai/ZVVrWpfT/dpxWcRA5cVC6xDXojiv73Mak74mik/2sTGylGHOl6YTkO5ff6g8MAh1brZZiLjWwUCN6L6JIYsla3fC/4lJEvlWLyqnmQMWZ0P',
-  '+60ZgIT/J676alQdHH69c1bDFO/MpA27fbVNLYZBHJhLQpKHxijr014ECxVSlz9eQNygR8qbpbByMbYhMYbspjoICvoSCBV8XJZrQ49KR0c3ckdh2uJWsD+Go1+UTa30Btt4GhRYKrVYHfpKb0L9xp',
-  'Uxf4oPNdKwwGfvmrvclYknEi+CNHeO3CF/CrG4rzbLv3wci4wnOReHp6ESKtjmNh56FZ2400euaqdbsJ4sAU2PrUNmmjEvLjh8DkxYbjL9ueGpmP/tdOdX2kTQC42nXRIHzlnk5+bweNb6BAE3JYL3',
-  '1rKnHEcXQaDxemjlZspipZ6BokIlCb+h4DGkRdqUmvlyAWRzRzhtu0o8FgjEKcIAlxSwliV095YLP3/5CrcTz76z0P6iTXtxzyFND3DhZ0wf8PV8U77R3sET9D1PMZwEFoBtbDJndJnS1uBQTbWtY4',
-  '1fdPEIADqzw9ktSS4tsmEC8wMPaaNz1BnREQsePDrZNYQu9U1kWsAlFAngoj2wqInMbKLupYzZUfJveoN7P4eHgrenxKpoCsUKGqCxhLGq9v+6SuWelzW+0KbNXT443uzq5xEPvxv64qRYtLBE3Kem',
-  'SuDKQ/3ePvEN42Qc3lEvu1o9OgZnF1LG0TcoVzARQSJAEhr++NbuiefRuhVHVBFSyKKyUlZIoDrok4n6VBRpBi/888CoKwCEmKHd2tDsCqeVSCovVL59GMKSbEL+lvhyhSD8qjrcy1xGiddWQvCoUG',
-  'NygdicMokkRiucFeO/Dpod4ES/KUmaOXyckgP3Yuin+lYehb2G1pZhsaiUKpgPPmM277Zi8nFyJYsw0+JXq36cBGuXtCDSwyv4kUafFY5TMg//+T/TrIm1ZnF6W2BGOvdu//Ab7lIa6W2ez8wmJbpp',
-  '/cV9H4q1uEtl+ucDiWdjF85K6L3SGvYurRrgp5LReXTnFJ576xkjtnGZvBi4pGm53NMFVUEGScjoL9YPn4Yl4T8AsNUDbYABxf9WiNgakJp/sDWbp37E1RqUCQ2Ffpzml77pCWqwgTShYf3PSMw0mC',
-  '1/cKR08kX7WTkkViESB6c6v6RD8FtCkKstThxvxnNeX8CNg7PMLAFoSdKoA7r1cB0iWndNxocuUNME30Ruv+91m4SjrMy9nwPG2Rm+oCYGOkLiPnVVr3VMHjS9L2mBM/RUJdjEeHEVLXfFvFH6JISB',
-  'DGlqaSdqXlkqJBWT9qv1CYiuw8bvb1Po8m+tp6Dx08PgfuhMVJmicCTRuBJS4mkAqzQIS+jhZUnB2OfHWcJn5Hb/YL4D7vbSm4T2Xn37/A8LiD0VL8IflAOxdWVtz0IvKNwij2yDm+ch8EFb0tRZXZ',
-  '6VCsZtynn4qPCPVivh1V2OfTL+E2pvtih4aMqxAIJiv3erjFG+O5raml1Sswk2edjrkCOrsBQqhNJubU6ummE2ixlSTp++MendRNqJdHVeMEwNNkhosLMHkaII1KH3p0lvaU7ZY14N1lKyAei7kcXP',
-  'l8BN1crx2gksdXRmaBjai98oP+f2DagGB2VA5OJqG4pLpN2qn573uOv+PdB9KIbVYtERMvCm4gJoRpSrZy2nBk4euSnL3nWAFpeDDMuf918XjLs7oNZ+1GObyPNH6BPKIqCqZx8Ob4tXIGIubNs/4K',
-  'I08PujPAIkBjCGjVlEClGoS7+BtXQt0D4UiD8MPErPsh6vso+ZInNNZd9ASj4yeLGKPtdxsyboW+ZFZ6yPaQrVo5Dt8IroHCasaq372yFlMdCQy/mgU286mVGlKAG2lOf/iiT19WiXSVnU1XZvr/SH',
-  'b3Jd1GjmSUKKUU0q7l1p+wZTcji8i/slwepxGDxEetSsJBKQnPiZXh0Xg5Q31UvlVPtIE+ZMJDq7LkF3huPA5Nbz2weAuZsfpCn5sqLBODpCGDQ7PbdByx06WDGQhRx1IRz3Wz7JD7Nb0reC9whBft',
-  'lJ84Mj+x2lLca8cPSf6AXx8z810Cbxb8LNAWTaa3p1SBqzZm6/Ym3zSt8X/A6AMkCo11tQeoU/waMAR94D4ivfevMsZKBWqryR6/i5uLLVOtlIfzDHWt6EtVC5mZWRp+zbm/gRQoeH0khyX+qyml6J',
-  '4fRfQ+83nkTs7pXcmGreC0wQudvy4sAm5bxnlX2a2JFoxtTggOZamaMc/PgT5CpductJAZp/o3Zf6ZaJK79nC2KXvZs9cj+ur0znfEv9Dhryi8s74uqisrvvT+yM0rHEnLjkidx27xIkfaQQZ2jWgL',
-  'O2pd+Cj3ZVWOkGgkPjKoUY63Og9Evpn1/bqz8rGbTrcfXJVSr4u8u1ljTiaUsWxJvNKXXFu1EnX1KSgbQVJVoXWNYyawKCr4+FoMGsBSW1+4diBGD04Hl8VAeGWmGoBUnkN18SW37Yi2NeospEqQDM',
-  'ONMzdvd3P6NVaHi1yT4bLGTJT6JqzDSOdpebHbPnnOGPDyjqFrAnCPv0PZJCrAFF6E8R7Q7x7ly7Lj9fMdogfES6l2f1vYswpFJRJUUR6PadCFXhPRBkUSB8FQxqaPHLHEpBzPAyLv2rXa98Jw08AQ',
-  'QnQpUf98jPPt8/G0CaFapUIxH9taWVukI7XMA99Ja+6/+KY1NlUyXkUGNNZ1awVgK1kGxztHU5GMEVL54X9al48tbqgG+nFhfJePfO8PSGaGnyruOCV/LnaCMrzxAW7UC685c9I1xG9QUJyQ/24J6h',
-  'Ik7JYf+6Y2iYaCe7k/UhPRmxvk2rfVAjd47iXi1uuL3/Ty7xAFVNVNRXsvbA3RWzwjJjw++ao6/ZunqG3XRhtmddV4Hap5avLVy2fEJ1y6IspFS1ptXbesGJBwHOEWrV1oh22TTH/myGojTAqvzcBj',
-  'yH0Is0yzW+b9JkshhNw3DdVnKQxj/0n3Np3o5xKwJYfORGJ8AllVp77HMF3uRfpaBHufN3/65C4obqXiJGtMoprauzCIx8wxteAXenerLVxzfuON20Y+OaOfjVc/RDW9XrnvvZ8hDg3MLBtvQGdGOd',
-  'oxIkZXZV0a/NjuF9Hr/ihn17UJeC9BvUWs2cS9p3FfdO6M7I+hANoAFjmaSUpBLCcYGKr3m8InyPoe19IKuAa7VfGuPd0vlx9MO8wq5ChIS4jAYIq0sz0gOCxImMHeKPsMfYzfsk7ZSYNvqVyYOBF8',
-  'Kg2fziUSn+yy5n/Tgsr07ennaZrV9wPexc6lsy+WcFCQDK0yY4dungWC5CTJ+biAte63nJNZA+BB8aICV0hkBu0LI+yH2BXDFG1MEsTfxqwK1Gg96TzU5BxOUiwuCCLMOLU4VNaKHsG6Cg436ZrOw9',
-  'tBtJ2qQkpzZmHRkyJ1Ig6WJtGn7k+Ru5jFEQkvWMNyxrjfvFUjFCJc174Thp2crXtpXVUbyRIBET9VJarKV969DGlFMPXg8s6Xn7PlgDeDdfHeMT0d5NrOZuaEasOsHyObtaOU6BEYiVhssFaWZxSq',
-  'ED2o0v4Ti/k2Gripq0EYhJHrzLwrgCeGBOXfoypSA1kdIJw78U2seoKY2iuzv7sr4m+iqd/g0TNldMuzp9GbGN9UHE9jQODdO3LNe2JGztUnP1/QXGkFFsONFzbDLFfETb+YcsHj4wwURwVt6wjtxd',
-  'Vydsv78wuFTjglQ6bPG5e1/9Dplaeu31LY24+sWe4Bd5nZaSH+h1lctuHS6vnTwdmNvmVlU+9znrsrClGj+4DJysDv/drDmjhM0nftYYYiR/5VlIRgWEAtcXVQo1791bZlw4Q/YvV0shWERU3lruL/',
-  'G7lga3N2qPlmdFYvIZCUlBfQ+TfM1/lkKpaXUmxWCW81gk4EmPY6Nke30JC6bNWNGo4lMcPjT8N6OINzD6SpfMIsqLq67+TKWeJ/eBgiGFY3MR4NMmxognL8R7HDw8Pm9SpiI89kG5UqI0YdNOEx8M',
-  'Xa2GY7tbIU/Hf2Rr4jWoMoR5SjLEO6hUpeBExVkpEz16KlD58ALN+RgyJaEs7kjmYfDrwQIHKOQX3+CNe3MjEidaE8Ct8PfXCBu5XOT+iA8qxfh/3FxaTr4mOfFoFlGmAy6Uz/8D4NZGqEh2wb9vVB',
-  'gNH+hy1siA1nhRycXIoA8Ed/GzC4tTkWZGwJGyPA0at6Uj6o2Wb1pe3H52cZKKhzwTzjo3FnKAVc5mdmZAdfeKT5i6m9/Zn++lkgvth7Gp77cfExABOLjMauI32JbP57DInEqr/T96AgO1MsJIYpDn',
-  '3xA6j/Ov3afZS47+U+S/a40wonm7fKwuUOwQ4T5pFcg2CZkE+uAkpMiZKI4Wfve5bZ+JwJcE9hMybQt2FEiYmTbR0Ql52WdFbXqzeydh903a/niKQcSJOinniuyqNLYW8TzZSdJYIrh3vYGY9Dehjz',
-  'sVtf4UlmNT60I9jDAtAx+aNJDxXb/gplS5PtzIPSkA2J31RkuppWT7vdwyRmp9zggtzbyO4zHKaKKRphEPTfxUfVis8jQarIiguu7QhTvB1yGrZo6CKZV+sjeT8aTxwavH9tXuB8jJxL4NbAkASMMv',
-  'WyW1KnQpUwFYa5cpxPkX7YiPShsxsgjRmHS+7Wv7b1mVEIv7C6wvsiovfvki+woy0CXvT3YYY770ZjCMUTGhs8K3Er80agzOvslDb2aC9PHOYILDnCAqlM/6cd4bAna/jkR6OO1C1q0AGzaiudoR02',
-  'cguz39FqMIu+U21AN5PraGen3MBQqcEhU9tiGjBsO7HnGZLya5stT4kJKWpo+aB3GiSUyRyn7GEMGeDJquJP6rINPjl3PV9AZjTWxvgAh+hUYoSdlg9QcLuD7v2oAoBntuNnLmFfOR270PlBQmKcDN',
-  'qzyB77FvIgXHE+S1SORQ/G8eBBvIvz2rZSR0uVdLpKE5nPCZh/R7tfx8Gn+LRYdV32qDUrUSEYWIDWVrJpgrz3c3JNs3tUxEeBvjmauYIxwsR+HG8SFscgTjfm382oEBm0JbkLH+IpRtr/o9yex+kh',
-  'xNInRtG9ZOqGEH0VAZbXdQZnJwAdigW/EAOSPj8js+eR7t3V6iWltLxgmAL+v28w58IZ6gm0lFnJscej/jom77gQcRvGP/hWvxiHF/ZVsw9Gazmf+PmXdBBmBY6OuuFaU3Ce5Z1P7lJ8AAAA',
-].join('');
-const kkIcon = (s = 48) => `<img src="${KK_ICON}" width="${s}" height="${s}" alt="${L('機器みみリーダーのアイコン', 'Kikimimi Reader icon')}" style="display:block;border-radius:22%">`;
 const HK_ICON = 'data:image/webp;base64,' + [
   'UklGRuIVAABXRUJQVlA4INYVAADQTwCdASrAAMAAPmEqkUakIqGhKZX6mIAMCWMDxO4oYQeA8r+WAE7oDn7z0+k3bj+YDzZvTb/fvUM/t3U++iB5dfs4/3X/pWMvi4+M/Rf5L+0fuh7A2fO0b+Wfiv',
   '+H5y98fx/1Avyv+pf7ffmQE/Wz/oeIBqg+HvYD/Wf0//2HhT/iP+H7AX9C/vf/e/yfsK/+f+59A31B+0fwIfrr6avsr/cz2Zv3JOXNhsO2u+xqyl3LERT+8m4NNE+VqU9pVQRKVyqF1sM3Uy617Enj',
@@ -1728,24 +1635,6 @@ const nltDemo = () => `<div class="demo">
   <div class="nlt-asks">${NLT_ASKS.map(([q], i) => `<button type="button" class="nlt-q" data-i="${i}">${q}</button>`).join('')}</div>
   <p class="demo-note">${L('依頼を選ぶと、AI の作ったコマンドを仕分けて、読み取りだけを実行します。変更のコマンドは入力欄に入るだけで、デモでは送信しません。サーバーと結果は架空です。', 'Pick a request to see the AI’s command sorted: only read-only commands run. A change goes into the input field only and is not sent in the demo. The server and results are made up.')}</p>
 </div>`;
-const KK_TALK = [
-  [1, L('いらっしゃいませ。ご注文はお決まりですか。', 'Welcome. Are you ready to order?')],
-  [2, L('えー、ブレンドをひとつ、ホットでお願いします。', 'Um, one house blend, hot, please.')],
-  [1, L('かしこまりました。店内でお召し上がりですか。', 'Certainly. Will you be having it here?')],
-  [2, L('はい、店内で。あと、チーズケーキも。', 'Yes, here. And a cheesecake too.')],
-  [1, L('ブレンドとチーズケーキですね。少々お待ちください。', 'A blend and a cheesecake. Just a moment, please.')],
-];
-const kkDemo = () => `<div class="demo">
-  <div class="phone" role="group" aria-label="${L('操作デモ', 'Interactive demo')}">
-    <div class="kk-scr">
-      <div class="kk-top"><i aria-hidden="true"></i><span class="kk-st">${L('録音', 'Record')}</span><small class="kk-t">00:00</small></div>
-      <div class="kk-log" aria-live="polite"></div>
-      <div class="kk-wave" aria-hidden="true">${'<span></span>'.repeat(24)}</div>
-    </div>
-  </div>
-  <div class="kk-ctl"><button type="button" class="kk-btn">${L('● 録音を始める', '● Start recording')}</button></div>
-  <p class="demo-note">${L('録音中は灰色で途中の文字を出し、話し終わると確定します。録音のあと、声の似ている人ごとに「話者」を分けます。会話は架空のもので、デモでは実際に録音しません。', 'While recording, unconfirmed text appears in gray and is confirmed when each sentence ends. After recording, the app groups the voices into speakers. The conversation is made up, and the demo does not actually record.')}</p>
-</div>`;
 const MT_SAMPLES = [
   [L('英語', 'English'), 'EN', 'Machine translation converts text from one language into another. Recent models learn from large parallel corpora.'],
   [L('中国語', 'Chinese'), '中', '机器翻\u8BD1将文本从一\u79CD\u8BED言\u8F6C\u6362\u4E3A\u53E6一\u79CD\u8BED言。近年来的模型从大量平行\u8BED料中学\u4E60。'],
@@ -2132,45 +2021,6 @@ const APPS = [
       [L('保存', 'Storage'), L('接続先・API キー・送信ログ・実行の記録は、端末の中に暗号化して保存します。バックアップや機種変更の引き継ぎには含めません。', 'Servers, API keys, the send log and the run record are encrypted and saved on the device, and are not included in backups or device transfers.')]],
     note: L('クローズドテスト中のため、機能は変わることがあります。AI が作るコマンドは間違っていることがあります。実行する前に内容を確かめ、本番のサーバーでは特に注意してください。全画面・対話型のコマンド（vim・top・less など）には、まだ対応していません。Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。デモのサーバーと結果は架空です。',
         'The app is in closed testing, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
-  },
-  {
-    id: 'kikimimi', name: L('機器みみリーダー', 'Kikimimi Reader'), genre: L('アプリ', 'App'), gcls: 'app', icon: kkIcon, stage: 'dev', status: L('開発中', 'In development'),
-    one: L('話した声をその場で文字にし、録音のあとで精度を上げて話者ごとに整理する、Android の文字起こしアプリ。音声も文字も端末の外へ送りません。', 'An Android transcription app: it turns speech into text as you record, then improves the text and sorts it by speaker afterwards. Neither voice nor text leaves your device.'),
-    headline: L('<span class="nb">聞いて、</span><span class="nb"><span class="hl">文字</span>にする。</span>', '<span class="nb">Listen,</span> <span class="nb">and turn it into <span class="hl">text</span>.</span>'),
-    lead: L('喫茶店での打ち合わせも、あとから読み返せるように。録音しながら、話した言葉をその場で文字にして表示します。録音のあとは、残しておいた元の音声で文字起こしをやり直して精度を上げ、声の似ている人ごとに話者を分けます。'
-        + '文字にした会話は、端末の声で読み上げて聞き直すこともできます。声は、話した人を特定できる個人情報です。声の特徴（声紋）から本人だと分かってしまううえ、録音には会話の内容や、そばにいた人の声も入ります。だからこのアプリは、音声の認識を端末の中だけで行い、音声も文字も、店長を含む外部へ送りません。'
-        + 'ただいま仕込み中のため、ここでご紹介している機能は予定を含み、変わることがあります。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
-        'So you can read back that meeting at the caf\u00E9 later. While you record, what people say appears on screen as text. After recording, the app transcribes the saved original audio again for better accuracy and groups the voices into speakers. '
-        + 'You can also have the conversation read aloud with your device’s voice. A voice is personal information: it can identify the speaker through its voiceprint, and a recording also captures what was said and the voices of people nearby. That is why this app runs speech recognition only on your device, and sends neither voice nor text anywhere, including to the Manager. '
-        + 'The app is still brewing, so the features here include plans and may change. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
-    demo: kkDemo, init: initKk,
-    features: [
-      [null, L('録音しながら文字に', 'Text while you record'), L('話している間は途中の文字を灰色で出し、話し終わると1行に確定します。認識が追いつかないときも、録音は欠けません。1回の録音は最長120分です。',
-          'While someone is speaking, unconfirmed text appears in gray, and each sentence is confirmed when they finish. Even if recognition falls behind, the recording never skips. Each recording can be up to 120 minutes.')],
-      [null, L('録音のあとで精度アップ', 'Better accuracy after recording'), L('録音を止めると、残しておいた元の音声を区切り直して、ていねいに文字起こしをやり直します。より大きな高精度モデル（ダウンロードは任意）も選べます。',
-          'When you stop recording, the app splits the saved original audio again and carefully transcribes it once more. You can also choose a larger high-accuracy model (an optional download).')],
-      [null, L('話者ごとに整理', 'Sorted by speaker'), L('声の似ている人ごとに話者を分けて、吹き出しで表示します。途中で話者が替わるなど、はっきりしないところには「要確認」を付けます。声の特徴は保存しません。',
-          'Voices that sound alike are grouped into speakers and shown as speech bubbles. Unclear parts, such as where the speaker changes mid-sentence, are marked “Check”. Voice features are never saved.')],
-      [null, L('読み上げで聞き直す', 'Listen again with read-aloud'), L('アーカイブした会話を、端末の音声合成で読み上げます。「えー」「あの」などの言いよどみは読み上げだけ省き、読んでいる吹き出しを枠で示します。吹き出しをタップすると、そこから読みます。',
-          'Archived conversations are read aloud with your device’s text-to-speech. Fillers like “um” are skipped in the reading only, and a frame shows the bubble being read. Tap a bubble to start reading from there.')],
-      [null, L('音声も文字も端末の中だけ', 'Voice and text stay on your device'), L('声は、声の特徴（声紋）から本人が分かってしまう個人情報で、録音には会話の内容や周りの人の声も入ります。そのため、音声の認識はクラウドに頼らず、端末の中で行います。通信するのは、認識モデルのダウンロードと広告の表示だけで、音声と文字は送りません。録音中は広告を読み込みません。',
-          'A voice can identify a person through its voiceprint, and a recording also holds what was said and the voices of people nearby. So speech recognition does not rely on the cloud and runs on your device. The app connects only to download recognition models and to show ads, and never sends voice or text. Ads are not loaded while recording.')],
-      [null, L('モデルは必要なときに', 'Models when you need them'), L('認識モデルは、アプリを入れたあと「モデル」の画面でダウンロードします（標準は約170MB、高精度は約656MB。Wi-Fi をおすすめします）。途中で止めても、続きから再開できます。',
-          'Download recognition models from the “Models” screen after installing (about 170 MB for the standard model and 656 MB for the high-accuracy one; Wi-Fi is recommended). If a download stops, it resumes where it left off.')],
-    ],
-    steps: [
-      [L('モデルを入れる', 'Get a model'), L('「モデル」の画面で、標準の認識モデルをダウンロードします。', 'Download the standard recognition model on the “Models” screen.')],
-      [L('録音する', 'Record'), L('録音を始めると、話した言葉がその場で文字になります。終わったら停止します。', 'Start recording and the speech turns into text as it happens. Stop when you are done.')],
-      [L('読み返す・聞き直す', 'Read it back, listen again'), L('確定した文章と話者を記録の画面で確かめます。アーカイブすれば、読み上げで聞き直せます。', 'Check the confirmed text and speakers on the records screen. Archive it to listen again with read-aloud.')],
-    ],
-    info: [[L('アプリ名', 'App name'), L('機器みみリーダー（Kikimimi Reader）', '機器みみリーダー (Kikimimi Reader)')], [L('対応OS', 'OS'), L('Android 10 以上（64ビットの端末）', 'Android 10 or later (64-bit devices)')],
-      [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('未公開（開発中）', 'Not available yet (in development)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
-      [L('外部との通信', 'External connections'), L('認識モデルのダウンロードと、広告の表示（Google AdMob）だけ。異常終了の報告（Firebase Crashlytics）は、オプションでオンにしたときだけ送ります。音声と文字は送りません。',
-        'Only to download recognition models and to show ads (Google AdMob). Crash reports (Firebase Crashlytics) are sent only if you turn them on in the options. Voice and text are never sent.')],
-      [L('保存', 'Storage'), L('録音・文字・話者の情報は、端末の中のアプリ内に保存します。バックアップや機種変更の引き継ぎには含めません。', 'Recordings, text and speaker information are saved inside the app on your device, and are not included in backups or device transfers.')]],
-    note: L('開発中のため、機能は変わることがあります。文字起こしと話者の分け方は機械によるもので、誤りがあることがあります。録音するときは、周りの方の了解を得るなど、法令やマナーを守ってお使いください。',
-        'The app is in development, so features may change. Transcription and speaker grouping are done by machine and may contain mistakes. When recording, follow the law and good manners, for example by getting the consent of the people around you.'),
   },
   {
     id: 'hakai', name: 'HAKAi', genre: L('アプリ', 'App'), gcls: 'app', icon: hkIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
@@ -2741,12 +2591,12 @@ const dateLine = `<p class="dm">制定：${LEGAL_DATE}　最終更新：${LEGAL_
 const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last updated: ${enDate(LEGAL_UPDATED)}</p>`;
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
-const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、機器みみリーダー';
+const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り';
 const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
-const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and 機器みみリーダー (Kikimimi Reader)';
+const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter) and アプリ見守り (App Monitor)';
 const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
-const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、機器みみリーダー、HAKAi';
-const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), 機器みみリーダー (Kikimimi Reader) and HAKAi';
+const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
+const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
 const L_GOOGLE_ADS = 'https://policies.google.com/technologies/ads';
 const L_GOOGLE_PRIV = 'https://policies.google.com/privacy';
@@ -2981,32 +2831,6 @@ const LG = [
     ['禁止事項：自然言語Terminal を使って、使う権限のないサーバーに接続・操作する行為。', 'Prohibited: using NLTerminal to connect to or operate servers you are not authorized to use.'],
     ['AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
       'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.'],
-  ] },
-{ n: ['機器みみリーダー', 'Kikimimi Reader (機器みみリーダー)'],
-  privacy: [
-    ['声は、声の特徴（声紋）から話した本人を特定できる個人情報で、録音には会話の内容や周りの方の声も含まれます。そのため機器みみリーダーは、音声の認識と話者の分け方を、クラウドなどの外部のサービスには任せず、端末の中だけで行います。',
-      'A voice is personal information that can identify the speaker through its voiceprint, and a recording also contains what was said and the voices of people nearby. For that reason, Kikimimi Reader does not hand speech recognition or speaker separation to cloud or other external services, and does both only on your device.'],
-    ['録音した音声、文字起こしの文章、話者の情報、題名などは、端末の中のアプリ内に保存し、店長を含む外部へは送信しません。Android のバックアップや機種変更の引き継ぎの対象にしていません。話者を分けるときに使う声の特徴は、保存しません。',
-      'Recorded audio, transcribed text, speaker information, titles and so on are saved inside the app on your device and are not sent outside the device, including to the Manager. They are excluded from Android backups and device transfers. The voice features used to separate speakers are not saved.'],
-    ['マイクは、利用者が録音を始めたときだけ使います（録音中は通知を表示します）。音声の認識と話者の分け方は、端末の中で行います。',
-      'The microphone is used only while you are recording (a notification is shown while recording). Speech recognition and speaker separation run on your device.'],
-    ['認識モデルは、利用者が「モデル」の画面でダウンロードを押したときだけ、配布元（Hugging Face と GitHub）から取得します。このとき、IP アドレスと、アプリの通信に必要な情報が配布元に送られます。音声や文字は送りません。',
-      'Recognition models are downloaded from their distributors (Hugging Face and GitHub) only when you press download on the “Models” screen. At that time, your IP address and the information needed for the connection are sent to the distributor. No voice or text is sent.'],
-    ['異常終了の報告（Firebase Crashlytics）は、初期状態ではオフで、利用者がオプションの「異常終了の報告」でオンにしたときだけ送ります。音声や文字は含めません。Firebase Analytics は使っていません。',
-      'Crash reports (Firebase Crashlytics) are off by default and are sent only if you turn on “Crash reports” in the options. They never include voice or text. Firebase Analytics is not used.'],
-    ['広告：画面の最上部にネイティブ広告を表示します。初回は広告の同意の確認（Google の User Messaging Platform）を行います。録音中は広告を読み込まず、表示もしません。音声・文字・録音のデータを広告に渡すことはありません。',
-      'Ads: a native ad is shown at the very top of the screen. Ad consent is checked first (Google’s User Messaging Platform). Ads are not loaded or shown while recording. Voice, text and recordings are never passed to ads.'],
-  ],
-  copyright: [
-    ['音声の認識と話者の分け方に、sherpa-onnx（Apache License 2.0）、ONNX Runtime（MIT）、ReazonSpeech Zipformer（標準の認識モデル、Apache License 2.0）、Silero VAD（MIT）を利用しています。任意でダウンロードする NVIDIA Parakeet TDT-CTC 0.6B ja（高精度の認識モデル、CC BY 4.0）、pyannote segmentation 3.0（MIT）、NVIDIA TitaNet small（NVIDIA の配布条件に従います）も利用します。アプリのオプションの「ライセンス」にも一覧を表示しています。',
-      'Speech recognition and speaker separation use sherpa-onnx (Apache License 2.0), ONNX Runtime (MIT), ReazonSpeech Zipformer (the standard recognition model, Apache License 2.0) and Silero VAD (MIT). The optional downloads NVIDIA Parakeet TDT-CTC 0.6B ja (the high-accuracy recognition model, CC BY 4.0), pyannote segmentation 3.0 (MIT) and NVIDIA TitaNet small (under NVIDIA’s distribution terms) are also used. The list is also shown under “Licenses” in the app’s options.'],
-    ['録音した会話と、その文字起こしの著作権などの権利は、話した方それぞれにあります。', 'Rights such as copyright in recorded conversations and their transcripts belong to the people who spoke.'],
-  ],
-  terms: [
-    ['禁止事項：相手の了解なく会話を録音するなど、法令や他人のプライバシーを侵害する使い方。録音するときは、周りの方の了解を得てください。', 'Prohibited: uses that break the law or invade others’ privacy, such as recording conversations without consent. When recording, get the consent of the people around you.'],
-    ['文字起こしと話者の分け方は機械によるもので、誤りや聞き取れない部分があることがあります。大切な内容は、元の録音でも確かめてください。録音や文字のデータは端末の中だけにあるため、店長は復元できません。',
-      'Transcription and speaker grouping are done by machine and may contain mistakes or missing parts. Check important content against the original recording. Recordings and text exist only on your device, and the Manager cannot restore them.'],
-    ['開発中のアプリで、機能は予告なく変わることがあります。', 'The app is in development, and its features may change without notice.'],
   ] },
 { n: ['HAKAi', 'HAKAi'],
   privacy: [
@@ -3466,37 +3290,6 @@ function initNlt(root) {
     }, 650);
   }));
   add('nlt-ai', d => d.append(el('small', '', L('web01 に接続しました。したいことを書いてください。', 'Connected to web01. Tell me what you want to do.'))));
-}
-function initKk(root) {
-  const log = $('.kk-log', root), top = $('.kk-top', root), st = $('.kk-st', root), tm = $('.kk-t', root), btn = $('.kk-btn', root), bars = $$('.kk-wave span', root);
-  let timers = [], sec = 0, clock = 0, wave = 0;
-  const stop = () => { timers.forEach(clearTimeout); timers = []; clearInterval(clock); clearInterval(wave); bars.forEach(b => b.style.height = '6px'); top.classList.remove('on'); };
-  const at = (ms, f) => timers.push(setTimeout(f, ms));
-  const bubble = (cls, text, who) => { const d = document.createElement('div'); d.className = 'kk-b ' + cls; if (who) { const s = document.createElement('small'); s.textContent = who; d.append(s); } d.append(document.createTextNode(text)); log.append(d); log.scrollTop = log.scrollHeight; return d; };
-  btn.addEventListener('click', () => {
-    stop(); log.textContent = ''; sec = 0; tm.textContent = '00:00'; btn.disabled = true;
-    top.classList.add('on'); st.textContent = L('録音中', 'Recording');
-    clock = setInterval(() => { sec++; tm.textContent = `00:${String(sec).padStart(2, '0')}`; }, 1000);
-    wave = setInterval(() => bars.forEach(b => b.style.height = `${6 + Math.random() * 30}px`), 140);
-    let t = 300;
-    const done = [];
-    KK_TALK.forEach(([who, text]) => {
-      const chars = [...text];
-      let tmp;
-      at(t, () => { tmp = bubble('tmp', ''); });
-      chars.forEach((c, i) => at(t + 60 * (i + 1), () => { tmp.textContent = chars.slice(0, i + 1).join(''); log.scrollTop = log.scrollHeight; }));
-      t += 60 * chars.length + 350;
-      at(t, () => { tmp.className = 'kk-b'; done.push([tmp, who]); });
-      t += 450;
-    });
-    at(t, () => {
-      stop(); st.textContent = L('話者を分けています…', 'Separating speakers…');
-      at(900, () => {
-        done.forEach(([d, who]) => { d.classList.toggle('s2', who === 2); const s = document.createElement('small'); s.textContent = L(`話者${who}`, `Speaker ${who}`); d.prepend(s); });
-        st.textContent = L('確定しました', 'Confirmed'); btn.disabled = false; btn.textContent = L('● もう一度録音する', '● Record again');
-      });
-    });
-  });
 }
 const APP_GROUPS = () => [
   ['', L('公開中', 'Now serving'), L('Google Play で公開しているアプリです。', 'Apps available now on Google Play.')],
