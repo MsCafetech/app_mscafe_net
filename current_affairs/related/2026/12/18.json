@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -119,6 +119,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261218de93936"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-006",
+      "related": [
+        {
+          "id": "20261218-006-R01",
+          "relation_type": "question",
+          "title": "気体にも重さがある",
+          "description": "空気にも重さがあります。空気入れで空気を足せるボールを用意し、空気を足す前と後で、ボールの大きさがほとんど変わらないようにして、細かい差が分かるはかりで量ります。空気を足した後の方が重くなり、その差から、加えた空気にも重さがあると分かります。",
+          "relationship": "二酸化炭素を原料に使ってプラスチックを作る技術の発表をきっかけに、二酸化炭素と同じくふだんは気体である空気に重さがあることを、実験で確かめます。",
+          "keywords": [
+            "気体",
+            "空気",
+            "重さ",
+            "二酸化炭素"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93410"
             }
           ]
         }
