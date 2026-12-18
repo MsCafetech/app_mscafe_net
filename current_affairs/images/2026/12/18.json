@@ -3,8 +3,8 @@
   "date": "2026-12-18",
   "language": "ja",
   "question_count": 10,
-  "related_count": 7,
-  "image_count": 17,
+  "related_count": 8,
+  "image_count": 18,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -289,7 +289,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261218-008-R01",
+          "images": [
+            {
+              "id": "20261218-008-R01-I01",
+              "type": "diagram",
+              "title": "細胞・組織・心臓のつながり",
+              "caption": "細胞の集まりと、心臓の壁をつくる組織の関係を示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261218-008-R01-237b5028126e289feeb7.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261218-008-R01-237b5028126e289feeb7.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261218-009",
