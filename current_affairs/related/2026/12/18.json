@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -215,6 +215,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261218de93768"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-010",
+      "related": [
+        {
+          "id": "20261218-010-R01",
+          "relation_type": "question",
+          "title": "土器の模様は、いつ作られたかの手がかり",
+          "description": "琵琶湖（びわこ）の湖底では、縄文時代（じょうもんじだい）の土器が見つかっています。縄文時代の土器の中には、まだやわらかいねん土に縄（なわ）を転がして模様をつけたものがあります。土器の形や模様には、時期によってちがいがあります。そのため、見つかった土器の模様を、作られた時期が分かっている土器の模様と見比べると、いつごろ作られたかを考える手がかりになります。",
+          "relationship": "琵琶湖の湖底で見つかった土器をきっかけに、土器の模様から昔の物が作られた時期を考える方法を学ぶ。",
+          "keywords": [
+            "琵琶湖",
+            "縄文時代",
+            "土器",
+            "模様"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDL2521VDLPTJB00SM.html"
             }
           ]
         }
