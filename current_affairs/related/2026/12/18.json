@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -72,6 +72,29 @@
             {
               "name": "日テレNEWS NNN",
               "url": "https://news.ntv.co.jp/category/society/1ddc48b100fd4c699633362c715069c7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-004",
+      "related": [
+        {
+          "id": "20261218-004-R01",
+          "relation_type": "question",
+          "title": "定点調査で流行の変化を知る",
+          "description": "インフルエンザの定点調査では、あらかじめ選ばれた病院や診療所（しんりょうじょ）を「定点」とよびます。定点は、インフルエンザと診断（しんだん）した患者（かんじゃ）の数を毎週報告します。「定点当たりの報告数」は、報告された患者数の合計を、報告した定点の数で割った値（あたい）です。これは地域の患者全員を数えたものではありません。週ごとの値を比べると、流行が広がっているか、落ち着いてきたかを知る手がかりになります。",
+          "relationship": "すべての都道府県で注意報の目安を上回ったというニュースをきっかけに、流行のようすを知るための数字がどう作られるかを学びます。",
+          "keywords": [
+            "インフルエンザ",
+            "定点調査",
+            "定点当たりの報告数"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1174332"
             }
           ]
         }
