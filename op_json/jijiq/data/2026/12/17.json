@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "count": 971,
+  "count": 965,
   "articles": [
     {
       "id": "001577b674d9736f36f2dedaf74f4e028b070e8a0dfaca3ef88a9f2b9968477b",
@@ -730,6 +730,35 @@
       "first_collected_at": "2026-12-18T00:03:27+09:00"
     },
     {
+      "id": "08dfe3762d4a55e77f3a9a220aa62a166cce202c44cc2c4615e3e7b9adffdaf3",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「私の履歴書」復刻版　山種証券の山崎種二氏と評論家・小汀利得氏も12月公開",
+      "discovery_title": "「私の履歴書」復刻版　山種証券の山崎種二氏と評論家・小汀利得氏も12月公開",
+      "published_at": "2026-12-17T15:00:00+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUD104RM0Q6A211C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUD104RM0Q6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T00:02:49+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T00:02:49+09:00"
+    },
+    {
       "id": "0936eb02525abb6d4fb8f416b1ff7bb1999fab494d4c7db2ee429f5215057cdb",
       "source_id": "ntv",
       "publisher_id": "ntv",
@@ -1302,7 +1331,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T14:08:12+09:00",
       "url": "https://www.asahi.com/articles/ASVDJ00FFVDJUHMC002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDJ00FFVDJUHMC002M.html?iref=comtop_Topic_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ00FFVDJUHMC002M.html?iref=comtop_Opinion_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1314,7 +1343,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:04:33+09:00",
+      "collected_at": "2026-12-19T00:04:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:04:23+09:00"
     },
@@ -2954,7 +2983,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで - 毎日新聞",
-      "discovery_title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
+      "discovery_title": "3 高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
       "published_at": "2026-12-17T16:15:12+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T20:13:05+09:00",
@@ -2970,7 +2999,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:02:42+09:00",
+      "collected_at": "2026-12-19T00:01:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:46+09:00"
     },
@@ -3272,7 +3301,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T19:09:29+09:00",
       "url": "https://www.asahi.com/articles/ASVDK3CJ1VDKUTFL00YM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK3CJ1VDKUTFL00YM.html?iref=comtop_Apital_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK3CJ1VDKUTFL00YM.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3284,7 +3313,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T12:03:04+09:00",
+      "collected_at": "2026-12-19T00:03:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:54+09:00"
     },
@@ -4807,32 +4836,6 @@
       "collected_at": "2026-12-18T00:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:16+09:00"
-    },
-    {
-      "id": "2f17e59b53b749d35ae2b1fd513b62215dfb5a543554159e3763153d4653adbe",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
-      "discovery_title": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
-      "published_at": "2026-12-17T23:39:41+09:00",
-      "publication_day": "2026-12-17",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261217de93380",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-18T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-18T00:01:27+09:00"
     },
     {
       "id": "2f1f708884a6f4d623322a63fdda211e15d872f3b05442787adeda062aaa37a2",
@@ -8266,32 +8269,6 @@
       "first_collected_at": "2026-12-18T00:01:43+09:00"
     },
     {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-17T20:02:23+09:00",
-      "publication_day": "2026-12-17",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-18T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
-    },
-    {
       "id": "4f276fbcbffe3583d805413237282135cbdc784dfb15091babb1eb9465febbf4",
       "source_id": "tokyo_np",
       "publisher_id": "tokyo_np",
@@ -8414,7 +8391,7 @@
       "role": "discovery",
       "category": "news",
       "title": "甘えん坊警察犬てっちゃん、初の不明者発見　ネクタイ姿で感謝状 - 毎日新聞",
-      "discovery_title": "4 甘えん坊警察犬てっちゃん、初の不明者発見　ネクタイ姿で感謝状 12/17 10:45",
+      "discovery_title": "甘えん坊警察犬てっちゃん、初の不明者発見　ネクタイ姿で感謝状 12/17 10:45",
       "published_at": "2026-12-17T10:45:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T10:45:12+09:00",
@@ -8430,7 +8407,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:38+09:00",
+      "collected_at": "2026-12-19T00:03:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:51+09:00"
     },
@@ -10638,35 +10615,6 @@
       "first_collected_at": "2026-12-18T00:02:15+09:00"
     },
     {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "意見招請：令和9年度Gビズポータルシステムの運用に係る業務一式を掲載しました",
-      "published_at": "2026-12-17",
-      "publication_day": "2026-12-17",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-18T00:02:38+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
-    },
-    {
       "id": "652f099bea4b6fa893210f932ebb67585b78697278a8d7e95c5f0ad56cd3b796",
       "source_id": "nhk",
       "publisher_id": "nhk",
@@ -11233,7 +11181,7 @@
       "role": "discovery",
       "category": "news",
       "title": "バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
-      "discovery_title": "8 バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
+      "discovery_title": "9 バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
       "published_at": "2026-12-17T19:03:13+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T19:03:13+09:00",
@@ -11249,7 +11197,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:38+09:00",
+      "collected_at": "2026-12-19T00:02:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:52+09:00"
     },
@@ -14358,35 +14306,6 @@
       "first_collected_at": "2026-12-18T00:02:29+09:00"
     },
     {
-      "id": "89e4307871813f8feac877f3e249cf6876cc8a6dc1ba37ee4fb3a25c88907bab",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "discovery_title": "9時間前 【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "published_at": "2026-12-17T20:19:24+09:00",
-      "publication_day": "2026-12-17",
-      "updated_at": "2026-12-17T20:19:32+09:00",
-      "url": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?iref=comtop_BreakingNews_list",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "possible_paywall",
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-18T06:02:19+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:19:03+09:00"
-    },
-    {
       "id": "89f2caf2d07ac27018b75a1c44dbb31b584293a0ef7b81dff25fc531e2035dd0",
       "source_id": "tokyo_np",
       "publisher_id": "tokyo_np",
@@ -14843,7 +14762,7 @@
       "role": "discovery",
       "category": "news",
       "title": "東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　「本物かどうか確認する」　金の取引の最中に犯行か　警視庁は窃盗事件として捜査",
-      "discovery_title": "4 東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　…",
+      "discovery_title": "5 東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる　盗んだ男らは逃走中　…",
       "published_at": "2026-12-17T22:57:00+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-18T12:23:00+09:00",
@@ -14859,7 +14778,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:39+09:00",
+      "collected_at": "2026-12-19T00:01:49+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T06:01:30+09:00"
     },
@@ -15565,36 +15484,6 @@
       "collected_at": "2026-12-18T00:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:27+09:00"
-    },
-    {
-      "id": "95ea57ad3248808b837b86c563a6e8d96fb35093ec7aac531ef6645ef4040f01",
-      "source_id": "tbs",
-      "publisher_id": "tbs",
-      "source_name": "TBS NEWS DIG",
-      "role": "discovery",
-      "category": "news",
-      "title": "東京都港区の天気・防災情報 | TBS NEWS DIG",
-      "discovery_title": "最高　16℃",
-      "published_at": "2026-12-17T20:21:00+09:00",
-      "publication_day": "2026-12-17",
-      "updated_at": null,
-      "url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "discovered_url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "publication_date_unverified",
-        "article_identity_unverified",
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-18T06:01:52+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:25:41+09:00"
     },
     {
       "id": "96144937021cd5b2a17b0eee73f7b84218ede3ecb56ca2aa1bb5998b65de1cfd",
@@ -16637,7 +16526,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
-      "discovery_title": "5 ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+      "discovery_title": "6 ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
       "published_at": "2026-12-17T18:39:01+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T18:39:01+09:00",
@@ -16653,7 +16542,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:36+09:00",
+      "collected_at": "2026-12-19T00:02:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:56+09:00"
     },
@@ -17165,7 +17054,7 @@
       "role": "discovery",
       "category": "news",
       "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも（1/2 ページ）",
-      "discovery_title": "3 PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+      "discovery_title": "2 PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
       "published_at": "2026-12-17T17:05:43+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T18:23:31+09:00",
@@ -17181,7 +17070,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:34+09:00",
+      "collected_at": "2026-12-19T00:02:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:59+09:00"
     },
@@ -18085,32 +17974,6 @@
       "first_collected_at": "2026-12-18T00:01:17+09:00"
     },
     {
-      "id": "b166a6a8ae4410b3490c23d783e0fc51d20682040f67d5a98366dffa891e5fb0",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "円相場 小幅に値下がり“積極的な取引 控えられた”",
-      "discovery_title": "円相場 小幅に値下がり“積極的な取引 控えられた”",
-      "published_at": "2026-12-17T18:15:22+09:00",
-      "publication_day": "2026-12-17",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93274",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261217de93274",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-18T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-18T00:01:27+09:00"
-    },
-    {
       "id": "b175330193973bac98f218fea28965b6f28008bf9e9fe6e7f74d311f63109ae8",
       "source_id": "mlit",
       "publisher_id": "mlit",
@@ -18900,7 +18763,7 @@
       "role": "discovery",
       "category": "news",
       "title": "読む政治：強制捜査の報告でも…　小泉防衛相「私の中では格闘技イベント」 - 毎日新聞",
-      "discovery_title": "強制捜査の報告でも…　小泉防衛相「私の中では格闘技イベント」 12/17 21:32 深掘り 図解あり",
+      "discovery_title": "強制捜査の報告でも…　小泉防衛相「私の中では格闘技イベント」 12/17 21:32 深掘り",
       "published_at": "2026-12-17T21:32:34+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T22:01:36+09:00",
@@ -18916,7 +18779,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T06:01:43+09:00",
+      "collected_at": "2026-12-19T00:03:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:22+09:00"
     },
@@ -19667,7 +19530,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-16T21:27:10+09:00",
       "url": "https://www.asahi.com/articles/ASVDJ2GT2VDJUCVL02MM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDJ2GT2VDJUCVL02MM.html?iref=comtop_IgoShougi_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ2GT2VDJUCVL02MM.html?iref=comtop_Topic_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -19679,7 +19542,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:03:05+09:00",
+      "collected_at": "2026-12-19T00:05:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:03:05+09:00"
     },
@@ -20887,34 +20750,6 @@
       "collected_at": "2026-12-18T00:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:11+09:00"
-    },
-    {
-      "id": "c832fae7cde1f254e349de8787bbc8bec7bb80cbc15010c4cd9c0f5ef6c9a8c7",
-      "source_id": "kyodo",
-      "publisher_id": "kyodo",
-      "source_name": "共同通信・47NEWS",
-      "role": "discovery",
-      "category": "news",
-      "title": "SBI子会社が情報漏えい　不正アクセス、地銀影響",
-      "discovery_title": "SBI子会社が情報漏えい　不正アクセス、地銀影響 12月17日 共同通信",
-      "published_at": "2026-12-17T22:17:51+09:00",
-      "publication_day": "2026-12-17",
-      "updated_at": "2026-12-17T22:18:23+09:00",
-      "url": "https://www.47news.jp/15394790.html",
-      "discovered_url": "https://www.47news.jp/15394790.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-18T00:03:59+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-18T00:03:59+09:00"
     },
     {
       "id": "c8ba683434714e01fc8fddf96ef80e7644d4720dbb90d7e69d4f333b1313fd7d",
@@ -23202,10 +23037,10 @@
       "role": "discovery",
       "category": "news",
       "title": "「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的訓練”ここ数年行っていたか　JNN取材に応じる",
-      "discovery_title": "2 「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的…",
+      "discovery_title": "3 「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母　“私的…",
       "published_at": "2026-12-17T11:38:00+09:00",
       "publication_day": "2026-12-17",
-      "updated_at": "2026-12-17T14:33:00+09:00",
+      "updated_at": "2026-12-18T17:59:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3163276",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3163276?display=1",
       "summary": null,
@@ -23218,7 +23053,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:41+09:00",
+      "collected_at": "2026-12-19T00:01:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:37+09:00"
     },

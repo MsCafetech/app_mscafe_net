@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-16",
-  "count": 891,
+  "count": 888,
   "articles": [
     {
       "id": "0018d9f4a779698e96da01eca263e53b71db6c20f0d9b21edfeee1567a9dfe93",
@@ -2125,34 +2125,6 @@
       "collected_at": "2026-12-17T00:01:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T00:01:59+09:00"
-    },
-    {
-      "id": "131233883fbaf4afd73a1b26868858d7bba0282ab553fd855cc4f80d5c135c46",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【情報まとめ】エヌビディア半導体流出疑惑　フアンCEOの基本給“1ドル”に　「複数の外国人女性と不倫関係」と証言か",
-      "discovery_title": "【情報まとめ】エヌビディア半導体流出疑惑　フアンCEOの基本給“1ドル”に　「複数の外国人女性と不倫関係」と証言か 2026 年 12 月 16 日 13:30",
-      "published_at": "2026-12-16T13:30:00+09:00",
-      "publication_day": "2026-12-16",
-      "updated_at": "2026-12-16T14:17:26+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_international/articles/900203785.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_international/articles/900203785.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-17T00:04:09+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-29T12:22:40+09:00"
     },
     {
       "id": "1380cf344745fa2270dbdc88f361079e9d165c3b83e28549cc4a1444b2c55cb8",
@@ -6506,35 +6478,6 @@
       "collected_at": "2026-12-17T00:02:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T00:02:09+09:00"
-    },
-    {
-      "id": "4380f96e2c0fb5adc5b463356d7eb74d3db907c630d65124e985758e3d60d944",
-      "source_id": "mext",
-      "publisher_id": "mext",
-      "source_name": "文部科学省",
-      "role": "discovery",
-      "category": "government",
-      "title": "業務説明会・職員訪問：文部科学省",
-      "discovery_title": "業務説明会・職員訪問",
-      "published_at": "2026-12-16",
-      "publication_day": "2026-12-16",
-      "updated_at": null,
-      "url": "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00009.htm",
-      "discovered_url": "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00009.htm",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "heading_nearby_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-17T00:02:04+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T16:26:54+09:00"
     },
     {
       "id": "440a97c12029a043236c39c1a6ad6db14d19132be94d3b1526ffcf46d8cb9b50",
@@ -12319,35 +12262,6 @@
       "collected_at": "2026-12-17T00:03:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T00:03:10+09:00"
-    },
-    {
-      "id": "7fa784601ed23075683972d41b2b058c55c6e11503b277ae6a6b44e3ff406450",
-      "source_id": "cfa",
-      "publisher_id": "cfa",
-      "source_name": "こども家庭庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "人工妊娠中絶一時金認定審査部会（第22回）｜こども家庭庁",
-      "discovery_title": "会議等 人工妊娠中絶一時金認定審査部会（第22回）の会議資料を掲載しました 2026年12月16日",
-      "published_at": "2026-12-16",
-      "publication_day": "2026-12-16",
-      "updated_at": null,
-      "url": "https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/de869c6b",
-      "discovered_url": "https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/de869c6b",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-17T00:02:19+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-17T00:02:19+09:00"
     },
     {
       "id": "7fb95ec1d4de7b21412c318fc2abc2178775a6d92fffdef891e68b05608bb411",

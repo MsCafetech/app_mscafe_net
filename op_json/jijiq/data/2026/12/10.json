@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "count": 971,
+  "count": 970,
   "articles": [
     {
       "id": "01036f941ab516c54de68b4dbe92c909639d6ad83c29999d8528018b9c4b6f6c",
@@ -8562,37 +8562,6 @@
       "collected_at": "2026-12-11T00:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-11T00:02:16+09:00"
-    },
-    {
-      "id": "54d80628b4b3498dd93e0af2396ea369dc3b3ab2ec2ac813adc52a0d9a1868db",
-      "source_id": "moj",
-      "publisher_id": "moj",
-      "source_name": "法務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "試験関係のお知らせ一覧",
-      "discovery_title": "試験・資格・採用",
-      "published_at": "2026-12-10",
-      "publication_day": "2026-12-10",
-      "updated_at": null,
-      "url": "https://www.moj.go.jp/list_test.html",
-      "discovered_url": "https://www.moj.go.jp/list_test.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "article_identity_unverified",
-        "body_extraction_deferred",
-        "publication_unverified",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-11T00:02:26+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-11T00:02:26+09:00"
     },
     {
       "id": "550615c797ff144b7b13027554a1f8887f30e777281838598503b168ec91ca48",

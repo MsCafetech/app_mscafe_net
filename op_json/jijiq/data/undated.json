@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 747,
+  "count": 749,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -289,12 +289,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T18:01:58+09:00",
+      "collected_at": "2026-12-19T00:02:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T18:01:58+09:00"
     },
@@ -2297,6 +2297,36 @@
       "first_collected_at": "2026-11-27T15:42:51+09:00"
     },
     {
+      "id": "15845ffcdf803a7178e85d308f7b461202df14ddcf6e3abbafb1995a92b00526",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "北海道東方沖を震源とする地震による被害及び消防機関等の対応状況（第３報・R8.12.18更新）",
+      "discovery_title": "北海道東方沖を震源とする地震による被害及び消防機関等の対応状況（第３報・R8.12.18更新）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/disaster/info/items/20261218touhouokijishin3.pdf",
+      "discovered_url": "https://www.fdma.go.jp/disaster/info/items/20261218touhouokijishin3.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T00:02:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T00:02:45+09:00"
+    },
+    {
       "id": "1586298326d8eecf029db43e48165567fdf406c78749c673ef402afcad79d7f7",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -3784,6 +3814,37 @@
       "collected_at": "2026-11-29T12:31:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:19+09:00"
+    },
+    {
+      "id": "26bedbaed90dff9a69b56a5a4910de254cbeb7b974f61cb433577d9864f805fc",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "堀井消費者庁長官記者会見要旨 (2026年12月17日(木) 14:01～14:33 於:中央合同庁舎第4号館6階消費者庁記者会見室/オンライン開催)",
+      "discovery_title": "堀井長官記者会見要旨(12月17日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/statement/horii/048590.html",
+      "discovered_url": "https://www.caa.go.jp/notice/statement/horii/048590.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T00:02:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T00:02:33+09:00"
     },
     {
       "id": "26c34aad88afccf309deae4304194b93ddf55d36020dd1578392ed360933aab3",
@@ -8722,13 +8783,13 @@
       "source_name": "日本経済新聞",
       "role": "discovery",
       "category": "news",
-      "title": "植田日銀、物価安定に向け追加利上げへ　18日元理事と徹底解説 - 日本経済新聞",
-      "discovery_title": "植田日銀、物価安定に向け追加利上げへ　元理事と午後6時20分徹底解説",
+      "title": "植田日銀、物価安定へ利上げどこまで？　元理事と徹底解説 - 日本経済新聞",
+      "discovery_title": "植田日銀、物価安定へ利上げどこまで　元理事と映像解説",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
       "url": "https://www.nikkei.com/live/event/EVT261204001",
-      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00004_U6A201C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00004_U6A201C2000000",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8737,12 +8798,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
+        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown",
-        "body_extraction_deferred"
+        "publication_date_unknown"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:02:43+09:00",
+      "collected_at": "2026-12-19T00:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T00:02:26+09:00"
     },
@@ -11028,35 +11089,6 @@
       "first_collected_at": "2026-11-27T15:37:16+09:00"
     },
     {
-      "id": "760574709109cc1b375e213100a1acf99ccae6d8b46046e183fd78d91da41da7",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "横浜高・織田翔希、巨人入り表明　「松井監督のもとで野球がしたい」 動画：朝日新聞",
-      "discovery_title": "横浜高・織田翔希、巨人入り表明　「松井監督のもとで野球がしたい」",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVDL0Q56VDLUTQP01ZM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDL0Q56VDLUTQP01ZM.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-18T18:04:39+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-18T18:04:39+09:00"
-    },
-    {
       "id": "760c264a8c136ae01337ad7a0897334b1d717176b064988a79d2055756e72260",
       "source_id": "cas",
       "publisher_id": "cas",
@@ -13280,12 +13312,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T18:02:00+09:00",
+      "collected_at": "2026-12-19T00:02:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T18:02:00+09:00"
     },
@@ -16963,35 +16995,6 @@
       "first_collected_at": "2026-11-27T15:38:07+09:00"
     },
     {
-      "id": "c0a59a10a86f939579ce0ece2371b6de854dabb9330b2b2fa7c7500ff635a5ec",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "【解説人語】日銀また利上げ　家計は耐えられる？1.5%は通過点？ 動画：朝日新聞",
-      "discovery_title": "【解説人語】日銀また利上げ　家計は耐えられる？1.5%は通過点？",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVDJ46MPVDJUEFT002M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDJ46MPVDJUEFT002M.html?iref=comtop_Movie_01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-18T18:04:36+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-18T18:04:36+09:00"
-    },
-    {
       "id": "c0e3930e2d4d3f8691c323af1c8ae3e69d29e51cff6f311922d588c7dd6cc379",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -17579,6 +17582,37 @@
       "first_collected_at": "2026-11-27T15:37:21+09:00"
     },
     {
+      "id": "c8effb4770b7c6a3097a167c9040095a7674afcd662da7b47d88c0ef5dd563dd",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "12月から大幅拡充！　iDeCo最大活用法、60歳から資産1000万円も   - 日本経済新聞",
+      "discovery_title": "12月から大幅拡充!　iDeCo最大活用法を21日生配信、60歳から資産1000万円も",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261127001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00007_X21C26A1000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T00:02:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T00:02:55+09:00"
+    },
+    {
       "id": "c904f4b309a78980dc5ae8c53a8affcd4709f45b398ab7e399c88a779d9ee2aa",
       "source_id": "caa",
       "publisher_id": "caa",
@@ -17788,6 +17822,37 @@
       "collected_at": "2026-12-07T00:04:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-05T18:03:57+09:00"
+    },
+    {
+      "id": "cbbc79763a55d36a95f801d5162404960217c02bd071103b88fd004cc86214bc",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "日銀総裁「金融環境は緩和的」　追加利上げに意欲",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409882505112",
+      "discovered_url": "https://www.nikkei.com/video/6409882505112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T00:03:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T00:03:32+09:00"
     },
     {
       "id": "cc649e52bf9464ebca32d13c4538b1e2af1a9580c37e264f78948887aa47d738",
