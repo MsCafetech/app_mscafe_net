@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261218-001",
@@ -95,6 +95,30 @@
             {
               "name": "FNNプライムオンライン",
               "url": "https://www.fnn.jp/articles/-/1174332"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261218-005",
+      "related": [
+        {
+          "id": "20261218-005-R01",
+          "relation_type": "question",
+          "title": "天然ガスを液体にして運ぶ理由",
+          "description": "天然ガスを冷やして液体にしたものを、液化天然ガス（LNG）といいます。同じ量の天然ガスでも、液体にすると体積は常温（じょうおん）・常圧（じょうあつ）の気体のときの約600分の1になります。そのため、船の限られた空間に、より多くの天然ガスを積んで運べます。",
+          "relationship": "日本と韓国（かんこく）が急に足りなくなったときに分け合うことなどを決めたのが、液化天然ガスです。",
+          "keywords": [
+            "液化天然ガス",
+            "LNG",
+            "体積",
+            "船での輸送"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93936"
             }
           ]
         }
