@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 741,
+  "count": 742,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -883,6 +883,35 @@
       "collected_at": "2026-11-29T12:37:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:27+09:00"
+    },
+    {
+      "id": "074e2d961b85c94302a704515932252d93278b6e5b2f6f0d3e7185036d9b6b96",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "核持ち込みは抑止力になったのか　核1千発が置かれた島からの警鐘 動画：朝日新聞",
+      "discovery_title": "核持ち込みは抑止力になったのか　核1千発が置かれた島からの警鐘",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDJ4GG0VDJUTIL02WM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDJ4GG0VDJUTIL02WM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-18T12:04:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-18T12:04:34+09:00"
     },
     {
       "id": "086e5a97400078fae10983df70b50584ad04e1486ec0ced0e939bbabf8fdb2a9",
@@ -8031,12 +8060,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T18:02:10+09:00",
+      "collected_at": "2026-12-18T12:02:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T18:02:10+09:00"
     },
@@ -18575,12 +18604,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-17T12:02:28+09:00",
+      "collected_at": "2026-12-18T12:02:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-17T12:02:28+09:00"
     },
