@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 751,
+  "count": 756,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -3078,12 +3078,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:54+09:00",
+      "collected_at": "2026-12-20T00:02:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T18:01:54+09:00"
     },
@@ -3200,6 +3200,35 @@
       "collected_at": "2026-11-29T12:30:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:47+09:00"
+    },
+    {
+      "id": "206bd77b612c633dcbe67c6a977619b1d31a044c26a288c7db003a57377ced21",
+      "source_id": "boj",
+      "publisher_id": "boj",
+      "source_name": "日本銀行",
+      "role": "discovery",
+      "category": "government",
+      "title": "営業毎旬報告（11月30日現在）  : 日本銀行 Bank of Japan",
+      "discovery_title": "営業毎旬報告（11月30日現在）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "discovered_url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-20T00:03:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-20T00:03:36+09:00"
     },
     {
       "id": "20747d8d2289a0ecbbb7c7c0dfea4279504ddd59ae7d2bbe0948498df0014b5c",
@@ -5378,6 +5407,37 @@
       "collected_at": "2026-11-29T12:37:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:42:39+09:00"
+    },
+    {
+      "id": "35d1ed887f4a6a2772f9892eee3886f2c0c63f73d2b865dc9bbeaaf0d26df99a",
+      "source_id": "boj",
+      "publisher_id": "boj",
+      "source_name": "日本銀行",
+      "role": "discovery",
+      "category": "government",
+      "title": "日本銀行が保有する国債の銘柄別残高[XLSX 29KB]",
+      "discovery_title": "日本銀行が保有する国債の銘柄別残高[XLSX 29KB]",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "discovered_url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-20T00:03:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-20T00:03:30+09:00"
     },
     {
       "id": "35f7a0e4950b629bf900dcf2d5b1d4f17471ff4a47b0b6a2acf16855cd2d91d9",
@@ -8453,6 +8513,35 @@
       "collected_at": "2026-11-29T12:34:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:03+09:00"
+    },
+    {
+      "id": "579849a8d99fd2dbd1780d53286d28ee09e1c0f9cf28eb6155168abc4f625866",
+      "source_id": "boj",
+      "publisher_id": "boj",
+      "source_name": "日本銀行",
+      "role": "discovery",
+      "category": "government",
+      "title": "営業毎旬報告（12月10日現在）  : 日本銀行 Bank of Japan",
+      "discovery_title": "営業毎旬報告（12月10日現在）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "discovered_url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-20T00:03:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-20T00:03:32+09:00"
     },
     {
       "id": "58155529411fca8c89324859eae0e533bfba4a5a3068123ec9d3f285e8eb922c",
@@ -14379,6 +14468,37 @@
       "first_collected_at": "2026-11-27T15:36:21+09:00"
     },
     {
+      "id": "9ca6471f2f3dfdb9c8da534bd8f6a613cf9f32222b9d076f5fe8953ec8d08c94",
+      "source_id": "boj",
+      "publisher_id": "boj",
+      "source_name": "日本銀行",
+      "role": "discovery",
+      "category": "government",
+      "title": "日本銀行が保有する国債の銘柄別残高[XLSX 29KB]",
+      "discovery_title": "日本銀行が保有する国債の銘柄別残高[XLSX 29KB]",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "discovered_url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-20T00:03:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-20T00:03:34+09:00"
+    },
+    {
       "id": "9cb1993eca1de373bcdae624052e26cd606645ee7466c6029405dc179cb392b4",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -16909,6 +17029,36 @@
       "first_collected_at": "2026-11-30T12:02:07+09:00"
     },
     {
+      "id": "bf7192a7d0371835f386ea4964504e7ee4d0af8f369841c88cf05e353b6b15a7",
+      "source_id": "boj",
+      "publisher_id": "boj",
+      "source_name": "日本銀行",
+      "role": "discovery",
+      "category": "government",
+      "title": "日本銀行の対政府取引 （2026年11月）",
+      "discovery_title": "日本銀行の対政府取引（11月）[PDF 93KB]",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "discovered_url": "https://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-20T00:02:25+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-20T00:02:25+09:00"
+    },
+    {
       "id": "bfa5274c54a83d9296bd9feea03e327a3f306c6e341cbf806412494bc309d97b",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -17665,12 +17815,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T18:01:52+09:00",
+      "collected_at": "2026-12-20T00:02:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T18:01:52+09:00"
     },
@@ -17756,12 +17906,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-01T21:34:29+09:00",
+      "collected_at": "2026-12-20T00:02:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-01T21:34:29+09:00"
     },
