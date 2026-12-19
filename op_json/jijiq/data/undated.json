@@ -2317,12 +2317,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:02:45+09:00",
+      "collected_at": "2026-12-20T06:01:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-19T00:02:45+09:00"
     },
@@ -3866,12 +3866,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:02:33+09:00",
+      "collected_at": "2026-12-20T06:01:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-19T00:02:33+09:00"
     },
@@ -17784,12 +17784,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:02:55+09:00",
+      "collected_at": "2026-12-20T06:02:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-19T00:02:55+09:00"
     },
