@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 749,
+  "count": 751,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -15047,6 +15047,37 @@
       "first_collected_at": "2026-11-27T15:40:04+09:00"
     },
     {
+      "id": "a5e473f16164d6327ef0c817c213fb3cb019f46f1a980e1333b6a6ee45788d11",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "ＡＩは人間のように夢を見るか？　「半導体革命」80年、米国からの問い",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409033427112",
+      "discovered_url": "https://www.nikkei.com/video/6409033427112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T12:02:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T12:02:00+09:00"
+    },
+    {
       "id": "a724fd264e70337c90c26720397e9e195b825fe1dbef69284ba46829e3b1840f",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -21224,6 +21255,37 @@
       "collected_at": "2026-11-29T12:34:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:07+09:00"
+    },
+    {
+      "id": "f5a1cacebae14d9e6f5e66bc37a76cf2c6f86bb030b0edf205416a45d9088497",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "日本のフィジカルAI　世界と戦える条件は何か - 日本経済新聞",
+      "discovery_title": "日本のフィジカルAI　世界と戦える条件は何か　21日配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261125001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00005_Z01C26A2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T12:01:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T12:01:45+09:00"
     },
     {
       "id": "f6073eb2883599c9686d6301c5d6e190e1958e3ac767df8da4927218e476dfa5",
