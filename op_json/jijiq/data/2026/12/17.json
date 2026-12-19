@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "count": 968,
+  "count": 969,
   "articles": [
     {
       "id": "001577b674d9736f36f2dedaf74f4e028b070e8a0dfaca3ef88a9f2b9968477b",
@@ -1331,7 +1331,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T14:08:12+09:00",
       "url": "https://www.asahi.com/articles/ASVDJ00FFVDJUHMC002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDJ00FFVDJUHMC002M.html?iref=comtop_Opinion_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ00FFVDJUHMC002M.html?iref=comtop_Topic_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1343,7 +1343,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T00:04:55+09:00",
+      "collected_at": "2026-12-19T18:04:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:04:23+09:00"
     },
@@ -3013,7 +3013,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで - 毎日新聞",
-      "discovery_title": "4 高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
+      "discovery_title": "高所作業のゴンドラ落下、3人死亡　東京・小岩のマンションで 12/17 16:15",
       "published_at": "2026-12-17T16:15:12+09:00",
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T20:13:05+09:00",
@@ -3029,7 +3029,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-19T06:01:42+09:00",
+      "collected_at": "2026-12-19T18:02:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:46+09:00"
     },
@@ -3529,7 +3529,7 @@
       "publication_day": "2026-12-17",
       "updated_at": "2026-12-17T11:16:01+09:00",
       "url": "https://www.asahi.com/articles/ASVDH7WSWVDHUHBI00DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDH7WSWVDHUHBI00DM.html?iref=comtop_Rensai1_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDH7WSWVDHUHBI00DM.html?iref=comtop_Rensai3_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3541,7 +3541,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-18T00:05:02+09:00",
+      "collected_at": "2026-12-19T18:05:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:02:00+09:00"
     },
@@ -13971,6 +13971,35 @@
       "collected_at": "2026-12-18T00:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-18T00:01:43+09:00"
+    },
+    {
+      "id": "87120ae079acb20984ff6350c22bf3a5a746fda5ecbbe5788cffd2ebd97918a2",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "東京23区で賃貸難民？　ワンルーム激減、3LDKは一部狭小化",
+      "discovery_title": "東京23区で賃貸難民？　ワンルーム激減、3LDKは一部狭小化",
+      "published_at": "2026-12-17T04:00:00+09:00",
+      "publication_day": "2026-12-17",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUB0225B0S6A201C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUB0225B0S6A201C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-19T18:01:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-19T18:01:33+09:00"
     },
     {
       "id": "878adf51cfe87613c35110685c806dd16dc32da22eaa9fd030610895b13903a3",
