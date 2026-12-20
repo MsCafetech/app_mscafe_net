@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "language": "ja",
   "question_count": 10,
-  "related_count": 10,
+  "related_count": 11,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -21,6 +21,24 @@
             "すみか"
           ],
           "sources": []
+        },
+        {
+          "id": "20261220-001-R02",
+          "relation_type": "question",
+          "title": "野生の生き物を調べる定点観測",
+          "description": "定点観測では、同じ場所で観察をくり返します。たとえば、毎年同じ季節に同じ場所で、同じ長さの時間、見つけた鳥の種類と数を記録します。こうして調べ方をそろえると、どんな鳥が見られたか、見つけた数が前年とどうちがうかを比べやすくなります。",
+          "relationship": "元の問題では、人が生き物をどのくらい検索（けんさく）したかを調べました。定点観測の例では、野外でどんな鳥が何羽見つかったかを調べます。",
+          "keywords": [
+            "定点観測",
+            "野生の鳥",
+            "観察記録"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDL3S3LVDLUTFL00FM.html"
+            }
+          ]
         }
       ]
     },
