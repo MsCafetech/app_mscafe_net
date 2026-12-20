@@ -3,7 +3,7 @@
   "date": "2026-12-19",
   "language": "ja",
   "question_count": 10,
-  "related_count": 12,
+  "related_count": 13,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -108,6 +108,32 @@
             "関節"
           ],
           "sources": []
+        },
+        {
+          "id": "20261219-003-R02",
+          "relation_type": "question",
+          "title": "一つの細胞（さいぼう）からなる細菌（さいきん）",
+          "description": "細胞は、生き物の体をつくる基本の単位です。細菌は、一つの細胞がそのまま一個の生き物です。これに対して、マダニのような動物では、多くの細胞が集まって一個体の体をつくります。",
+          "relationship": "ニュースに出てくるヤマトマダニと、それが運ぶ細菌は別の生き物です。",
+          "keywords": [
+            "細菌",
+            "細胞",
+            "マダニ"
+          ],
+          "sources": [
+            {
+              "name": "東京医科歯科大学",
+              "url": "https://www.tmd.ac.jp/artsci/biol/pdf3/Chapt6.pdf"
+            },
+            {
+              "name": "北海道科学大学",
+              "url": "https://hus.ac.jp/hokukadai-jiten/detail/78e681081d62b94abec501c550657eb85a13b0c3-19173"
+            },
+            {
+              "name": "北日本新聞（47NEWS）",
+              "url": "https://www.47news.jp/15401730.html"
+            }
+          ]
         }
       ]
     },
