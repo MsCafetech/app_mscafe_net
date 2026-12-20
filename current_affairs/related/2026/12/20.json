@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -86,6 +86,31 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15405094.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-005",
+      "related": [
+        {
+          "id": "20261220-005-R01",
+          "relation_type": "question",
+          "title": "介護報酬（かいごほうしゅう）と職員の給料はどう違う？",
+          "description": "介護保険（かいごほけん）のサービスを行った事業所には、その代金として介護報酬が入ります。事業所は、その収入などから職員の給料や、サービスに必要な道具の代金を支払います。つまり、介護報酬は事業所の収入で、職員一人ひとりが受け取る給料そのものではありません。",
+          "relationship": "介護職員（かいごしょくいん）の給料をどう上げるかという課題をきっかけに、事業所に入るお金と職員が受け取るお金を区別して学びます。",
+          "keywords": [
+            "介護報酬",
+            "介護保険",
+            "事業所",
+            "収入",
+            "給料"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDK4TSVVDKUTFL00WM.html"
             }
           ]
         }
