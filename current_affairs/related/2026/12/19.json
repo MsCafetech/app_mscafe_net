@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -217,6 +217,30 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000556404.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-010",
+      "related": [
+        {
+          "id": "20261219-010-R01",
+          "relation_type": "question",
+          "title": "日本銀行はなぜ政策金利を動かすのか",
+          "description": "物価とは、品物やサービスの値段（ねだん）全体のことです。物価が大きく変わると、家庭や会社はお金を使う計画を立てにくくなります。そこで日本銀行は、物価を安定させるために政策金利を上げ下げします。政策金利が上がると、銀行からお金を借りるときに支払う利子が増えやすくなります。すると、家庭や会社がお金を借りて買い物や工場の建設などをする動きが弱まり、物価の上がり方がゆるやかになりやすくなります。",
+          "relationship": "日本銀行が政策金利の引き上げを決めたニュースをきっかけに、金利が物価にどう関わるかを学びます。",
+          "keywords": [
+            "日本銀行",
+            "政策金利",
+            "物価",
+            "利子"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1174671"
             }
           ]
         }
