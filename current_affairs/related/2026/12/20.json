@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -44,6 +44,25 @@
               "url": "https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-003",
+      "related": [
+        {
+          "id": "20261220-003-R01",
+          "relation_type": "answer",
+          "title": "汗（あせ）が蒸発すると体が冷えるしくみ",
+          "description": "汗に含まれる水が、皮ふの上で液体から水蒸気に変わることを蒸発といいます。水が蒸発するには熱が必要です。汗が蒸発するときに皮ふから熱をうばうので、体温の上がりすぎをおさえる助けになります。",
+          "relationship": "熱中症（ねっちゅうしょう）への注意をきっかけに、体が汗の蒸発で熱を外へ逃がすしくみを学びます。",
+          "keywords": [
+            "汗",
+            "蒸発",
+            "水蒸気",
+            "体温"
+          ],
+          "sources": []
         }
       ]
     }
