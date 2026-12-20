@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -175,6 +175,30 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDL2C2RVDLUTFL01FM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-009",
+      "related": [
+        {
+          "id": "20261220-009-R01",
+          "relation_type": "question",
+          "title": "割合は何を全体としているか",
+          "description": "割合は、比べる量を、もとにする量でわって求めます。たとえば、2人のうち1人が3回検索（けんさく）して毎回サイトを開かず、もう1人は1回検索してサイトを開いたとします。検索の回数で見ると、サイトを開かなかったのは4回のうち3回で、75％です。人数で見ると、一度もサイトを開かなかったのは2人のうち1人で、50％です。同じ人が何度も検索することがあるので、回数で見た割合と人数で見た割合は同じとは限りません。",
+          "relationship": "ニュースの71.3％は、調査で数えた検索の回数を全体とし、そのうち結果に出たサイトを開かなかった回数の割合です。検索した人のうち71.3％がサイトを開かなかったという意味ではありません。",
+          "keywords": [
+            "割合",
+            "もとにする量",
+            "検索回数",
+            "人数"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261220-ULGU53TQNZMIBDV4PIULMK7SDQ/"
             }
           ]
         }
