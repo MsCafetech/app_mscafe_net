@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -71,6 +71,31 @@
             "関節"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-004",
+      "related": [
+        {
+          "id": "20261219-004-R01",
+          "relation_type": "question",
+          "title": "エルニーニョ現象とは何か",
+          "description": "太平洋の赤道近くで、中央部から東部にかけて海の表面の水温が平年より高い状態が続くことを、エルニーニョ現象といいます。海の表面が暖かくなると、その上で雨雲が発達しやすくなります。そのため、太平洋の東側にあるエクアドルの海岸近くでは、雨が平年より多くなることがあります。",
+          "relationship": "元問題の大雨をきっかけに、太平洋の水温の変化がエクアドルの雨にどう関わるかを学びます。",
+          "keywords": [
+            "エルニーニョ現象",
+            "太平洋",
+            "赤道",
+            "海面水温",
+            "エクアドル"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668197"
+            }
+          ]
         }
       ]
     }
