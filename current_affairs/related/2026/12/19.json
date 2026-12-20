@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -193,6 +193,30 @@
             {
               "name": "nippon.com",
               "url": "https://www.nippon.com/ja/articles/-/59246"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-009",
+      "related": [
+        {
+          "id": "20261219-009-R01",
+          "relation_type": "question",
+          "title": "ランペドゥーサ島はどこの国の島？",
+          "description": "ランペドゥーサ島はイタリアの島です。地図で見ると、イタリア本土よりも、アフリカ北岸にあるチュニジアの海岸の方が島に近いことが分かります。いちばん近い大陸にある国と、島が属する国は、同じとは限りません。",
+          "relationship": "船の事故が起きたランペドゥーサ島を手がかりに、島からイタリア本土とアフリカ北岸までのきょりを地図で比べます。",
+          "keywords": [
+            "ランペドゥーサ島",
+            "イタリア",
+            "チュニジア",
+            "アフリカ北岸"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000556404.html"
             }
           ]
         }
