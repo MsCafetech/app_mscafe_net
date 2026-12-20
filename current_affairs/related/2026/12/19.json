@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -27,6 +27,30 @@
             {
               "name": "BBC News Japan",
               "url": "https://www.bbc.com/japanese/articles/cm9303yzn59lo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-002",
+      "related": [
+        {
+          "id": "20261219-002-R01",
+          "relation_type": "answer",
+          "title": "海底の動きで津波（つなみ）が生まれる仕組み",
+          "description": "海の下で地震（じしん）が起き、広い範囲（はんい）の海底が急に上がったり下がったりすると、その上の海水も動き、海面の高さが変わります。この変化が波となって周りに広がり、地震が起きた場所から遠くはなれた海岸にも届くことがあります。",
+          "relationship": "北海道の東の海で起きた地震を受け、政府は津波にも備えるよう呼びかけました。海底の近くで起きた変化が、遠くの海岸にまで伝わる仕組みを学びます。",
+          "keywords": [
+            "津波",
+            "地震",
+            "海底",
+            "海面"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1174665"
             }
           ]
         }
