@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -63,6 +63,31 @@
             "体温"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-004",
+      "related": [
+        {
+          "id": "20261220-004-R01",
+          "relation_type": "question",
+          "title": "アメリカの上院と下院：州の代表は何人？",
+          "description": "アメリカの連邦議会（れんぽうぎかい）は、上院と下院に分かれています。上院では、人口に関係なく、どの州も議員を2人ずつ選びます。下院では、州の人口に応じて議員の人数を決めます。ただし、人口が少ない州にも最低1人の議員がいます。",
+          "relationship": "アメリカの政権（せいけん）が議会に計画を知らせたと報じられたニュースから、その議会で州の代表の人数をどう決めるかに目を向けます。",
+          "keywords": [
+            "アメリカ",
+            "連邦議会",
+            "上院",
+            "下院",
+            "州の人口"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15405094.html"
+            }
+          ]
         }
       ]
     }
