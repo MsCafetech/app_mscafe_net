@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -113,6 +113,24 @@
               "url": "https://www.asahi.com/articles/ASVDK4TSVVDKUTFL00WM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-006",
+      "related": [
+        {
+          "id": "20261220-006-R01",
+          "relation_type": "answer",
+          "title": "水をじょう発させて食塩を取り出す",
+          "description": "浅い皿に少量の食塩水を入れ、水がじょう発するまで置いておくと、白い食塩のつぶが残ります。水は水じょう気になって空気中に出ていきますが、水にとけていた食塩は固体として皿に残ります。",
+          "relationship": "ろ紙を通りぬけた食塩水からも、水をじょう発させれば食塩を取り出せます。",
+          "keywords": [
+            "食塩水",
+            "じょう発",
+            "水じょう気"
+          ],
+          "sources": []
         }
       ]
     }
