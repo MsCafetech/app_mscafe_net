@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -94,6 +94,30 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3668197"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-005",
+      "related": [
+        {
+          "id": "20261219-005-R01",
+          "relation_type": "question",
+          "title": "国連安全保障理事会（こくれんあんぜんほしょうりじかい）の役割",
+          "description": "安全保障理事会は、国際社会の平和と安全を守ることに主な責任を持つ国連の機関です。話し合いの結果を、決議という形で示します。たとえば、戦っている当事者に戦いをやめるよう求めたり、国連に加盟する国々に、ある国への武器の売り渡しを禁じたりする決議があります。",
+          "relationship": "レバノンから国連の部隊を引き上げることを決めたのが、安全保障理事会です。",
+          "keywords": [
+            "国連",
+            "安全保障理事会",
+            "決議",
+            "国際平和"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDM0HZ1VDMUHBI012M.html"
             }
           ]
         }
