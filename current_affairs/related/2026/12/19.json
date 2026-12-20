@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -169,6 +169,30 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3668190"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-008",
+      "related": [
+        {
+          "id": "20261219-008-R01",
+          "relation_type": "question",
+          "title": "スマートフォンのアプリを動かす部品",
+          "description": "スマートフォンには、プロセッサという半導体（はんどうたい）チップが入っています。プロセッサは、アプリの命令にしたがって計算や情報の処理（しょり）をします。たとえば電卓アプリで「7＋5」と入力すると、プロセッサが計算し、その答えが画面に表示されます。",
+          "relationship": "半導体の輸出規制（ゆしゅつきせい）のニュースをきっかけに、身近なスマートフォンで使われる半導体チップの役割を学びます。",
+          "keywords": [
+            "スマートフォン",
+            "プロセッサ",
+            "半導体チップ",
+            "情報処理"
+          ],
+          "sources": [
+            {
+              "name": "nippon.com",
+              "url": "https://www.nippon.com/ja/articles/-/59246"
             }
           ]
         }
