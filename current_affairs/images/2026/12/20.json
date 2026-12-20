@@ -3,8 +3,8 @@
   "date": "2026-12-20",
   "language": "ja",
   "question_count": 10,
-  "related_count": 8,
-  "image_count": 18,
+  "related_count": 9,
+  "image_count": 19,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -287,7 +287,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261220-007-R01",
+          "images": [
+            {
+              "id": "20261220-007-R01-I01",
+              "type": "illustration",
+              "title": "調理の仕事と教室での学習",
+              "caption": "調理師が鍋で料理を作る場面と、学生が教室でノートに書く場面を並べたAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261220-007-R01-a605ab91e13068c49d89.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261220-007-R01-a605ab91e13068c49d89.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261220-008",
