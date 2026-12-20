@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -21,6 +21,29 @@
             "すみか"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-002",
+      "related": [
+        {
+          "id": "20261220-002-R01",
+          "relation_type": "question",
+          "title": "ナイル川は古代エジプトの交通路",
+          "description": "古代エジプトでは、ナイル川を行き来する船で、人や小麦、建物に使う石などを運びました。北へ向かうときは川の流れを利用でき、南へ向かうときは、北からふく風を帆（ほ）に受けて流れに逆らって進むことができました。",
+          "relationship": "「太陽の船」の復元をきっかけに、その船自体の使い道とは別に、古代エジプトの川の交通に目を向けます。",
+          "keywords": [
+            "ナイル川",
+            "古代エジプト",
+            "川の交通"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html"
+            }
+          ]
         }
       ]
     }
