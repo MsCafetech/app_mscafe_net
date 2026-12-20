@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-19",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -118,6 +118,32 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDM0HZ1VDMUHBI012M.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261219-006",
+      "related": [
+        {
+          "id": "20261219-006-R01",
+          "relation_type": "question",
+          "title": "国連事務総長を選ぶ二つの機関",
+          "description": "国際連合（国連）では、まず安全保障理事会（あんぜんほしょうりじかい）が事務総長の候補者を推薦（すいせん）します。推薦とは、ふさわしいと思う人をすすめることです。その推薦を受けて、総会が事務総長を正式に任命します。",
+          "relationship": "後任選びのニュースに出てくる安全保障理事会が、事務総長を決める手順のどこを受け持つのかが分かります。",
+          "keywords": [
+            "国連",
+            "事務総長",
+            "安全保障理事会",
+            "総会",
+            "推薦",
+            "任命"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15401653.html"
             }
           ]
         }
