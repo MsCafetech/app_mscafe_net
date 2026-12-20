@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-20",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261220-001",
@@ -152,6 +152,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15406680.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261220-008",
+      "related": [
+        {
+          "id": "20261220-008-R01",
+          "relation_type": "question",
+          "title": "医学の学会は何をする団体か",
+          "description": "医学の学会は、医師や研究者などが集まる団体です。会合などで研究の結果や、病気を見つけたり治したりするときに役立つ知識を伝え合います。学会は、医師などが医療（いりょう）を行うときの目安となる指針を示すこともあります。この指針は、国会が定める法律とは別のものです。",
+          "relationship": "提供者の名前を明かさないという原則を見直そうとしているのは、日本産科婦人科学会（にほんさんかふじんかがっかい）です。",
+          "keywords": [
+            "学会",
+            "指針",
+            "法律"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDL2C2RVDLUTFL01FM.html"
             }
           ]
         }
