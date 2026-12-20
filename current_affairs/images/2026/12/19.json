@@ -3,8 +3,8 @@
   "date": "2026-12-19",
   "language": "ja",
   "question_count": 10,
-  "related_count": 3,
-  "image_count": 13,
+  "related_count": 4,
+  "image_count": 14,
   "questions": [
     {
       "question_id": "20261219-001",
@@ -137,7 +137,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261219-004-R01",
+          "images": [
+            {
+              "id": "20261219-004-R01-I01",
+              "type": "diagram",
+              "title": "エルニーニョ現象と南米西岸の雨",
+              "caption": "イメージ図（実物とは異なります）：赤道付近の太平洋で海面水温が平年より高くなる海域と、南米西岸付近の雨雲を模式的に示したAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261219-004-R01-32610df0f8c845cf0fa4.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261219-004-R01-32610df0f8c845cf0fa4.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261219-005",
