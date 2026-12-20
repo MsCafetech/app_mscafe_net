@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "language": "ja",
+  "questions": [
+    {
+      "news_date": "2026-12-19",
+      "category": "politics",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "政府、防衛費を増やす5年間の計画を決定",
+      "news_summary": "日本政府は安全保障関連3文書を閣議決定し、今後5年間の防衛費をこれまでの計画の1.5倍とする方針を盛り込んだ。",
+      "question": "日本政府は、安全保障に関する文書を改め、今後5年間の防衛費をこれまでの計画の1.5倍にすることを決めました。実際に使う費用は、毎年度の国の予算に計上されます。\n\n内閣が提出した国の予算案を審議（しんぎ）し、議決するのはどの機関ですか。",
+      "choices": [
+        "国会",
+        "内閣",
+        "最高裁判所",
+        "会計検査院"
+      ],
+      "correct_index": 0,
+      "explanation": "国の予算案を作って提出するのは内閣ですが、その案を審議し、議決するのは国会です。政府が数年先までのお金の使い方を計画することと、国会が毎年度の予算を議決することは、別の手続きです。",
+      "keywords": [
+        "防衛費",
+        "安全保障関連3文書",
+        "閣議決定"
+      ],
+      "sources": [
+        {
+          "name": "BBC News Japan",
+          "url": "https://www.bbc.com/japanese/articles/cm9303yzn59lo"
+        }
+      ],
+      "id": "20261219-001"
+    }
+  ],
+  "question_count": 1
+}
