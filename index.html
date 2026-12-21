@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、TourCam（旅行カメラ）、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ（TourCam）、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MsCafe.tech">
 <meta property="og:title" content="MsCafe.tech｜アプリを紹介する喫茶店">
-<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、TourCam、HAKAi を紹介しています。">
+<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi を紹介しています。">
 <meta property="og:locale" content="ja_JP">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7306127770048632"
      crossorigin="anonymous"></script>
@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 644,061 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 644,213 バイト）。</pre>';
   }
 });
 </script>
@@ -71,7 +71,7 @@ const SITE = {
 const NEWS = [
   { date: '2026/12/21', tag: L('時事Q', 'JijiQ'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
       'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
-  { date: '2026/12/21', tag: 'TourCam', text: L('新しいアプリ「TourCam \u2013 旅行カメラ」のクローズドテストを始めました。約5秒の連続撮影から、通り過ぎる人や車を消した1枚に仕上げるカメラです。',
+  { date: '2026/12/21', tag: L('旅行カメラ', 'TourCam'), text: L('新しいアプリ「旅行カメラ」のクローズドテストを始めました。約5秒の連続撮影から、通り過ぎる人や車を消した1枚に仕上げるカメラです。',
       'Closed testing has started for our new app “TourCam”: a camera that shoots for about 5 seconds and turns the shots into one photo without the people and cars passing by.') },
   { date: '2026/12/17', tag: L('自然言語Terminal', 'NLTerminal'), text: L('Android 版のクローズドテストを始めました。', 'Closed testing of the Android version has started.') },
   { date: '2026/12/17', tag: 'HAKAi', text: L('新しいアプリ「HAKAi」の紹介を載せました。AI と調査サーバーが連携して脆弱性を調べる診断アプリです。リリースは延期しています。', 'We added “HAKAi”, a diagnostic app where AI and an investigation server work together to look for vulnerabilities. Its release is postponed.') },
@@ -1098,7 +1098,7 @@ const TC_ICON = 'data:image/webp;base64,' + [
   '+WNkSo+G+45RkyQzo8Hpoy1rM0Aoh/ZFmjk9EvCU1CfrygeNlCJmGNLeIGexoG6C8Q3f2vs+AqDnzyE8NwwK2aYatoX8MSYT+MZPBUr7PrkpWFGeFQomb+2juA482bQjfivrM0SHfR++0RUms3xXA8BNV5HERF3MphUK89gCFkwJAJ5xvRWzoxyI5KercATO5QD8AP9vvpmUmQ9zMSLvDPly09CNo0Q/c/fxxbLwC29RY0TjKaPmjOVWZL39JwUxZgtDH7uIaOFjh+JU4NaRPOZyk+dUfCO45qvWc8+miZEoEIcwMRJV+W1L4W7wgKoxG0FXV2gLx4FPgjCn5+h+1e7+zkx5sq/cU6f1csJuwTM2Gibo643P3FOc2hIBSbOewqYGNknU0+VzIpUBwMe6mlO+x4js5zS1OCa32wWGpjJEiS7jmY0vdZBEssRTgTzE4d7/TFY4RsbiAxSs5QVnnabOrhLNmNNXafXjHic61aLPTJqM8XLPzcUDdsyHWu9r9So1Bx4UXC9AGWfpi6p+yOZyw6x8LXZ980dREcFGITX8/RlVq1jI66enU5wqyaQIe7nt3JWjS175ZJ/SK1U4kBXr',
   'X1SXLBGbl5iE/kJoKMqyLZCxXA9Q/iPEVMYBHVP4it/96osmCNawAAAudHeowFThNZ7GZPPauUCfdlqUxdM2b79o/b9/w7dYgIRkpBVadrWcDcnHlBIqtVE9N0Bq3whlgSOymBi7mugmJzJp4Sz5lZCksys93nsI6zNCvDsmZehnGGHiHRwS79vfJYgDKKGNtVAqCjjBwd4+7t7K4StDKf+Z383ru46wKWtaMRwh4EA1YlulQMkQji/0hyJ8egx+t73rHp/CT/GiDXdUR6IvGhUeOm3f7PmzgT/Kvs5Qu3kQWL/ygNEPx50ygx73O3K+mmGluEZZCFgL4W28SBySobmGzQtIgWEM1LJgAA0F2CoAAAAAAAA=',
 ].join('');
-const tcIcon = (s = 48) => `<img src="${TC_ICON}" width="${s}" height="${s}" alt="${L('TourCam のアイコン', 'TourCam icon')}" style="display:block;border-radius:22%">`;
+const tcIcon = (s = 48) => `<img src="${TC_ICON}" width="${s}" height="${s}" alt="${L('旅行カメラのアイコン', 'TourCam icon')}" style="display:block;border-radius:22%">`;
 const rayIcon = (s = 48) => `<img src="${RAY_ICON}" width="${s}" height="${s}" alt="${L('RAY のアイコン', 'RAY icon')}" style="display:block;border-radius:22%">`;
 const tcFig = (x, y, c, k = 1, o = 1) => `<g fill="${c}" opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><circle cx="0" cy="-34" r="5.5"/><rect x="-5.5" y="-27" width="11" height="16" rx="4"/><rect x="-5" y="-12" width="4" height="12" rx="2"/><rect x="1" y="-12" width="4" height="12" rx="2"/></g>`;
 const ILL = {
@@ -1208,7 +1208,7 @@ ${Array.from({ length: 70 }, (_, k) => `<rect x="${16 + (k * 37) % 88}" y="${24 
 <path class="s-ink" d="M112 64h16m-6-6 6 6-6 6"/><text class="t" x="60" y="128" text-anchor="middle">${L('1枚', 'Single shot')}</text><text class="t" x="180" y="128" text-anchor="middle">${L('重ねて仕上げ', 'Stacked')}</text></svg>`,
   tcEraser: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('残った人を指でなぞって消す', 'Trace over a leftover person to erase it')}"><rect x="40" y="16" width="160" height="104" rx="10" fill="#ABC6DA"/><rect x="40" y="86" width="160" height="34" fill="#E3D6BF"/>${tcFig(150, 88, '#C0504D', 1, .35)}
 <path d="M132 50c10 30 26 34 36 50" stroke="#FF5A7A" stroke-opacity=".55" stroke-width="16" stroke-linecap="round" fill="none"/><text class="t" x="120" y="140" text-anchor="middle">${L('なぞって消す（元に戻す 5回）', 'Trace to erase (5 undos)')}</text></svg>`,
-  tcGallery: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('TourCam の写真だけの専用ギャラリー', 'A gallery of TourCam photos only')}">${[0, 1, 2, 3, 4, 5].map(k => `<rect x="${54 + (k % 3) * 46}" y="${16 + Math.floor(k / 3) * 46}" width="42" height="42" rx="4" fill="${['#ABC6DA', '#9FC3B5', '#C9B8D8', '#E3D6BF', '#6FA8C8', '#1C2433'][k]}"/>`).join('')}
+  tcGallery: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('旅行カメラの写真だけの専用ギャラリー', 'A gallery of TourCam photos only')}">${[0, 1, 2, 3, 4, 5].map(k => `<rect x="${54 + (k % 3) * 46}" y="${16 + Math.floor(k / 3) * 46}" width="42" height="42" rx="4" fill="${['#ABC6DA', '#9FC3B5', '#C9B8D8', '#E3D6BF', '#6FA8C8', '#1C2433'][k]}"/>`).join('')}
 <rect class="f-mask" x="70" y="114" width="100" height="24" rx="12"/><text class="t" x="120" y="130" text-anchor="middle" style="fill:#fff">${L('押して補正前', 'Hold: before')}</text></svg>`,
   tcStamp: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('写真の左下に日時、右下に住所を入れる', 'Date at bottom left and address at bottom right')}"><rect x="20" y="16" width="200" height="118" rx="10" fill="#ABC6DA"/><rect x="20" y="96" width="200" height="38" fill="#E3D6BF"/>
 <text x="28" y="124" style="font:700 9px sans-serif;fill:#FFB347;paint-order:stroke;stroke:#3A2C10;stroke-width:1.5px">2026/12/21 10:30</text><text x="212" y="124" text-anchor="end" style="font:700 9px sans-serif;fill:#FFB347;paint-order:stroke;stroke:#3A2C10;stroke-width:1.5px">${L('台東区浅草2丁目', 'Asakusa, Tokyo')}</text>
@@ -2120,11 +2120,11 @@ const APPS = [
         'The app is in closed testing, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
   },
   {
-    id: 'tourcam', name: 'TourCam', genre: L('アプリ', 'App'), gcls: 'app', icon: tcIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'),
+    id: 'tourcam', name: L('旅行カメラ', 'TourCam'), genre: L('アプリ', 'App'), gcls: 'app', icon: tcIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'),
     one: L('約5秒の連続撮影から、通り過ぎる人や車を消した1枚に仕上げる旅行カメラ。立ち止まった人や草木・水面は残し、残ったものは消しゴムで。',
         'A travel camera that shoots for about 5 seconds and turns the shots into one photo without the people and cars passing by. People standing still, plants and water stay; anything left over can be erased.'),
     headline: L('<span class="nb">人混みを</span><span class="nb"><span class="hl">消して</span>、撮る。</span>', '<span class="nb">Shoot the view,</span> <span class="nb"><span class="hl">not</span> the crowd.</span>'),
-    lead: L('旅先の一枚に、通りすがりの人が写り込んでしまう。TourCam（旅行カメラ）は、そんなときのためのカメラです。喫茶店の窓から、人通りが途切れる瞬間を待つように。'
+    lead: L('旅先の一枚に、通りすがりの人が写り込んでしまう。旅行カメラ（TourCam）は、そんなときのためのカメラです。喫茶店の窓から、人通りが途切れる瞬間を待つように。'
         + 'シャッターを押すと約5秒（設定で10秒）連続で撮影し、通り過ぎる人や車など動いたものを消した1枚に仕上げます。じっと立ってポーズをとる人や、揺れる草木・水面はそのまま残します。'
         + '残ってしまったものは、撮影後に「消しゴム」で指でなぞって消せます。写真の処理はすべて端末の中で行い、写真をサーバーへ送りません。ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
         'A passer-by walks into your travel photo. TourCam is a camera for exactly that moment, like waiting at a caf\u00E9 window for a gap in the crowd. '
@@ -2143,7 +2143,7 @@ const APPS = [
           'Many frames are stacked to reduce grain (noise) in dark places. Automatic adjustment of brightness, color and contrast is included (you can turn it off). Blurry frames are left out automatically.')],
       [ILL.tcEraser, L('残ったものは消しゴムで', 'Erase what is left over'), L('消えずに残った人や物は、撮影後に指でなぞると、まわりに合わせて埋めます（AI のモデルを端末の中で動かします）。元に戻す・やり直しは5回まで。消しゴムは、広告を1本見ると写真1枚に使えます。',
           'Trace over a person or object that was not removed, and it is filled in to match its surroundings (an AI model runs on your device). Undo and redo up to 5 times. Watching one ad unlocks the Eraser for one photo.')],
-      [ILL.tcGallery, L('確認表示と専用ギャラリー', 'Preview and a gallery of its own'), L('撮影後の確認表示は「表示なし・3秒・5秒・閉じるまで」から選べ、「押して補正前」で仕上がりと比べられます。TourCam の写真だけを新しい順に並べたギャラリーで、拡大・共有・削除・消しゴムができます。',
+      [ILL.tcGallery, L('確認表示と専用ギャラリー', 'Preview and a gallery of its own'), L('撮影後の確認表示は「表示なし・3秒・5秒・閉じるまで」から選べ、「押して補正前」で仕上がりと比べられます。旅行カメラの写真だけを新しい順に並べたギャラリーで、拡大・共有・削除・消しゴムができます。',
           'Choose how the result is shown after a shot (none, 3 seconds, 5 seconds or until closed), and hold “Before” to compare. A gallery of TourCam photos only, newest first, lets you zoom, share, delete and use the Eraser.')],
       [ILL.tcStamp, L('日時と住所を写真に', 'Date and address on the photo'), L('設定で、日時（左下）と住所（右下）を写真に文字で入れられます（標準はオフ）。位置情報は文字にするためだけに使い、写真の EXIF には書きません。',
           'In settings, you can print the date (bottom left) and address (bottom right) on the photo (off by default). Location is used only to make that text and is never written into the photo’s EXIF.')],
@@ -2155,7 +2155,7 @@ const APPS = [
       [L('シャッターを押す', 'Press the shutter'), L('約5秒、カメラを動かさずに待ちます。終わると、写真を選んで1枚に仕上げ、保存します。', 'Keep the camera still for about 5 seconds. The app then picks the frames, makes one photo and saves it.')],
       [L('仕上がりを見る', 'Check the result'), L('残ってしまったものがあれば「消しゴム」でなぞって消します。写真はギャラリーからいつでも見られます。', 'If anything is left over, trace it with the Eraser. You can see your photos in the gallery any time.')],
     ],
-    info: [[L('アプリ名', 'App name'), L('TourCam \u2013 旅行カメラ', 'TourCam')], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')],
+    info: [[L('アプリ名', 'App name'), L('旅行カメラ（TourCam）', '旅行カメラ (TourCam)')], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')],
         [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (in closed testing)')],
         [L('保存', 'Storage'), L('写真は端末の「Pictures/TourCam」に保存します。撮影・合成・消しゴムの処理は、すべて端末の中で行います。', 'Photos are saved in “Pictures/TourCam” on your device. Shooting, combining and erasing all happen on the device.')],
         [L('外部との通信', 'External connections'), L('広告の表示と広告の同意の確認（Google AdMob）、住所を入れる設定のときの住所の調べ（端末の住所変換、使えない端末では OpenStreetMap）だけ。写真は送りません。',
@@ -2733,12 +2733,12 @@ const dateLine = `<p class="dm">制定：${LEGAL_DATE}　最終更新：${LEGAL_
 const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last updated: ${enDate(LEGAL_UPDATED)}</p>`;
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
-const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、TourCam';
+const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、旅行カメラ';
 const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
-const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and TourCam';
+const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and 旅行カメラ (TourCam)';
 const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
-const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、TourCam、HAKAi';
-const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), TourCam and HAKAi';
+const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi';
+const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), 旅行カメラ (TourCam) and HAKAi';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
 const L_GOOGLE_ADS = 'https://policies.google.com/technologies/ads';
 const L_GOOGLE_PRIV = 'https://policies.google.com/privacy';
@@ -2978,7 +2978,7 @@ const LG = [
     ['AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
       'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.'],
   ] },
-{ n: ['TourCam', 'TourCam'],
+{ n: ['旅行カメラ', 'TourCam (旅行カメラ)'],
   privacy: [
     ['撮影した写真と連続撮影の途中の画像は、端末の中だけで処理し、店長を含む外部へ送信しません。途中の画像はアプリ内の一時的な領域に置き、合成が終わると削除します。仕上がった写真（設定で選んだときは元の写真も）は、端末の「Pictures/TourCam」に保存します。端末にあるほかの写真へのアクセスは求めません。カメラの許可は、撮影のためだけに使います。',
       'TourCam processes the photos you take and the intermediate burst images on your device only and does not send them outside the device, including to the Manager. Intermediate images are kept in a temporary area inside the app and deleted when combining is finished. Finished photos (and the originals, if you choose to keep them) are saved in “Pictures/TourCam” on your device. The app does not ask for access to other photos on your device. Camera permission is used only for shooting.'],
