@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "count": 701,
+  "count": 703,
   "articles": [
     {
       "id": "002fbb6a5a00b2e519e9b72832739b82ca244773738c2f41e7ceccc7b3f922e1",
@@ -762,8 +762,8 @@
       "source_name": "テレ東BIZ",
       "role": "discovery",
       "category": "news",
-      "title": "北海道・三陸沖後発地震注意情報の発表",
-      "discovery_title": "北海道・三陸沖後発地震注意情報の発表",
+      "title": "北海道・三陸沖後発地震注意情報を発表　18日に別海町で震度5強の地震",
+      "discovery_title": "北海道・三陸沖後発地震注意情報を発表　18日に別海町で震度5強の地震",
       "published_at": "2026-12-19T00:45:00+09:00",
       "publication_day": "2026-12-19",
       "updated_at": null,
@@ -779,7 +779,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-20T00:01:35+09:00",
+      "collected_at": "2026-12-21T18:01:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-20T00:01:35+09:00"
     },
@@ -5207,7 +5207,7 @@
       "role": "discovery",
       "category": "news",
       "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
-      "discovery_title": "3 えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
+      "discovery_title": "8 えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
       "published_at": "2026-12-19T15:58:06+09:00",
       "publication_day": "2026-12-19",
       "updated_at": "2026-12-19T15:58:06+09:00",
@@ -5223,7 +5223,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:47+09:00",
+      "collected_at": "2026-12-21T18:01:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-20T00:01:58+09:00"
     },
@@ -5933,7 +5933,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高市政権に抗議の声　国会前デモに駆けつけた訳は - 毎日新聞",
-      "discovery_title": "3 高市政権に抗議の声　国会前デモに駆けつけた訳は 12/19 20:23",
+      "discovery_title": "4 高市政権に抗議の声　国会前デモに駆けつけた訳は 12/19 20:23",
       "published_at": "2026-12-19T20:23:04+09:00",
       "publication_day": "2026-12-19",
       "updated_at": "2026-12-19T20:35:01+09:00",
@@ -5949,7 +5949,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:53+09:00",
+      "collected_at": "2026-12-21T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-20T00:01:42+09:00"
     },
@@ -13796,6 +13796,36 @@
       "first_collected_at": "2026-12-20T00:01:26+09:00"
     },
     {
+      "id": "b27cfa16636619de768866f219e708b8d3edf6fe82b7582732eabecb2f5975be",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "CO2除去は「バイオ炭が一番近道」…どんな仕組み？　炭を使った脱炭素、現場を訪問：東京新聞デジタル",
+      "discovery_title": "CO2除去は「バイオ炭が一番近道」…どんな仕組み？　炭を使った脱炭素、現場を訪問",
+      "published_at": "2026-12-19T07:50:10+09:00",
+      "publication_day": "2026-12-19",
+      "updated_at": "2026-12-21T12:47:15+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/535925",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/535925",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T18:01:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T18:01:28+09:00"
+    },
+    {
       "id": "b368b550c69b25e1c976c278d1eb3f2e76920941ce0bcfdf084653f3ee5ab32a",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -14891,6 +14921,35 @@
       "first_collected_at": "2026-12-20T00:02:26+09:00"
     },
     {
+      "id": "bffcae0d039347a3ea609049db580b5e3132a65b323d0569a91919bf4023636f",
+      "source_id": "scienceportal",
+      "publisher_id": "scienceportal",
+      "source_name": "Science Portal",
+      "role": "discovery",
+      "category": "science",
+      "title": "WWFの仕事にふれる。私たちの未来と再生可能エネルギーを考えよう。 | Science Portal - 科学技術の最新情報サイト「サイエンスポータル」",
+      "discovery_title": "2026.12.19 （土） 2027.01.09 （土） イベント WWFの仕事にふれる。私たちの未来と再生可能エネルギーを考えよう。 主催者 WWFジャパン（世界自然保護基金ジャパン） 開催地 東京都",
+      "published_at": "2026-12-19",
+      "publication_day": "2026-12-19",
+      "updated_at": null,
+      "url": "https://scienceportal.jst.go.jp/events/19941/",
+      "discovered_url": "https://scienceportal.jst.go.jp/events/19941/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "heading_nearby_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T18:02:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T18:02:09+09:00"
+    },
+    {
       "id": "c029262ef190b4eb795b0a048f029fb21bcb956da68778fc519ee19ab987cc06",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -15354,7 +15413,7 @@
       "role": "discovery",
       "category": "news",
       "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-      "discovery_title": "4 1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+      "discovery_title": "9 1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
       "published_at": "2026-12-19T18:56:09+09:00",
       "publication_day": "2026-12-19",
       "updated_at": "2026-12-19T18:56:09+09:00",
@@ -15370,7 +15429,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:49+09:00",
+      "collected_at": "2026-12-21T18:01:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-20T00:01:49+09:00"
     },
@@ -19145,10 +19204,10 @@
       "role": "discovery",
       "category": "news",
       "title": "川崎の町中華、対抗心のギョーザ味噌だれ　活力がつくタンタンメンも",
-      "discovery_title": "川崎の町中華、対抗心のギョーザ味噌だれ　活力がつくタンタンメンも 19日",
+      "discovery_title": "川崎の町中華、対抗心のギョーザ味噌だれ　活力がつくタンタンメンも 12:12",
       "published_at": "2026-12-19T11:00:00+09:00",
       "publication_day": "2026-12-19",
-      "updated_at": null,
+      "updated_at": "2026-12-21T12:12:18+09:00",
       "url": "https://www.nikkei.com/article/DGXZQOCC096MW0Z01C26A2000000/",
       "discovered_url": "https://www.nikkei.com/article/DGXZQOCC096MW0Z01C26A2000000/",
       "summary": null,
@@ -19162,7 +19221,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-20T12:01:41+09:00",
+      "collected_at": "2026-12-21T18:02:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-20T00:02:18+09:00"
     },
@@ -19539,10 +19598,10 @@
       "role": "discovery",
       "category": "news",
       "title": "自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐屯地】",
-      "discovery_title": "1 自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐…",
+      "discovery_title": "2 自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐…",
       "published_at": "2026-12-19T10:00:00+09:00",
       "publication_day": "2026-12-19",
-      "updated_at": "2026-12-19T15:26:00+09:00",
+      "updated_at": "2026-12-21T16:09:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3169183",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3169183?display=1",
       "summary": null,
@@ -19555,7 +19614,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:38+09:00",
+      "collected_at": "2026-12-21T18:01:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-20T00:01:43+09:00"
     },

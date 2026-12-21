@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-20",
-  "count": 620,
+  "count": 621,
   "articles": [
     {
       "id": "002596c484db1d01de3a16e723507b85df48ddb443a94103829368a6f01324d4",
@@ -2597,7 +2597,7 @@
       "role": "discovery",
       "category": "news",
       "title": "4日前にアクシデント　仙台育英・長森「気持ちの部分も…」 - 毎日新聞",
-      "discovery_title": "6 4日前にアクシデント　仙台育英・長森「気持ちの部分も…」 12/20 17:38",
+      "discovery_title": "4日前にアクシデント　仙台育英・長森「気持ちの部分も…」 12/20 17:38",
       "published_at": "2026-12-20T17:38:34+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:01:22+09:00",
@@ -2613,7 +2613,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:59+09:00",
+      "collected_at": "2026-12-21T18:02:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:46+09:00"
     },
@@ -4851,9 +4851,9 @@
       "discovery_title": "世界自然遺産・知床で「夢」を育てた　元斜里町長の午来昌さん死去",
       "published_at": "2026-12-20T18:00:00+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T18:46:52+09:00",
+      "updated_at": "2026-12-20T18:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDN0VYVVDNIIPE00JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN0VYVVDNIIPE00JM.html?iref=comtop_Obituaries_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN0VYVVDNIIPE00JM.html?iref=comtop_Obituaries_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4865,7 +4865,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:03:11+09:00",
+      "collected_at": "2026-12-21T18:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:14+09:00"
     },
@@ -6138,6 +6138,34 @@
       "first_collected_at": "2026-12-21T00:04:35+09:00"
     },
     {
+      "id": "4fe9f5f51413545b71352d2e0a43730e91e972ef08d746b27f48f9bd4c0caed6",
+      "source_id": "tbs",
+      "publisher_id": "tbs",
+      "source_name": "TBS NEWS DIG",
+      "role": "discovery",
+      "category": "news",
+      "title": "10億円赤字の市立札幌病院が「断らない救急」で年4億円増収見込み 2次救急受け入れ率62.9％に上昇 副院長自ら営業し地域医療を守る",
+      "discovery_title": "3 10億円赤字の市立札幌病院が「断らない救急」で年4億円増収見込み 2次救急受け入れ率…",
+      "published_at": "2026-12-20T08:00:00+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-20T21:16:00+09:00",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3159813",
+      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3159813?display=1",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T18:01:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T18:01:33+09:00"
+    },
+    {
       "id": "508012ce92549abbfd8493ac58cd41cd946f05da6f29d14dcc40b22f003690cd",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -6844,12 +6872,12 @@
       "role": "discovery",
       "category": "news",
       "title": "年収56万〜480万円に現金給付、反対46%・賛成44%　日経世論調査",
-      "discovery_title": "現金給付、反対46%・賛成44%",
+      "discovery_title": "年収56万〜480万円に現金給付、反対46%・賛成44%　日経世論調査",
       "published_at": "2026-12-20T19:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": null,
       "url": "https://www.nikkei.com/article/DGXZQOUA1817T0Y6A211C2000000/",
-      "discovered_url": "https://www.nikkei.com/article/DGXZQOUA1817T0Y6A211C2000000",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUA1817T0Y6A211C2000000/",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6861,7 +6889,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:03+09:00",
+      "collected_at": "2026-12-21T18:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:03+09:00"
     },
@@ -9061,7 +9089,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証（1/2 ページ）",
-      "discovery_title": "走るガジェット「Tesla」に乗ってます 「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証 2026年12月20日 13時00分",
+      "discovery_title": "7 「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証",
       "published_at": "2026-12-20T13:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T13:00:00+09:00",
@@ -9077,7 +9105,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:42+09:00",
+      "collected_at": "2026-12-21T18:01:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:37+09:00"
     },
@@ -9596,12 +9624,12 @@
       "role": "discovery",
       "category": "news",
       "title": "立民が中道の政党交付金を引き継ぐなら…枝野幸男氏「属するつもりはない」　古巣を牽制",
-      "discovery_title": "立民が中道の政党交付金を引き継ぐなら…枝野幸男氏「属するつもりはない」　古巣を牽制",
+      "discovery_title": "枝野幸男氏が古巣を牽制「属するつもりはない」",
       "published_at": "2026-12-20T21:07:57+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T22:22:43+09:00",
       "url": "https://www.sankei.com/article/20261220-342TEELLSJCEBDW2EBUBEDYMIY/?outputType=asynd",
-      "discovered_url": "https://www.sankei.com/article/20261220-342TEELLSJCEBDW2EBUBEDYMIY/",
+      "discovered_url": "https://www.sankei.com/article/20261220-342TEELLSJCEBDW2EBUBEDYMIY/?outputType=asynd",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -9612,7 +9640,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:58+09:00",
+      "collected_at": "2026-12-21T18:01:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:16+09:00"
     },
@@ -9848,7 +9876,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「知らない男に追われている」110番通報で職務質問…富山市内の商業施設駐車場で旅券不携帯の疑い、自称・中国籍の男（44）を現行犯逮捕",
-      "discovery_title": "3 「知らない男に追われている」110番通報で職務質問…富山市内の商業施設駐車場で旅…",
+      "discovery_title": "5 「知らない男に追われている」110番通報で職務質問…富山市内の商業施設駐車場で旅…",
       "published_at": "2026-12-20T18:45:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:46:00+09:00",
@@ -9864,7 +9892,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:42+09:00",
+      "collected_at": "2026-12-21T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:46+09:00"
     },
@@ -10505,9 +10533,9 @@
       "discovery_title": "17歳で将棋と別れた伝説の三段　34年後の小児科医が追う盤上の夢",
       "published_at": "2026-12-20T09:00:00+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-19T17:09:02+09:00",
+      "updated_at": "2026-12-20T09:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDL2TZHVDLUCVL00YM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDL2TZHVDLUCVL00YM.html?iref=comtop_Topic_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDL2TZHVDLUCVL00YM.html?iref=comtop_IgoShougi_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -10519,7 +10547,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:47+09:00",
+      "collected_at": "2026-12-21T18:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:10+09:00"
     },
@@ -10645,9 +10673,9 @@
       "source_name": "NHK NEWS WEB",
       "role": "discovery",
       "category": "news",
-      "title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
-      "discovery_title": "【随時更新】ロシア ウクライナに軍事侵攻（12月20日の動き）",
-      "published_at": "2026-12-20T22:30:12+09:00",
+      "title": "【詳細】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+      "discovery_title": "【詳細】ロシア ウクライナに軍事侵攻（12月20日の動き）",
+      "published_at": "2026-12-20T22:30:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": null,
       "url": "https://news.web.nhk/newsweb/na/nd-20261111de74048",
@@ -10660,7 +10688,7 @@
       "date_method": "feed_date",
       "quality_flags": [],
       "article_status": "metadata_only",
-      "collected_at": "2026-12-21T00:01:28+09:00",
+      "collected_at": "2026-12-21T18:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:28+09:00"
     },
@@ -11687,7 +11715,7 @@
       "role": "discovery",
       "category": "news",
       "title": "食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査（読売新聞オンライン）",
-      "discovery_title": "2 食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査 読売新聞オンライン 12/20(日) 22:01",
+      "discovery_title": "5 食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査 読売新聞オンライン 12/20(日) 22:01",
       "published_at": "2026-12-20T22:01:15+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-21T00:18:57+09:00",
@@ -11703,7 +11731,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:02:29+09:00",
+      "collected_at": "2026-12-21T18:02:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T06:01:54+09:00"
     },
@@ -12277,7 +12305,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ゼレンスキー大統領　日本政府の約5600億円の追加支援決定に謝意",
-      "discovery_title": "2 ゼレンスキー大統領　日本政府の約5600億円の追加支援決定に謝意 12月20日 21:18",
+      "discovery_title": "1 ゼレンスキー大統領　日本政府の約5600億円の追加支援決定に謝意 12月20日 21:18",
       "published_at": "2026-12-20T21:18:01+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T21:22:01+09:00",
@@ -12293,7 +12321,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:46+09:00",
+      "collected_at": "2026-12-21T18:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:25+09:00"
     },
@@ -13712,9 +13740,9 @@
       "discovery_title": "無精子症の夫婦が選んだ精子提供　娘に語り続ける「家族誕生の物語」",
       "published_at": "2026-12-20T07:00:00+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T18:39:47+09:00",
+      "updated_at": "2026-12-20T07:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDK3QXMVDKUTFL023M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK3QXMVDKUTFL023M.html?iref=comtop_Apital_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK3QXMVDKUTFL023M.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -13726,7 +13754,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:03:00+09:00",
+      "collected_at": "2026-12-21T18:02:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:58+09:00"
     },
@@ -13766,7 +13794,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【男の“素顔”を証言】3年前“同じ合宿”に参加「インストラクターという感じではなく」/ “合宿”で写真ばかり撮...",
-      "discovery_title": "3 【男の“素顔”を証言】3年前“同じ合宿”に参加「インストラクターという感じではなく」/ “合宿”で写真ばかり撮って...次第に違和感 “私的な訓練”隊員死亡事件『追跡取材 news LOG』 12月20日 18:33",
+      "discovery_title": "2 【男の“素顔”を証言】3年前“同じ合宿”に参加「インストラクターという感じではなく」/ “合宿”で写真ばかり撮って...次第に違和感 “私的な訓練”隊員死亡事件『追跡取材 news LOG』 12月20日 18:33",
       "published_at": "2026-12-20T18:33:01+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:33:01+09:00",
@@ -13782,7 +13810,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:49+09:00",
+      "collected_at": "2026-12-21T18:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:23+09:00"
     },
@@ -13906,7 +13934,7 @@
       "role": "discovery",
       "category": "news",
       "title": "21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークしていた警察は駐車場で待機「間違いないです」北海道函館市",
-      "discovery_title": "5 21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークし…",
+      "discovery_title": "1 21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークし…",
       "published_at": "2026-12-20T10:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T10:43:00+09:00",
@@ -13922,7 +13950,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:42+09:00",
+      "collected_at": "2026-12-21T18:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:40+09:00"
     },
@@ -15683,7 +15711,7 @@
       "role": "discovery",
       "category": "news",
       "title": "競り負けた佐久長聖アンカー「甘いものじゃなかった」　高校駅伝 - 毎日新聞",
-      "discovery_title": "2 競り負けた佐久長聖アンカー「甘いものじゃなかった」　高校駅伝 12/20 18:29",
+      "discovery_title": "6 競り負けた佐久長聖アンカー「甘いものじゃなかった」　高校駅伝 12/20 18:29",
       "published_at": "2026-12-20T18:29:11+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:34:47+09:00",
@@ -15699,7 +15727,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:48+09:00",
+      "collected_at": "2026-12-21T18:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:41+09:00"
     },
@@ -15742,9 +15770,9 @@
       "discovery_title": "人間国宝・吉田美統さん死去　九谷焼の陶芸家",
       "published_at": "2026-12-20T18:30:00+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T18:30:52+09:00",
+      "updated_at": "2026-12-20T18:30:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDN2RC1VDNUCVL00RM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN2RC1VDNUCVL00RM.html?iref=comtop_Obituaries_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN2RC1VDNUCVL00RM.html?iref=comtop_Obituaries_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15756,7 +15784,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:03:09+09:00",
+      "collected_at": "2026-12-21T18:03:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:12+09:00"
     },

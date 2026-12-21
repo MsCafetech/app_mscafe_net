@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 757,
+  "count": 760,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -10185,6 +10185,36 @@
       "first_collected_at": "2026-11-27T15:39:01+09:00"
     },
     {
+      "id": "685146f3805b8fb03b9b4d2170e9b316a31ad5d11ac058ba0be9bd3a4fb9c648",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "<4D6963726F736F667420576F7264202D208E528CFB8CA79668957B8E7382CC83678393836C838B89CE8DD082C982E682E994ED8A518B7982D1208FC196688B408AD6939982CC91CE899E8FF38BB5816991E6825295F1816A>",
+      "discovery_title": "山口県防府市のトンネル火災による被害及び消防機関等の対応状況（第３報）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/disaster/info/items/20261221tonneru3.pdf",
+      "discovered_url": "https://www.fdma.go.jp/disaster/info/items/20261221tonneru3.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T18:01:54+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T18:01:54+09:00"
+    },
+    {
       "id": "686856e4037120270dbbe2e14dbd79d53fea65875dc5c8b40ffa3bac4aa755a8",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -13470,6 +13500,37 @@
       "first_collected_at": "2026-11-27T15:39:57+09:00"
     },
     {
+      "id": "909316bb7a7dd6c18658d40ced8bc6cc5873e9f12e5d7f3deebe2b3e10b6f001",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "食品中の放射性物質の調査結果(令和8年2～3月調査分)",
+      "discovery_title": "食品中の放射性物質の調査結果(令和8年2～3月調査分)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048499/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048499/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T18:01:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T18:01:50+09:00"
+    },
+    {
       "id": "90a65ed6c2ec1542788d2ca911dc5b10db056887699bb950ca234f0fe1daf379",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -15050,6 +15111,35 @@
       "collected_at": "2026-11-29T12:29:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:49+09:00"
+    },
+    {
+      "id": "a44daf292cb4795e2db16bd0168ff057686aac4ed52b0b9b66e766193fae090a",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "建造中のイージス搭載艦、来年1月にも進水式　2艦で総額2兆円試算 動画：朝日新聞",
+      "discovery_title": "建造中のイージス搭載艦、来年1月にも進水式　2艦で総額2兆円試算",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDN3VLLVDNTIPE016M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDN3VLLVDNTIPE016M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T18:04:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T18:04:39+09:00"
     },
     {
       "id": "a455cc74ce04cdc567212ee90fbc1d45a6af61791b14f8d65edf22005f815850",
@@ -21444,7 +21534,7 @@
       "role": "discovery",
       "category": "news",
       "title": "日本のフィジカルAI　世界と戦える条件は何か - 日本経済新聞",
-      "discovery_title": "日本のフィジカルAI　世界と戦える条件は何か　あす配信",
+      "discovery_title": "日本のフィジカルAI　世界と戦える条件は何か",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -21463,7 +21553,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-20T18:01:42+09:00",
+      "collected_at": "2026-12-21T18:02:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-19T12:01:45+09:00"
     },
