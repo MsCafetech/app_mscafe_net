@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -48,6 +48,29 @@
             {
               "name": "AP通信（Yahoo!ニュース配信）",
               "url": "https://news.yahoo.co.jp/articles/5f35b8ea23f2177a3711e9d0891ba19897fc5521"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-003",
+      "related": [
+        {
+          "id": "20261221-003-R01",
+          "relation_type": "question",
+          "title": "古代エジプトではなぜミイラを作ったのか",
+          "description": "古代エジプトの人々は、人は死んだ後も別の世界で生き続けると信じていました。そのためには、生きていたときの体を残すことが大切だと考え、亡くなった人の体をかわかすなどして、くさらないようにしました。こうして残された体をミイラといいます。",
+          "relationship": "古代エジプトの棺（ひつぎ）の発見をきっかけに、死後の世界への考え方とミイラ作りのつながりを学びます。",
+          "keywords": [
+            "古代エジプト",
+            "ミイラ",
+            "死後の世界"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000556866.html"
             }
           ]
         }
