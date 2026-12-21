@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 644,213 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 646,967 バイト）。</pre>';
   }
 });
 </script>
@@ -2092,7 +2092,7 @@ const APPS = [
         + 'サーバーを変えるコマンドは入力欄に入れるところまでで、送信するかはご自身で決めます。AI に送る中身は、送る前に必ず見せます。ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
         'Just write “Free disk space?” the way you would order at a caf\u00E9. The AI (Google Gemini) makes one command that suits your server’s OS, and if the command only reads, it runs it and shows the result. '
         + 'Commands that change the server stop at the input field, and you decide whether to send them. Anything sent to the AI is always shown to you first. The Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 10 以上（Android 版）　　料金　無料（広告なし）', 'OS: Android 10 or later (Android version)　　Price: Free (no ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+    os: L('対応OS　Android 10 以上（Android 版）　　料金　無料（広告あり）', 'OS: Android 10 or later (Android version)　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
     demo: nltDemo, init: initNlt,
     features: [
       [ILL.nltAsk, L('言葉で頼むとコマンドに', 'Ask in words, get a command'), L('「ディスクの空きは？」のように書くと、AI がそのサーバーの OS に合ったコマンドを1つ作ります。パイプでつなぐ検索や集計も1行にまとめます。先頭に $ を付ければ、いつものようにコマンドを直接打てます。', 'Write something like “Free disk space?” and the AI makes one command that suits the server’s OS, folding searches and counts into a single piped line. Start with $ to type a command directly, as usual.')],
@@ -2112,9 +2112,9 @@ const APPS = [
       [L('言葉で頼む', 'Ask in words'), L('ターミナルに、したいことを書きます。読み取りのコマンドはそのまま実行され、変更のコマンドは入力欄に入るので、確かめてから送信します。', 'Write what you want to do. Read-only commands run right away; a change goes into the input field so you can check it before sending.')],
     ],
     info: [[L('アプリ名', 'App name'), L('自然言語Terminal（NLTerminal）', '自然言語Terminal (NLTerminal)')], [L('対応OS', 'OS'), L('Android 10 以上（Android 版）', 'Android 10 or later (Android version)')], [L('料金', 'Price'),
-        L('無料（広告なし）。Gemini API の料金は、ご自身の API キーの契約によります。', 'Free (no ads). Gemini API charges depend on your own API key’s plan.')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (closed testing)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
+        L('無料（広告あり。サーバー一覧とターミナルの画面の上に、小さなネイティブ広告を1枠ずつ表示します）。Gemini API の料金は、ご自身の API キーの契約によります。', 'Free (with ads: one small native ad at the top of the server list and of the terminal screen). Gemini API charges depend on your own API key’s plan.')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (closed testing)')], [L('言語', 'Languages'), L('日本語', 'Japanese')],
       [L('AI', 'AI'), L('Google の Gemini API（ご自身の API キー）。AI なしの SSH ターミナルとしても使えます。', 'Google Gemini API (your own API key). Also works as a plain SSH terminal without AI.')],
-      [L('外部との通信', 'External connections'), L('登録したサーバーへの SSH、AI を使うときの Gemini API（Google）、AI の出力を「報告」するときの店長の受付窓口だけ。', 'Only SSH to your servers, the Gemini API (Google) when you use AI, and the Manager’s inbox when you report an AI output.')],
+      [L('外部との通信', 'External connections'), L('登録したサーバーへの SSH、AI を使うときの Gemini API（Google）、AI の出力を「報告」するときの店長の受付窓口、広告の表示と広告の同意の確認（Google AdMob）、不具合の調査・利用状況の分析（Firebase）だけ。サーバーの情報・コマンド・出力・AI とのやり取りは、広告にも Firebase にも渡しません。', 'Only SSH to your servers, the Gemini API (Google) when you use AI, the Manager’s inbox when you report an AI output, showing ads and checking ad consent (Google AdMob), and bug reports and usage analytics (Firebase). Server information, commands, output and your conversations with the AI are never passed to ads or Firebase.')],
       [L('保存', 'Storage'), L('接続先・API キー・送信ログ・実行の記録は、端末の中に暗号化して保存します。バックアップや機種変更の引き継ぎには含めません。', 'Servers, API keys, the send log and the run record are encrypted and saved on the device, and are not included in backups or device transfers.')]],
     note: L('クローズドテスト中のため、機能は変わることがあります。AI が作るコマンドは間違っていることがあります。実行する前に内容を確かめ、本番のサーバーでは特に注意してください。全画面・対話型のコマンド（vim・top・less など）には、まだ対応していません。Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。デモのサーバーと結果は架空です。',
         'The app is in closed testing, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
@@ -2733,10 +2733,10 @@ const dateLine = `<p class="dm">制定：${LEGAL_DATE}　最終更新：${LEGAL_
 const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last updated: ${enDate(LEGAL_UPDATED)}</p>`;
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
-const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、旅行カメラ';
-const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
-const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and 旅行カメラ (TourCam)';
-const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
+const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、自然言語Terminal、旅行カメラ';
+const NOAD_APPS = 'マルチ翻訳PDFビューワー、HAKAi';
+const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), 自然言語Terminal (NLTerminal) and 旅行カメラ (TourCam)';
+const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer) and HAKAi';
 const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi';
 const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), 旅行カメラ (TourCam) and HAKAi';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
@@ -2966,10 +2966,15 @@ const LG = [
       + 'IP アドレス・ホスト名・ユーザー名・メールアドレス・秘密情報は伏せてから、送る内容を表示します。受付窓口は、送りすぎを防ぐため、送信元の IP アドレスを送信回数の確認に利用します。受け付けた内容は、AI の出力の確認と改善のために店長が管理します。自動で送り直すことはありません。',
       'NLTerminal’s “Report (inappropriate output)” sends your request, the AI output, the reason you chose, your comment, the app version and the AI model name to the Manager’s inbox (using a service of Cloudflare, Inc.) only when you choose a reason and press Send. '
       + 'IP addresses, host names, user names, email addresses and secrets are masked first, and you see the content before it is sent. The inbox uses the sender’s IP address to limit how often reports can be sent. Reports are managed by the Manager to check and improve AI output. Reports are never re-sent automatically.'],
+    ['広告：サーバー一覧とターミナルの画面の上に、Google AdMob のネイティブ広告を表示します。広告の同意が必要な地域では、Google の User Messaging Platform で同意を確認します。広告には、サーバーの情報・コマンド・出力・AI とのやり取りを渡さず、ターゲティング用のキーワードも付けません。広告が表示されなくても、アプリの機能はすべて使えます。',
+      'Ads: NLTerminal shows Google AdMob native ads at the top of the server list and of the terminal screen. In regions where ad consent is required, consent is checked with Google’s User Messaging Platform. Server information, commands, output and conversations with the AI are never passed to ads, and no targeting keywords are added. All features work even when no ad is shown.'],
+    ['不具合の調査とアプリの改善のため、Firebase（Crashlytics / Analytics）を利用します。送るのは、クラッシュ情報と、自動で集められる利用状況（画面の利用・端末の種類など）だけで、独自のイベントは送りません。クラッシュ情報からは、ホスト名やコマンドが入りうる例外のメッセージを取り除き、エラーの種類と発生場所だけを送ります。サーバーの情報・コマンド・出力・AI とのやり取りは送りません。',
+      'NLTerminal uses Firebase (Crashlytics / Analytics) to investigate bugs and improve the app. Only crash information and automatically collected usage (screens used, device type, etc.) are sent; no custom events are sent. Exception messages, which could contain host names or commands, are removed from crash information, so only the type and location of the error are sent. Server information, commands, output and conversations with the AI are never sent.'],
   ],
   copyright: [
     [`SSH の接続に ${A(L_SSHJ, 'sshj')}（Apache License 2.0）を、暗号の処理に ${A(L_BC, 'Bouncy Castle')}（MIT ライセンスと同様の Bouncy Castle License）を利用しています。Gemini は Google LLC の商標です。`,
       `NLTerminal uses ${A(L_SSHJ, 'sshj')} (Apache License 2.0) for SSH connections and ${A(L_BC, 'Bouncy Castle')} (the Bouncy Castle License, an MIT-style license) for cryptography. Gemini is a trademark of Google LLC.`],
+    ['文字には、IBM Plex Sans JP と JetBrains Mono（SIL Open Font License 1.1）を利用しています。', 'NLTerminal uses the IBM Plex Sans JP and JetBrains Mono fonts (SIL Open Font License 1.1).'],
   ],
   terms: [
     [`利用者が管理する、または管理者から使う許可を得ているサーバーに接続するためのアプリで、使うにはサーバーと通信が必要です。AI 機能には、ご自身で取得した Google の Gemini API キーが必要で、${A(L_GEMINI_TERMS, 'Gemini API の利用規約')}（利用は18歳以上）も適用されます。Gemini API の料金は、利用者と Google との契約によります。`,
@@ -3111,7 +3116,7 @@ const LEGAL = [
     'If you email us, we receive your email address and the content of your message.',
   ]) +
   H('3. Advertising (Google AdMob)') +
-  P(`Among the Manager’s apps, ${AD_APPS_EN} show ads served by Google AdMob, an advertising service of Google LLC. ${NOAD_APPS_EN} does not show ads.`) +
+  P(`Among the Manager’s apps, ${AD_APPS_EN} show ads served by Google AdMob, an advertising service of Google LLC. ${NOAD_APPS_EN} do not show ads.`) +
   UL([
     'To serve ads, measure impressions and performance, and prevent fraud, AdMob collects and sends to Google information such as your device’s advertising ID (Android Advertising ID / iOS IDFA), IP address, approximate location (estimated from the IP address), device and OS information, app usage, and ad views and taps.',
     'Third-party vendors, including Google, may use cookies and identifiers such as the advertising ID to serve ads based on your past use of this app and other apps and websites (personalized ads).',
