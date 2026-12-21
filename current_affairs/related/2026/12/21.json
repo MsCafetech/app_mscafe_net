@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -23,6 +23,31 @@
             {
               "name": "産経ニュース",
               "url": "https://www.sankei.com/article/20261221-JYL3NR6MTFI4NLEDMKTMIX3OOE/?outputType=asynd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-002",
+      "related": [
+        {
+          "id": "20261221-002-R01",
+          "relation_type": "question",
+          "title": "アマゾン川の本流と支流",
+          "description": "川の主な流れを本流、本流などに流れこむ川を支流といいます。南アメリカの地図で、ブラジルのシングー川を下流へたどると、アマゾン川の本流に行き着きます。シングー川はアマゾン川の支流です。雨などの水が土地の高い所から低い所へ流れ、同じ川に集まる土地の広がりを流域（りゅういき）といいます。シングー川の流域は、アマゾン川の流域の一部です。",
+          "relationship": "水力発電所が水を取り入れるシングー川を地図でたどると、アマゾン川とのつながりが分かります。",
+          "keywords": [
+            "アマゾン川",
+            "シングー川",
+            "本流",
+            "支流",
+            "流域"
+          ],
+          "sources": [
+            {
+              "name": "AP通信（Yahoo!ニュース配信）",
+              "url": "https://news.yahoo.co.jp/articles/5f35b8ea23f2177a3711e9d0891ba19897fc5521"
             }
           ]
         }
