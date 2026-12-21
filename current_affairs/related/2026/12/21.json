@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -95,6 +95,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDL148YVDLUCVL02ZM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-005",
+      "related": [
+        {
+          "id": "20261221-005-R01",
+          "relation_type": "question",
+          "title": "電気は使う量に合わせて届ける",
+          "description": "たとえば、暑い日の午後に多くの人が冷房をつけると、その時間に使う電気が増えます。１日分の電気を用意できても、使う時間に足りなければ十分ではありません。そこで、電気を使う量が増える時間には発電量を増やすなどして、その時々に使う量と届ける量をつり合わせます。",
+          "relationship": "データセンターで使う電力が増えるという政府の予想をきっかけに、電気はどれだけ必要かだけでなく、いつ必要かも大切だと学べます。",
+          "keywords": [
+            "電力",
+            "発電量",
+            "電気を使う時間"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA210B50R21C26A2000000/"
             }
           ]
         }
