@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、TourCam（旅行カメラ）、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MsCafe.tech">
 <meta property="og:title" content="MsCafe.tech｜アプリを紹介する喫茶店">
-<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi を紹介しています。">
+<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、TourCam、HAKAi を紹介しています。">
 <meta property="og:locale" content="ja_JP">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7306127770048632"
      crossorigin="anonymous"></script>
@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 603,312 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 644,061 バイト）。</pre>';
   }
 });
 </script>
@@ -69,6 +69,10 @@ const SITE = {
   lead: L('アプリを紹介する喫茶店です。気になるアプリを開いて、ゆっくりご覧ください。', 'Welcome to a caf\u00E9 that serves apps. Open any app that catches your eye and take your time.'),
 };
 const NEWS = [
+  { date: '2026/12/21', tag: L('時事Q', 'JijiQ'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
+      'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
+  { date: '2026/12/21', tag: 'TourCam', text: L('新しいアプリ「TourCam \u2013 旅行カメラ」のクローズドテストを始めました。約5秒の連続撮影から、通り過ぎる人や車を消した1枚に仕上げるカメラです。',
+      'Closed testing has started for our new app “TourCam”: a camera that shoots for about 5 seconds and turns the shots into one photo without the people and cars passing by.') },
   { date: '2026/12/17', tag: L('自然言語Terminal', 'NLTerminal'), text: L('Android 版のクローズドテストを始めました。', 'Closed testing of the Android version has started.') },
   { date: '2026/12/17', tag: 'HAKAi', text: L('新しいアプリ「HAKAi」の紹介を載せました。AI と調査サーバーが連携して脆弱性を調べる診断アプリです。リリースは延期しています。', 'We added “HAKAi”, a diagnostic app where AI and an investigation server work together to look for vulnerabilities. Its release is postponed.') },
   { date: '2026/12/17', tag: L('規約・ポリシー', 'Policies'), text: L('利用規約・プライバシーポリシー・著作権を、共通事項とアプリごとの事項に分けて見やすくしました。', 'We reorganized the Terms of Use, Privacy Policy and Copyright pages into common provisions and provisions for each app.') },
@@ -109,6 +113,7 @@ const TEST_URL_MT = '';
 const TEST_URL_FR = 'https://play.google.com/store/apps/details?id=net.mscafe.furush';
 const STORE_URL_TP = 'https://play.google.com/store/apps/details?id=net.mscafe.tapru';
 const STORE_URL_M2A = 'https://play.google.com/store/apps/details?id=net.mscafe.movie2audio';
+const STORE_URL_JQ = 'https://play.google.com/store/apps/details?id=net.mscafe.jijiq';
 const SHOW_TODO = true;
 const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCAEAAQADASIAAhEBAxEB/8QAHQABAAEFAQEBAAAA',
@@ -158,7 +163,7 @@ const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   'BSoRQhKhFKFGajNFOSAgKURAERMkAREQBERAEQIgGaIiAIiIAiIgCZoiAKETJCBTmijJATmoUqEBOahMkVB//9k=',
 ].join('');
 const LEGAL_DATE = '2026年10月11日';
-const LEGAL_UPDATED = '2026年12月18日';
+const LEGAL_UPDATED = '2026年12月21日';
 const MAIL_R = '==QbvNmLslWYtdGQ5JXZ25SeuFWbukncyVWb';
 const TEAM = [
   { cls: 'pm',     role: 'PM',      name: 'M.A.C.Y', kind: 'human', desc: L('企画と優先順位を決める', 'Plans the menu and sets priorities') },
@@ -421,6 +426,39 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .nlt-asks{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:360px}
 .nlt-q{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 12px;font:700 12px/1.2 var(--f-body);cursor:pointer}
 .nlt-q:disabled{opacity:.5;cursor:default}
+.tcd-scr{background:#0F1418;color:#F0F4F6;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;min-height:460px}
+.tcd-ad{height:54px;margin:10px 10px 0;border-radius:12px;background:#1B2228;display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:11px;line-height:1.35;min-width:0;color:#AAB6BF}
+.tcd-ad i{width:34px;height:34px;border-radius:9px;background:#2A333B;flex:none}
+.tcd-ad b{display:block;color:#F0F4F6}.tcd-ad em{font-style:normal;font-size:9px;background:#FFC845;color:#3A2C10;border-radius:4px;padding:1px 4px;margin-right:5px}
+.tcd-vf{position:relative;margin:10px;border-radius:14px;overflow:hidden;min-height:300px;background:#ABC6DA}
+.tcd-svg{position:absolute;inset:0;width:100%;height:100%;display:block;transition:filter .6s}
+.tcd-pill,.tcd-tag{position:absolute;top:10px;left:50%;transform:translateX(-50%);background:rgba(19,196,198,.45);color:#fff;border-radius:999px;padding:5px 14px;font:700 12px/1.2 var(--f-body);white-space:nowrap}
+.tcd-tag{top:auto;bottom:10px;background:rgba(0,0,0,.55)}
+.tcd-walk{transform-box:view-box;animation:tcdW 6.4s linear infinite}
+.tcd-w2{animation-duration:4.6s;animation-delay:-2.2s;animation-direction:reverse}.tcd-w3{animation-duration:8.2s;animation-delay:-5s}
+@keyframes tcdW{from{transform:translateX(-30px)}to{transform:translateX(330px)}}
+.tcd-tree{transform-box:fill-box;transform-origin:50% 100%;animation:tcdSway 3s ease-in-out infinite alternate}
+@keyframes tcdSway{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+.tcd-wave{animation:tcdWave 2.4s linear infinite}@keyframes tcdWave{to{transform:translateX(30px)}}
+.tcd-left{display:none;cursor:pointer}
+.tcd-vf[data-st=done] .tcd-walk{display:none}.tcd-vf[data-st=done] .tcd-left{display:inline}
+.tcd-vf[data-st=done] .tcd-svg{filter:saturate(1.15) contrast(1.05) brightness(1.03)}
+.tcd-vf[data-st=done] *{animation-play-state:paused}
+.tcd-vf.before .tcd-walk{display:inline}.tcd-vf.before .tcd-svg{filter:none}.tcd-vf.erased .tcd-left{display:none}
+.tcd-vf.ering{cursor:crosshair;box-shadow:inset 0 0 0 3px #FF5A7A}
+.tcd-ctl{padding:4px 12px 16px;min-height:104px;display:grid;align-content:center}
+.tcd-live{display:grid;justify-items:center;gap:10px}
+.tcd-secs{display:flex;gap:6px}
+.tcd-sec,.tcd-b{appearance:none;border:1px solid #2A333B;background:#1B2228;color:#F0F4F6;border-radius:999px;padding:6px 12px;font:700 12px/1.2 var(--f-body);cursor:pointer}
+.tcd-sec[aria-pressed=true],.tcd-b[aria-pressed=true]{background:#13C4C6;border-color:#13C4C6;color:#06211F}
+.tcd-sec:disabled{opacity:.5;cursor:default}
+.tcd-shut{appearance:none;width:64px;height:64px;border-radius:50%;border:4px solid #F0F4F6;background:#F0F4F6;box-shadow:inset 0 0 0 3px #0F1418;cursor:pointer;position:relative;padding:0}
+.tcd-shut:disabled{cursor:default;background:#FF5A5A}
+.tcd-shl{position:absolute;inset:0;display:grid;place-content:center;font:800 10px/1.15 var(--f-body);color:#0F1418;white-space:pre-line;text-align:center}
+.tcd-done{display:grid;gap:8px}
+.tcd-scr [hidden]{display:none!important}.tcd-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tcd-b{padding:10px 12px;touch-action:none;user-select:none;-webkit-user-select:none}
+@media (prefers-reduced-motion:reduce){.tcd-walk{animation-duration:16s}.tcd-tree,.tcd-wave{animation:none}}
 .m2d-scr{background:#F2FAFC;color:#173042;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;min-height:440px}
 .m2d-ad{height:66px;margin:10px 10px 0;border-radius:12px;background:#E4EEF1;display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:11px;line-height:1.35;min-width:0}
 .m2d-ad i{width:38px;height:38px;border-radius:9px;background:#C6D9DE;flex:none}
@@ -1050,7 +1088,19 @@ const JQ_ICON = 'data:image/webp;base64,' + [
   '8wXaZm60mHsvTWhUR5HC3J/Cvj0d0Z8bgCcp5MqcpQC9tjeR5EAUlJGYzx1sbRvbOcmAAA==',
 ].join('');
 const jqIcon = (s = 48) => `<img src="${JQ_ICON}" width="${s}" height="${s}" alt="${L('時事Q のアイコン', 'JijiQ icon')}" style="display:block;border-radius:22%">`;
+const TC_ICON = 'data:image/webp;base64,' + [
+  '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',
+].join('');
+const tcIcon = (s = 48) => `<img src="${TC_ICON}" width="${s}" height="${s}" alt="${L('TourCam のアイコン', 'TourCam icon')}" style="display:block;border-radius:22%">`;
 const rayIcon = (s = 48) => `<img src="${RAY_ICON}" width="${s}" height="${s}" alt="${L('RAY のアイコン', 'RAY icon')}" style="display:block;border-radius:22%">`;
+const tcFig = (x, y, c, k = 1, o = 1) => `<g fill="${c}" opacity="${o}" transform="translate(${x} ${y}) scale(${k})"><circle cx="0" cy="-34" r="5.5"/><rect x="-5.5" y="-27" width="11" height="16" rx="4"/><rect x="-5" y="-12" width="4" height="12" rx="2"/><rect x="1" y="-12" width="4" height="12" rx="2"/></g>`;
 const ILL = {
   rayTrail: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('ビームの軌跡が重なるほど強くなる', 'The more beam trails overlap, the stronger they get')}"><rect x="10" y="8" width="220" height="134" rx="14" fill="#0F1420"/>
     <path d="M30 104C70 40 110 40 150 92" fill="none" stroke="#3AD7FF" stroke-opacity=".55" stroke-width="16" stroke-linecap="round"/><path d="M80 30C100 80 140 100 210 60" fill="none" stroke="#6A6CFF" stroke-opacity=".6" stroke-width="16" stroke-linecap="round"/>
@@ -1145,6 +1195,26 @@ ${[['128', 22, 0], ['192', 73, 1], ['256', 124, 0], ['320', 175, 0]].map(([t, x,
 <path class="f-paper" d="M156 92a16 16 0 0 1 2-32 22 22 0 0 1 42 4 14 14 0 0 1 0 28z"/><path class="s-ink" d="M148 48l64 56" style="stroke:var(--ng);opacity:1"/><text class="t" x="180" y="128" text-anchor="middle">${L('送らない', 'Not sent')}</text></svg>`,
   m2aDone: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('完了画面から再生・共有する様子', 'Playing or sharing from the done screen')}"><circle class="f-mask" cx="120" cy="46" r="24"/><path d="M108 46l8 8 16-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect class="f-mask" x="46" y="92" width="68" height="28" rx="14"/><text class="t-ans" x="80" y="111" text-anchor="middle" style="fill:#fff">${L('再生', 'Play')}</text><rect class="f-paper" x="126" y="92" width="68" height="28" rx="14"/><text class="t-ans" x="160" y="111" text-anchor="middle">${L('共有', 'Share')}</text></svg>`,
+  tcBurst: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('約5秒で十数枚を連続撮影する様子', 'Shooting a dozen or so frames in about 5 seconds')}">${[0, 1, 2, 3, 4].map(i => `<rect x="${18 + i * 10}" y="${20 + i * 8}" width="82" height="60" rx="6" fill="#ABC6DA" stroke="#fff" stroke-width="2" opacity="${0.45 + i * 0.13}"/>`).join('')}
+<circle class="f-mask" cx="196" cy="68" r="22"/><circle cx="196" cy="68" r="12" fill="#fff"/><text class="t" x="196" y="114" text-anchor="middle">${L('5秒（10秒）', '5 s (10 s)')}</text><text class="t-ans" x="78" y="136" text-anchor="middle">${L('約3枚／秒', 'About 3 per second')}</text></svg>`,
+  tcErase: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('通り過ぎた人が消えた1枚になる様子', 'Passers-by disappearing from the final photo')}"><rect x="14" y="24" width="92" height="84" rx="8" fill="#ABC6DA"/><rect x="134" y="24" width="92" height="84" rx="8" fill="#ABC6DA"/>
+<rect x="14" y="84" width="92" height="24" fill="#E3D6BF"/><rect x="134" y="84" width="92" height="24" fill="#E3D6BF"/>${tcFig(38, 86, '#C0504D', .8)}${tcFig(62, 88, '#3E7CB1', .8)}${tcFig(86, 86, '#8A6BB0', .8)}
+<path class="s-ink" d="M112 66h16m-6-6 6 6-6 6"/><text class="t" x="60" y="130" text-anchor="middle">${L('撮影中', 'While shooting')}</text><text class="t" x="180" y="130" text-anchor="middle">${L('仕上がり', 'Result')}</text></svg>`,
+  tcKeep: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('立ち止まった人・草木・水面は残す', 'People standing still, plants and water are kept')}"><rect x="20" y="16" width="200" height="104" rx="10" fill="#ABC6DA"/><rect x="20" y="78" width="200" height="22" fill="#E3D6BF"/><rect x="20" y="100" width="200" height="20" fill="#6FA8C8"/>
+<path d="M40 108q10-5 20 0t20 0M120 112q10-5 20 0t20 0" stroke="#fff" stroke-width="2" fill="none" opacity=".8"/><rect x="52" y="52" width="6" height="28" fill="#7A5A3C"/><circle cx="55" cy="46" r="18" fill="#5E9E5A"/>${tcFig(150, 80, '#2F4858', 1)}
+<text class="t" x="120" y="140" text-anchor="middle">${L('人・草木・水面はそのまま', 'Kept: people standing, plants, water')}</text></svg>`,
+  tcNight: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('夜景のざらつきを減らす', 'Reducing grain in night shots')}"><rect x="14" y="22" width="92" height="84" rx="8" fill="#1C2433"/><rect x="134" y="22" width="92" height="84" rx="8" fill="#1C2433"/>
+${Array.from({ length: 70 }, (_, k) => `<rect x="${16 + (k * 37) % 88}" y="${24 + (k * 53) % 80}" width="2" height="2" fill="#8C97AA" opacity=".7"/>`).join('')}${[[40, 60], [70, 70], [56, 48]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="#FFD27A"/><circle cx="${x + 120}" cy="${y}" r="4" fill="#FFD27A"/>`).join('')}
+<path class="s-ink" d="M112 64h16m-6-6 6 6-6 6"/><text class="t" x="60" y="128" text-anchor="middle">${L('1枚', 'Single shot')}</text><text class="t" x="180" y="128" text-anchor="middle">${L('重ねて仕上げ', 'Stacked')}</text></svg>`,
+  tcEraser: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('残った人を指でなぞって消す', 'Trace over a leftover person to erase it')}"><rect x="40" y="16" width="160" height="104" rx="10" fill="#ABC6DA"/><rect x="40" y="86" width="160" height="34" fill="#E3D6BF"/>${tcFig(150, 88, '#C0504D', 1, .35)}
+<path d="M132 50c10 30 26 34 36 50" stroke="#FF5A7A" stroke-opacity=".55" stroke-width="16" stroke-linecap="round" fill="none"/><text class="t" x="120" y="140" text-anchor="middle">${L('なぞって消す（元に戻す 5回）', 'Trace to erase (5 undos)')}</text></svg>`,
+  tcGallery: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('TourCam の写真だけの専用ギャラリー', 'A gallery of TourCam photos only')}">${[0, 1, 2, 3, 4, 5].map(k => `<rect x="${54 + (k % 3) * 46}" y="${16 + Math.floor(k / 3) * 46}" width="42" height="42" rx="4" fill="${['#ABC6DA', '#9FC3B5', '#C9B8D8', '#E3D6BF', '#6FA8C8', '#1C2433'][k]}"/>`).join('')}
+<rect class="f-mask" x="70" y="114" width="100" height="24" rx="12"/><text class="t" x="120" y="130" text-anchor="middle" style="fill:#fff">${L('押して補正前', 'Hold: before')}</text></svg>`,
+  tcStamp: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('写真の左下に日時、右下に住所を入れる', 'Date at bottom left and address at bottom right')}"><rect x="20" y="16" width="200" height="118" rx="10" fill="#ABC6DA"/><rect x="20" y="96" width="200" height="38" fill="#E3D6BF"/>
+<text x="28" y="124" style="font:700 9px sans-serif;fill:#FFB347;paint-order:stroke;stroke:#3A2C10;stroke-width:1.5px">2026/12/21 10:30</text><text x="212" y="124" text-anchor="end" style="font:700 9px sans-serif;fill:#FFB347;paint-order:stroke;stroke:#3A2C10;stroke-width:1.5px">${L('台東区浅草2丁目', 'Asakusa, Tokyo')}</text>
+<text class="t" x="120" y="46" text-anchor="middle">${L('設定でオン（標準はオフ）', 'Turn on in settings (off by default)')}</text></svg>`,
+  tcAd: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('広告1本で3時間広告なし', 'One ad for three ad-free hours')}"><rect class="f-paper" x="30" y="20" width="80" height="110" rx="12"/><rect class="f-warn" x="36" y="27" width="68" height="18" rx="5" opacity=".85"/><text class="t" x="70" y="40" text-anchor="middle" style="font-size:9px;fill:#3A2C10">${L('広告', 'Ad')}</text>
+<circle class="f-mask" cx="70" cy="96" r="14"/><path d="M65 89v14l11-7z" fill="#fff"/><path class="s-ink" d="M118 74h18m-6-6 6 6-6 6"/><circle class="f-paper" cx="180" cy="74" r="34"/><path class="s-ink" d="M180 52v22l14 8"/><text class="t-ans" x="180" y="128" text-anchor="middle">${L('3時間 広告なし', '3 hours ad-free')}</text></svg>`,
   nltAsk: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('言葉の依頼が1行のコマンドになる様子', 'A request in words becoming a one-line command')}"><rect class="f-mask" x="96" y="18" width="128" height="30" rx="14"/>
 <text class="t" x="160" y="37" text-anchor="middle" style="fill:#fff">${L('ディスクの空きは？', 'Free disk space?')}</text><path class="s-ink" d="M120 60v14m-6 -6l6 6 6-6"/>
 <rect x="16" y="86" width="208" height="36" rx="10" fill="#111418"/><text class="t-ans" x="30" y="109" style="fill:#8FC1FF">$ df -h /</text><text class="t" x="214" y="109" text-anchor="end" style="fill:#8A95A5">${L('1コマンド', '1 command')}</text></svg>`,
@@ -1618,6 +1688,33 @@ const m2aDemo = () => `<div class="demo">
   </div>
   <p class="demo-note">${L('形式と音質を選ぶと、推定サイズが変わります。「音声に変換する」で変換から完了までを見られます。上の広告枠は見本で、動画は架空です。', 'Choose a format and quality to see the estimated size change. Press “Convert to audio” to see it through to the end. The ad frame at the top is a sample, and the video is made up.')}</p>
 </div>`;
+const tcScene = () => `<svg class="tcd-svg" viewBox="0 0 300 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="tcdSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CCDE8"/><stop offset="1" stop-color="#E6F4FA"/></linearGradient></defs>
+  <rect width="300" height="360" fill="url(#tcdSky)"/><path d="M0 190L60 140 120 175 190 120 260 165 300 145V230H0z" fill="#9FC3B5"/>
+  <rect x="104" y="128" width="10" height="112" fill="#C8473D"/><rect x="186" y="128" width="10" height="112" fill="#C8473D"/><rect x="92" y="118" width="116" height="12" rx="3" fill="#C8473D"/><rect x="84" y="108" width="132" height="9" rx="4" fill="#2F2A28"/><rect x="104" y="146" width="92" height="7" fill="#C8473D"/>
+  <rect y="228" width="300" height="76" fill="#E3D6BF"/><path d="M0 252H300M0 280H300" stroke="#D3C3A6" stroke-width="2"/>
+  <g class="tcd-tree"><rect x="36" y="170" width="10" height="66" fill="#7A5A3C"/><circle cx="41" cy="160" r="30" fill="#5E9E5A"/><circle cx="22" cy="178" r="18" fill="#6BAA62"/><circle cx="60" cy="176" r="19" fill="#579350"/></g>
+  <rect y="304" width="300" height="56" fill="#6FA8C8"/><path class="tcd-wave" d="M-20 318q15-6 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0M-20 338q15-6 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/>
+  ${tcFig(236, 268, '#2F4858', 1.25)}
+  <g class="tcd-walk tcd-w1">${tcFig(0, 262, '#C0504D', 1.2)}</g><g class="tcd-walk tcd-w2">${tcFig(0, 290, '#3E7CB1', 1.35)}</g><g class="tcd-walk tcd-w3">${tcFig(0, 246, '#8A6BB0', 1.05)}</g>
+  <g class="tcd-left"><rect x="268" y="222" width="34" height="58" fill="transparent"/>${tcFig(286, 276, '#D08A3A', 1.3, .55)}</g>
+</svg>`;
+const tcDemo = () => `<div class="demo">
+  <div class="phone" role="group" aria-label="${L('操作デモ', 'Interactive demo')}">
+    <div class="tcd-scr">
+      <div class="tcd-ad" aria-label="${L('広告枠（見本）', 'Ad frame (sample)')}"><i></i><div><b><em>${L('広告', 'Ad')}</em>${L('広告の見出し', 'Ad headline')}</b><small>${L('広告は上の枠だけ', 'Ads stay in this frame')}</small></div></div>
+      <div class="tcd-vf" data-st="live">${tcScene()}<span class="tcd-pill" aria-live="polite">${L('安定', 'Steady')}</span><span class="tcd-tag" hidden>${L('仕上がり', 'Result')}</span></div>
+      <div class="tcd-ctl">
+        <div class="tcd-live"><div class="tcd-secs">${[5, 10].map(n => `<button type="button" class="tcd-sec" data-s="${n}" aria-pressed="${n === 5}">${n}${L('秒', ' s')}</button>`).join('')}</div>
+          <button type="button" class="tcd-shut" aria-label="${L('シャッター', 'Shutter')}"><span class="tcd-shl"></span></button></div>
+        <div class="tcd-done" hidden><div class="tcd-row"><button type="button" class="tcd-b tcd-cmp">${L('押して補正前', 'Hold: before')}</button><button type="button" class="tcd-b tcd-er" aria-pressed="false">${L('消しゴム', 'Eraser')}</button></div>
+          <button type="button" class="tcd-b tcd-again">${L('もう一度撮る', 'Shoot again')}</button></div>
+      </div>
+    </div>
+  </div>
+  <p class="demo-note">${L('シャッターを押すと、デモでも実際の秒数だけ撮影します。仕上がりで「押して補正前」を押している間は、元の写真に戻ります。右端に残った人は「消しゴム」を選んでからタップすると消せます（実際のアプリでは指でなぞります。消しゴムは広告を1本見ると写真1枚に使えます）。上の広告枠は見本で、景色と人は架空です。',
+    'Press the shutter and the demo shoots for the real number of seconds. On the result, hold “Hold: before” to see the original photo. To remove the person left at the right edge, choose “Eraser” and tap them (in the real app you trace with your finger; one ad unlocks the eraser for one photo). The ad frame at the top is a sample, and the scene and people are made up.')}</p>
+</div>`;
 const NLT_ASKS = [
   [L('ディスクの空きは？', 'Free disk space?'), 'df -h /', 'r', 'Filesystem  Size  Used Avail Use% Mounted on\n/dev/sda1    40G   23G   15G  61% /'],
   [L('今日の 500 エラーは何件？', 'How many 500 errors today?'), "grep \"$(date +%d/%b/%Y)\" /var/log/nginx/access.log | awk '$9==500' | wc -l", 'r', '12'],
@@ -1800,16 +1897,16 @@ const APPS = [
         'The game is in closed testing, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
   },
   {
-    id: 'jijiq', name: L('時事Q', 'JijiQ'), genre: L('アプリ', 'App'), gcls: 'app', icon: jqIcon, stage: 'test', status: L('クローズドテスト中 ／ Android版', 'In closed testing / Android'),
+    id: 'jijiq', name: L('時事Q', 'JijiQ'), genre: L('アプリ', 'App'), gcls: 'app', icon: jqIcon, status: L('リリース ／ Android版', 'Released / Android'),
     one: L('毎日のニュースから出題する4択クイズ。背景と関連知識まで学べる、学生の日々の学習向け時事問題アプリ。', 'A four-choice quiz made from each day’s news. A current-affairs app for students’ everyday learning, with background and related knowledge.'),
     headline: L('<span class="nb">今朝のニュースで、</span><span class="nb"><span class="hl">一問</span>。</span>', '<span class="nb">This morning’s news,</span> <span class="nb">in <span class="hl">one question</span>.</span>'),
     lead: L('モーニングのお供に、今日の一問はいかがですか。時事Q は、学生の日々の学習向けの時事問題アプリです。毎日のニュースから作った問題を、ニュースの背景を読んでから4択で解き、'
         + '解説と関連知識で、ひとつの答えをまわりの知識へとつなげていきます。朝、登校前の数分で取り組めます。Android と iOS に対応予定で、スマホにもタブレットにも合わせた画面です。'
-        + 'ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
+        + 'Android 版を Google Play で公開しています。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
         'How about a question of the day with your morning set? JijiQ is a current-affairs quiz app for students’ everyday learning. Read the background of a news story, answer a four-choice question made from it, '
         + 'and then connect that one answer to the knowledge around it through the explanation and related knowledge. It takes just a few minutes before school. Android and iOS versions are planned, with screens made for both phones and tablets. '
-        + 'The app is in Japanese, and the Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 8.0 以上 ／ iOS 15.0 以上（予定）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS 15.0 or later (planned)　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+        + 'The app is in Japanese, and the Android version is available on Google Play. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 8.0 以上 ／ iOS 15.0 以上（予定）　　料金　無料（広告あり）', 'OS: Android 8.0 or later / iOS 15.0 or later (planned)　　Price: Free (with ads)'), store: { label: L('Google Play で公開', 'On Google Play'), url: STORE_URL_JQ },
     demo: jqDemo, init: initJq,
     features: [
       [ILL.jqNews, L('毎日のニュースから出題', 'Questions from each day’s news'), L('ニュースから作った問題が毎日届きます（1日20問まで）。政治・国際・経済・社会・環境・科学・生物・医学と医療・宇宙・地理・歴史と文化・スポーツの12分野で、直近1年分を収録します。',
@@ -1838,15 +1935,15 @@ const APPS = [
     ],
     info: [[L('アプリ名', 'App name'), L('時事Q', '時事Q (JijiQ)')], [L('対象', 'For'), L('学生（日々の学習向け）', 'Students (for everyday learning)')],
         [L('対応OS', 'OS'), L('Android 8.0 以上 ／ iOS 15.0 以上（予定）。スマホ・タブレット、縦・横', 'Android 8.0 or later / iOS 15.0 or later (planned). Phones and tablets, portrait or landscape')],
-        [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）・App Store（準備中）', 'Google Play (in closed testing) and the App Store (in preparation)')],
+        [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（Android版）・App Store（準備中）', 'Google Play (Android) and the App Store (in preparation)')],
         [L('問題', 'Questions'), L('毎日更新（1日20問まで、直近1年分）', 'Updated daily (up to 20 a day; the last year is kept)')],
         [L('記録', 'Records'), L('回答の記録・お気に入り・設定は、端末の中だけに保存します。', 'Your answers, favorites and settings are saved on the device only.')],
         [L('外部との通信', 'External connections'), L('問題データと AI イラストの取得（本サイトの配信用サーバー）、写真の表示（掲載元）、広告の表示（Google AdMob）、不具合の調査・利用状況の分析（Firebase）、間違い連絡の送信（送るときだけ）。',
         'Downloading question data and AI illustrations (this website’s delivery servers), showing photos (from their sources), showing ads (Google AdMob), bug reports and usage analytics (Firebase), and sending mistake reports (only when you send one).')],
         [L('言語', 'Languages'), L('日本語', 'Japanese')]],
     arch: jqArch,
-    note: L('テスト中のため、内容は変わることがあります。問題はニュースや資料をもとに作っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。気づいたときは、アプリの「間違い連絡」からお知らせください。',
-        'The app is in testing, so details may change. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
+    note: L('内容は、アップデートで変わることがあります。問題はニュースや資料をもとに作っていますが、誤りがあることや、その後の動きで内容が古くなることがあります。気づいたときは、アプリの「間違い連絡」からお知らせください。',
+        'Details may change with updates. Questions are made from news and reference materials, but they may contain mistakes or become out of date as events move on. If you notice one, please let us know with “Report a mistake” in the app.'),
   },
   {
     id: 'furush', name: 'FuRUSH', genre: L('アプリ', 'App'), gcls: 'app', icon: frIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'), test: TEST_URL_FR,
@@ -2021,6 +2118,51 @@ const APPS = [
       [L('保存', 'Storage'), L('接続先・API キー・送信ログ・実行の記録は、端末の中に暗号化して保存します。バックアップや機種変更の引き継ぎには含めません。', 'Servers, API keys, the send log and the run record are encrypted and saved on the device, and are not included in backups or device transfers.')]],
     note: L('クローズドテスト中のため、機能は変わることがあります。AI が作るコマンドは間違っていることがあります。実行する前に内容を確かめ、本番のサーバーでは特に注意してください。全画面・対話型のコマンド（vim・top・less など）には、まだ対応していません。Gemini API の無料枠では、送った内容が Google の製品の改善に使われ、人が確認することがあります。デモのサーバーと結果は架空です。',
         'The app is in closed testing, so features may change. Commands made by the AI may be wrong. Check them before running, especially on production servers. Full-screen and interactive commands (vim, top, less, etc.) are not supported yet. On the Gemini API free tier, what you send may be used to improve Google products and may be reviewed by people. The demo server and results are made up.'),
+  },
+  {
+    id: 'tourcam', name: 'TourCam', genre: L('アプリ', 'App'), gcls: 'app', icon: tcIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'),
+    one: L('約5秒の連続撮影から、通り過ぎる人や車を消した1枚に仕上げる旅行カメラ。立ち止まった人や草木・水面は残し、残ったものは消しゴムで。',
+        'A travel camera that shoots for about 5 seconds and turns the shots into one photo without the people and cars passing by. People standing still, plants and water stay; anything left over can be erased.'),
+    headline: L('<span class="nb">人混みを</span><span class="nb"><span class="hl">消して</span>、撮る。</span>', '<span class="nb">Shoot the view,</span> <span class="nb"><span class="hl">not</span> the crowd.</span>'),
+    lead: L('旅先の一枚に、通りすがりの人が写り込んでしまう。TourCam（旅行カメラ）は、そんなときのためのカメラです。喫茶店の窓から、人通りが途切れる瞬間を待つように。'
+        + 'シャッターを押すと約5秒（設定で10秒）連続で撮影し、通り過ぎる人や車など動いたものを消した1枚に仕上げます。じっと立ってポーズをとる人や、揺れる草木・水面はそのまま残します。'
+        + '残ってしまったものは、撮影後に「消しゴム」で指でなぞって消せます。写真の処理はすべて端末の中で行い、写真をサーバーへ送りません。ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面詳細は異なります。',
+        'A passer-by walks into your travel photo. TourCam is a camera for exactly that moment, like waiting at a caf\u00E9 window for a gap in the crowd. '
+        + 'Press the shutter and it shoots continuously for about 5 seconds (10 seconds in settings), then turns the shots into one photo without the people, cars and other things that moved. People standing still for the photo, swaying plants and water stay as they are. '
+        + 'Anything left over can be erased afterwards by tracing it with the Eraser. All processing happens on your device, and photos are never sent to a server. The Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+    demo: tcDemo, init: initTc,
+    features: [
+      [ILL.tcBurst, L('5秒の連続撮影', '5 seconds of continuous shooting'), L('シャッターを押すと、約5秒、1秒に約3枚ずつ連続で撮影します。人通りが多い場所は、設定で10秒にするとより確実に消えます。撮影中は「安定／揺れています」の表示で、カメラを動かさないよう知らせます。縦横比は 4:3・16:9・インスタ（4:5）・フルから選べ、グリッド線・自撮り・フラッシュにも対応します。',
+          'Press the shutter and it shoots about 3 frames a second for about 5 seconds. In busy places, set it to 10 seconds to remove people more reliably. While shooting, a “Steady / Shaking” sign helps you keep the camera still. Choose 4:3, 16:9, Instagram (4:5) or full screen, with grid lines, the selfie camera and flash.')],
+      [ILL.tcErase, L('通り過ぎる人・車を消す', 'Removes people and cars passing by'), L('撮った写真の位置を合わせて手ブレを補正し、短い時間しか写っていないもの、つまり通り過ぎた人や車を、その場所の背景に置き換えます。',
+          'The frames are aligned to correct camera shake, and anything that appears only briefly, such as people and cars passing by, is replaced with the background at that spot.')],
+      [ILL.tcKeep, L('立ち止まった人と景色は残す', 'Keeps people standing still and the scenery'), L('撮影のあいだ立っている人は、消さずに残します。揺れる草木や水面は、重ねてぼかすことはせず、撮影した瞬間のままにします。',
+          'People who stand still while you shoot stay in the photo. Swaying plants and water are not blurred by stacking; they stay as they were at the moment of the shot.')],
+      [ILL.tcNight, L('夜景のざらつきを減らす', 'Less grain at night'), L('何枚もの写真を重ねて、暗い場所のざらつき（ノイズ）を減らします。明るさ・色・コントラストの自動補正つき（設定でオフにできます）。ブレた写真は自動で外します。',
+          'Many frames are stacked to reduce grain (noise) in dark places. Automatic adjustment of brightness, color and contrast is included (you can turn it off). Blurry frames are left out automatically.')],
+      [ILL.tcEraser, L('残ったものは消しゴムで', 'Erase what is left over'), L('消えずに残った人や物は、撮影後に指でなぞると、まわりに合わせて埋めます（AI のモデルを端末の中で動かします）。元に戻す・やり直しは5回まで。消しゴムは、広告を1本見ると写真1枚に使えます。',
+          'Trace over a person or object that was not removed, and it is filled in to match its surroundings (an AI model runs on your device). Undo and redo up to 5 times. Watching one ad unlocks the Eraser for one photo.')],
+      [ILL.tcGallery, L('確認表示と専用ギャラリー', 'Preview and a gallery of its own'), L('撮影後の確認表示は「表示なし・3秒・5秒・閉じるまで」から選べ、「押して補正前」で仕上がりと比べられます。TourCam の写真だけを新しい順に並べたギャラリーで、拡大・共有・削除・消しゴムができます。',
+          'Choose how the result is shown after a shot (none, 3 seconds, 5 seconds or until closed), and hold “Before” to compare. A gallery of TourCam photos only, newest first, lets you zoom, share, delete and use the Eraser.')],
+      [ILL.tcStamp, L('日時と住所を写真に', 'Date and address on the photo'), L('設定で、日時（左下）と住所（右下）を写真に文字で入れられます（標準はオフ）。位置情報は文字にするためだけに使い、写真の EXIF には書きません。',
+          'In settings, you can print the date (bottom left) and address (bottom right) on the photo (off by default). Location is used only to make that text and is never written into the photo’s EXIF.')],
+      [ILL.tcAd, L('広告1本で3時間広告なし', 'One ad for three ad-free hours'), L('広告は画面の上の決まった枠に表示します。広告を1本最後まで見ると、3時間アプリ内の広告が消え、その間は消しゴムも広告なしで使えます。',
+          'Ads appear in a fixed frame at the top of the screen. Watch one ad to the end and the app is ad-free for 3 hours, including the Eraser.')],
+    ],
+    steps: [
+      [L('構える', 'Hold steady'), L('撮りたい景色にカメラを向け、「安定」と出るまで構えます。', 'Point the camera at the scene and hold it until “Steady” appears.')],
+      [L('シャッターを押す', 'Press the shutter'), L('約5秒、カメラを動かさずに待ちます。終わると、写真を選んで1枚に仕上げ、保存します。', 'Keep the camera still for about 5 seconds. The app then picks the frames, makes one photo and saves it.')],
+      [L('仕上がりを見る', 'Check the result'), L('残ってしまったものがあれば「消しゴム」でなぞって消します。写真はギャラリーからいつでも見られます。', 'If anything is left over, trace it with the Eraser. You can see your photos in the gallery any time.')],
+    ],
+    info: [[L('アプリ名', 'App name'), L('TourCam \u2013 旅行カメラ', 'TourCam')], [L('対応OS', 'OS'), L('Android 10 以上', 'Android 10 or later')],
+        [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）', 'Google Play (in closed testing)')],
+        [L('保存', 'Storage'), L('写真は端末の「Pictures/TourCam」に保存します。撮影・合成・消しゴムの処理は、すべて端末の中で行います。', 'Photos are saved in “Pictures/TourCam” on your device. Shooting, combining and erasing all happen on the device.')],
+        [L('外部との通信', 'External connections'), L('広告の表示と広告の同意の確認（Google AdMob）、住所を入れる設定のときの住所の調べ（端末の住所変換、使えない端末では OpenStreetMap）だけ。写真は送りません。',
+        'Only to show ads and check ad consent (Google AdMob), and to look up the address when the address setting is on (the device’s address lookup, or OpenStreetMap on devices without it). Photos are never sent.')],
+        [L('言語', 'Languages'), L('日本語・English', 'Japanese, English')]],
+    note: L('クローズドテスト中のため、機能は変わることがあります。撮影中にカメラが大きく動いたときや、草木・水面の上を通った人や車、画面の端などは、消えずに残ることがあります。人が写る写真は、写っている人の肖像権やプライバシーに配慮してお使いください。',
+        'The app is in closed testing, so features may change. People or cars may remain when the camera moves a lot while shooting, when they pass over plants or water, or near the edges of the frame. When people appear in your photos, please respect their portrait rights and privacy.'),
   },
   {
     id: 'hakai', name: 'HAKAi', genre: L('アプリ', 'App'), gcls: 'app', icon: hkIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
@@ -2591,12 +2733,12 @@ const dateLine = `<p class="dm">制定：${LEGAL_DATE}　最終更新：${LEGAL_
 const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last updated: ${enDate(LEGAL_UPDATED)}</p>`;
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
-const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り';
+const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、TourCam';
 const NOAD_APPS = 'マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
-const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter) and アプリ見守り (App Monitor)';
+const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor) and TourCam';
 const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
-const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、HAKAi';
-const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal) and HAKAi';
+const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、TourCam、HAKAi';
+const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), TourCam and HAKAi';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
 const L_GOOGLE_ADS = 'https://policies.google.com/technologies/ads';
 const L_GOOGLE_PRIV = 'https://policies.google.com/privacy';
@@ -2613,6 +2755,10 @@ const L_LGPL3 = 'https://www.gnu.org/licenses/lgpl-3.0.html';
 const L_GEMINI_TERMS = 'https://ai.google.dev/gemini-api/terms';
 const L_SSHJ = 'https://github.com/hierynomus/sshj';
 const L_BC = 'https://www.bouncycastle.org/';
+const L_MIGAN = 'https://github.com/Picsart-AI-Research/MI-GAN';
+const L_ONNXRT = 'https://github.com/microsoft/onnxruntime';
+const L_OSM_COPY = 'https://www.openstreetmap.org/copyright';
+const L_OSMF_PRIV = 'https://osmfoundation.org/wiki/Privacy_Policy';
 const PT1 = ['第1部　共通事項', 'Part 1: Common provisions'];
 const PT2 = ['第2部　アプリごとの事項', 'Part 2: Provisions for each app'];
 const PT2N = ['ここからは、アプリごとに異なる事項を、紹介の順に載せています。第1部の共通事項と合わせてご覧ください。', 'Below are the provisions that differ from app to app, in the same order as the app list. Please read them together with the common provisions in Part 1.'];
@@ -2832,6 +2978,40 @@ const LG = [
     ['AI が作るコマンドや相談の答えは、間違っていることがあります。仕分けや秘密情報の伏せ字・送信禁止の検知は、決めたルールによるもので完全ではありません。コマンドを実行する前に内容を確かめ、本番のサーバーでは特に注意してください。サーバーで行った操作とその結果の判断は、利用者ご自身で行ってください。',
       'Commands and answers made by NLTerminal’s AI may be wrong. The sorting of commands and the masking and blocking of secrets follow fixed rules and are not perfect. Check commands before running them, especially on production servers. You are responsible for judging the operations you perform on your servers and their results.'],
   ] },
+{ n: ['TourCam', 'TourCam'],
+  privacy: [
+    ['撮影した写真と連続撮影の途中の画像は、端末の中だけで処理し、店長を含む外部へ送信しません。途中の画像はアプリ内の一時的な領域に置き、合成が終わると削除します。仕上がった写真（設定で選んだときは元の写真も）は、端末の「Pictures/TourCam」に保存します。端末にあるほかの写真へのアクセスは求めません。カメラの許可は、撮影のためだけに使います。',
+      'TourCam processes the photos you take and the intermediate burst images on your device only and does not send them outside the device, including to the Manager. Intermediate images are kept in a temporary area inside the app and deleted when combining is finished. Finished photos (and the originals, if you choose to keep them) are saved in “Pictures/TourCam” on your device. The app does not ask for access to other photos on your device. Camera permission is used only for shooting.'],
+    ['消しゴムは、アプリに入っている AI のモデル（MI-GAN）を端末の中で動かして処理し、写真を外部へ送信しません。',
+      'The Eraser runs an AI model built into the app (MI-GAN) on your device, and photos are never sent outside the device.'],
+    [`位置情報：設定で「住所を入れる」をオンにしたときだけ位置情報の許可を求め、撮影を始めたときの位置を1回取得します。`
+      + `位置は写真に入れる住所の文字を作るためだけに使い、写真の EXIF に書いたり、広告に渡したりしません。`
+      + `住所に変えるため、座標（緯度・経度）を端末の住所変換の機能（Android の Geocoder。端末によっては Google のサービスを使います）に渡します。この機能が使えない端末では、OpenStreetMap Foundation の Nominatim に、座標と表示言語だけを送ります（撮影1回につき1回）。このとき、IP アドレスとアプリの通信に必要な情報も送られます。Nominatim による情報の取り扱いは、${A(L_OSMF_PRIV, 'OpenStreetMap Foundation のプライバシーポリシー')}をご覧ください。`,
+      `Location: TourCam asks for location permission only when you turn on “Add address” in settings, and gets your location once when you start shooting. The location is used only to make the address text printed on the photo; it is never written into the photo’s EXIF or passed to ads. `
+      + `To turn it into an address, the coordinates (latitude and longitude) are passed to the device’s address lookup (Android’s Geocoder, which uses Google’s services on some devices). `
+      + `On devices where that is not available, only the coordinates and display language are sent to Nominatim of the OpenStreetMap Foundation (once per shot). At that time, your IP address and the information needed for the connection are also sent. For how Nominatim handles information, see the ${A(L_OSMF_PRIV, 'OpenStreetMap Foundation Privacy Policy')}.`],
+    ['設定、3時間パスの期限、消しゴムを使える写真の記録、広告ユニットごとの表示・視聴の回数と推定収益の集計（設定画面に表示）は、端末内に保存し、店長には送信しません。これらは端末のバックアップの対象にしていません。Firebase は使っていません。',
+      'Settings, the end time of the 3-hour pass, the record of photos the Eraser is unlocked for, and per-ad-unit counts of ads shown and watched with estimated revenue (shown on the settings screen) are stored on your device and are not sent to the Manager. They are not included in device backups. TourCam does not use Firebase.'],
+    ['広告：画面の上の決まった枠にネイティブ広告を表示します。利用者が選んだときだけ、動画などの広告（リワード広告）を表示し、見終わると「3時間広告なし」か「写真1枚の消しゴム」を受け取れます。',
+      'Ads: TourCam shows native ads in a fixed frame at the top of the screen. Only when you choose to, it shows video or similar ads (rewarded ads); after watching, you receive either “3 hours without ads” or “the Eraser for one photo”.'],
+  ],
+  copyright: [
+    [`消しゴムには、MI-GAN（Picsart AI Research、${A(L_MIGAN, 'MIT License')}）のモデルを、ONNX Runtime（Microsoft、${A(L_ONNXRT, 'MIT License')}）で動かして利用しています。`,
+      `The Eraser uses the MI-GAN model (Picsart AI Research, ${A(L_MIGAN, 'MIT License')}), run with ONNX Runtime (Microsoft, ${A(L_ONNXRT, 'MIT License')}).`],
+    [`住所の変換に OpenStreetMap の Nominatim を使ったとき、住所のデータは ${A(L_OSM_COPY, '\u00A9 OpenStreetMap contributors')}（Open Database License）によるものです。`,
+      `When Nominatim of OpenStreetMap is used to look up the address, the address data is ${A(L_OSM_COPY, '\u00A9 OpenStreetMap contributors')} (Open Database License).`],
+    ['撮影した写真の著作権は、撮影した方に帰属します。', 'The copyright of the photos you take belongs to you, the photographer.'],
+  ],
+  terms: [
+    ['クローズドテスト中のアプリで、機能は予告なく変わることがあります。人や車を消す処理と消しゴムは画像からの推定で、すべてを消せるとは限らず、消え残りや不自然な部分が出ることがあります。撮り直しのできない大切な場面では、ふだんのカメラもあわせてお使いください。',
+      'TourCam is an app in closed testing, and its features may change without notice. Removing people and cars and the Eraser are estimates made from the images; not everything can always be removed, and some parts may remain or look unnatural. For important moments that cannot be reshot, please use your usual camera as well.'],
+    ['写真は端末の中に保存しているため、端末の故障や削除で失われた写真を、店長は復元できません。',
+      'Photos are saved on your device, and the Manager cannot restore photos lost through device failure or deletion.'],
+    ['人が写る写真を撮ったり公開したりするときは、写っている人の肖像権・プライバシーと、撮影してよい場所のルールを守ってください。消しゴムを、他人の権利を侵害する加工や、事実をいつわる目的の加工に使わないでください。歩きながらや運転しながらの撮影はせず、まわりの安全を確かめてから構えてください。',
+      'When taking or publishing photos with people in them, respect their portrait rights and privacy and the rules of the place you are shooting. Do not use the Eraser for edits that infringe others’ rights or misrepresent facts. Do not shoot while walking or driving, and check that it is safe around you before holding the camera still.'],
+    ['「3時間広告なし」と消しゴムの利用は、広告を見て受け取る無料の特典で、お金や他のものと交換できません。端末の中で管理しているため、アンインストールやデータの削除で消えます。広告の在庫や通信の状態によって、広告が表示されず受け取れないことがあります。写真に入れる住所は目安で、正確とは限りません。',
+      '“3 hours without ads” and use of the Eraser are free rewards received by watching ads and cannot be exchanged for money or anything else. They are managed on your device and are lost when you uninstall the app or delete its data. They may be unavailable when no ad can be shown, depending on ad inventory or network conditions. The address printed on photos is approximate and may not be accurate.'],
+  ] },
 { n: ['HAKAi', 'HAKAi'],
   privacy: [
     ['攻撃にも使えてしまい危険なため、リリースを延期しており、まだ公開していません。公開するときは、取り扱う情報（調査の対象・結果の扱いなど）をここに記載します。', 'The app is not yet available: it could also be used for attacks and is dangerous, so its release is postponed. If it is released, how it handles information (such as scan targets and results) will be described here.'],
@@ -2895,7 +3075,7 @@ const LEGAL = [
   H('7. 第三者提供・外部事業者によるデータ利用') +
   UL([
     '店長は、法令に基づく場合を除き、本人の同意なく、取得した個人情報を第三者に提供しません。また、個人情報を販売することはありません。',
-    'ただし、前項までに記載した広告・外部サービスの事業者（Google LLC、GitHub, Inc.、Cloudflare, Inc.、時事Q の写真の掲載元、脅威リスト・国データの配布元など）は、それぞれ自らのポリシーに従って情報を取得・利用します。',
+    'ただし、前項までに記載した広告・外部サービスの事業者（Google LLC、GitHub, Inc.、Cloudflare, Inc.、OpenStreetMap Foundation、時事Q の写真の掲載元、脅威リスト・国データの配布元など）は、それぞれ自らのポリシーに従って情報を取得・利用します。',
     'これらの事業者は、米国など日本以外の国にサーバーを置いており、情報はそれらの国で保存・処理されることがあります。各事業者のポリシーで、保護の取り組みをご確認ください。',
   ]) +
   H('8. 利用者の選択と、開示・訂正・削除などの請求') +
@@ -2960,7 +3140,7 @@ const LEGAL = [
   H('7. Sharing with third parties') +
   UL([
     'The Manager does not provide personal information to third parties without your consent, except as required by law. The Manager does not sell personal information.',
-    'However, the providers of the advertising and external services described above (Google LLC, GitHub, Inc., Cloudflare, Inc., the sources of JijiQ’s photos, distributors of threat lists and country data, etc.) collect and use information under their own policies.',
+    'However, the providers of the advertising and external services described above (Google LLC, GitHub, Inc., Cloudflare, Inc., the OpenStreetMap Foundation, the sources of JijiQ’s photos, distributors of threat lists and country data, etc.) collect and use information under their own policies.',
     'These providers have servers in countries outside Japan, such as the United States, and information may be stored and processed in those countries. Please see each provider’s policy for how they protect it.',
   ]) +
   H('8. Your choices and requests for disclosure, correction or deletion') +
@@ -3267,6 +3447,53 @@ const initNews = () => {
   $('.bubble-x', bub).addEventListener('click', () => { toggle(false); btn.focus(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !bub.hidden) { toggle(false); btn.focus(); } }, SIG);
 };
+function initTc(root) {
+  const vf = $('.tcd-vf', root), pill = $('.tcd-pill', root), tag = $('.tcd-tag', root), shut = $('.tcd-shut', root), shl = $('.tcd-shl', root);
+  const live = $('.tcd-live', root), done = $('.tcd-done', root), secs = $$('.tcd-sec', root), er = $('.tcd-er', root), cmp = $('.tcd-cmp', root);
+  let sec = 5, timer = 0, wait = [];
+  const label = () => { shl.textContent = L(`${sec}秒間\n連続撮影`, `${sec} s\nburst`); };
+  const reset = () => {
+    clearInterval(timer); wait.forEach(clearTimeout); wait = [];
+    vf.dataset.st = 'live'; vf.classList.remove('before', 'erased', 'ering'); er.setAttribute('aria-pressed', 'false');
+    live.hidden = false; done.hidden = true; tag.hidden = true; shut.disabled = false; secs.forEach(b => { b.disabled = false; });
+    pill.hidden = false; pill.textContent = L('安定', 'Steady'); label();
+  };
+  secs.forEach(b => b.addEventListener('click', () => { sec = +b.dataset.s; secs.forEach(x => x.setAttribute('aria-pressed', x === b)); label(); }));
+  shut.addEventListener('click', () => {
+    if (vf.dataset.st !== 'live') return;
+    vf.dataset.st = 'cap'; shut.disabled = true; secs.forEach(b => { b.disabled = true; });
+    const t0 = Date.now();
+    const tick = () => {
+      const t = (Date.now() - t0) / 1000;
+      if (t >= sec) {
+        clearInterval(timer); vf.dataset.st = 'proc'; pill.textContent = L('写真を選んでいます…', 'Choosing frames…'); shl.textContent = '';
+        wait.push(setTimeout(() => { pill.textContent = L('撮りたかった1枚に仕上げています…', 'Making the photo you wanted…'); }, 900));
+        wait.push(setTimeout(() => { vf.dataset.st = 'done'; pill.textContent = L('保存しました', 'Saved'); tag.hidden = false; live.hidden = true; done.hidden = false; }, 2200));
+        return;
+      }
+      pill.textContent = L(`あと ${Math.ceil(sec - t)} 秒 ・ 取得 ${Math.floor(t * 3) + 1} 枚`, `${Math.ceil(sec - t)} s left \u00B7 ${Math.floor(t * 3) + 1} frames`);
+      shl.textContent = `${Math.ceil(sec - t)}`;
+    };
+    tick(); timer = setInterval(tick, 100);
+  });
+  const hold = on => { if (vf.dataset.st === 'done') { vf.classList.toggle('before', on); tag.textContent = on ? L('補正前', 'Before') : L('仕上がり', 'Result'); } };
+  cmp.addEventListener('pointerdown', e => { e.preventDefault(); hold(true); });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => cmp.addEventListener(t, () => hold(false)));
+  cmp.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Enter') hold(true); });
+  cmp.addEventListener('keyup', () => hold(false));
+  er.addEventListener('click', () => {
+    const on = er.getAttribute('aria-pressed') !== 'true';
+    er.setAttribute('aria-pressed', on); vf.classList.toggle('ering', on);
+    pill.textContent = on ? L('消したいところをタップ', 'Tap what to erase') : L('保存しました', 'Saved');
+  });
+  $('.tcd-left', root).addEventListener('click', () => {
+    if (!vf.classList.contains('ering')) return;
+    vf.classList.add('erased'); vf.classList.remove('ering'); er.setAttribute('aria-pressed', 'false');
+    pill.textContent = L('消しました', 'Erased');
+  });
+  $('.tcd-again', root).addEventListener('click', reset);
+  reset();
+}
 function initNlt(root) {
   const log = $('.nlt-log', root), field = $('.nlt-field', root), qs = $$('.nlt-q', root);
   const tags = { r: [L('読み取り', 'Read-only'), L('自動で実行しました', 'Ran automatically')], c: [L('変更', 'Change'), L('入力欄に入れました。確かめてから送信してください', 'Put in the input field. Check it, then send')],
