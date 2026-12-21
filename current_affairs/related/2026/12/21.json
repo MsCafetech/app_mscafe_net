@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -161,6 +161,29 @@
             {
               "name": "東京新聞デジタル（共同通信）",
               "url": "https://www.tokyo-np.co.jp/article/536381"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-008",
+      "related": [
+        {
+          "id": "20261221-008-R01",
+          "relation_type": "question",
+          "title": "市町村の教育委員会の役割",
+          "description": "市町村の教育委員会は、市町村が設けた小学校や中学校を管理します。たとえば、校舎（こうしゃ）や運動場など、子どもたちが学ぶ場所を整える仕事を受け持ちます。",
+          "relationship": "文部科学省が公立学校の教員について調査したニュースをきっかけに、地域で学校を支える教育委員会の役割を学びます。",
+          "keywords": [
+            "教育委員会",
+            "市町村",
+            "公立学校"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15412227.html"
             }
           ]
         }
