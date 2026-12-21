@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -184,6 +184,30 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15412227.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-009",
+      "related": [
+        {
+          "id": "20261221-009-R01",
+          "relation_type": "question",
+          "title": "南岸低気圧はどこを通るか",
+          "description": "南岸とは、南側の海岸のことです。南岸低気圧は、本州の南岸にそって太平洋側を進む低気圧です。ふつうは西から東へ進みます。天気図で通り道をたどるときは、本州の南側の海に注目しましょう。",
+          "relationship": "東京で初雪が観測されたニュースに登場する南岸低気圧を、雪が地上に届く条件とは別に、通り道から学びます。",
+          "keywords": [
+            "南岸低気圧",
+            "本州",
+            "太平洋",
+            "天気図"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/weather/fea4345dc92342ad9493611d2e2874a8"
             }
           ]
         }
