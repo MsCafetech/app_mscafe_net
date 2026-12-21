@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 756,
+  "count": 757,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -2522,12 +2522,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-16T12:02:05+09:00",
+      "collected_at": "2026-12-21T12:02:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T12:02:05+09:00"
     },
@@ -4733,6 +4733,36 @@
       "collected_at": "2026-11-27T17:36:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:36:15+09:00"
+    },
+    {
+      "id": "2fc9082148de7dedff3f414f0ad6441dfbdcfaf5755f5cead6d45ddd0a1d28d7",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "条例準則　通知文編",
+      "discovery_title": "危険物の規制に関する規則の一部を改正する省令の公布について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/laws/tutatsu/items/261221_kiho.pdf",
+      "discovered_url": "https://www.fdma.go.jp/laws/tutatsu/items/261221_kiho.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:01:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:01:53+09:00"
     },
     {
       "id": "2fd6067f9353ef48cd990072cb48dd606e63cb1e9ddecd3c4d7b785fade634bf",

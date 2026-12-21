@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-20",
-  "count": 613,
+  "count": 620,
   "articles": [
     {
       "id": "002596c484db1d01de3a16e723507b85df48ddb443a94103829368a6f01324d4",
@@ -200,6 +200,36 @@
       "first_collected_at": "2026-12-21T00:01:53+09:00"
     },
     {
+      "id": "020562d169aaafde37a632a0984d58231181b1cf1c99a09afd843e434c679da8",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和８年１２月２０日からの大雪等による被害及び 消防機関等の対応状況（第１報）",
+      "discovery_title": "令和８年１２月２０日からの大雪等による被害及び 消防機関等の対応状況（第１報）",
+      "published_at": "2026-12-20",
+      "publication_day": "2026-12-20",
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/disaster/info/items/20261220ooyuki1.pdf",
+      "discovered_url": "https://www.fdma.go.jp/disaster/info/items/20261220ooyuki1.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:01:51+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:01:51+09:00"
+    },
+    {
       "id": "023b0c0c91e3f44f0f8349f75a6cfac5d1e15e8cb58560d9a21d7138ff7cc9da",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -348,7 +378,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ドアパンチ」被害者の約半数が\"泣き寝入り\" 修理費は数十万円も…加害者にならない駐車のコツ",
-      "discovery_title": "「ドアパンチ」被害者の約半数が\"泣き寝入り\" 修理費は数十万円も…加害者にならない駐車のコツ 22時間前",
+      "discovery_title": "「ドアパンチ」被害者の約半数が\"泣き寝入り\" 修理費は数十万円も…加害者にならない駐車のコツ 2026/12/20",
       "published_at": "2026-12-20T07:03:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T09:03:00+09:00",
@@ -364,7 +394,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:35+09:00",
+      "collected_at": "2026-12-21T12:01:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:36+09:00"
     },
@@ -930,6 +960,34 @@
       "collected_at": "2026-12-21T00:02:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:07+09:00"
+    },
+    {
+      "id": "0e5b9edecf008797c189317b9a6244fbb613a937211650feffb54586a11d3980",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "静岡：［ｅｖｅｒｙ．しずおか通信］年末特番　釜山で新発見　：地域ニュース",
+      "discovery_title": "［ｅｖｅｒｙ．しずおか通信］年末特番　釜山で新発見",
+      "published_at": "2026-12-20T05:00:00+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-21T10:31:38+09:00",
+      "url": "https://www.yomiuri.co.jp/local/shizuoka/feature/20261221-GYTAT00013/",
+      "discovered_url": "https://www.yomiuri.co.jp/local/shizuoka/feature/20261221-GYTAT00013/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:02:05+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:02:05+09:00"
     },
     {
       "id": "0e86d5c019e1c9324e7f317ee2e47c1773c34195dbeab3a11ba6bbb3c4403037",
@@ -1612,7 +1670,7 @@
       "role": "discovery",
       "category": "news",
       "title": "小田急小田原線が新宿―経堂間で一時運転見合わせ　人身事故の影響で",
-      "discovery_title": "9時間前 小田急小田原線が新宿―経堂間で一時運転見合わせ　人身事故の影響で",
+      "discovery_title": "15時間前 小田急小田原線が新宿―経堂間で一時運転見合わせ　人身事故の影響で",
       "published_at": "2026-12-20T20:00:13+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T20:00:20+09:00",
@@ -1629,7 +1687,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:54+09:00",
+      "collected_at": "2026-12-21T12:03:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:21+09:00"
     },
@@ -1787,7 +1845,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-18T17:48:37+09:00",
       "url": "https://www.asahi.com/articles/ASVCK2Q9GVCKULLI00JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVCK2Q9GVCKULLI00JM.html?iref=comtop_Rensai1_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVCK2Q9GVCKULLI00JM.html?iref=comtop_Life_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1799,7 +1857,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:05:12+09:00",
+      "collected_at": "2026-12-21T12:02:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:21+09:00"
     },
@@ -2291,7 +2349,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-18T20:47:38+09:00",
       "url": "https://www.asahi.com/articles/ASVDK254MVDKUTFL019M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK254MVDKUTFL019M.html?iref=comtop_Tech_science_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK254MVDKUTFL019M.html?iref=comtop_Tech_science_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -2303,7 +2361,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:17+09:00",
+      "collected_at": "2026-12-21T12:02:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:17+09:00"
     },
@@ -2371,7 +2429,7 @@
       "role": "discovery",
       "category": "news",
       "title": "関西経済界代表団が北京到着　関西経済連合会など6団体が参加する訪中団　中国政府要人との面会調整　日中関係冷え込み続くなか中国側の対応が注目",
-      "discovery_title": "関西経済界代表団が北京到着　関西経済連合会など6団体が参加する訪中団　中国政府要人との面会調整　日中関係冷え込み続くなか中国側の対応が注目 11時間前",
+      "discovery_title": "関西経済界代表団が北京到着　関西経済連合会など6団体が参加する訪中団　中国政府要人との面会調整　日中関係冷え込み続くなか中国側の対応が注目 17時間前",
       "published_at": "2026-12-20T18:01:20+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-21T01:44:00+09:00",
@@ -2387,7 +2445,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:29+09:00",
+      "collected_at": "2026-12-21T12:01:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T06:01:29+09:00"
     },
@@ -2539,7 +2597,7 @@
       "role": "discovery",
       "category": "news",
       "title": "4日前にアクシデント　仙台育英・長森「気持ちの部分も…」 - 毎日新聞",
-      "discovery_title": "3 4日前にアクシデント　仙台育英・長森「気持ちの部分も…」 12/20 17:38",
+      "discovery_title": "6 4日前にアクシデント　仙台育英・長森「気持ちの部分も…」 12/20 17:38",
       "published_at": "2026-12-20T17:38:34+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:01:22+09:00",
@@ -2555,7 +2613,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:46+09:00",
+      "collected_at": "2026-12-21T12:01:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:46+09:00"
     },
@@ -2849,7 +2907,7 @@
       "role": "discovery",
       "category": "news",
       "title": "立憲民主に離党届の岩手選出2参院議員、新党「自由党」参加に前向き",
-      "discovery_title": "9時間前 立憲民主に離党届の岩手選出2参院議員、新党「自由党」参加に前向き",
+      "discovery_title": "15時間前 立憲民主に離党届の岩手選出2参院議員、新党「自由党」参加に前向き",
       "published_at": "2026-12-20T20:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T19:29:49+09:00",
@@ -2866,7 +2924,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:56+09:00",
+      "collected_at": "2026-12-21T12:04:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:34+09:00"
     },
@@ -2926,6 +2984,34 @@
       "collected_at": "2026-12-21T00:04:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:34+09:00"
+    },
+    {
+      "id": "27b217e21577865c027f064b44b9b0f980e7179ce89ec05701f4a6b06ecd4308",
+      "source_id": "sankei",
+      "publisher_id": "sankei",
+      "source_name": "産経新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「普通は逆では」消費減税に反対した野党とメディアは大失敗　公約守って叩かれる高市首相　メディアウオッチ　皆川豪志",
+      "discovery_title": "「普通は逆では」消費減税に反対した野党とメディアは大失敗　公約守って叩かれる高市首相",
+      "published_at": "2026-12-20T13:00:00+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-20T13:00:00+09:00",
+      "url": "https://www.sankei.com/article/20261220-RM3ITCYWKJENXMPZIQY5F23SAY/",
+      "discovered_url": "https://www.sankei.com/article/20261220-RM3ITCYWKJENXMPZIQY5F23SAY/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:01:57+09:00"
     },
     {
       "id": "27d00b65f26be5c969747fe2d5c75e59fff0ca282d55e3851705d91b2e1a1e77",
@@ -3135,7 +3221,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T12:28:19+09:00",
       "url": "https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html?iref=comtop_Culture_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html?iref=comtop_Topic_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3147,7 +3233,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:41+09:00",
+      "collected_at": "2026-12-21T12:04:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:55+09:00"
     },
@@ -3525,10 +3611,10 @@
       "role": "discovery",
       "category": "news",
       "title": "「家族に心配かけるので病院に行きたくない」死亡した陸上自衛隊員に言われ“すぐ搬送しなかった”一部容疑者が逮捕前の調べで説明　陸自”私的な訓練”死亡事件",
-      "discovery_title": "「家族に心配かけるので病院に行きたくない」死亡した陸上自衛隊員に言われ“すぐ搬送しなかった”一部容疑者が逮捕前の調べで説明　陸自”私的な訓練”死亡事件 12時間前",
-      "published_at": "2026-12-20T17:55:41+09:00",
+      "discovery_title": "「家族に心配かけるので病院に行きたくない」死亡した陸上自衛隊員に言われ“すぐ搬送しなかった”一部容疑者が逮捕前の調べで説明　陸自”私的な訓練”死亡事件 18時間前",
+      "published_at": "2026-12-20T17:55:00+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T18:24:00+09:00",
+      "updated_at": "2026-12-21T08:49:00+09:00",
       "url": "https://newsdig.tbs.co.jp/articles/-/3170433",
       "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3170433?display=1",
       "summary": null,
@@ -3541,7 +3627,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:21+09:00",
+      "collected_at": "2026-12-21T12:01:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:26+09:00"
     },
@@ -3587,7 +3673,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T22:41:44+09:00",
       "url": "https://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html?iref=comtop_Topnews2_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN4DVNVDNUCVL003M.html?iref=comtop_Topic_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3599,7 +3685,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:33+09:00",
+      "collected_at": "2026-12-21T12:04:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:17+09:00"
     },
@@ -3667,7 +3753,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「とんでもないことをしてくれたな」年賀状用に“教師の住所”共有した中1男子が連日の叱責後に自死　父親「指導死の芽摘んで」教員志望の学生に嘆願（弁護士JPニュース）",
-      "discovery_title": "5 「とんでもないことをしてくれたな」年賀状用に“教師の住所”共有した中1男子が連日の叱責後に自死　父親「指導死の芽摘んで」教員志望の学生に嘆願 弁護士JPニュース 12/20(日) 10:17",
+      "discovery_title": "4 「とんでもないことをしてくれたな」年賀状用に“教師の住所”共有した中1男子が連日の叱責後に自死　父親「指導死の芽摘んで」教員志望の学生に嘆願 弁護士JPニュース 12/20(日) 10:17",
       "published_at": "2026-12-20T10:17:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T10:50:55+09:00",
@@ -3683,7 +3769,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:38+09:00",
+      "collected_at": "2026-12-21T12:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:38+09:00"
     },
@@ -4313,10 +4399,10 @@
       "role": "discovery",
       "category": "news",
       "title": "「そういう名前の人とは…」交際5年、相手の親から結婚反対…キラキラネーム当事者の本音「自分の名前は宝物だけど」（CHANTO WEB）",
-      "discovery_title": "4 「そういう名前の人とは…」交際5年、相手の親から結婚反対…キラキラネーム当事者の本音「自分の名前は宝物だけど」 CHANTO WEB 12/20(日) 18:00",
+      "discovery_title": "5 「そういう名前の人とは…」交際5年、相手の親から結婚反対…キラキラネーム当事者の本音「自分の名前は宝物だけど」 CHANTO WEB 12/20(日) 18:00",
       "published_at": "2026-12-20T18:00:39+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T22:37:14+09:00",
+      "updated_at": "2026-12-21T07:44:16+09:00",
       "url": "https://news.yahoo.co.jp/articles/c435c3a71a88d2012b682fd166bb746b6df4db0e",
       "discovered_url": "https://news.yahoo.co.jp/articles/c435c3a71a88d2012b682fd166bb746b6df4db0e",
       "summary": null,
@@ -4329,7 +4415,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:56+09:00",
+      "collected_at": "2026-12-21T12:02:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:44+09:00"
     },
@@ -4767,7 +4853,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:46:52+09:00",
       "url": "https://www.asahi.com/articles/ASVDN0VYVVDNIIPE00JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN0VYVVDNIIPE00JM.html?iref=comtop_Obituaries_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN0VYVVDNIIPE00JM.html?iref=comtop_Obituaries_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4779,7 +4865,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:03:14+09:00",
+      "collected_at": "2026-12-21T12:03:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:14+09:00"
     },
@@ -4908,7 +4994,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-18T20:53:14+09:00",
       "url": "https://www.asahi.com/articles/ASVDL3HNLVDLUTFK01HM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDL3HNLVDLUTFK01HM.html?iref=comtop_International_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDL3HNLVDLUTFK01HM.html?iref=comtop_International_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4920,7 +5006,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:53+09:00",
+      "collected_at": "2026-12-21T12:01:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:53+09:00"
     },
@@ -4932,7 +5018,7 @@
       "role": "discovery",
       "category": "news",
       "title": "駒大・藤田監督「誰か一人に頼る駅伝ではない」　箱根駅伝へ会見 - 毎日新聞",
-      "discovery_title": "21:26 駒大・藤田監督「誰か一人に頼る駅伝ではない」　箱根駅伝へ会見",
+      "discovery_title": "駒大・藤田監督「誰か一人に頼る駅伝ではない」　箱根駅伝へ会見 12/20 21:26",
       "published_at": "2026-12-20T21:26:44+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T21:26:53+09:00",
@@ -4948,7 +5034,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:24+09:00",
+      "collected_at": "2026-12-21T12:03:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:24+09:00"
     },
@@ -4993,7 +5079,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-19T20:22:23+09:00",
       "url": "https://www.asahi.com/articles/ASVDL0D9HVDLTIPE001M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDL0D9HVDLTIPE001M.html?iref=comtop_Life_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDL0D9HVDLTIPE001M.html?iref=comtop_Business_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5005,7 +5091,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:36+09:00",
+      "collected_at": "2026-12-21T12:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:30+09:00"
     },
@@ -5216,7 +5302,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】イラン首都近郊で爆発、科学者を殺害か",
-      "discovery_title": "【速報】イラン首都近郊で爆発、科学者を殺害か 12月20日",
+      "discovery_title": "【速報】イラン首都近郊で爆発、科学者を殺害か 12月20日 共同通信",
       "published_at": "2026-12-20T23:46:47+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-21T00:03:27+09:00",
@@ -5232,7 +5318,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:30+09:00",
+      "collected_at": "2026-12-21T12:03:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:28+09:00"
     },
@@ -5416,7 +5502,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-19T20:05:47+09:00",
       "url": "https://www.asahi.com/articles/ASVDM35YYVDMOXIE01NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDM35YYVDMOXIE01NM.html?iref=comtop_AcsRank_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDM35YYVDMOXIE01NM.html?iref=comtop_AcsRank_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5428,7 +5514,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:04:50+09:00",
+      "collected_at": "2026-12-21T12:05:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:50+09:00"
     },
@@ -5911,6 +5997,34 @@
       "first_collected_at": "2026-12-21T00:01:46+09:00"
     },
     {
+      "id": "4e1cd76086d21542de9b7d20c679197e22e4234039d579fc0c323a6d03c4397f",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "双葉2行政区、12月21日に避難解除　特定帰還居住区域で初",
+      "discovery_title": "双葉2行政区、12月21日に避難解除　特定帰還居住区域で初 12月20日 福島民友新聞",
+      "published_at": "2026-12-20T10:00:00+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-20T10:01:43+09:00",
+      "url": "https://www.47news.jp/15405595.html",
+      "discovered_url": "https://www.47news.jp/15405595.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:02:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:02:17+09:00"
+    },
+    {
       "id": "4e678894614d330a57b8bfe36342cf4a96459684aa2c13f60031e8503761dbe3",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -6031,7 +6145,7 @@
       "role": "discovery",
       "category": "news",
       "title": "深川市長選、田中氏が無投票で再選「中心市街地さらに発展へ」北海道",
-      "discovery_title": "9時間前 深川市長選、田中氏が無投票で再選「中心市街地さらに発展へ」北海道",
+      "discovery_title": "15時間前 深川市長選、田中氏が無投票で再選「中心市街地さらに発展へ」北海道",
       "published_at": "2026-12-20T20:02:39+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T20:10:39+09:00",
@@ -6048,9 +6162,38 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:52+09:00",
+      "collected_at": "2026-12-21T12:03:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:47+09:00"
+    },
+    {
+      "id": "50dbc254134087c1e846b7331085dc4525164cbd2ac554520316d8b8713a06cc",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ウクライナ軍、クリミア橋を巡航ミサイル攻撃　交通を「完全に遮断」",
+      "discovery_title": "ウクライナ軍、クリミア橋を巡航ミサイル攻撃　交通を「完全に遮断」",
+      "published_at": "2026-12-20T19:35:08+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-20T23:47:43+09:00",
+      "url": "https://www.nikkei.com/article/DGXZQOCB201TD0Q6A221C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOCB201TD0Q6A221C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:01:27+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:01:27+09:00"
     },
     {
       "id": "50fe448bc354efcc771626c1e966a3d1f727e6d4e71d918c2d89771c7de9e427",
@@ -6677,7 +6820,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T20:44:35+09:00",
       "url": "https://www.asahi.com/articles/ASVDN310LVDNPTQP002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN310LVDNPTQP002M.html?iref=comtop_Sports_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN310LVDNPTQP002M.html?iref=comtop_Sports_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6689,7 +6832,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:28+09:00",
+      "collected_at": "2026-12-21T12:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:02+09:00"
     },
@@ -7039,12 +7182,12 @@
       "role": "discovery",
       "category": "news",
       "title": "日中韓の環境相会合、プラごみ条約策定に前向きで一致　中国大臣来ず",
-      "discovery_title": "11時間前 日中韓の環境相会合、プラごみ条約策定に前向きで一致　中国大臣来ず",
+      "discovery_title": "日中韓の環境相会合、プラごみ条約策定に前向きで一致　中国大臣来ず",
       "published_at": "2026-12-20T18:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T17:32:14+09:00",
       "url": "https://www.asahi.com/articles/ASVDN2JXRVDNUTFL00CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN2JXRVDNUTFL00CM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN2JXRVDNUTFL00CM.html?iref=comtop_Tech_science_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7056,7 +7199,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:09+09:00",
+      "collected_at": "2026-12-21T12:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:13+09:00"
     },
@@ -7068,7 +7211,7 @@
       "role": "discovery",
       "category": "news",
       "title": "消費減税後の食料品値下げ「期待できない」61%　朝日世論調査",
-      "discovery_title": "7時間前 消費減税後の食料品値下げ「期待できない」61%　朝日世論調査",
+      "discovery_title": "13時間前 消費減税後の食料品値下げ「期待できない」61%　朝日世論調査",
       "published_at": "2026-12-20T22:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:47:54+09:00",
@@ -7085,7 +7228,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:48+09:00",
+      "collected_at": "2026-12-21T12:03:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:42+09:00"
     },
@@ -7153,7 +7296,7 @@
       "role": "discovery",
       "category": "news",
       "title": "橋の下で見つけた“黒い影”見ず知らずの3人がとっさの連携で命を救う「人として当たり前」札幌・豊平川河川敷での救命劇に感謝状",
-      "discovery_title": "橋の下で見つけた“黒い影”見ず知らずの3人がとっさの連携で命を救う「人として当たり前」札幌・豊平川河川敷での救命劇に感謝状 23時間前",
+      "discovery_title": "橋の下で見つけた“黒い影”見ず知らずの3人がとっさの連携で命を救う「人として当たり前」札幌・豊平川河川敷での救命劇に感謝状 2026/12/20",
       "published_at": "2026-12-20T06:30:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T14:17:00+09:00",
@@ -7169,7 +7312,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:33+09:00",
+      "collected_at": "2026-12-21T12:01:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:34+09:00"
     },
@@ -7518,7 +7661,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "discovery_title": "速報 Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も 2026年12月20日 07時32分",
+      "discovery_title": "9 Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
       "published_at": "2026-12-20T07:32:15+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T07:32:15+09:00",
@@ -7534,7 +7677,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:28+09:00",
+      "collected_at": "2026-12-21T12:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:41+09:00"
     },
@@ -7661,7 +7804,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-19T23:00:16+09:00",
       "url": "https://www.asahi.com/articles/ASVDL2C2RVDLUTFL01FM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDL2C2RVDLUTFL01FM.html?iref=comtop_Apital_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDL2C2RVDLUTFL01FM.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7673,7 +7816,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:03:03+09:00",
+      "collected_at": "2026-12-21T12:03:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:03+09:00"
     },
@@ -7853,12 +7996,12 @@
       "role": "discovery",
       "category": "news",
       "title": "セルビアの爆薬工場爆発、ロシアが関与か　米情報機関分析　NYT",
-      "discovery_title": "18時間前 セルビアの爆薬工場爆発、ロシアが関与か　米情報機関分析　NYT",
+      "discovery_title": "セルビアの爆薬工場爆発、ロシアが関与か　米情報機関分析　NYT",
       "published_at": "2026-12-20T11:30:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T19:37:13+09:00",
       "url": "https://www.asahi.com/articles/ASVDN0FZRVDNUHBI001M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN0FZRVDNUHBI001M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN0FZRVDNUHBI001M.html?iref=comtop_International_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7870,7 +8013,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:22+09:00",
+      "collected_at": "2026-12-21T12:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:51+09:00"
     },
@@ -8386,7 +8529,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「最強」のパスユニットが不発　関学大、雨にのまれ日本一逃す - 毎日新聞",
-      "discovery_title": "21:27 「最強」のパスユニットが不発　関学大、雨にのまれ日本一逃す",
+      "discovery_title": "「最強」のパスユニットが不発　関学大、雨にのまれ日本一逃す 12/20 21:27",
       "published_at": "2026-12-20T21:27:06+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T21:27:15+09:00",
@@ -8402,7 +8545,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:21+09:00",
+      "collected_at": "2026-12-21T12:03:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:21+09:00"
     },
@@ -8498,12 +8641,12 @@
       "role": "discovery",
       "category": "news",
       "title": "佐賀県知事選、現職・山口氏が4選　元自衛官の新顔・吉田氏破る",
-      "discovery_title": "佐賀県知事選、現職・山口氏が4選　元自衛官の新顔・吉田氏破る",
+      "discovery_title": "14時間前 佐賀県知事選、現職・山口氏が4選　元自衛官の新顔・吉田氏破る",
       "published_at": "2026-12-20T21:50:35+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:44:09+09:00",
       "url": "https://www.asahi.com/articles/ASVDN3QMWVDNTTHB00GM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN3QMWVDNTTHB00GM.html?iref=comtop_7_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN3QMWVDNTTHB00GM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8515,7 +8658,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:04:13+09:00",
+      "collected_at": "2026-12-21T12:03:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:13+09:00"
     },
@@ -8527,12 +8670,12 @@
       "role": "discovery",
       "category": "news",
       "title": "大阪市の市営住宅で火災　煙を吸って9人搬送　部屋や共用廊下焼ける",
-      "discovery_title": "大阪市の市営住宅で火災　煙を吸って9人搬送　部屋や共用廊下焼ける",
+      "discovery_title": "11時間前 大阪市の市営住宅で火災　煙を吸って9人搬送　部屋や共用廊下焼ける",
       "published_at": "2026-12-20T23:59:17+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-21T00:09:47+09:00",
       "url": "https://www.asahi.com/articles/ASVDN4GFVVDNPTIL005M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN4GFVVDNPTIL005M.html?iref=comtop_AreaArticle_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN4GFVVDNPTIL005M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8544,7 +8687,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:56+09:00",
+      "collected_at": "2026-12-21T12:03:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:19+09:00"
     },
@@ -8890,7 +9033,7 @@
       "role": "discovery",
       "category": "news",
       "title": "39年ぶり優勝の埼玉栄、選手が前日に見た「宝物」　高校駅伝 - 毎日新聞",
-      "discovery_title": "5 39年ぶり優勝の埼玉栄、選手が前日に見た「宝物」　高校駅伝 12/20 19:44",
+      "discovery_title": "9 39年ぶり優勝の埼玉栄、選手が前日に見た「宝物」　高校駅伝 12/20 19:44",
       "published_at": "2026-12-20T19:44:53+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T20:07:52+09:00",
@@ -8906,7 +9049,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:40+09:00",
+      "collected_at": "2026-12-21T12:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:00+09:00"
     },
@@ -8918,7 +9061,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証（1/2 ページ）",
-      "discovery_title": "連載 走るガジェット「Tesla」に乗ってます 「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証 2026年12月20日 13時00分",
+      "discovery_title": "走るガジェット「Tesla」に乗ってます 「EVは維持費が安い」は本当か　テスラ「モデル3」5年の実績とプリウスの試算で検証 2026年12月20日 13時00分",
       "published_at": "2026-12-20T13:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T13:00:00+09:00",
@@ -8934,7 +9077,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:37+09:00",
+      "collected_at": "2026-12-21T12:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:37+09:00"
     },
@@ -8979,7 +9122,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T16:48:10+09:00",
       "url": "https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html?iref=comtop_Topnews2_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html?iref=comtop_International_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8991,7 +9134,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:04:28+09:00",
+      "collected_at": "2026-12-21T12:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:28+09:00"
     },
@@ -9174,7 +9317,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「勢いとノリ」の裏に周到な奇策　立命大が甲子園ボウル3連覇 - 毎日新聞",
-      "discovery_title": "21:36 「勢いとノリ」の裏に周到な奇策　立命大が甲子園ボウル3連覇",
+      "discovery_title": "「勢いとノリ」の裏に周到な奇策　立命大が甲子園ボウル3連覇 12/20 21:36",
       "published_at": "2026-12-20T21:36:19+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T21:36:27+09:00",
@@ -9190,7 +9333,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:19+09:00",
+      "collected_at": "2026-12-21T12:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:19+09:00"
     },
@@ -9285,7 +9428,7 @@
       "role": "discovery",
       "category": "news",
       "title": "内閣支持率ほぼ横ばい、支持・不支持も拮抗　毎日新聞世論調査 - 毎日新聞",
-      "discovery_title": "6 内閣支持率ほぼ横ばい、支持・不支持も拮抗　毎日新聞世論調査 12/20 16:57",
+      "discovery_title": "内閣支持率ほぼ横ばい、支持・不支持も拮抗　毎日新聞世論調査 12/20 16:57",
       "published_at": "2026-12-20T16:57:39+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T16:57:44+09:00",
@@ -9301,7 +9444,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:43+09:00",
+      "collected_at": "2026-12-21T12:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:23+09:00"
     },
@@ -9509,7 +9652,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】佐賀知事選、投票率は50.63％",
-      "discovery_title": "【速報】佐賀知事選、投票率は50.63％ 12月20日",
+      "discovery_title": "【速報】佐賀知事選、投票率は50.63％ 12月20日 共同通信",
       "published_at": "2026-12-20T23:23:51+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:41:26+09:00",
@@ -9525,7 +9668,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:33+09:00",
+      "collected_at": "2026-12-21T12:02:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:30+09:00"
     },
@@ -9537,7 +9680,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】「バスが燃えている」高速道路でバスが激しく炎上　乗客約４０人は全員避難　北海道　　",
-      "discovery_title": "2 0:22 【速報】「バスが燃えている」高速道路でバスが激しく炎上　乗客約４０人は全員避難　北海道 12月20日 19:12",
+      "discovery_title": "4 0:22 【速報】「バスが燃えている」高速道路でバスが激しく炎上　乗客約４０人は全員避難　北海道 12月20日 19:12",
       "published_at": "2026-12-20T19:12:01+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T19:12:01+09:00",
@@ -9553,7 +9696,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:10+09:00",
+      "collected_at": "2026-12-21T12:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:10+09:00"
     },
@@ -10246,7 +10389,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "discovery_title": "速報 Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え 2026年12月20日 08時17分",
+      "discovery_title": "2 Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
       "published_at": "2026-12-20T08:17:45+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T08:17:45+09:00",
@@ -10262,7 +10405,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:22+09:00",
+      "collected_at": "2026-12-21T12:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:39+09:00"
     },
@@ -10893,10 +11036,10 @@
       "role": "discovery",
       "category": "news",
       "title": "【独自】3尉、違約金100万円超支払う　「訓練」主催の陸自OBに（共同通信）",
-      "discovery_title": "2 【独自】3尉、違約金100万円超支払う　「訓練」主催の陸自OBに 共同通信 12/20(日) 21:00",
+      "discovery_title": "4 【独自】3尉、違約金100万円超支払う　「訓練」主催の陸自OBに 共同通信 12/20(日) 21:00",
       "published_at": "2026-12-20T21:00:05+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T22:43:04+09:00",
+      "updated_at": "2026-12-21T11:04:45+09:00",
       "url": "https://news.yahoo.co.jp/articles/7998532085f64259ed709cbc32296d4054308bc4",
       "discovered_url": "https://news.yahoo.co.jp/articles/7998532085f64259ed709cbc32296d4054308bc4",
       "summary": null,
@@ -10909,7 +11052,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:42+09:00",
+      "collected_at": "2026-12-21T12:02:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:42+09:00"
     },
@@ -11434,7 +11577,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-19T14:19:55+09:00",
       "url": "https://www.asahi.com/articles/ASVDK3S30VDKTPJB009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK3S30VDKTPJB009M.html?iref=comtop_AcsRank_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK3S30VDKTPJB009M.html?iref=comtop_AcsRank_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -11446,7 +11589,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:04:48+09:00",
+      "collected_at": "2026-12-21T12:04:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:48+09:00"
     },
@@ -11486,10 +11629,10 @@
       "role": "discovery",
       "category": "news",
       "title": "海外視察でゴルフした2議員に辞職勧告決議案提出へ　福岡県議会",
-      "discovery_title": "8時間前 海外視察でゴルフした2議員に辞職勧告決議案提出へ　福岡県議会",
+      "discovery_title": "14時間前 海外視察でゴルフした2議員に辞職勧告決議案提出へ　福岡県議会",
       "published_at": "2026-12-20T21:03:01+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T21:03:09+09:00",
+      "updated_at": "2026-12-21T09:55:03+09:00",
       "url": "https://www.asahi.com/articles/ASVDN3VDVVDNTIPE007M.html",
       "discovered_url": "https://www.asahi.com/articles/ASVDN3VDVVDNTIPE007M.html?iref=comtop_BreakingNews_list",
       "summary": null,
@@ -11503,7 +11646,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:50+09:00",
+      "collected_at": "2026-12-21T12:03:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:19+09:00"
     },
@@ -11544,7 +11687,7 @@
       "role": "discovery",
       "category": "news",
       "title": "食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査（読売新聞オンライン）",
-      "discovery_title": "3 食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査 読売新聞オンライン 12/20(日) 22:01",
+      "discovery_title": "2 食料品の消費税減税「評価せず」５０％、高市内閣支持率は最低５６％…読売世論調査 読売新聞オンライン 12/20(日) 22:01",
       "published_at": "2026-12-20T22:01:15+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-21T00:18:57+09:00",
@@ -11560,7 +11703,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:54+09:00",
+      "collected_at": "2026-12-21T12:02:29+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T06:01:54+09:00"
     },
@@ -12134,7 +12277,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ゼレンスキー大統領　日本政府の約5600億円の追加支援決定に謝意",
-      "discovery_title": "ゼレンスキー大統領　日本政府の約5600億円の追加支援決定に謝意 12月20日 21:18",
+      "discovery_title": "2 ゼレンスキー大統領　日本政府の約5600億円の追加支援決定に謝意 12月20日 21:18",
       "published_at": "2026-12-20T21:18:01+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T21:22:01+09:00",
@@ -12150,7 +12293,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:25+09:00",
+      "collected_at": "2026-12-21T12:01:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:25+09:00"
     },
@@ -12608,7 +12751,7 @@
       "role": "discovery",
       "category": "news",
       "title": "3位の洛南エース「予定狂わせた」　おえつ漏らす　高校駅伝男子 - 毎日新聞",
-      "discovery_title": "8 3位の洛南エース「予定狂わせた」　おえつ漏らす　高校駅伝男子 12/20 16:20",
+      "discovery_title": "3位の洛南エース「予定狂わせた」　おえつ漏らす　高校駅伝男子 12/20 16:20",
       "published_at": "2026-12-20T16:20:28+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T22:02:25+09:00",
@@ -12624,7 +12767,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:48+09:00",
+      "collected_at": "2026-12-21T12:03:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:55+09:00"
     },
@@ -12913,7 +13056,7 @@
       "role": "discovery",
       "category": "news",
       "title": "埼玉栄が優勝　39年ぶり2回目　全国高校駅伝男子 - 毎日新聞",
-      "discovery_title": "10 埼玉栄が優勝　39年ぶり2回目　全国高校駅伝男子 12/20 14:34",
+      "discovery_title": "埼玉栄が優勝　39年ぶり2回目　全国高校駅伝男子 12/20 14:34",
       "published_at": "2026-12-20T14:34:12+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:12:15+09:00",
@@ -12929,7 +13072,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:52+09:00",
+      "collected_at": "2026-12-21T12:03:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:05+09:00"
     },
@@ -12941,7 +13084,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】クリミア橋をミサイル攻撃とウクライナ軍",
-      "discovery_title": "【速報】クリミア橋をミサイル攻撃とウクライナ軍 12月20日",
+      "discovery_title": "【速報】クリミア橋をミサイル攻撃とウクライナ軍 12月20日 共同通信",
       "published_at": "2026-12-20T23:15:13+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:28:24+09:00",
@@ -12957,7 +13100,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:38+09:00",
+      "collected_at": "2026-12-21T12:03:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:34+09:00"
     },
@@ -12974,7 +13117,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-18T18:10:25+09:00",
       "url": "https://www.asahi.com/articles/ASVDK3VC3VDKUTFL015M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK3VC3VDKUTFL015M.html?iref=comtop_Apital_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK3VC3VDKUTFL015M.html?iref=comtop_Apital_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -12986,7 +13129,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:03:01+09:00",
+      "collected_at": "2026-12-21T12:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:01+09:00"
     },
@@ -13421,7 +13564,7 @@
       "role": "discovery",
       "category": "news",
       "title": "千葉・大網白里市長選は北田宏彦氏が初当選　4選めざした現職を破る",
-      "discovery_title": "7時間前 千葉・大網白里市長選は北田宏彦氏が初当選　4選めざした現職を破る",
+      "discovery_title": "13時間前 千葉・大網白里市長選は北田宏彦氏が初当選　4選めざした現職を破る",
       "published_at": "2026-12-20T22:40:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T22:35:43+09:00",
@@ -13438,7 +13581,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:46+09:00",
+      "collected_at": "2026-12-21T12:03:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:40+09:00"
     },
@@ -13571,7 +13714,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:39:47+09:00",
       "url": "https://www.asahi.com/articles/ASVDK3QXMVDKUTFL023M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDK3QXMVDKUTFL023M.html?iref=comtop_Apital_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDK3QXMVDKUTFL023M.html?iref=comtop_Apital_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -13583,7 +13726,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:58+09:00",
+      "collected_at": "2026-12-21T12:03:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:58+09:00"
     },
@@ -13623,7 +13766,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【男の“素顔”を証言】3年前“同じ合宿”に参加「インストラクターという感じではなく」/ “合宿”で写真ばかり撮...",
-      "discovery_title": "【男の“素顔”を証言】3年前“同じ合宿”に参加「インストラクターという感じではなく」/ “合宿”で写真ばかり撮って...次第に違和感 “私的な訓練”隊員死亡事件『追跡取材 news LOG』 12月20日 18:33",
+      "discovery_title": "3 【男の“素顔”を証言】3年前“同じ合宿”に参加「インストラクターという感じではなく」/ “合宿”で写真ばかり撮って...次第に違和感 “私的な訓練”隊員死亡事件『追跡取材 news LOG』 12月20日 18:33",
       "published_at": "2026-12-20T18:33:01+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:33:01+09:00",
@@ -13639,7 +13782,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:23+09:00",
+      "collected_at": "2026-12-21T12:01:49+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:23+09:00"
     },
@@ -13763,7 +13906,7 @@
       "role": "discovery",
       "category": "news",
       "title": "21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークしていた警察は駐車場で待機「間違いないです」北海道函館市",
-      "discovery_title": "1 21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークし…",
+      "discovery_title": "5 21歳女がラブホテルに滞在し焼き鳥弁当など無銭飲食した疑い、別事件で女をマークし…",
       "published_at": "2026-12-20T10:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T10:43:00+09:00",
@@ -13779,7 +13922,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:40+09:00",
+      "collected_at": "2026-12-21T12:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:40+09:00"
     },
@@ -13933,10 +14076,10 @@
       "role": "discovery",
       "category": "news",
       "title": "高市内閣の支持率56％　政権発足以降、最低タイ【NNN・読売新聞　世論調査】",
-      "discovery_title": "3:00 高市内閣の支持率56％　政権発足以降、最低タイ【NNN・読売新聞　世論調査】 NNNと読売新聞が行った12月の世論調査で、高市内閣の支持率は56％で、政権発足以降、最低タイとなりました。\n\n世論調査で高市内閣の支持率は前回11月の調査から2ポイント下がり56％で、今年8月の調査と並び政権発足以降、最低タイとなりました。\n\n「支持しない」は32％となっています。\n\nいわゆる“私的訓練”で自",
+      "discovery_title": "2:52 高市内閣の支持率56％　政権発足以降、最低タイ【NNN・読売新聞　世論調査】 12月20日 22:00",
       "published_at": "2026-12-20T22:00:00+09:00",
       "publication_day": "2026-12-20",
-      "updated_at": "2026-12-20T22:00:02+09:00",
+      "updated_at": "2026-12-21T06:51:01+09:00",
       "url": "https://news.ntv.co.jp/category/politics/dab03f98dd9f4d75bbd5258037390daa",
       "discovered_url": "https://news.ntv.co.jp/category/politics/dab03f98dd9f4d75bbd5258037390daa",
       "summary": null,
@@ -13949,7 +14092,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:01:16+09:00",
+      "collected_at": "2026-12-21T12:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:16+09:00"
     },
@@ -14468,7 +14611,7 @@
       "role": "discovery",
       "category": "news",
       "title": "東京都心で初雪　首都高など交通影響　積雪記録すれば22年ぶり - 毎日新聞",
-      "discovery_title": "19:17 東京都心で初雪　首都高など交通影響　積雪記録すれば22年ぶり",
+      "discovery_title": "東京都心で初雪　首都高など交通影響　積雪記録すれば22年ぶり 12/20 19:17",
       "published_at": "2026-12-20T19:17:59+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T19:53:13+09:00",
@@ -14484,7 +14627,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:34+09:00",
+      "collected_at": "2026-12-21T12:03:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:34+09:00"
     },
@@ -14613,7 +14756,7 @@
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-18T20:46:48+09:00",
       "url": "https://www.asahi.com/articles/ASVDL3S3LVDLUTFL00FM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDL3S3LVDLUTFL00FM.html?iref=comtop_Tech_science_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDL3S3LVDLUTFL00FM.html?iref=comtop_Tech_science_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14625,7 +14768,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:02:15+09:00",
+      "collected_at": "2026-12-21T12:02:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:15+09:00"
     },
@@ -15197,6 +15340,36 @@
       "first_collected_at": "2026-12-21T00:03:43+09:00"
     },
     {
+      "id": "df189e590b990c1f21b68de5a8da249a7659b5d18f37684c03faa7648f65741f",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "イタリア大使館は「大名屋敷の庭」で客をもてなす　「忠臣蔵」顕彰碑も建てた歴史への哲学：東京新聞デジタル",
+      "discovery_title": "イタリア大使館は「大名屋敷の庭」で客をもてなす　「忠臣蔵」顕彰碑も建てた歴史への哲学",
+      "published_at": "2026-12-20T07:07:47+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-21T11:43:38+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/536063",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/536063",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:01:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:01:17+09:00"
+    },
+    {
       "id": "df7fcf863ef0627b7a1578b8d6db6eae38525bfc0955de5fc0cf03b40c4ae95e",
       "source_id": "ap_yahoo",
       "publisher_id": "ap",
@@ -15510,7 +15683,7 @@
       "role": "discovery",
       "category": "news",
       "title": "競り負けた佐久長聖アンカー「甘いものじゃなかった」　高校駅伝 - 毎日新聞",
-      "discovery_title": "1 競り負けた佐久長聖アンカー「甘いものじゃなかった」　高校駅伝 12/20 18:29",
+      "discovery_title": "2 競り負けた佐久長聖アンカー「甘いものじゃなかった」　高校駅伝 12/20 18:29",
       "published_at": "2026-12-20T18:29:11+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:34:47+09:00",
@@ -15526,7 +15699,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:36+09:00",
+      "collected_at": "2026-12-21T12:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:41+09:00"
     },
@@ -15566,12 +15739,12 @@
       "role": "discovery",
       "category": "news",
       "title": "人間国宝・吉田美統さん死去　九谷焼の陶芸家",
-      "discovery_title": "11時間前 人間国宝・吉田美統さん死去　九谷焼の陶芸家",
+      "discovery_title": "人間国宝・吉田美統さん死去　九谷焼の陶芸家",
       "published_at": "2026-12-20T18:30:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T18:30:52+09:00",
       "url": "https://www.asahi.com/articles/ASVDN2RC1VDNUCVL00RM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN2RC1VDNUCVL00RM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN2RC1VDNUCVL00RM.html?iref=comtop_Obituaries_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15583,7 +15756,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:05+09:00",
+      "collected_at": "2026-12-21T12:03:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:03:12+09:00"
     },
@@ -15651,7 +15824,7 @@
       "role": "discovery",
       "category": "news",
       "title": "激動期の安保：非核三原則の堅持、自民がこだわった「一線」　地方の声も後押し - 毎日新聞",
-      "discovery_title": "7 非核三原則の堅持、自民がこだわった「一線」　地方の声も後押し 12/20 17:50 深掘り",
+      "discovery_title": "非核三原則の堅持、自民がこだわった「一線」　地方の声も後押し 12/20 17:50 深掘り 図解あり",
       "published_at": "2026-12-20T17:50:24+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:07:38+09:00",
@@ -15667,7 +15840,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:45+09:00",
+      "collected_at": "2026-12-21T12:03:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:18+09:00"
     },
@@ -16122,7 +16295,7 @@
       "role": "discovery",
       "category": "news",
       "title": "激動期の安保：「持ち込ませず」巡る日米解釈のズレ　再び焦点になる可能性も - 毎日新聞",
-      "discovery_title": "19:13 激動期の安保 「持ち込ませず」巡る日米解釈のズレ　再び焦点になる可能性も 深掘り 図解あり",
+      "discovery_title": "激動期の安保 「持ち込ませず」巡る日米解釈のズレ　再び焦点になる可能性も 12/20 19:13 深掘り 図解あり",
       "published_at": "2026-12-20T19:13:54+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:03:52+09:00",
@@ -16138,7 +16311,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:03+09:00",
+      "collected_at": "2026-12-21T12:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:28+09:00"
     },
@@ -16179,12 +16352,12 @@
       "role": "discovery",
       "category": "news",
       "title": "JR山手線の外回りで一時運転見合わせ　品川-大崎で信号機トラブル",
-      "discovery_title": "JR山手線の外回りで一時運転見合わせ　品川-大崎で信号機トラブル",
+      "discovery_title": "13時間前 JR山手線の外回りで一時運転見合わせ　品川-大崎で信号機トラブル",
       "published_at": "2026-12-20T22:31:05+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T22:31:13+09:00",
       "url": "https://www.asahi.com/articles/ASVDN43X3VDNUTIL00FM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN43X3VDNUTIL00FM.html?iref=comtop_Topnews2_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN43X3VDNUTIL00FM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16196,7 +16369,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:35+09:00",
+      "collected_at": "2026-12-21T12:03:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:24+09:00"
     },
@@ -16741,12 +16914,12 @@
       "role": "discovery",
       "category": "news",
       "title": "小泉防衛相、自衛隊を「統制できていない」63%　朝日世論調査",
-      "discovery_title": "小泉防衛相、自衛隊を「統制できていない」63%　朝日世論調査",
+      "discovery_title": "13時間前 小泉防衛相、自衛隊を「統制できていない」63%　朝日世論調査",
       "published_at": "2026-12-20T22:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T23:46:02+09:00",
       "url": "https://www.asahi.com/articles/ASVDN2QQBVDNUZPS005M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN2QQBVDNUZPS005M.html?iref=comtop_7_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN2QQBVDNUZPS005M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16758,7 +16931,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T00:04:04+09:00",
+      "collected_at": "2026-12-21T12:03:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:04:04+09:00"
     },
@@ -16798,12 +16971,12 @@
       "role": "discovery",
       "category": "news",
       "title": "自分の夢にうそはつけない　大リーグ挑戦の伊藤大海投手　決意と涙と",
-      "discovery_title": "10時間前 自分の夢にうそはつけない　大リーグ挑戦の伊藤大海投手　決意と涙と",
+      "discovery_title": "自分の夢にうそはつけない　大リーグ挑戦の伊藤大海投手　決意と涙と",
       "published_at": "2026-12-20T19:46:39+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T19:46:49+09:00",
       "url": "https://www.asahi.com/articles/ASVDN3CHDVDNUTQP015M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDN3CHDVDNUTQP015M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDN3CHDVDNUTQP015M.html?iref=comtop_Sports_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16815,7 +16988,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:02:01+09:00",
+      "collected_at": "2026-12-21T12:02:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:02:04+09:00"
     },
@@ -16968,7 +17141,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「悪意のない発言でも民族差別に」ホテル宿泊拒否訴訟で裁判官が示した判断　在日コリアンの女性語る“見えない痛み”【“知られざる法廷”からの報告】",
-      "discovery_title": "「悪意のない発言でも民族差別に」ホテル宿泊拒否訴訟で裁判官が示した判断　在日コリアンの女性語る“見えない痛み”【“知られざる法廷”からの報告】 23時間前",
+      "discovery_title": "「悪意のない発言でも民族差別に」ホテル宿泊拒否訴訟で裁判官が示した判断　在日コリアンの女性語る“見えない痛み”【“知られざる法廷”からの報告】 2026/12/20",
       "published_at": "2026-12-20T06:00:00+09:00",
       "publication_day": "2026-12-20",
       "updated_at": "2026-12-20T08:22:00+09:00",
@@ -16984,9 +17157,37 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T06:01:37+09:00",
+      "collected_at": "2026-12-21T12:01:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T00:01:38+09:00"
+    },
+    {
+      "id": "fc763b2377a30e5117be4e75749618176b06df482fc2243368f3b0e151f85470",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "人気キャラ「ガジロウ」もう限界、表皮裂け髪はギシギシのチリチリ…着ぐるみ新調へＣＦ",
+      "discovery_title": "人気キャラ「ガジロウ」もう限界、表皮裂け髪はギシギシのチリチリ…着ぐるみ新調へＣＦ",
+      "published_at": "2026-12-20T09:06:00+09:00",
+      "publication_day": "2026-12-20",
+      "updated_at": "2026-12-20T09:20:08+09:00",
+      "url": "https://www.yomiuri.co.jp/national/20261219-GYT1T00248/",
+      "discovered_url": "https://www.yomiuri.co.jp/national/20261219-GYT1T00248/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-21T12:01:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-21T12:01:36+09:00"
     },
     {
       "id": "fcb6bc2a8fedb0fb422edbeaf3d6f1b753c6d5ea9636aabfadcd367d23cbf319",
