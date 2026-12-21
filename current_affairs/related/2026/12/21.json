@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "language": "ja",
   "question_count": 10,
-  "related_count": 17,
+  "related_count": 18,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -328,6 +328,26 @@
             "本州",
             "太平洋",
             "天気図"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/weather/fea4345dc92342ad9493611d2e2874a8"
+            }
+          ]
+        },
+        {
+          "id": "20261221-009-R02",
+          "relation_type": "question",
+          "title": "中央自動車道が通る都県",
+          "description": "中央自動車道は、東京側から長野県へ向かうと、東京都、神奈川県（かながわけん）、山梨県（やまなしけん）、長野県の順に通ります。地図帳では、東京都から西へ道をたどり、どこで都県の境（さかい）をこえるかを見てみましょう。",
+          "relationship": "大雪で高速道路が通行止めになったニュースをきっかけに、中央自動車道が通る都県の位置関係を学びます。",
+          "keywords": [
+            "中央自動車道",
+            "東京都",
+            "神奈川県",
+            "山梨県",
+            "長野県"
           ],
           "sources": [
             {
