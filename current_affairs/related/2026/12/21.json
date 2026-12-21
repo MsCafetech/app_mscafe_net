@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -210,6 +210,24 @@
               "url": "https://news.ntv.co.jp/category/weather/fea4345dc92342ad9493611d2e2874a8"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-010",
+      "related": [
+        {
+          "id": "20261221-010-R01",
+          "relation_type": "question",
+          "title": "使い終わったプラスチックが新しい製品の原料になるまで",
+          "description": "集めたプラスチックを原料に戻す（もどす）方法の一つを紹介（しょうかい）します。次に、細かくくだいて洗（あら）い、汚れ（よごれ）を落とします。その後、熱でとかして小さな粒（つぶ）にします。この粒を「再生ペレット」といい、新しいプラスチック製品の原料に使います。",
+          "relationship": "リサイクル事業で、使い終わったプラスチックから再生材料を作る流れが分かります。",
+          "keywords": [
+            "プラスチック",
+            "リサイクル",
+            "再生ペレット"
+          ],
+          "sources": []
         }
       ]
     }
