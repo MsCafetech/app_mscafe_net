@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -120,6 +120,24 @@
               "url": "https://www.nikkei.com/article/DGXZQOUA210B50R21C26A2000000/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261221-006",
+      "related": [
+        {
+          "id": "20261221-006-R01",
+          "relation_type": "question",
+          "title": "二つの海をつなぐケルチ海峡（ケルチかいきょう）",
+          "description": "海峡は、陸地にはさまれたせまい海の通り道です。地図で黒海の北東をたどると、クリミア半島の東にケルチ海峡があります。この海峡を通って北へ進むとアゾフ海に出ます。",
+          "relationship": "ニュースに出てくる橋は、黒海とアゾフ海をつなぐケルチ海峡にかかっています。",
+          "keywords": [
+            "ケルチ海峡",
+            "黒海",
+            "アゾフ海"
+          ],
+          "sources": []
         }
       ]
     }
