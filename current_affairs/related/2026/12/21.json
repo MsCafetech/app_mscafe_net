@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "language": "ja",
   "question_count": 10,
-  "related_count": 26,
+  "related_count": 27,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -483,6 +483,25 @@
             "神奈川県",
             "山梨県",
             "長野県"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/weather/fea4345dc92342ad9493611d2e2874a8"
+            }
+          ]
+        },
+        {
+          "id": "20261221-009-R03",
+          "relation_type": "question",
+          "title": "冬の季節風と日本海側の雪",
+          "description": "冬は、アジア大陸から日本に向かって、冷たい北西の季節風がふきます。この風が日本海をわたる間に、海から水蒸気（すいじょうき）が加わり、雪を降らせる雲ができます。この雲が日本列島に達し、日本海側に雪を降らせます。",
+          "relationship": "元の問題では南岸低気圧で関東に雪が降った例が出てきます。ここでは、冬の季節風が日本海側に雪をもたらす仕組みを学びます。",
+          "keywords": [
+            "冬の季節風",
+            "日本海側",
+            "水蒸気",
+            "雪雲"
           ],
           "sources": [
             {
