@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 762,
+  "count": 766,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -2508,7 +2508,7 @@
       "role": "discovery",
       "category": "news",
       "title": "2027年、激動の中国経済を読む - 日本経済新聞",
-      "discovery_title": "2027年、激動の中国経済を読む　23日生配信",
+      "discovery_title": "2027年、激動の中国経済を読む　あす正午から生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -2527,7 +2527,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:02:02+09:00",
+      "collected_at": "2026-12-22T18:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-16T12:02:05+09:00"
     },
@@ -13552,12 +13552,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T18:01:50+09:00",
+      "collected_at": "2026-12-22T18:01:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T18:01:50+09:00"
     },
@@ -13827,6 +13827,37 @@
       "collected_at": "2026-11-29T12:33:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:14+09:00"
+    },
+    {
+      "id": "93e13e46493f3859e610164bd0fee7cbc7a7199fb9e75e73de254eff64268ab7",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "AIは地球を救うのか　行くテック来るテック2026 - 日本経済新聞",
+      "discovery_title": "AIは地球を救うのか　行くテック来るテック2026、24日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261202001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00007_R21C26A2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-22T18:02:14+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-22T18:02:14+09:00"
     },
     {
       "id": "93f151277d20ef70ae3e38a34c1e4cba56b72feb68dd600ef9e36faf73c27c9c",
@@ -14504,6 +14535,35 @@
       "collected_at": "2026-11-29T12:31:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:40+09:00"
+    },
+    {
+      "id": "9b5d208cff6625e9c325b7f5ac4a98e0e4f9d263893bd507345e83652329d6e7",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "【解説人語】私的「訓練」だけじゃない　情報収集が示す自衛隊の問題 動画：朝日新聞",
+      "discovery_title": "【解説人語】私的「訓練」だけじゃない　情報収集が示す自衛隊の問題",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDP0Q8FVDPUEFT00TM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDP0Q8FVDPUEFT00TM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-22T18:04:22+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-22T18:04:22+09:00"
     },
     {
       "id": "9b7cde21c988c9b82cda93be8c158719754fda52fe8e2f4036efed1e389560f4",
@@ -16972,6 +17032,37 @@
       "first_collected_at": "2026-11-27T15:35:21+09:00"
     },
     {
+      "id": "bceb03372ea0918b0bc3fb2a1d6379bb27be24e5c59018ed020a53b92bfa042e",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)",
+      "discovery_title": "消費生活用製品の重大製品事故:長期使用の扇風機についての注意喚起等(12月22日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048615/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048615/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-22T18:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-22T18:01:57+09:00"
+    },
+    {
       "id": "bd0a5c9f97567e339fe8f898baf609af30520ebe89169fa808e330cf146d43e8",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -19278,6 +19369,37 @@
       "collected_at": "2026-11-29T12:36:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:34+09:00"
+    },
+    {
+      "id": "db4001b882ff864d06800cdcbee46bc41d53f786a7660df0aab9f4c6871824a8",
+      "source_id": "cas",
+      "publisher_id": "cas",
+      "source_name": "内閣官房",
+      "role": "discovery",
+      "category": "government",
+      "title": "協力覚書（更新版）への署名について　（ケニア共和国、インドネシア共和国）",
+      "discovery_title": "協力覚書（更新版）への署名について（ケニア共和国、インドネシア共和国）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.cas.go.jp/jp/houdou/20261222.html",
+      "discovered_url": "https://www.cas.go.jp/jp/houdou/20261222.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-22T18:01:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-22T18:01:36+09:00"
     },
     {
       "id": "dbfa9ebc6fb24755ca3a979b4e4157479850d251b72ee2eaee929e30487e2c7a",
