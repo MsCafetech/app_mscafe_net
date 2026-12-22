@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-22",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261222-001",
@@ -45,6 +45,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15416928.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261222-003",
+      "related": [
+        {
+          "id": "20261222-003-R01",
+          "relation_type": "question",
+          "title": "違憲審査（いけんしんさ）とは",
+          "description": "憲法は、国のきまりの中で最も強い力を持ちます。裁判所が、裁判で問題になった法律や国の行いが憲法に反していないかを判断することを、違憲審査といいます。",
+          "relationship": "一票の格差が憲法に反するかが争われている裁判は、憲法を基準に判断するしくみを学ぶきっかけになります。",
+          "keywords": [
+            "違憲審査",
+            "憲法",
+            "裁判所"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95845"
             }
           ]
         }
