@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-22",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261222-001",
@@ -148,6 +148,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDQ0PS6VDQPQIP004M.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261222-008",
+      "related": [
+        {
+          "id": "20261222-008-R01",
+          "relation_type": "question",
+          "title": "障害者手帳は何のためにあるのか",
+          "description": "障害者手帳は、障害があることを公的に示すためのものです。福祉（ふくし）サービスなどを申しこむとき、手帳で利用の条件を満たしているかを確かめる場合があります。ただし、手帳がなくても利用できるサービスもあります。",
+          "relationship": "今回の案では、手帳を持たない難病の人も、一定の条件を満たせば、会社で働く障害のある人の割合を計算するときに数えるとしています。仕事に関するこの案をきっかけに、生活の支援を受けるときの手帳の役割を学びます。",
+          "keywords": [
+            "障害者手帳",
+            "福祉サービス",
+            "利用の条件"
+          ],
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122201142&g=eco"
             }
           ]
         }
