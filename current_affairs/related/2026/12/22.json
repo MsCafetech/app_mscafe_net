@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-22",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261222-001",
@@ -22,6 +22,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDQ2SD3VDQUTFL01CM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261222-002",
+      "related": [
+        {
+          "id": "20261222-002-R01",
+          "relation_type": "question",
+          "title": "少子化とは何か",
+          "description": "少子化とは、生まれる子どもの数が長い目で見て減っていくことです。生まれる子どもが少ない年が続くと、その子どもたちが小学校に入る年れいになるころには、その年れいの人口も少なくなります。",
+          "relationship": "中国が小中学校で1学級の人数を減らす方針を示した背景には、少子化があります。",
+          "keywords": [
+            "少子化",
+            "生まれる子どもの数",
+            "人口"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15416928.html"
             }
           ]
         }
