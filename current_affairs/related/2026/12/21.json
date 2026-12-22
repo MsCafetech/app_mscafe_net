@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "language": "ja",
   "question_count": 10,
-  "related_count": 41,
+  "related_count": 42,
   "questions": [
     {
       "question_id": "20261221-001",
@@ -494,6 +494,24 @@
             "ロシア",
             "独立",
             "国民投票"
+          ],
+          "sources": [
+            {
+              "name": "AP通信（Yahoo!ニュース配信）",
+              "url": "https://news.yahoo.co.jp/articles/895d7f24de14a99b3208d16a94a24c233eaa5ff7"
+            }
+          ]
+        },
+        {
+          "id": "20261221-006-R05",
+          "relation_type": "question",
+          "title": "線路が通れないとき、回り道はできる？",
+          "description": "路線図で、線は駅どうしのつながりを表します。「A―B―C」は、A駅からB駅を通ってC駅に行く路線です。B駅とC駅の間が通れなくなっても、「A―D―C」の路線が使えれば、D駅を通ってC駅に行けます。二つの路線のうち「A―B―C」しかなければ、B駅とC駅の間が通れないとき、A駅からC駅へ鉄道で回り道はできません。",
+          "relationship": "クリミア半島とロシアを結ぶ橋で列車の運行が止まったというニュースをきっかけに、別の道を通って目的の駅に行けるか、路線図で考えます。",
+          "keywords": [
+            "鉄道",
+            "路線図",
+            "回り道"
           ],
           "sources": [
             {
