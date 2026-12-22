@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-22",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261222-001",
@@ -193,6 +193,29 @@
             {
               "name": "nippon.com",
               "url": "https://www.nippon.com/ja/articles/-/59369"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261222-010",
+      "related": [
+        {
+          "id": "20261222-010-R01",
+          "relation_type": "question",
+          "title": "補助金（ほじょきん）とは何か",
+          "description": "補助金とは、国や都道府県、市町村などが、特定の活動を後押ししたり、家庭などのお金の負担（ふたん）を軽くしたりするために出すお金です。だれにでも出すのではなく、制度ごとに、受け取れる人や団体、対象となる費用などの条件を決めます。",
+          "relationship": "アメリカ政府は、家で子育てに専念する親がいる家庭にも、条件を満たせば補助金を出す方針を発表しました。このニュースから、目的に合わせて条件を決め、お金を出す仕組みを学べます。",
+          "keywords": [
+            "補助金",
+            "公的な支え",
+            "子育て"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15414712.html"
             }
           ]
         }
