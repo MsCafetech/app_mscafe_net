@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 760,
+  "count": 762,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4755,12 +4755,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-21T12:01:53+09:00",
+      "collected_at": "2026-12-22T12:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-21T12:01:53+09:00"
     },
@@ -12444,6 +12444,37 @@
       "first_collected_at": "2026-11-27T15:40:46+09:00"
     },
     {
+      "id": "830134c826a80b6cbbe2a54eddec87922fb3e18889e20abc88b27d2390530818",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "12月から大幅拡充！　iDeCo最大活用法、60歳から資産1000万円も - 日本経済新聞",
+      "discovery_title": "12月から大幅拡充、iDeCo最大活用法　60歳から資産1000万円も",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261127001/live",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00007_X21C26A1000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-22T12:02:02+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-22T12:02:02+09:00"
+    },
+    {
       "id": "8377745d09f91e90d4712080f81c23b133ebf1bd2c7e6773f6d9ad41ea3aa1ab",
       "source_id": "naro",
       "publisher_id": "naro",
@@ -14031,6 +14062,36 @@
       "collected_at": "2026-11-29T12:35:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:30+09:00"
+    },
+    {
+      "id": "958d97d994dbd8b0e54dc58bac440f57ccedbe63a80ab07df551efd990f58fb5",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "<4D6963726F736F667420576F7264202D208E528CFB8CA79668957B8E7382CC83678393836C838B89CE8DD082C982E682E994ED8A518B7982D1208FC196688B408AD6939982CC91CE899E8FF38BB5816991E6825395F1816A>",
+      "discovery_title": "山口県防府市のトンネル火災による被害及び消防機関等の対応状況（第４報）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/disaster/info/items/20261221tonneru4.pdf",
+      "discovered_url": "https://www.fdma.go.jp/disaster/info/items/20261221tonneru4.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-22T12:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-22T12:01:58+09:00"
     },
     {
       "id": "95d4ca92c82cbd7a3379487123fcc5d707e5b6ec15e95a5538f0bd4e18dbbb4c",
