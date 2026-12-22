@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-22",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261222-001",
@@ -171,6 +171,28 @@
             {
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?k=2026122201142&g=eco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261222-009",
+      "related": [
+        {
+          "id": "20261222-009-R01",
+          "relation_type": "question",
+          "title": "運転支援（うんてんしえん）と自動運転のちがい",
+          "description": "運転支援では、車がハンドルの操作（そうさ）を助けていても、運転手が周りを見て、必要なときにブレーキをかけるなどの対応をします。一方、自動運転では、決められた条件のもとで、システムが周りのようすを確かめ、必要な操作も行います。",
+          "relationship": "ニュースの新型車では、ハンドルから手を放せても、運転を受け持つのは人です。手を放せるかどうかではなく、だれが周りを確かめて運転を受け持つかが、ちがいを見分けるポイントです。",
+          "keywords": [
+            "運転支援",
+            "自動運転"
+          ],
+          "sources": [
+            {
+              "name": "nippon.com",
+              "url": "https://www.nippon.com/ja/articles/-/59369"
             }
           ]
         }
