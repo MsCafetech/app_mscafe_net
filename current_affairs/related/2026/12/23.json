@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -67,6 +67,26 @@
               "url": "https://news.tv-asahi.co.jp/news_politics/articles/000557185.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-004",
+      "related": [
+        {
+          "id": "20261223-004-R01",
+          "relation_type": "question",
+          "title": "ロケットはなぜ段を分けるのか",
+          "description": "多段式ロケットでは、通常、最下段のエンジンで打ち上げる。下段が役目を終えるころに段を切り離し、上段のエンジンでさらに加速する。上段の点火は、方式によって切り離しの前にも後にも行われる。使い終わった段を切り離すと、飛行を続ける機体の質量は、切り離す直前の機体全体より小さくなる。同じ大きさの合力が進行方向に働くなら、質量が小さい物体ほど加速度が大きい。",
+          "relationship": "元の問題に出てくる上段と下段に注目し、それぞれがいつ働き、なぜ飛行の途中で段を切り離すのかを学びます。",
+          "keywords": [
+            "ロケット",
+            "上段",
+            "下段",
+            "切り離し",
+            "加速"
+          ],
+          "sources": []
         }
       ]
     }
