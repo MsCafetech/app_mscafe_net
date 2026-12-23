@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -20,6 +20,30 @@
             "四国ブロック"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-002",
+      "related": [
+        {
+          "id": "20261223-002-R01",
+          "relation_type": "question",
+          "title": "法律案を国会に出せるのはだれ？",
+          "description": "法律案とは、新しい法律を作ったり、すでにある法律を変えたりするための案です。国会に法律案を出せるのは、内閣（ないかく）だけではありません。国会議員も法律案を出すことができます。",
+          "relationship": "ニュースでは、政府が出した法律案が成立しました。こうした法律案は内閣が出したもので、国会議員が出す法律案もあります。",
+          "keywords": [
+            "法律案",
+            "国会",
+            "内閣",
+            "国会議員"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15423641.html"
+            }
+          ]
         }
       ]
     }
