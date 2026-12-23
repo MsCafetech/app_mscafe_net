@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -191,6 +191,29 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3668838"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-010",
+      "related": [
+        {
+          "id": "20261223-010-R01",
+          "relation_type": "question",
+          "title": "国際刑事裁判所（こくさいけいじさいばんしょ）はだれを裁（さば）くのか",
+          "description": "国際刑事裁判所は、国どうしの争いを解決するためではなく、重大な犯罪（はんざい）について一人ひとりの責任を問うための裁判所です。たとえば、戦争中に戦いに加わっていない住民をわざと攻撃（こうげき）することは、戦争犯罪の一つです。",
+          "relationship": "日本が参加を決めた話し合いのグループに関係する国際刑事裁判所が、どのような役割を持つかを学びます。",
+          "keywords": [
+            "国際刑事裁判所",
+            "個人の責任",
+            "戦争犯罪"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96023"
             }
           ]
         }
