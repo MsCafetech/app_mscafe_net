@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "count": 924,
+  "count": 920,
   "articles": [
     {
       "id": "001b00d68a265774e56d19cfb3ab787d8655fa71b23eacde0e61e77a8ce34a8a",
@@ -1104,6 +1104,34 @@
       "first_collected_at": "2026-12-23T00:02:42+09:00"
     },
     {
+      "id": "0cc4fbee29835a38a823c7f0002ac248a74cc6cadcfd3bd8ca6fc35e3d65f924",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "（時時刻刻）学校任せ、招いた巨額自腹　校長「大ごとにしたくなかった」",
+      "discovery_title": "（時時刻刻）学校任せ、招いた巨額自腹　校長「大ごとにしたくなかった」",
+      "published_at": "2026-12-22T05:00:00+09:00",
+      "publication_day": "2026-12-22",
+      "updated_at": "2026-12-22T05:00:00+09:00",
+      "url": "https://www.asahi.com/articles/DA3S16612287.html",
+      "discovered_url": "https://www.asahi.com/articles/DA3S16612287.html?iref=comtop_AcsRank_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T00:04:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T00:04:50+09:00"
+    },
+    {
       "id": "0de3132ff1d3668d01d1e76c873ff39eac1e3ff5b9991f093668ce7fec1300e2",
       "source_id": "tvasahi",
       "publisher_id": "tvasahi",
@@ -1880,34 +1908,6 @@
       "collected_at": "2026-12-23T00:03:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:03:12+09:00"
-    },
-    {
-      "id": "1496d801b787178cd575bec48ffb1c4f6613995862d1d079240ddea5dcdee1d0",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【更新中】関文科大臣の政治資金パーティー問題「深く反省」　参議院で審議再開　野党からは辞任求める声相次ぐ＜これまでの経緯＞",
-      "discovery_title": "【更新中】関文科大臣の政治資金パーティー問題「深く反省」　参議院で審議再開　野党からは辞任求める声相次ぐ＜これまでの経緯＞ 2026 年 12 月 22 日 14:10",
-      "published_at": "2026-12-22T14:10:00+09:00",
-      "publication_day": "2026-12-22",
-      "updated_at": "2026-12-22T14:48:26+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900204826.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_politics/articles/900204826.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-23T00:02:22+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:27:08+09:00"
     },
     {
       "id": "14bd32ef32c425fc42d7d5ca8f1a7cafb26fbb133a9b42259fc8a50e4a879344",
@@ -5201,7 +5201,7 @@
       "role": "discovery",
       "category": "news",
       "title": "盗んだおにぎりとモンブランをトイレで食べた31歳男 待っていた警備員に自ら打ち明け逮捕 所持金は1760円 北海道旭川市",
-      "discovery_title": "3 盗んだおにぎりとモンブランをトイレで食べた31歳男 待っていた警備員に自ら打ち明…",
+      "discovery_title": "2 盗んだおにぎりとモンブランをトイレで食べた31歳男 待っていた警備員に自ら打ち明…",
       "published_at": "2026-12-22T21:55:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T21:55:00+09:00",
@@ -5217,7 +5217,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:34+09:00",
+      "collected_at": "2026-12-24T00:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T06:01:35+09:00"
     },
@@ -5255,7 +5255,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ポンコツの子はポンコツとして…」不登校や発達特性のある子どもに「ポンコツ」発言　兵庫・宝塚市の持田知恵市議へ問責決議案提出　きょう中に採決へ",
-      "discovery_title": "4 「ポンコツの子はポンコツとして…」不登校や発達特性のある子どもに「ポンコツ」発…",
+      "discovery_title": "5 「ポンコツの子はポンコツとして…」不登校や発達特性のある子どもに「ポンコツ」発…",
       "published_at": "2026-12-22T17:51:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T19:54:00+09:00",
@@ -5271,7 +5271,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T12:01:41+09:00",
+      "collected_at": "2026-12-24T00:01:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:38+09:00"
     },
@@ -7198,7 +7198,7 @@
       "role": "discovery",
       "category": "news",
       "title": "メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能",
-      "discovery_title": "4 メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能",
+      "discovery_title": "6 メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能",
       "published_at": "2026-12-22T20:26:14+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T20:26:14+09:00",
@@ -7214,7 +7214,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:27+09:00",
+      "collected_at": "2026-12-24T00:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:51+09:00"
     },
@@ -7581,32 +7581,6 @@
       "collected_at": "2026-12-23T00:02:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:59+09:00"
-    },
-    {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-22T19:57:20+09:00",
-      "publication_day": "2026-12-22",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-23T00:01:26+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
     },
     {
       "id": "4ec6c00ec9f90eae3bd0f4bb14b52bf6f98f909259c00434664a97cbf36108f7",
@@ -8743,7 +8717,7 @@
       "role": "discovery",
       "category": "government",
       "title": "日・パラオ首脳会談 | 総理の一日 | 首相官邸",
-      "discovery_title": "日・パラオ首脳会談 令和8年12月22日",
+      "discovery_title": "日・パラオ首脳会談 令和8年12月22日 高市総理は、総理大臣官邸でパラオ共和国のスランゲル・Ｓ・ウィップス・ジュニア大統領と首脳会談を行いました。",
       "published_at": "2026-12-22",
       "publication_day": "2026-12-22",
       "updated_at": null,
@@ -8756,12 +8730,12 @@
       "body_method": null,
       "date_method": "visible_date_unverified",
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unverified",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:57+09:00",
+      "collected_at": "2026-12-24T00:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:57+09:00"
     },
@@ -9843,35 +9817,6 @@
       "collected_at": "2026-12-23T00:02:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:53+09:00"
-    },
-    {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "一般競争入札：令和9年度マイナアプリおよび PC 版マイナポータルアプリの運用・保守業務一式を掲載しました",
-      "published_at": "2026-12-22",
-      "publication_day": "2026-12-22",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-23T00:02:35+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
     },
     {
       "id": "6527bdaf969730805151d670a399d3bdf0dff405d033afe2087ddaa774fb0fdd",
@@ -13395,7 +13340,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T11:42:31+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html?iref=comtop_ThemeRight_link",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html?iref=comtop_ThemeLeft_link",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -13407,7 +13352,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T12:05:35+09:00",
+      "collected_at": "2026-12-24T00:05:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:36+09:00"
     },
@@ -15005,36 +14950,6 @@
       "collected_at": "2026-12-23T00:04:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:16+09:00"
-    },
-    {
-      "id": "95ea57ad3248808b837b86c563a6e8d96fb35093ec7aac531ef6645ef4040f01",
-      "source_id": "tbs",
-      "publisher_id": "tbs",
-      "source_name": "TBS NEWS DIG",
-      "role": "discovery",
-      "category": "news",
-      "title": "東京都港区の天気・防災情報 | TBS NEWS DIG",
-      "discovery_title": "13℃ / 4℃",
-      "published_at": "2026-12-22T19:35:04+09:00",
-      "publication_day": "2026-12-22",
-      "updated_at": null,
-      "url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "discovered_url": "https://newsdig.tbs.co.jp/list/weather/city/131032",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified",
-        "article_identity_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:59+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:25:41+09:00"
     },
     {
       "id": "960d646957737cbb8014d251369a6d612a7084723719dfc872c3894bcea06130",
@@ -18808,7 +18723,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T14:28:56+09:00",
       "url": "https://www.asahi.com/articles/ASVDP2SH0VDPULFA002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDP2SH0VDPULFA002M.html?iref=comtop_ThemeRightS_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDP2SH0VDPULFA002M.html?iref=comtop_ThemeLeftS_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -18820,7 +18735,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T12:04:32+09:00",
+      "collected_at": "2026-12-24T00:04:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:38+09:00"
     },
@@ -20399,34 +20314,6 @@
       "first_collected_at": "2026-12-23T06:01:24+09:00"
     },
     {
-      "id": "cc2953f1c3e0b2aa1de15fbe3e9664fb75d3d8ae12677f4a75657ae086fc8b69",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "古川大臣記者会見（令和8年12月22日）｜デジタル庁",
-      "discovery_title": "古川大臣記者会見（令和8年12月22日）動画を掲載しました",
-      "published_at": "2026-12-22T11:27:12+09:00",
-      "publication_day": "2026-12-22",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/speech/minister-261222-01",
-      "discovered_url": "https://www.digital.go.jp/speech/minister-261222-01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-23T00:02:39+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-23T00:02:39+09:00"
-    },
-    {
       "id": "ccda2032c3c9108492dfc5484aabacce0b33248e5d6a55200fc30ec9879122c2",
       "source_id": "nhk",
       "publisher_id": "nhk",
@@ -21029,7 +20916,7 @@
       "role": "discovery",
       "category": "news",
       "title": "読む政治：衆院定数削減、審議入りでも見通しは…与野党ともに「弱さ」抱え - 毎日新聞",
-      "discovery_title": "読む政治 衆院定数削減、審議入りでも見通しは…与野党ともに「弱さ」抱え 12/22 05:30 深掘り 延長した今国会会期末を23日に控える中、与野党は22日から、衆院比例定数を31削減することを柱とした衆院選挙制度改革法案を参院で審議入りすることに合意した。参院は少数与党にとどまるが、改革法案には国民民主党も共同提出者に加わっており、多数は確保している。一方、強硬な国会運営をすれば来年の通常国会",
+      "discovery_title": "読む政治 衆院定数削減、審議入りでも見通しは…与野党ともに「弱さ」抱え 12/22 05:30 深掘り",
       "published_at": "2026-12-22T05:30:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T05:30:11+09:00",
@@ -21045,7 +20932,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:02:23+09:00",
+      "collected_at": "2026-12-24T00:02:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:23+09:00"
     },
@@ -22822,7 +22709,7 @@
       "role": "discovery",
       "category": "news",
       "title": "特殊詐欺被害者側が訴訟取り下げ　被告側、詐取金を上回る解決金 - 毎日新聞",
-      "discovery_title": "5 特殊詐欺被害者側が訴訟取り下げ　被告側、詐取金を上回る解決金 12/22 19:48",
+      "discovery_title": "7 特殊詐欺被害者側が訴訟取り下げ　被告側、詐取金を上回る解決金 12/22 19:48",
       "published_at": "2026-12-22T19:48:20+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T19:48:29+09:00",
@@ -22838,7 +22725,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:47+09:00",
+      "collected_at": "2026-12-24T00:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:00+09:00"
     },
@@ -25235,7 +25122,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「どうしてこうなったのか」郡和子仙台市長　仙台市複合施設の事業費786億円「縮減」目指す考え",
-      "discovery_title": "5 「どうしてこうなったのか」郡和子仙台市長　仙台市複合施設の事業費786億円「縮減…",
+      "discovery_title": "4 「どうしてこうなったのか」郡和子仙台市長　仙台市複合施設の事業費786億円「縮減…",
       "published_at": "2026-12-22T11:38:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T15:42:00+09:00",
@@ -25251,7 +25138,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:38+09:00",
+      "collected_at": "2026-12-24T00:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T12:01:39+09:00"
     },
@@ -25828,7 +25715,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「焼酎ロック5杯」飲み自転車で帰宅…「自身の都合を優先」小学校教諭を停職4か月の懲戒処分 山口",
-      "discovery_title": "2 「焼酎ロック5杯」飲み自転車で帰宅…「自身の都合を優先」小学校教諭を停職4か月の…",
+      "discovery_title": "1 「焼酎ロック5杯」飲み自転車で帰宅…「自身の都合を優先」小学校教諭を停職4か月の…",
       "published_at": "2026-12-22T17:32:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T23:48:00+09:00",
@@ -25844,7 +25731,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:37+09:00",
+      "collected_at": "2026-12-24T00:01:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T06:01:37+09:00"
     },
