@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 766,
+  "count": 770,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1237,6 +1237,35 @@
       "collected_at": "2026-11-29T12:33:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:41+09:00"
+    },
+    {
+      "id": "0aaf01ea1748aa2f26be404fc8a2ab3ac631ab785be2c2cf018ac02479a3766f",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "六面パズル攻略0.081秒　学生に敗れた三菱電機、雪辱の世界記録 動画：朝日新聞",
+      "discovery_title": "六面パズル攻略0.081秒　学生に敗れた三菱電機、雪辱の世界記録",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDQ3J9VVDQULFA027M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDQ3J9VVDQULFA027M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:04:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:04:47+09:00"
     },
     {
       "id": "0bfe8d1526bae85ff2b474637f2a1f80b6a2a79fe13244a9e2327ac7e173f5bd",
@@ -7309,6 +7338,37 @@
       "collected_at": "2026-11-29T12:35:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:27+09:00"
+    },
+    {
+      "id": "485077908676c854fa2207b3a8e7eab3c47d3f1b432ae46b0eae4032cd155171",
+      "source_id": "aist",
+      "publisher_id": "aist",
+      "source_name": "産業技術総合研究所",
+      "role": "discovery",
+      "category": "science",
+      "title": "ニュース",
+      "discovery_title": "産総研、山口大学、山口県産業技術センターが半導体マテリアルの開発における連携および協力に関する協定を締結",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.aist.go.jp/aist_j/news/au20261223.html",
+      "discovered_url": "https://www.aist.go.jp/aist_j/news/au20261223.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:01:54+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:01:54+09:00"
     },
     {
       "id": "48a57d739edf8ef4e4c73ccc035c0ea2662c018e9365f4a7c4d765ff1d8f2dbb",
@@ -21944,6 +22004,37 @@
       "first_collected_at": "2026-11-27T15:41:12+09:00"
     },
     {
+      "id": "f7b493c2d27ac3fbb5be44fd0961c88709235484124089b7c22ff33b21b6fc72",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "高市政権の2026年を総括、消費税から安保まで　どうなる27年 - 日本経済新聞",
+      "discovery_title": "高市政権の2026年を総括、消費税から安保まで　どうなる27年　25日生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261218001",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00001_S6A221C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:02:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:02:00+09:00"
+    },
+    {
       "id": "f7cf1be9ceaefc4727ed1129d2e9542b25ccb0c7760b1d6a017d4f43b9f6df83",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -22407,6 +22498,35 @@
       "collected_at": "2026-11-29T12:33:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:41+09:00"
+    },
+    {
+      "id": "fd73a64eadadc450cf76cf59d333ef633434525319162188161f997b55b66f2f",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "AKB48武藤小麟さん、中学受験は家族で合格　今だからわかる支え 動画：朝日新聞",
+      "discovery_title": "AKB48武藤小麟さん、中学受験は家族で合格　今だからわかる支え",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDP3JGWVDPPTIL007M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDP3JGWVDPPTIL007M.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:04:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:04:45+09:00"
     },
     {
       "id": "fe4b99ea105bcd2452171fb7f090aa42e8030e281cb2d3d0cd65c2bcbeaf1e1f",

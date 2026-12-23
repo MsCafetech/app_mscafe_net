@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-22",
-  "count": 915,
+  "count": 920,
   "articles": [
     {
       "id": "001b00d68a265774e56d19cfb3ab787d8655fa71b23eacde0e61e77a8ce34a8a",
@@ -16,7 +16,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T17:50:12+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ2TBJVDQUTFK00MM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ2TBJVDQUTFK00MM.html?iref=comtop_AcsRank_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ2TBJVDQUTFK00MM.html?iref=comtop_ThemeLeftS_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -28,7 +28,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:05:00+09:00",
+      "collected_at": "2026-12-23T12:04:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:08+09:00"
     },
@@ -742,7 +742,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【国会中継ライブ】参議院･政治改革特別委員会　衆議院の議員定数削減法案について審議　比例代表の定数を31議席削減(2026年12月23日午前9時～LIVE配信)",
-      "discovery_title": "【国会中継ライブ】参議院･政治改革特別委員会　衆議院の議員定数削減法案について審議　比例代表の定数を31議席削減(2026年12月23日午前9時～LIVE配信) 09:00 ~13:30",
+      "discovery_title": "【国会中継ライブ】参議院･政治改革特別委員会　衆議院の議員定数削減法案について審議　比例代表の定数を31議席削減(2026年12月23日午前9時～LIVE配信) LIVE 09:00 ~13:30",
       "published_at": "2026-12-22T22:00:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T22:40:00+09:00",
@@ -758,7 +758,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:14+09:00",
+      "collected_at": "2026-12-23T12:01:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:14+09:00"
     },
@@ -1602,6 +1602,35 @@
       "first_collected_at": "2026-12-23T00:04:05+09:00"
     },
     {
+      "id": "12926b9df932fcb37f537ec457bf911a57fcb2cfee7197e3450c75168b3cb330",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "起業家育成は高専が熱い　在学中に合同会社で実務、卒業後の軌道描く",
+      "discovery_title": "起業家育成は高専が熱い　在学中に合同会社で実務、卒業後の軌道描く",
+      "published_at": "2026-12-22T05:00:00+09:00",
+      "publication_day": "2026-12-22",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUC109A90Q6A211C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUC109A90Q6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:02:06+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:02:06+09:00"
+    },
+    {
       "id": "1332ebb031e10bb47f6302cc4eba47c16017cc2b5e74578c265491dedecded40",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -1778,7 +1807,7 @@
       "role": "discovery",
       "category": "news",
       "title": "市議が発達特性の子に「ポンコツ」発言　当事者へ謝罪なし…問責決議案を採決へ　兵庫・宝塚市",
-      "discovery_title": "4 市議が発達特性の子に「ポンコツ」発言　当事者へ謝罪なし…問責決議案を採決へ　兵…",
+      "discovery_title": "2 市議が発達特性の子に「ポンコツ」発言　当事者へ謝罪なし…問責決議案を採決へ　兵…",
       "published_at": "2026-12-22T11:53:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T16:07:00+09:00",
@@ -1794,7 +1823,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:49+09:00",
+      "collected_at": "2026-12-23T12:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:49+09:00"
     },
@@ -2110,7 +2139,7 @@
       "role": "discovery",
       "category": "news",
       "title": "三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
-      "discovery_title": "2 三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
+      "discovery_title": "1 三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
       "published_at": "2026-12-22T10:39:31+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T10:39:31+09:00",
@@ -2126,7 +2155,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:26+09:00",
+      "collected_at": "2026-12-23T12:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:09+09:00"
     },
@@ -2300,6 +2329,34 @@
       "first_collected_at": "2026-12-23T00:03:29+09:00"
     },
     {
+      "id": "1998463f8db9cd728e97cdbc6bc882fe262846be61c4785da092ca1539b13363",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "企業の認知度向上へ、「オリジナルキャラ」導入広がる…ＳＮＳ時代のブランド戦略にも一役",
+      "discovery_title": "企業の認知度向上へ、「オリジナルキャラ」導入広がる…ＳＮＳ時代のブランド戦略にも一役",
+      "published_at": "2026-12-22T15:50:00+09:00",
+      "publication_day": "2026-12-22",
+      "updated_at": "2026-12-22T15:50:00+09:00",
+      "url": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00289/",
+      "discovered_url": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00289/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:01:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:01:36+09:00"
+    },
+    {
       "id": "19b31fe011e5d4c6c3bf3eda0f668b6ecf247ca333ece7af172f6670eb1bbcf9",
       "source_id": "jiji",
       "publisher_id": "jiji",
@@ -2391,7 +2448,7 @@
       "role": "discovery",
       "category": "news",
       "title": "福岡県、海外活動公文書偽造にJTB関与か　他社の見積もり提供 - 毎日新聞",
-      "discovery_title": "3 福岡県、海外活動公文書偽造にJTB関与か　他社の見積もり提供 12/22 20:39",
+      "discovery_title": "2 福岡県、海外活動公文書偽造にJTB関与か　他社の見積もり提供 12/22 20:39",
       "published_at": "2026-12-22T20:39:31+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T23:00:11+09:00",
@@ -2407,7 +2464,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:49+09:00",
+      "collected_at": "2026-12-23T12:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:03:41+09:00"
     },
@@ -3293,7 +3350,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T18:55:49+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ34NDVDQUTQP00RM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ34NDVDQUTQP00RM.html?iref=comtop_Sports_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ34NDVDQUTQP00RM.html?iref=comtop_Sports_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3305,7 +3362,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:43+09:00",
+      "collected_at": "2026-12-23T12:02:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:59+09:00"
     },
@@ -3571,7 +3628,7 @@
       "role": "discovery",
       "category": "news",
       "title": "小泉氏、陸尉死亡巡る対応を釈明　「最大の危機感で受け止める」 - 毎日新聞",
-      "discovery_title": "20:59 小泉氏、陸尉死亡巡る対応を釈明　「最大の危機感で受け止める」",
+      "discovery_title": "小泉氏、陸尉死亡巡る対応を釈明　「最大の危機感で受け止める」 12/22 20:59",
       "published_at": "2026-12-22T20:59:53+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T21:58:30+09:00",
@@ -3587,7 +3644,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:02:42+09:00",
+      "collected_at": "2026-12-23T12:03:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:42+09:00"
     },
@@ -4354,7 +4411,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「小さな声」切り捨てるな　衆院定数削減法案にNO！ - 毎日新聞",
-      "discovery_title": "11 「小さな声」切り捨てるな　衆院定数削減法案にNO！ 12/22 22:59",
+      "discovery_title": "9 「小さな声」切り捨てるな　衆院定数削減法案にNO！ 12/22 22:59",
       "published_at": "2026-12-22T22:59:24+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T22:59:32+09:00",
@@ -4370,7 +4427,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:02:06+09:00",
+      "collected_at": "2026-12-23T12:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:28+09:00"
     },
@@ -4556,7 +4613,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T20:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ3CCJVDQUTIL012M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ3CCJVDQUTIL012M.html?iref=comtop_Rensai1_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ3CCJVDQUTIL012M.html?iref=comtop_Rensai1_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4568,7 +4625,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:05:17+09:00",
+      "collected_at": "2026-12-23T12:05:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:34+09:00"
     },
@@ -5198,7 +5255,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「ポンコツの子はポンコツとして…」不登校や発達特性のある子どもに「ポンコツ」発言　兵庫・宝塚市の持田知恵市議へ問責決議案提出　きょう中に採決へ",
-      "discovery_title": "1 「ポンコツの子はポンコツとして…」不登校や発達特性のある子どもに「ポンコツ」発…",
+      "discovery_title": "4 「ポンコツの子はポンコツとして…」不登校や発達特性のある子どもに「ポンコツ」発…",
       "published_at": "2026-12-22T17:51:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T19:54:00+09:00",
@@ -5214,7 +5271,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:38+09:00",
+      "collected_at": "2026-12-23T12:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:38+09:00"
     },
@@ -5964,7 +6021,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T23:30:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ4R65VDQUCVL04FM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ4R65VDQUCVL04FM.html?iref=comtop_7_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ4R65VDQUCVL04FM.html?iref=comtop_ThemeRightS_01",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5976,7 +6033,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:03:03+09:00",
+      "collected_at": "2026-12-23T12:04:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:12+09:00"
     },
@@ -8489,7 +8546,7 @@
       "role": "discovery",
       "category": "news",
       "title": "小泉氏「3通で想像つきますか」野党に逆質問、メール報告問われ（毎日新聞）",
-      "discovery_title": "1 小泉氏「3通で想像つきますか」野党に逆質問、メール報告問われ 毎日新聞 12/22(火) 13:36",
+      "discovery_title": "5 小泉氏「3通で想像つきますか」野党に逆質問、メール報告問われ 毎日新聞 12/22(火) 13:36",
       "published_at": "2026-12-22T13:36:07+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T14:42:39+09:00",
@@ -8505,7 +8562,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:54+09:00",
+      "collected_at": "2026-12-23T12:02:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:03:25+09:00"
     },
@@ -11501,7 +11558,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【百条委】「かなり考えられた練られた答え」“県議会のドン” 蔵内氏の証言　今後の証人尋問スケジュールは　福岡県...",
-      "discovery_title": "6:54 【百条委】「かなり考えられた練られた答え」“県議会のドン” 蔵内氏の証言　今後の証人尋問スケジュールは　福岡県議会 12月22日 18:28",
+      "discovery_title": "4 6:54 【百条委】「かなり考えられた練られた答え」“県議会のドン” 蔵内氏の証言　今後の証人尋問スケジュールは　福岡県議会 12月22日 18:28",
       "published_at": "2026-12-22T18:28:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T18:28:00+09:00",
@@ -11517,7 +11574,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:23+09:00",
+      "collected_at": "2026-12-23T12:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:23+09:00"
     },
@@ -11673,7 +11730,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T12:39:16+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ0CC4VDQUTFK003M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ0CC4VDQUTFK003M.html?iref=comtop_ThemeLeftS_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ0CC4VDQUTFK003M.html?iref=comtop_ThemeLeftS_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -11685,7 +11742,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:04:30+09:00",
+      "collected_at": "2026-12-23T12:04:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:30+09:00"
     },
@@ -13246,12 +13303,12 @@
       "role": "discovery",
       "category": "news",
       "title": "「2040年までに全テレビ番組同時配信｣　総務省有識者会議が方針",
-      "discovery_title": "「2040年までに全テレビ番組同時配信｣　総務省有識者会議が方針",
+      "discovery_title": "テレビ放送の未来は",
       "published_at": "2026-12-22T10:04:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T11:42:31+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html?iref=comtop_ThemeRightS_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html?iref=comtop_ThemeRight_link",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -13263,7 +13320,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:04:36+09:00",
+      "collected_at": "2026-12-23T12:05:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:36+09:00"
     },
@@ -14344,7 +14401,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T20:19:17+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ3K7HVDQUTFK015M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ3K7HVDQUTFK015M.html?iref=comtop_7_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ3K7HVDQUTFK015M.html?iref=comtop_ThemeLeftS_01",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14356,7 +14413,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:04:03+09:00",
+      "collected_at": "2026-12-23T12:04:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:03+09:00"
     },
@@ -14751,6 +14808,34 @@
       "first_collected_at": "2026-12-23T00:01:22+09:00"
     },
     {
+      "id": "94d3ec6dcd4f5b43bd42b85471b80533151fd6cc4859629f1ab9da53dbb61eb6",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "芋焼酎 だいやめ オレンジやバナナなど「香り系」芋焼酎が若い世代に人気…「焼酎ブーム」再来に期待、代表格は「だいやめ」",
+      "discovery_title": "オレンジやバナナなど「香り系」芋焼酎が若い世代に人気…「焼酎ブーム」再来に期待、代表格は「だいやめ」",
+      "published_at": "2026-12-22T16:00:00+09:00",
+      "publication_day": "2026-12-22",
+      "updated_at": "2026-12-22T16:00:00+09:00",
+      "url": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00275/",
+      "discovered_url": "https://www.yomiuri.co.jp/economy/20261222-GYT1T00275/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:01:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:01:34+09:00"
+    },
+    {
       "id": "94f8d043db9ad714ea7fabb7bb93e6a7b832a7d3b0baa41b2dee619aef31c242",
       "source_id": "mainichi",
       "publisher_id": "mainichi",
@@ -15011,7 +15096,7 @@
       "role": "discovery",
       "category": "news",
       "title": "キャリアも暮らしも諦めない――魚沼市で広がる「転職なき移住」とは",
-      "discovery_title": "キャリアも暮らしも諦めない――魚沼市で広がる「転職なき移住」とは 19時間前",
+      "discovery_title": "キャリアも暮らしも諦めない――魚沼市で広がる「転職なき移住」とは 2026/12/22",
       "published_at": "2026-12-22T10:00:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T10:00:00+09:00",
@@ -15027,7 +15112,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:52+09:00",
+      "collected_at": "2026-12-23T12:01:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:55+09:00"
     },
@@ -17377,7 +17462,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高市首相「財務省倒すのを手伝って」　介護報酬引き上げの舞台裏 - 毎日新聞",
-      "discovery_title": "6 高市首相「財務省倒すのを手伝って」　介護報酬引き上げの舞台裏 12/22 21:47",
+      "discovery_title": "高市首相「財務省倒すのを手伝って」　介護報酬引き上げの舞台裏 12/22 21:47",
       "published_at": "2026-12-22T21:47:16+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T22:26:00+09:00",
@@ -17393,7 +17478,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:56+09:00",
+      "collected_at": "2026-12-23T12:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:27+09:00"
     },
@@ -17739,6 +17824,37 @@
       "collected_at": "2026-12-23T06:02:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:47+09:00"
+    },
+    {
+      "id": "b3fdc37a6dd3868cbd7563ec5fe7dfd333ed54d54b124ba789c74adf064f1748",
+      "source_id": "mof",
+      "publisher_id": "mof",
+      "source_name": "財務省",
+      "role": "discovery",
+      "category": "government",
+      "title": "国債 国債金利情報(令和8年12月22日)(CSV:2KB)",
+      "discovery_title": "国債 国債金利情報(令和8年12月22日)(CSV:2KB)",
+      "published_at": "2026-12-22",
+      "publication_day": "2026-12-22",
+      "updated_at": null,
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "discovered_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:01:38+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-11-27T15:59:35+09:00"
     },
     {
       "id": "b44619dc1e75ac376fe6cc5d460e0d3a48b049b020bccc3fcd79c2d1fe8f74fa",
@@ -18605,7 +18721,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T14:28:56+09:00",
       "url": "https://www.asahi.com/articles/ASVDP2SH0VDPULFA002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDP2SH0VDPULFA002M.html?iref=comtop_ThemeRightS_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDP2SH0VDPULFA002M.html?iref=comtop_ThemeRightS_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -18617,7 +18733,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:04:38+09:00",
+      "collected_at": "2026-12-23T12:04:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:38+09:00"
     },
@@ -18996,7 +19112,7 @@
       "role": "discovery",
       "category": "news",
       "title": "経済プラス：インパクト大の米国半導体輸出規制、日欧メーカーへの影響は？ - 毎日新聞",
-      "discovery_title": "21:28 経済プラス インパクト大の米国半導体輸出規制、日欧メーカーへの影響は？ 深掘り",
+      "discovery_title": "インパクト大の米国半導体輸出規制、日欧メーカーへの影響は？ 12/22 21:28 深掘り",
       "published_at": "2026-12-22T21:28:56+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T21:34:53+09:00",
@@ -19012,7 +19128,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:02:18+09:00",
+      "collected_at": "2026-12-23T12:03:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:31+09:00"
     },
@@ -19360,10 +19476,10 @@
       "role": "discovery",
       "category": "news",
       "title": "【富山の医療クライシス】チームで挑む　すい臓がん（前編）",
-      "discovery_title": "2 6:45 【富山の医療クライシス】チームで挑む　すい臓がん（前編） 12月22日 19:36",
+      "discovery_title": "5 6:45 【富山の医療クライシス】チームで挑む　すい臓がん（前編） 12月22日 19:36",
       "published_at": "2026-12-22T19:36:00+09:00",
       "publication_day": "2026-12-22",
-      "updated_at": "2026-12-22T19:36:00+09:00",
+      "updated_at": "2026-12-23T07:16:00+09:00",
       "url": "https://news.ntv.co.jp/n/knb/category/society/kn73faae40d7df4856812d688dd09b3bc5",
       "discovered_url": "https://news.ntv.co.jp/category/society/kn73faae40d7df4856812d688dd09b3bc5",
       "summary": null,
@@ -19376,7 +19492,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:17+09:00",
+      "collected_at": "2026-12-23T12:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:09+09:00"
     },
@@ -19752,7 +19868,7 @@
       "role": "discovery",
       "category": "news",
       "title": "その食材は、何を食べて育ったか？ 元中日エース・川上憲伸が語る「見えない準備」と飼料からこだわる卵の理由",
-      "discovery_title": "その食材は、何を食べて育ったか？ 元中日エース・川上憲伸が語る「見えない準備」と飼料からこだわる卵の理由 19時間前",
+      "discovery_title": "その食材は、何を食べて育ったか？ 元中日エース・川上憲伸が語る「見えない準備」と飼料からこだわる卵の理由 2026/12/22",
       "published_at": "2026-12-22T10:00:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T10:00:00+09:00",
@@ -19768,7 +19884,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:50+09:00",
+      "collected_at": "2026-12-23T12:01:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:53+09:00"
     },
@@ -19836,7 +19952,7 @@
       "role": "discovery",
       "category": "news",
       "title": "福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 - 毎日新聞",
-      "discovery_title": "4 福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 12/22 22:24",
+      "discovery_title": "3 福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査 12/22 22:24",
       "published_at": "2026-12-22T22:24:36+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-23T02:24:55+09:00",
@@ -19852,7 +19968,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:51+09:00",
+      "collected_at": "2026-12-23T12:01:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:36+09:00"
     },
@@ -19920,7 +20036,7 @@
       "role": "discovery",
       "category": "news",
       "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
-      "discovery_title": "8 Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
+      "discovery_title": "9 Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
       "published_at": "2026-12-22T07:16:42+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T07:16:42+09:00",
@@ -19936,7 +20052,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:32+09:00",
+      "collected_at": "2026-12-23T12:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T06:01:32+09:00"
     },
@@ -20175,7 +20291,7 @@
       "role": "discovery",
       "category": "news",
       "title": "来年のランフェス「皇后役に遠藤久美子さん」前川清さんと2月20日のパレードに登場《長崎》",
-      "discovery_title": "5 1:29 来年のランフェス「皇后役に遠藤久美子さん」前川清さんと2月20日のパレードに登場《長崎》 12月22日 19:05",
+      "discovery_title": "2 1:29 来年のランフェス「皇后役に遠藤久美子さん」前川清さんと2月20日のパレードに登場《長崎》 12月22日 19:05",
       "published_at": "2026-12-22T19:05:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T22:18:00+09:00",
@@ -20191,7 +20307,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:24+09:00",
+      "collected_at": "2026-12-23T12:01:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T06:01:24+09:00"
     },
@@ -22280,7 +22396,7 @@
       "role": "discovery",
       "category": "news",
       "title": "岩手のフジ系と日テレ系の民放2局が系列超え経営統合へ　民放開始以来初",
-      "discovery_title": "岩手のフジ系と日テレ系の民放2局が系列超え経営統合へ　民放開始以来初",
+      "discovery_title": "フジ系と日テレ系の岩手2局が経営統合へ",
       "published_at": "2026-12-22T22:38:29+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T22:38:29+09:00",
@@ -22296,7 +22412,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:15+09:00",
+      "collected_at": "2026-12-23T12:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:15+09:00"
     },
@@ -22562,7 +22678,7 @@
       "role": "discovery",
       "category": "news",
       "title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止",
-      "discovery_title": "“顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止 2026年12月22日 12時53分",
+      "discovery_title": "5 “顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止",
       "published_at": "2026-12-22T12:53:48+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T12:53:48+09:00",
@@ -22578,7 +22694,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:01:59+09:00",
+      "collected_at": "2026-12-23T12:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:59+09:00"
     },
@@ -22619,7 +22735,7 @@
       "role": "discovery",
       "category": "news",
       "title": "特殊詐欺被害者側が訴訟取り下げ　被告側、詐取金を上回る解決金 - 毎日新聞",
-      "discovery_title": "5 特殊詐欺被害者側が訴訟取り下げ　被告側、詐取金を上回る解決金 12/22 19:48",
+      "discovery_title": "4 特殊詐欺被害者側が訴訟取り下げ　被告側、詐取金を上回る解決金 12/22 19:48",
       "published_at": "2026-12-22T19:48:20+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T19:48:29+09:00",
@@ -22635,7 +22751,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:53+09:00",
+      "collected_at": "2026-12-23T12:01:55+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:00+09:00"
     },
@@ -22816,7 +22932,7 @@
       "role": "discovery",
       "category": "news",
       "title": "現役プロ野球選手の逮捕も…「失恋したら吸う」10代の若者が話す“ゾンビたばこ”沖縄での蔓延の実態、浮上した流入元【報道の日】",
-      "discovery_title": "現役プロ野球選手の逮捕も…「失恋したら吸う」10代の若者が話す“ゾンビたばこ”沖縄での蔓延の実態、浮上した流入元【報道の日】 17時間前",
+      "discovery_title": "現役プロ野球選手の逮捕も…「失恋したら吸う」10代の若者が話す“ゾンビたばこ”沖縄での蔓延の実態、浮上した流入元【報道の日】 23時間前",
       "published_at": "2026-12-22T12:18:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T15:14:00+09:00",
@@ -22832,7 +22948,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:33+09:00",
+      "collected_at": "2026-12-23T12:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:36+09:00"
     },
@@ -23634,7 +23750,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T18:47:15+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ3327VDQULFA002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ3327VDQULFA002M.html?iref=comtop_AcsRank_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ3327VDQULFA002M.html?iref=comtop_AcsRank_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -23646,7 +23762,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:03:25+09:00",
+      "collected_at": "2026-12-23T12:04:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T06:03:25+09:00"
     },
@@ -24114,7 +24230,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T22:30:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ4CTCVDQUTFL005M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ4CTCVDQUTFL005M.html?iref=comtop_Topnews2_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ4CTCVDQUTFL005M.html?iref=comtop_Apital_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -24126,7 +24242,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:03:12+09:00",
+      "collected_at": "2026-12-23T12:03:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:04:14+09:00"
     },
@@ -24561,7 +24677,7 @@
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T17:05:42+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ2H6RVDQUTQP00MM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ2H6RVDQUTQP00MM.html?iref=comtop_Sports_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ2H6RVDQUTQP00MM.html?iref=comtop_Sports_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -24573,7 +24689,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:01:45+09:00",
+      "collected_at": "2026-12-23T12:02:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:02+09:00"
     },
@@ -24995,6 +25111,34 @@
       "collected_at": "2026-12-23T00:01:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:01:26+09:00"
+    },
+    {
+      "id": "f69178b8fe8a3def6d63095bdc5be5796e2cc98c4d988bc7f5141dfbb4482655",
+      "source_id": "tbs",
+      "publisher_id": "tbs",
+      "source_name": "TBS NEWS DIG",
+      "role": "discovery",
+      "category": "news",
+      "title": "「どうしてこうなったのか」郡和子仙台市長　仙台市複合施設の事業費786億円「縮減」目指す考え",
+      "discovery_title": "3 「どうしてこうなったのか」郡和子仙台市長　仙台市複合施設の事業費786億円「縮減…",
+      "published_at": "2026-12-22T11:38:00+09:00",
+      "publication_day": "2026-12-22",
+      "updated_at": "2026-12-22T15:42:00+09:00",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3174085",
+      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3174085?display=1",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T12:01:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T12:01:39+09:00"
     },
     {
       "id": "f69338de9102f5a09feb690a053677075e2f7914806dc87d990a371a0c645932",
@@ -25540,12 +25684,12 @@
       "role": "discovery",
       "category": "news",
       "title": "医薬品開発や製造で事業者支援、感染症危機に備え　厚労省が制度化へ",
-      "discovery_title": "8時間前 医薬品開発や製造で事業者支援、感染症危機に備え　厚労省が制度化へ",
+      "discovery_title": "医薬品開発や製造で事業者支援、感染症危機に備え　厚労省が制度化へ",
       "published_at": "2026-12-22T21:40:00+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T21:40:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ417KVDQUTFL013M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ417KVDQUTFL013M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ417KVDQUTFL013M.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -25557,7 +25701,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T06:02:28+09:00",
+      "collected_at": "2026-12-23T12:03:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:55+09:00"
     },
@@ -25651,7 +25795,7 @@
       "role": "discovery",
       "category": "news",
       "title": "小泉氏「想像つくでしょうか」と逆質問　野党議員「責任転嫁」 - 毎日新聞",
-      "discovery_title": "21:02 小泉氏「想像つくでしょうか」と逆質問　野党議員「責任転嫁」",
+      "discovery_title": "小泉氏「想像つくでしょうか」と逆質問　野党議員「責任転嫁」 12/22 21:02",
       "published_at": "2026-12-22T21:02:56+09:00",
       "publication_day": "2026-12-22",
       "updated_at": "2026-12-22T21:03:03+09:00",
@@ -25667,7 +25811,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T00:02:39+09:00",
+      "collected_at": "2026-12-23T12:03:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T00:02:39+09:00"
     },
