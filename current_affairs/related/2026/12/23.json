@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -42,6 +42,29 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15423641.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-003",
+      "related": [
+        {
+          "id": "20261223-003-R01",
+          "relation_type": "question",
+          "title": "米軍基地と日米安全保障条約（にちべいあんぜんほしょうじょうやく）",
+          "description": "日米安全保障条約は、日本とアメリカが安全を守るために結んだ国どうしの約束です。この条約にもとづいて、アメリカの軍隊（米軍）は、日本国内の基地など、決められた施設（しせつ）や区域を使うことができます。",
+          "relationship": "公開された外交文書には、沖縄の米軍基地をめぐる日米の話し合いが記されていました。その話し合いを入り口に、米軍が日本国内の基地を使う根拠となる条約を学びます。",
+          "keywords": [
+            "日米安全保障条約",
+            "米軍基地",
+            "条約"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_politics/articles/000557185.html"
             }
           ]
         }
