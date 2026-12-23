@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "language": "ja",
   "question_count": 10,
-  "related_count": 34,
+  "related_count": 35,
   "questions": [
     {
       "question_id": "20261222-001",
@@ -246,6 +246,25 @@
             "証拠",
             "有罪",
             "無罪"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDQ13Q3VDQUSPT00PM.html"
+            }
+          ]
+        },
+        {
+          "id": "20261222-004-R04",
+          "relation_type": "question",
+          "title": "紙の一覧とデータの一覧では、探し方がどう違（ちが）う？",
+          "description": "同じ本の一覧から、ある本の題名を探すとします。紙の一覧では、一行ずつ目で追ったり、題名が五十音順に並んでいれば、その文字のあたりを開いたりして探せます。",
+          "relationship": "元の問題では、確認用（かくにんよう）のシステムの運用が延期され、当面は紙の書類を使います。ここでは、同じ情報を紙とデータで探すときの方法を比べます。",
+          "keywords": [
+            "紙の一覧",
+            "データの一覧",
+            "検索",
+            "五十音順"
           ],
           "sources": [
             {
