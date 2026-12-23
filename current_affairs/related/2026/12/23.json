@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -146,6 +146,30 @@
             "介護保険"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-008",
+      "related": [
+        {
+          "id": "20261223-008-R01",
+          "relation_type": "question",
+          "title": "ニジェールとナイジェリアの位置関係",
+          "description": "ニジェールとナイジェリアは、どちらも西アフリカの国です。ニジェールはナイジェリアの北にあります。ニジェールの南側とナイジェリアの北側は、陸の国境で接しています。",
+          "relationship": "ニュースでは、ニジェールが住民に国外へ出るよう命じ、ナイジェリアが国境の検問所の一部を閉じました。地図では、北のニジェールと南のナイジェリアを見分けられます。",
+          "keywords": [
+            "西アフリカ",
+            "ニジェール",
+            "ナイジェリア",
+            "国境"
+          ],
+          "sources": [
+            {
+              "name": "BBCニュース",
+              "url": "https://www.bbc.com/japanese/articles/c3vggwz8pj88o"
+            }
+          ]
         }
       ]
     }
