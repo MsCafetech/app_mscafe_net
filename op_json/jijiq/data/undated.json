@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 770,
+  "count": 775,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -446,6 +446,37 @@
       "collected_at": "2026-11-29T12:35:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:01+09:00"
+    },
+    {
+      "id": "03ac1f22b113d804d882f9f01306da32f7a681735ceacbac5ffa7c0798e55b11",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "通信販売業者【 株式会社RAVIPA 】に対する行政処分について",
+      "discovery_title": "通信販売業者【 株式会社RAVIPA 】に対する行政処分について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048541/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048541/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T18:01:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T18:01:48+09:00"
     },
     {
       "id": "03b4f61153073b7a3bba1db0ebbc5952195427a30e949980171415d1a870bec4",
@@ -5410,6 +5441,35 @@
       "first_collected_at": "2026-11-27T17:18:26+09:00"
     },
     {
+      "id": "34a25393c5bde8dc025613568e0bda999392444e4621ea107bbe4d30b6e7653c",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "京成押上線曳舟駅付近で脱線　乗客5人がけが、130人が避難 動画：朝日新聞",
+      "discovery_title": "京成押上線曳舟駅付近で脱線　乗客5人がけが、130人が避難",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDR00ZWVDRUEFT00LM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDR00ZWVDRUEFT00LM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T18:04:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T18:04:56+09:00"
+    },
+    {
       "id": "3597f33344372963b549737b8695495e1aef890b4fc92c2b8c9070e4a6db7770",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -6227,6 +6287,37 @@
       "collected_at": "2026-11-29T12:33:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:06+09:00"
+    },
+    {
+      "id": "3c79973436a097782c4d9f3a6c2a25da2f1c6bfdfa6d5ded89d77c1603a3c286",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について",
+      "discovery_title": "訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048481/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048481/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T18:01:50+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T18:01:50+09:00"
     },
     {
       "id": "3c98132d0eb8a2dc5b541829962d9190e029f90c37bc4e0d024364a78ef5e5ae",
@@ -13243,6 +13334,36 @@
       "first_collected_at": "2026-11-27T15:39:44+09:00"
     },
     {
+      "id": "8c2a8aa890b339d7d21aa7e32a57f464496719cb6fb4d6b1b056161b01b2e554",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "災害現場活動における最新技術実地検証の実施",
+      "discovery_title": "災害現場活動における最新技術実地検証の実施",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261223_soumu_2.pdf",
+      "discovered_url": "https://www.fdma.go.jp/pressrelease/houdou/items/20261223_soumu_2.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T18:01:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T18:01:55+09:00"
+    },
+    {
       "id": "8c6e4b9d83c1d5e7dee915077ce540245582a016461b6bfc7f0c498ec5bdf690",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -14162,7 +14283,7 @@
       "role": "discovery",
       "category": "government",
       "title": "<4D6963726F736F667420576F7264202D208E528CFB8CA79668957B8E7382CC83678393836C838B89CE8DD082C982E682E994ED8A518B7982D1208FC196688B408AD6939982CC91CE899E8FF38BB5816991E6825395F1816A>",
-      "discovery_title": "山口県防府市のトンネル火災による被害及び消防機関等の対応状況（第４報）",
+      "discovery_title": "山口県防府市のトンネル火災による被害及び消防機関等の対応状況（第４報・R8.12.22更新）",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -14175,12 +14296,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-22T12:01:58+09:00",
+      "collected_at": "2026-12-23T18:01:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-22T12:01:58+09:00"
     },
@@ -16234,6 +16355,36 @@
       "collected_at": "2026-11-29T12:33:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:42+09:00"
+    },
+    {
+      "id": "b1ffb5190689c5203133a30a85835fa8211b1a5b53ea2f5d347e42081a3e581a",
+      "source_id": "cas",
+      "publisher_id": "cas",
+      "source_name": "内閣官房",
+      "role": "discovery",
+      "category": "government",
+      "title": "「防災・減災のための国土強靱化ワークショップ（第３回（東京）、第４回（神戸））」を開催します。（PDF／1.4MB）",
+      "discovery_title": "「防災・減災のための国土強靱化ワークショップ（第３回（東京）、第４回（神戸））」を開催します。（PDF／1.4MB）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/pdf/bousai_gensai_ws_20261223.pdf",
+      "discovered_url": "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/pdf/bousai_gensai_ws_20261223.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-23T18:01:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T18:01:30+09:00"
     },
     {
       "id": "b22d71a50f5d58ba429a4d14e437e7738f0ef9200b559a879880c953ce02ad84",
@@ -22512,7 +22663,7 @@
       "publication_day": null,
       "updated_at": null,
       "url": "https://www.asahi.com/articles/ASVDP3JGWVDPPTIL007M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDP3JGWVDPPTIL007M.html?iref=comtop_Movie_01",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDP3JGWVDPPTIL007M.html?iref=comtop_Movie_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -22520,11 +22671,11 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T12:04:45+09:00",
+      "collected_at": "2026-12-23T18:04:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T12:04:45+09:00"
     },
