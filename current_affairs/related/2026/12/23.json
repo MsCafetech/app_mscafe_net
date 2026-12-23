@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -168,6 +168,29 @@
             {
               "name": "BBCニュース",
               "url": "https://www.bbc.com/japanese/articles/c3vggwz8pj88o"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-009",
+      "related": [
+        {
+          "id": "20261223-009-R01",
+          "relation_type": "question",
+          "title": "感染症（かんせんしょう）の広がりを見守る仕組み",
+          "description": "病院などの医療機関（いりょうきかん）は、報告が必要とされる感染症の患者（かんじゃ）を診断（しんだん）すると、保健所などに知らせます。保健所などは、集まった報告を地域ごと、時期ごとにまとめ、どこで患者の報告が増えているかを調べます。一つの病院だけでは分からない、地域全体の変化を知る手がかりになります。",
+          "relationship": "ケニアでは、新たなエボラ出血熱の感染（かんせん）が42日間確認（かくにん）されなかったことを受け、流行が終わったと発表されました。この記事では、地域の流行を知るために、患者の報告をどう使うかを学びます。",
+          "keywords": [
+            "感染症",
+            "患者の報告",
+            "保健所"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668838"
             }
           ]
         }
