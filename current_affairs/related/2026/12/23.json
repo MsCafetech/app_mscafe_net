@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-23",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -127,6 +127,25 @@
               "url": "https://www.47news.jp/15422666.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261223-007",
+      "related": [
+        {
+          "id": "20261223-007-R01",
+          "relation_type": "question",
+          "title": "自宅での生活を支える訪問介護（ほうもんかいご）",
+          "description": "訪問介護では、ホームヘルパーが、日常生活に手助けが必要な人の自宅を訪ねます。食事をとるときやお風呂（おふろ）に入るときに手を貸すほか、利用する人のために料理やそうじをすることもあります。こうした手助けは、その人が自宅での生活を続けることを支えます。",
+          "relationship": "元問題で取り上げた介護保険（かいごほけん）のサービスの一つが、訪問介護です。",
+          "keywords": [
+            "訪問介護",
+            "ホームヘルパー",
+            "自宅での生活",
+            "介護保険"
+          ],
+          "sources": []
         }
       ]
     }
