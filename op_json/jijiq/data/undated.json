@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 784,
+  "count": 785,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -16713,6 +16713,36 @@
       "collected_at": "2026-11-29T12:32:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:04+09:00"
+    },
+    {
+      "id": "b3d5530070d28605dc642c2b89a230e07622d43e43d2a6666c94daedd3c3f85d",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "北国銀行のネットバンキング、1月中旬まで夜間休止　攻撃対応難しく 1:49",
+      "discovery_title": "北国銀行のネットバンキング、1月中旬まで夜間休止　攻撃対応難しく 1:49",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOCC248000U6A221C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOCC248000U6A221C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "network_error",
+      "collected_at": "2026-12-25T06:03:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-25T06:03:12+09:00"
     },
     {
       "id": "b44f3bd7b445ddd45564af8001d709a82d53d1d00ee5649bf291a45b50eff3c6",
