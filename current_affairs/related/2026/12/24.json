@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -96,6 +96,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261224de96596"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-005",
+      "related": [
+        {
+          "id": "20261224-005-R01",
+          "relation_type": "question",
+          "title": "なぜ船はホルムズ海峡（ホルムズかいきょう）を通るのか",
+          "description": "ホルムズ海峡は、ペルシャ湾（ペルシャわん）とオマーン湾（オマーンわん）を結ぶ、陸にはさまれたせまい水路です。地図で見ると、ペルシャ湾は陸に囲まれていて、船が外の海へ出るにはこの海峡を通るしかありません。そのため、ペルシャ湾のさまざまな港を出入りする船の通り道が、ここに集まります。",
+          "relationship": "通る船が少ないというニュースをきっかけに、なぜペルシャ湾を出入りする船がこの水路を通るのかを地図で考えます。",
+          "keywords": [
+            "ホルムズ海峡",
+            "ペルシャ湾",
+            "オマーン湾",
+            "海上交通"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261224de96630"
             }
           ]
         }
