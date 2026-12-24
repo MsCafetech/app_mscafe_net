@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 777,
+  "count": 783,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -469,12 +469,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:48+09:00",
+      "collected_at": "2026-12-24T18:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T18:01:48+09:00"
     },
@@ -4557,6 +4557,35 @@
       "first_collected_at": "2026-11-27T15:39:21+09:00"
     },
     {
+      "id": "2cf86b4729a4f05bf2403ac6d4311fba7854d4b4d0221340419c5d32ccddefbc",
+      "source_id": "tvasahi",
+      "publisher_id": "tvasahi",
+      "source_name": "テレ朝news",
+      "role": "discovery",
+      "category": "news",
+      "title": "自衛官死亡なぜ官邸へ報告されず　次官が総理と4回面会　特別防衛監察初期報告公表は 2026 年 12 月 24 日 18:00",
+      "discovery_title": "自衛官死亡なぜ官邸へ報告されず　次官が総理と4回面会　特別防衛監察初期報告公表は 2026 年 12 月 24 日 18:00",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900207375.html",
+      "discovered_url": "https://news.tv-asahi.co.jp/news_politics/articles/900207375.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-24T18:01:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T18:01:26+09:00"
+    },
+    {
       "id": "2d2ad646366827d360293a138f8766c49d9b5724c33b4387d6a458821704a93a",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -4615,6 +4644,37 @@
       "collected_at": "2026-12-08T00:03:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-08T00:03:05+09:00"
+    },
+    {
+      "id": "2d84ec9937a9af1b0ac9c17f85659ccfa742c95e50c3949e24d7188dae1911ce",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "株・為替はアッパーかダウンか　クリスマスにBOXINGトーク - 日本経済新聞",
+      "discovery_title": "株・為替はアッパーかダウンか　クリスマスにBOXINGトーク　あす午後4時から生配信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/live/event/EVT261211005",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOKE00008_R21C26A2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T18:02:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T18:02:09+09:00"
     },
     {
       "id": "2d94eb07950d4e6015b6293b30588073c66e770a8b3ab0660220054a77a8ea7b",
@@ -6370,12 +6430,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:50+09:00",
+      "collected_at": "2026-12-24T18:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T18:01:50+09:00"
     },
@@ -8637,6 +8697,36 @@
       "collected_at": "2026-11-29T12:30:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:36:00+09:00"
+    },
+    {
+      "id": "56c350dad22b6a41a4d84fef33bed1bc079208b9c56a6f0ad1d643d0ab44f9a6",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "記者発表資料",
+      "discovery_title": "安否情報システムへの不正アクセスについて（続報）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/pressrelease/houdou/items/261224_kokuun_1.pdf",
+      "discovered_url": "https://www.fdma.go.jp/pressrelease/houdou/items/261224_kokuun_1.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T18:01:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T18:01:59+09:00"
     },
     {
       "id": "570654c4e800e67b6383342db0a13672592ec14a28ecc74ab35d244685a464c7",
@@ -10948,6 +11038,37 @@
       "collected_at": "2026-11-29T12:35:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:41:00+09:00"
+    },
+    {
+      "id": "7008479b96d17ead0936f55daffaa9d5acb74cafb4ec74e08c8928d82c04fd40",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者安全法の重大事故等に係る公表について(12月24日)",
+      "discovery_title": "消費者安全法の重大事故等に係る公表について(12月24日)",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048664/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048664/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T18:01:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T18:01:59+09:00"
     },
     {
       "id": "70c926910137ad88716ba8d85b6e2f2778678e804bd7e3948f625f77db267389",
@@ -13414,12 +13535,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:01:55+09:00",
+      "collected_at": "2026-12-24T18:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T18:01:55+09:00"
     },
@@ -16653,6 +16774,35 @@
       "first_collected_at": "2026-11-29T12:16:13+09:00"
     },
     {
+      "id": "b5a3e4ff04ae3870302e4f353746d72e32f801e51749592261ca068f0bc3db35",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ナンシー・ペロシ元米下院議長は、いかに「権力者の装い」を変えたか",
+      "discovery_title": "ナンシー・ペロシ元米下院議長は、いかに「権力者の装い」を変えたか",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDP0JG1VDPUHMC003M.html?iref=comtop_Rensai2_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDP0JG1VDPUHMC003M.html?iref=comtop_Rensai2_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-24T18:05:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T18:05:32+09:00"
+    },
+    {
       "id": "b5b83b3252d45e1d948cc7d1fe64e0add0962824e933bbff51c51c7f8a0c38ec",
       "source_id": "fdma",
       "publisher_id": "fdma",
@@ -19259,6 +19409,37 @@
       "collected_at": "2026-11-29T12:33:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:44+09:00"
+    },
+    {
+      "id": "d5df9a9836d47ed93533c71c3fbe0e01f068830388ebd17d12874b651f55aec7",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "ロシア、クリスマス停戦前にウクライナ猛攻撃",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6410123013112",
+      "discovered_url": "https://www.nikkei.com/video/6410123013112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T18:02:27+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T18:02:27+09:00"
     },
     {
       "id": "d691f966f0b02883de06e390441196274ea2f4bd95c57bff88410b02acb0a0d4",
@@ -22253,7 +22434,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高市政権の2026年を総括、消費税から安保まで　どうなる27年 - 日本経済新聞",
-      "discovery_title": "高市政権の2026年を総括、消費税から安保まで　どうなる27年　25日生配信",
+      "discovery_title": "高市政権の2026年を総括、消費税から安保まで　どうなる27年　あす正午から生配信",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -22267,12 +22448,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T12:02:00+09:00",
+      "collected_at": "2026-12-24T18:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T12:02:00+09:00"
     },
