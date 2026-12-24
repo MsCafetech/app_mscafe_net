@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -215,6 +215,29 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDS3495VDSUTFL00MM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-010",
+      "related": [
+        {
+          "id": "20261224-010-R01",
+          "relation_type": "question",
+          "title": "介護保険料（かいごほけんりょう）は何のために集めるのか",
+          "description": "介護保険料は、自分が将来使うために取っておく貯金ではありません。集めた保険料は、税金とともに、介護が必要な人がサービスを受けるための費用の一部に使われます。たとえば、家に来てもらって入浴を手伝ってもらうサービスにも使われます。",
+          "relationship": "介護保険料の見直しをきっかけに、集めたお金で介護が必要な人を支える仕組みを学びます。",
+          "keywords": [
+            "介護保険料",
+            "介護サービス",
+            "税金"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDS3474VDSUTFL012M.html"
             }
           ]
         }
