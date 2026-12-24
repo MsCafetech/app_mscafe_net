@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -24,6 +24,29 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/537270"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-002",
+      "related": [
+        {
+          "id": "20261224-002-R01",
+          "relation_type": "question",
+          "title": "中央教育審議会（ちゅうおうきょういくしんぎかい）の役割",
+          "description": "中央教育審議会は、教育の課題について専門家（せんもんか）などが話し合う機関です。文部科学大臣から相談を受けた課題について、話し合いの結果を大臣に伝えます。この回答を「答申」といいます。答申は、国が方針を決めるときの参考になるもので、答申そのものが国の決定ではありません。",
+          "relationship": "次の学習指導要領に生成AI（せいせいエーアイ）の活用を書き加えるよう大臣に提案したのは、中央教育審議会です。この提案を例に、意見を示すことと方針を決めることの違い（ちがい）が分かります。",
+          "keywords": [
+            "中央教育審議会",
+            "文部科学大臣",
+            "答申"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDR1W2NVDRUTIL00TM.html"
             }
           ]
         }
