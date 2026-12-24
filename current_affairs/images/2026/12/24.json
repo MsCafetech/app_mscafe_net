@@ -3,8 +3,8 @@
   "date": "2026-12-24",
   "language": "ja",
   "question_count": 10,
-  "related_count": 8,
-  "image_count": 18,
+  "related_count": 9,
+  "image_count": 19,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -327,7 +327,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261224-009-R01",
+          "images": [
+            {
+              "id": "20261224-009-R01-I01",
+              "type": "illustration",
+              "title": "福祉事務所での相談と申請",
+              "caption": "窓口で相談する場面と、申請書類を手渡す場面を描いたAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261224-009-R01-de96210bb2fcffca51a8.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261224-009-R01-de96210bb2fcffca51a8.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261224-010",
