@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -191,6 +191,30 @@
             {
               "name": "AP通信（Yahoo!ニュース配信）",
               "url": "https://news.yahoo.co.jp/articles/9952b7d525bd22c70ad5c63e4f2f186bfb1be144"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-009",
+      "related": [
+        {
+          "id": "20261224-009-R01",
+          "relation_type": "question",
+          "title": "生活保護の窓口、福祉事務所（ふくしじむしょ）",
+          "description": "生活保護について相談したいときは、住んでいる地域を受け持つ福祉事務所が窓口です。福祉事務所では、相談だけでなく、生活保護を受けるための申請（しんせい）も受け付けます。",
+          "relationship": "車を持てる場合を広げるというニュースから、生活保護について地域でどこに相談できるかを学びます。",
+          "keywords": [
+            "生活保護",
+            "福祉事務所",
+            "相談窓口",
+            "申請"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDS3495VDSUTFL00MM.html"
             }
           ]
         }
