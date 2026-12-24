@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 774,
+  "count": 777,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4112,6 +4112,35 @@
       "first_collected_at": "2026-11-27T15:36:52+09:00"
     },
     {
+      "id": "284cbefc12870cea2dd50c1ee9160436fb89252f150261b690a304eed8a2e12b",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "栃木の強盗殺人事件、報奨金最大800万　逮捕状の男の情報呼びかけ 動画：朝日新聞",
+      "discovery_title": "栃木の強盗殺人事件、報奨金最大800万　逮捕状の男の情報呼びかけ",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDR3FLLVDRUTIL00KM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDR3FLLVDRUTIL00KM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T12:04:51+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T12:04:51+09:00"
+    },
+    {
       "id": "287d62474278df510f3cdb0868cc1df6a252e0d314a114391766101e6db960ed",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -5453,7 +5482,7 @@
       "publication_day": null,
       "updated_at": null,
       "url": "https://www.asahi.com/articles/ASVDR00ZWVDRUEFT00LM.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDR00ZWVDRUEFT00LM.html?iref=comtop_Movie_01",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDR00ZWVDRUEFT00LM.html?iref=comtop_Movie_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5461,13 +5490,44 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
+        "publication_date_unknown",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T12:04:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-23T18:04:56+09:00"
+    },
+    {
+      "id": "3553d09ddea6df483dd1dc29e4c2e2214bc729505115b46d603937881b89dea9",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和9年度食品衛生基準科学研究費補助金公募要項等について",
+      "discovery_title": "令和9年度食品衛生基準科学研究費補助金公募要項等について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048427/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048427/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
         "body_extraction_deferred",
+        "publication_unverified",
         "publication_date_unknown"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T18:04:56+09:00",
+      "collected_at": "2026-12-24T12:01:48+09:00",
       "permission_status": "unverified",
-      "first_collected_at": "2026-12-23T18:04:56+09:00"
+      "first_collected_at": "2026-12-24T12:01:48+09:00"
     },
     {
       "id": "3597f33344372963b549737b8695495e1aef890b4fc92c2b8c9070e4a6db7770",
@@ -7452,12 +7512,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-23T12:01:54+09:00",
+      "collected_at": "2026-12-24T12:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T12:01:54+09:00"
     },
@@ -21102,6 +21162,37 @@
       "collected_at": "2026-11-29T12:28:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:34:00+09:00"
+    },
+    {
+      "id": "ebd6628f90f169e545634cfab4f85d2a1fa8b0cf8d7bfaef58ac70d3490b51e4",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "行政機関に対する通知",
+      "discovery_title": "行政機関における公益通報者保護法に係る対応の徹底について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/policies/policy/consumer_partnerships/whisleblower_protection_system/detail/administration/",
+      "discovered_url": "https://www.caa.go.jp/policies/policy/consumer_partnerships/whisleblower_protection_system/detail/administration/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-24T12:01:45+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-24T12:01:45+09:00"
     },
     {
       "id": "ebe41418e642d6d3d7fdae6a50ef51997ebf5add95a9e1482409fefce64f4b25",
