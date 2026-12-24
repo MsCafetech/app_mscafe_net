@@ -3,7 +3,7 @@
   "date": "2026-12-23",
   "language": "ja",
   "question_count": 10,
-  "related_count": 32,
+  "related_count": 33,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -122,6 +122,32 @@
             "審査"
           ],
           "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15423641.html"
+            }
+          ]
+        },
+        {
+          "id": "20261223-002-R04",
+          "relation_type": "question",
+          "title": "法律が決まる日と効力を持つ日",
+          "description": "国会で法律案が正式に認められ、法律として決まることを「成立」といいます。法律が効力を持ち、その決まりが実際に使われ始めることを「施行（しこう）」といいます。成立した日と施行される日が同じとは限りません。",
+          "relationship": "政府が出した21の法案がすべて成立したというニュースをきっかけに、「法律が決まること」と「法律が効力を持つこと」の違いを学びます。",
+          "keywords": [
+            "法律",
+            "成立",
+            "施行"
+          ],
+          "sources": [
+            {
+              "name": "内閣法制局",
+              "url": "https://www.clb.go.jp/recent-laws/process"
+            },
+            {
+              "name": "参議院法制局",
+              "url": "https://houseikyoku.sangiin.go.jp/column/column020.htm"
+            },
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15423641.html"
