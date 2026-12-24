@@ -3,7 +3,7 @@
   "date": "2026-12-23",
   "language": "ja",
   "question_count": 10,
-  "related_count": 40,
+  "related_count": 41,
   "questions": [
     {
       "question_id": "20261223-001",
@@ -310,6 +310,24 @@
           "sources": [
             {
               "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000557381.html"
+            }
+          ]
+        },
+        {
+          "id": "20261223-004-R05",
+          "relation_type": "question",
+          "title": "スペースシャトルはどうやって地上に着陸したのか",
+          "description": "スペースシャトルで宇宙（うちゅう）から地上へ帰るのは、翼（つばさ）のある機体です。着陸に向かうときは、エンジンで前に進む力を出さず、翼に当たる空気の流れを利用して、前に進みながら少しずつ高度を下げました。この飛び方を滑空（かっくう）といいます。最後は車輪を出し、飛行機のように滑走路（かっそうろ）に着陸しました。",
+          "relationship": "スターシップの上段が回収された話題をきっかけに、別の宇宙船が地上に帰るときの飛び方を学びます。",
+          "keywords": [
+            "スペースシャトル",
+            "滑空",
+            "滑走路"
+          ],
+          "sources": [
+            {
+              "name": "テレビ朝日",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000557381.html"
             }
           ]
