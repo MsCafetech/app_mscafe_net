@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -71,6 +71,31 @@
             {
               "name": "テレビ朝日",
               "url": "https://news.tv-asahi.co.jp/news_economy/articles/000557781.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-004",
+      "related": [
+        {
+          "id": "20261224-004-R01",
+          "relation_type": "question",
+          "title": "イラクとペルシャ湾（ペルシャわん）の位置",
+          "description": "イラクは西アジアの国で、ペルシャ湾の北西のはしに面しています。地図では、湾の北側にイラン、北西のはしの南側にクウェートを見つけましょう。イラクの海岸は、イランとクウェートの間にあります。",
+          "relationship": "石油タンカーが攻撃（こうげき）を受けたイラク沖（イラクおき）が、ペルシャ湾のどのあたりにあるかを地図で確かめる手がかりになります。",
+          "keywords": [
+            "イラク",
+            "ペルシャ湾",
+            "西アジア",
+            "イラン",
+            "クウェート"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261224de96596"
             }
           ]
         }
