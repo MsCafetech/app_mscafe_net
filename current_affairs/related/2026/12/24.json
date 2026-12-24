@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -167,6 +167,30 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDR7595VDRUHBI006M.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-008",
+      "related": [
+        {
+          "id": "20261224-008-R01",
+          "relation_type": "question",
+          "title": "大雨で坂の土がくずれるしくみ",
+          "description": "坂をたてに切った断面（だんめん）を思いうかべてみましょう。上から下へ矢印をかくと、雨水が地面から土のつぶの間にしみこむようすを表せます。大雨で土の中に水がたまると、土のつぶどうしがずれやすくなり、土が坂の下へすべり落ちることがあります。この動きは、坂にそって下向きの矢印で表せます。",
+          "relationship": "ペルー南東部では、大雨で土砂崩れ（どしゃくずれ）が起きました。ここでは、雨水が坂の土をくずれやすくするしくみを学びます。",
+          "keywords": [
+            "大雨",
+            "雨水",
+            "土砂崩れ",
+            "断面図（だんめんず）"
+          ],
+          "sources": [
+            {
+              "name": "AP通信（Yahoo!ニュース配信）",
+              "url": "https://news.yahoo.co.jp/articles/9952b7d525bd22c70ad5c63e4f2f186bfb1be144"
             }
           ]
         }
