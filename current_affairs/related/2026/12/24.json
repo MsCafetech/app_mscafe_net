@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -47,6 +47,30 @@
             {
               "name": "朝日新聞",
               "url": "https://www.asahi.com/articles/ASVDR1W2NVDRUTIL00TM.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-003",
+      "related": [
+        {
+          "id": "20261224-003-R01",
+          "relation_type": "question",
+          "title": "排他的経済水域（はいたてきけいざいすいいき）と海の資源",
+          "description": "南鳥島（みなみとりしま）は、日本の本州から南東に遠くはなれた太平洋の島です。日本の排他的経済水域は、この島の周りにも広がっています。領海は沿岸国の主権が及ぶ海ですが、外国の船には、沿岸国の平和や安全などを害さずに通過する権利（無害通航権）が認められています。一方、領海の外側にある排他的経済水域では、国は海全体を領土と同じように支配するのではなく、魚や海底の鉱物などの資源を調べ、利用する権利を持ちます。ほかの国の船も、この水域を通ることができます。",
+          "relationship": "南鳥島沖（みなみとりしまおき）のレアアース開発計画をきっかけに、日本が島の周りの海底資源を利用できる理由を学びます。",
+          "keywords": [
+            "排他的経済水域",
+            "南鳥島",
+            "領海",
+            "海底資源"
+          ],
+          "sources": [
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/000557781.html"
             }
           ]
         }
