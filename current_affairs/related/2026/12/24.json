@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-24",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -120,6 +120,30 @@
             {
               "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261224de96630"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261224-006",
+      "related": [
+        {
+          "id": "20261224-006-R01",
+          "relation_type": "question",
+          "title": "「官民」の「官」と「民」はだれのこと？",
+          "description": "「官民」の「官」は、国や地方公共団体など、行政を行う側です。例えば、国の機関である経済産業省（けいざいさんぎょうしょう）は「官」に当たります。「民」は、会社や個人など、行政を行う側ではない民間の人や組織（そしき）を指します。例えば、民間の自動車メーカーは「民」に当たります。",
+          "relationship": "元の問題に出てくる投資計画で、投資の担い手として「官民」が指す二つの側を学びます。",
+          "keywords": [
+            "官民",
+            "行政",
+            "民間",
+            "経済産業省"
+          ],
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://mainichi.jp/articles/20261224/k00/00m/010/319000c"
             }
           ]
         }
