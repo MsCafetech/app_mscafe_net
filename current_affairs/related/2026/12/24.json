@@ -3,7 +3,7 @@
   "date": "2026-12-24",
   "language": "ja",
   "question_count": 10,
-  "related_count": 38,
+  "related_count": 39,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -727,6 +727,24 @@
             "人口",
             "65歳以上",
             "割合"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDS3474VDSUTFL012M.html"
+            }
+          ]
+        },
+        {
+          "id": "20261224-010-R04",
+          "relation_type": "question",
+          "title": "訪問介護（ほうもんかいご）ではどんな手助けをする？",
+          "description": "訪問介護では、介護の職員が、手助けを必要とする人の家に来ます。たとえば、自分一人で食べることが難しい人の食事を手伝ったり、お風呂（おふろ）で体を洗うのを手伝ったりします。",
+          "relationship": "介護保険料（かいごほけんりょう）の見直しをきっかけに、介護保険で利用できるサービスの一つである訪問介護について学びます。",
+          "keywords": [
+            "訪問介護",
+            "食事の手助け",
+            "入浴の手助け"
           ],
           "sources": [
             {
