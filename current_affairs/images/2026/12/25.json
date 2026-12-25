@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 5,
+  "question_count": 6,
   "related_count": 0,
-  "image_count": 5,
+  "image_count": 6,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -93,6 +93,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261225-005-e4bc024e95e2e89bff65.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261225-005-e4bc024e95e2e89bff65.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261225-006",
+      "images": [
+        {
+          "id": "20261225-006-I01",
+          "type": "diagram",
+          "title": "都市部から各地域への税収の再配分",
+          "caption": "都市部からほかの地域へ税収を配り直す流れを示した、AI生成の資料イラストです。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261225-006-db4607d83f0e91d610f4.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261225-006-db4607d83f0e91d610f4.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
