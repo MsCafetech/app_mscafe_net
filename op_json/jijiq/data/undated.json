@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 785,
+  "count": 786,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -4347,6 +4347,37 @@
       "first_collected_at": "2026-11-27T15:39:16+09:00"
     },
     {
+      "id": "2ab4d76dea346a0292c2e0f52e068bd2c6ffb81b53a41165a814d87a97a4717f",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "核ごみ10万年保管、最終処分場「オンカロ」　フィンランド現地映像ルポ",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6409678409112",
+      "discovered_url": "https://www.nikkei.com/video/6409678409112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-25T12:02:28+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-25T12:02:28+09:00"
+    },
+    {
       "id": "2b2097df856c8bc9bfca35589efcc1f6c3585c9388e95b5f8edfbd7c2cc44733",
       "source_id": "stat",
       "publisher_id": "stat",
@@ -6378,6 +6409,37 @@
       "collected_at": "2026-11-29T12:36:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:18+09:00"
+    },
+    {
+      "id": "3bbd6da42abcca23212cf9f828e741a2e1bc911c2908f3d9657c1415b40dfa30",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
+      "discovery_title": "令和8年度「めざせ!食品ロス・ゼロ」川柳コンテスト 受賞作品決定",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048566/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048566/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-25T12:01:56+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-25T12:01:56+09:00"
     },
     {
       "id": "3c71d30b3241a152e0c877385871e49588416e6ec98d72b9b987a773c4ecdaae",
@@ -14635,35 +14697,6 @@
       "first_collected_at": "2026-11-27T15:40:25+09:00"
     },
     {
-      "id": "97ce0c92cdcaa2843c1a2995eee197a3f13c1ddfc6d058b14c10bdc82e4e4e2d",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "「ドパガキ」は政治もTikTokから　知っていること、知らぬこと 動画：朝日新聞",
-      "discovery_title": "「ドパガキ」は政治もTikTokから　知っていること、知らぬこと",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVDQ36DKVDQUTFK023M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDQ36DKVDQUTFK023M.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-25T00:05:18+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-25T00:05:18+09:00"
-    },
-    {
       "id": "97e57720e4f0fe727ad33b74972617ebf59cb25dc6b543a48a65918dcca2680a",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -21425,12 +21458,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-24T12:01:45+09:00",
+      "collected_at": "2026-12-25T12:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-24T12:01:45+09:00"
     },
