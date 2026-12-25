@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -47,6 +47,29 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/537554"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261225-003",
+      "related": [
+        {
+          "id": "20261225-003-R01",
+          "relation_type": "question",
+          "title": "年平均気温と一日の最高気温",
+          "description": "一つの観測地点（かんそくちてん）の年平均気温は、その場所の一年全体の気温をならした値です。これに対して、一日の最高気温は、その日の気温が最も高くなったときの値です。一日だけとても暑くても、その年の平均気温が高いとは限りません。",
+          "relationship": "日本の年平均気温の順位を伝えるニュースをきっかけに、一年全体の平均と一日の最高気温の違いを学びます。",
+          "keywords": [
+            "年平均気温",
+            "最高気温",
+            "観測地点"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15434419.html"
             }
           ]
         }
