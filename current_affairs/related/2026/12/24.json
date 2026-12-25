@@ -3,7 +3,7 @@
   "date": "2026-12-24",
   "language": "ja",
   "question_count": 10,
-  "related_count": 21,
+  "related_count": 22,
   "questions": [
     {
       "question_id": "20261224-001",
@@ -173,6 +173,29 @@
             "アフリカ"
           ],
           "sources": []
+        },
+        {
+          "id": "20261224-004-R03",
+          "relation_type": "question",
+          "title": "原油からガソリンや灯油を取り出すしくみ",
+          "description": "原油には、沸点（ふってん）が異（こと）なる成分が混（ま）ざっています。沸点とは、液体が沸とうする温度のことです。原油を熱して一部を気体にし、気体と液体が混ざった状態で、下部の温度が高く上部の温度が低い塔（とう）に送ります。沸点の高い成分は塔の下の方で、低い成分は上の方で冷えて液体にもどります。こうして、ガソリンのもとになる成分は、灯油のもとになる成分より上の方で取り出せます。",
+          "relationship": "石油タンカーが運ぶ原油が、ガソリンや灯油の原料になることに注目します。",
+          "keywords": [
+            "原油",
+            "沸点",
+            "ガソリン",
+            "灯油"
+          ],
+          "sources": [
+            {
+              "name": "JOGMEC",
+              "url": "https://journal.jogmec.go.jp/oilgas/termsearch/list/kikuke/crude-oil.html"
+            },
+            {
+              "name": "学校図書",
+              "url": "https://r7-kagaku.gakuto-plus.jp/1-2/3-1/1p088/"
+            }
+          ]
         }
       ]
     },
