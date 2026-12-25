@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -22,6 +22,31 @@
             {
               "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261225de97250"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261225-002",
+      "related": [
+        {
+          "id": "20261225-002-R01",
+          "relation_type": "question",
+          "title": "国の予算案を作る内閣（ないかく）、予算を決める国会",
+          "description": "国の予算は、国に入るお金の見こみと、何にいくら使うかをまとめた計画です。内閣は予算案を作り、国会に提出します。国会はその案の内容を話し合い（審議（しんぎ））、採決（さいけつ）によって予算を決めます。内閣が予算案を決めただけでは、国の予算が決まったことにはなりません。",
+          "relationship": "このニュースで政府が決めたのは、国会が審議する前の予算案です。",
+          "keywords": [
+            "予算案",
+            "内閣",
+            "国会",
+            "審議",
+            "採決"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/537554"
             }
           ]
         }
