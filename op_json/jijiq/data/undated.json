@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 793,
+  "count": 794,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -19303,6 +19303,35 @@
       "collected_at": "2026-12-04T18:02:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-03T17:11:20+09:00"
+    },
+    {
+      "id": "d2166cad2cfbdb92119ef306830cb7f3e2895c21cd9376e73f2e30f313da5431",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "8時間前 出国税の流用見直しへ　クマ対策などへの充当、来年度に大幅削減",
+      "discovery_title": "8時間前 出国税の流用見直しへ　クマ対策などへの充当、来年度に大幅削減",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/notfound/notfound.htm",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT2TNBVDTULFA011M.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-26T06:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-26T06:01:58+09:00"
     },
     {
       "id": "d254e7cf4dbc17df9f2e9dd92c29b3a96a5f269493b3cebb976dd54e231c20c5",

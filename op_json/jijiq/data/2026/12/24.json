@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "count": 976,
+  "count": 977,
   "articles": [
     {
       "id": "001d21fecf205389cdfc76d7ec33c0b74b75d582a393f6d201b6f90639a84324",
@@ -791,7 +791,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
-      "discovery_title": "3 ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
+      "discovery_title": "6 ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
       "published_at": "2026-12-24T11:21:00+09:00",
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T11:21:00+09:00",
@@ -807,7 +807,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-25T18:01:42+09:00",
+      "collected_at": "2026-12-26T06:01:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T00:01:41+09:00"
     },
@@ -8590,6 +8590,36 @@
       "first_collected_at": "2026-12-25T00:02:01+09:00"
     },
     {
+      "id": "4f8852fbed4b8345e16438aed3c9b4d58cd4bca2270c558672dc51b4f02ee141",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「切り捨てられる声」に見向きもしなかった高市政権　衆院比例31減、優先したのは「維新との約束」：東京新聞デジタル",
+      "discovery_title": "「切り捨てられる声」に見向きもしなかった高市政権　衆院比例31減、優先したのは「維新との約束」",
+      "published_at": "2026-12-24T05:00:00+09:00",
+      "publication_day": "2026-12-24",
+      "updated_at": "2026-12-24T05:00:15+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/536886",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/536886",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-26T06:02:09+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-26T06:02:09+09:00"
+    },
+    {
       "id": "4fbbf35fa56124e57e237084730bf92be01efdca4121db653a566bd5c39115f6",
       "source_id": "fnn",
       "publisher_id": "fnn",
@@ -13252,7 +13282,7 @@
       "role": "discovery",
       "category": "news",
       "title": "無断で15日間休暇を取得、有休をすべて取得後に数時間の欠勤を繰り返すなど…職員3人を懲戒処分　島根県安来市",
-      "discovery_title": "2 無断で15日間休暇を取得、有休をすべて取得後に数時間の欠勤を繰り返すなど…職員3…",
+      "discovery_title": "4 無断で15日間休暇を取得、有休をすべて取得後に数時間の欠勤を繰り返すなど…職員3…",
       "published_at": "2026-12-24T16:26:00+09:00",
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T16:28:00+09:00",
@@ -13268,7 +13298,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-26T00:01:48+09:00",
+      "collected_at": "2026-12-26T06:01:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T00:01:34+09:00"
     },
@@ -13334,7 +13364,7 @@
       "role": "discovery",
       "category": "news",
       "title": "となりの発達障害：「優生思想」に共鳴する発達障害当事者たち　何がそうさせるか - 毎日新聞",
-      "discovery_title": "5 「優生思想」に共鳴する発達障害当事者たち　何がそうさせるか 12/24 16:00 インタビュー",
+      "discovery_title": "2 「優生思想」に共鳴する発達障害当事者たち　何がそうさせるか 12/24 16:00 インタビュー",
       "published_at": "2026-12-24T16:00:00+09:00",
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T16:00:36+09:00",
@@ -13350,7 +13380,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-26T00:02:06+09:00",
+      "collected_at": "2026-12-26T06:01:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T00:03:03+09:00"
     },
