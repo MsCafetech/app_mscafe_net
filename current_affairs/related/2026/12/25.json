@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -70,6 +70,32 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15434419.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261225-005",
+      "related": [
+        {
+          "id": "20261225-005-R01",
+          "relation_type": "question",
+          "title": "国の予算案はどこで決まる？",
+          "description": "国の予算案は、内閣（ないかく）が作って国会に出します。国会では、参議院より先に衆議院（しゅうぎいん）で予算案を話し合います。国会で案を調べて話し合うことを審議（しんぎ）といいます。予算案は、国会の議決（ぎけつ）をへて、国の予算として成立します。",
+          "relationship": "ニュースで政府が決めたのは補正予算の「案」です。内閣が案を決めることと、国会の議決をへて予算が成立することは、別の段階です。",
+          "keywords": [
+            "予算案",
+            "内閣",
+            "国会",
+            "衆議院",
+            "審議",
+            "議決"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261225de97315"
             }
           ]
         }
