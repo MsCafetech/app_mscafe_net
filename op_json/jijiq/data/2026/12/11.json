@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "count": 963,
+  "count": 961,
   "articles": [
     {
       "id": "00004129a1f577a508e0dd4e141a9e5720e8c44e467dd20d8c0ec1701068dada",
@@ -86,34 +86,6 @@
       "collected_at": "2026-12-12T12:03:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:35+09:00"
-    },
-    {
-      "id": "00fe2169f551b71af3d86ac0420acd4178818ed4df58eeebfbb9e325f587cea6",
-      "source_id": "tbs",
-      "publisher_id": "tbs",
-      "source_name": "TBS NEWS DIG",
-      "role": "discovery",
-      "category": "news",
-      "title": "【連載】世界水準の熱戦がここに！「大樹生命 Wリーグ 2026-27」週末の注目カード＆見どころ特集",
-      "discovery_title": "【連載】世界水準の熱戦がここに！「大樹生命 Wリーグ 2026-27」週末の注目カード＆見どころ特集 2026/12/11",
-      "published_at": "2026-12-11T15:00:00+09:00",
-      "publication_day": "2026-12-11",
-      "updated_at": "2026-12-11T15:00:00+09:00",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3056394?display=1",
-      "discovered_url": "https://newsdig.tbs.co.jp/articles/-/3056394?display=1",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-12T18:01:16+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:25:34+09:00"
     },
     {
       "id": "0183cbbca2230666e6abf24d0771ac02b9ee55a94678cb9281bac05da3808bbc",
@@ -1285,36 +1257,6 @@
       "collected_at": "2026-12-12T00:02:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-12T00:02:32+09:00"
-    },
-    {
-      "id": "0c0e24c3c72d99c4db9e0ab5e4aa0fdca6761c0d36dd7bda0f8463de5e658ad2",
-      "source_id": "caa",
-      "publisher_id": "caa",
-      "source_name": "消費者庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "事故防止の豆知識",
-      "discovery_title": "事故防止の豆知識",
-      "published_at": "2026-12-11",
-      "publication_day": "2026-12-11",
-      "updated_at": null,
-      "url": "https://www.caa.go.jp/notice/caution/child/",
-      "discovered_url": "https://www.caa.go.jp/notice/caution/child/",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified",
-        "article_identity_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-12T00:02:44+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:02+09:00"
     },
     {
       "id": "0c85a320931ba884cd44cbf278d5cf4d6256cac424e17188f0815aa8a7781f7d",

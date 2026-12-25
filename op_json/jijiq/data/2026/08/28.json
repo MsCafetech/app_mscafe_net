@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-08-28",
-  "count": 21,
+  "count": 20,
   "articles": [
     {
       "id": "00ff944fafc7472545882a592144fc7efbfc262d0a1b074a276f5e13b4cf92c3",
@@ -368,35 +368,6 @@
       "collected_at": "2026-11-27T17:47:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T17:47:36+09:00"
-    },
-    {
-      "id": "ad9d5be39b33eb754765c5493e3eb93a3847be028969fd6c26412a5e29564b80",
-      "source_id": "mext",
-      "publisher_id": "mext",
-      "source_name": "文部科学省",
-      "role": "discovery",
-      "category": "government",
-      "title": "令和9年度予算：文部科学省",
-      "discovery_title": "令和9年度予算",
-      "published_at": "2026-08-28",
-      "publication_day": "2026-08-28",
-      "updated_at": null,
-      "url": "https://www.mext.go.jp/a_menu/yosan/r01/1420672_00003.html",
-      "discovered_url": "https://www.mext.go.jp/a_menu/yosan/r01/1420672_00003.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 110,
-      "body_url": null,
-      "body_method": "trafilatura",
-      "date_method": "list_row_unverified",
-      "quality_flags": [
-        "short_body",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-11-27T17:29:50+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T17:29:50+09:00"
     },
     {
       "id": "b6ca7e85abf685c9e04de32892c2741477e5f9bc20388f5a2377e67c7d0d83cf",
