@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -206,6 +206,29 @@
             {
               "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261225de97266"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261225-010",
+      "related": [
+        {
+          "id": "20261225-010-R01",
+          "relation_type": "question",
+          "title": "子どもの成長に合わせて診る（みる）小児科",
+          "description": "小児科は、子どもの病気を診たり、成長や発達の様子を確かめたりするところです。子どもは、年れいとともに体が大きくなり、できることも増えていきます。たとえば、おなかが痛くても、赤ちゃんはどこが痛いかを言葉で伝えられません。そのため、医師は家の人にふだんとの違い（ちがい）を聞き、赤ちゃんの顔色やおなかの様子を確かめます。",
+          "relationship": "ウクライナでけがをした少年が子どものための医療施設（いりょうしせつ）にいるという報道をきっかけに、子どもの発達に合わせた診察（しんさつ）について学びます。",
+          "keywords": [
+            "小児科",
+            "成長",
+            "発達"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15431614.html"
             }
           ]
         }
