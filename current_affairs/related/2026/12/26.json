@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -144,6 +144,25 @@
               "url": "https://www.nikkei.com/article/DGXZQOUC25A2B0V21C26A2000000/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-007",
+      "related": [
+        {
+          "id": "20261226-007-R01",
+          "relation_type": "question",
+          "title": "フィンランドの東にあるロシアとの国境",
+          "description": "フィンランドはヨーロッパの北部にあります。地図を北が上になるように置くと、右が東です。フィンランドの右側（東側）にはロシアがあり、両国は陸続き（りくつづき）です。",
+          "relationship": "問題に出てくるフィンランドとロシアが、地図のどこで国境を接しているかを学びます。",
+          "keywords": [
+            "フィンランド",
+            "ロシア",
+            "北ヨーロッパ",
+            "陸上国境"
+          ],
+          "sources": []
         }
       ]
     }
