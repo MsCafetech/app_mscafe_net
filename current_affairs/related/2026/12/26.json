@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -163,6 +163,30 @@
             "陸上国境"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-008",
+      "related": [
+        {
+          "id": "20261226-008-R01",
+          "relation_type": "question",
+          "title": "国会をつくる二つの議院",
+          "description": "日本の国会は、衆議院（しゅうぎいん）と参議院の二つの議院で成り立っています。このように、国会を二つの議院でつくるしくみを二院制といいます。",
+          "relationship": "会派の解散届（かいさんとどけ）が出された参議院は、国会をつくる二つの議院の一つです。",
+          "keywords": [
+            "国会",
+            "二院制",
+            "衆議院",
+            "参議院"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261226-XMTIJRE4XVE6BID2AUJAXZOLYQ/?outputType=asynd"
+            }
+          ]
         }
       ]
     }
