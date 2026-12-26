@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -96,6 +96,29 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/537579"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-005",
+      "related": [
+        {
+          "id": "20261226-005-R01",
+          "relation_type": "question",
+          "title": "人数ではなく割合で比べる理由",
+          "description": "亡（な）くなった人の割合は、亡くなった人数を、調べた全体の人数で割って求めます。たとえば、同じ長さの期間に、100人の集団と200人の集団で、それぞれ2人が亡くなったとします。100人の集団では2％、200人の集団では1％です。このように、亡くなった人数が同じでも、全体の人数が多いほうが割合は小さくなります。",
+          "relationship": "元問題では、地震の前と直後を、亡くなった人の割合で比べています。",
+          "keywords": [
+            "割合",
+            "百分率",
+            "全体の人数"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261226de98038"
             }
           ]
         }
