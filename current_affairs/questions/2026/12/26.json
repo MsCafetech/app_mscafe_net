@@ -62,7 +62,36 @@
         }
       ],
       "id": "20261226-002"
+    },
+    {
+      "news_date": "2026-12-26",
+      "category": "international",
+      "difficulty": 2,
+      "question_type": "current_affairs",
+      "news_title": "NATO（ナトー）が日本に防衛協力の新条約を提案",
+      "news_summary": "NATOは、防衛装備品を日本と共同で調達できるようにするため、日本政府に新しい条約を結ぶことを提案した。",
+      "question": "NATOは、防衛に使う装備品を日本と共同で買い入れられるように、日本政府に新しい条約を結ぶことを提案しました。\n\n日本国憲法では、日本が条約を結ぶとき、どの機関の承認が必要ですか。",
+      "choices": [
+        "国会",
+        "内閣",
+        "最高裁判所",
+        "会計検査院"
+      ],
+      "correct_index": 0,
+      "explanation": "条約を結ぶのは内閣ですが、条約の内容を話し合い、承認するかどうかを決めるのは、国民の代表が集まる国会です。今回のニュースは、NATOが日本に条約を提案したというもので、条約が結ばれたという報道ではありません。",
+      "keywords": [
+        "NATO",
+        "防衛装備品",
+        "共同調達"
+      ],
+      "sources": [
+        {
+          "name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOGR055030V01C26A0000000/"
+        }
+      ],
+      "id": "20261226-003"
     }
   ],
-  "question_count": 2
+  "question_count": 3
 }
