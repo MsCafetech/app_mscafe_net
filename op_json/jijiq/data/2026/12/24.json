@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "count": 977,
+  "count": 978,
   "articles": [
     {
       "id": "001d21fecf205389cdfc76d7ec33c0b74b75d582a393f6d201b6f90639a84324",
@@ -791,7 +791,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
-      "discovery_title": "6 ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
+      "discovery_title": "8 ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
       "published_at": "2026-12-24T11:21:00+09:00",
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T11:21:00+09:00",
@@ -807,7 +807,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-26T06:01:22+09:00",
+      "collected_at": "2026-12-26T18:01:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T00:01:41+09:00"
     },
@@ -5416,6 +5416,35 @@
       "first_collected_at": "2026-12-25T00:03:46+09:00"
     },
     {
+      "id": "34b3ac89422ad5321587f3b0cca3ae239c61d5ba52fc8be6fd7fb459f210a060",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "通信制中学の設置は可能か？　不登校は6.9%、小学生含め過去最多",
+      "discovery_title": "通信制中学の設置は可能か？　不登校は6.9%、小学生含め過去最多",
+      "published_at": "2026-12-24T10:00:00+09:00",
+      "publication_day": "2026-12-24",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOCD200EO0Q6A221C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOCD200EO0Q6A221C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-26T18:01:35+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-26T18:01:35+09:00"
+    },
+    {
       "id": "34f0464920f0df0181359cc6952e069c787b4be14ac1a6ee09a88f9269e58144",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -9869,7 +9898,7 @@
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T11:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDR1RG5VDRUHBI01GM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDR1RG5VDRUHBI01GM.html?iref=comtop_Rensai3_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDR1RG5VDRUHBI01GM.html?iref=comtop_Rensai2_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -9880,7 +9909,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-26T00:05:37+09:00",
+      "collected_at": "2026-12-26T18:04:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T18:05:20+09:00"
     },
@@ -13364,7 +13393,7 @@
       "role": "discovery",
       "category": "news",
       "title": "となりの発達障害：「優生思想」に共鳴する発達障害当事者たち　何がそうさせるか - 毎日新聞",
-      "discovery_title": "1 「優生思想」に共鳴する発達障害当事者たち　何がそうさせるか 12/24 16:00 インタビュー",
+      "discovery_title": "「優生思想」に共鳴する発達障害当事者たち　何がそうさせるか 12/24 16:00 インタビュー",
       "published_at": "2026-12-24T16:00:00+09:00",
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T16:00:36+09:00",
@@ -13380,7 +13409,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-26T12:01:49+09:00",
+      "collected_at": "2026-12-26T18:02:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T00:03:03+09:00"
     },
@@ -17394,7 +17423,7 @@
       "publication_day": "2026-12-24",
       "updated_at": "2026-12-24T12:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDR31TWVDRUHMC00NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDR31TWVDRUHMC00NM.html?iref=comtop_Rensai2_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDR31TWVDRUHMC00NM.html?iref=comtop_Rensai3_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -17405,7 +17434,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-25T18:05:27+09:00",
+      "collected_at": "2026-12-26T18:05:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-25T00:05:58+09:00"
     },
