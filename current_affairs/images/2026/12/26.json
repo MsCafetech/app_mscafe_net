@@ -3,8 +3,8 @@
   "date": "2026-12-26",
   "language": "ja",
   "question_count": 10,
-  "related_count": 14,
-  "image_count": 24,
+  "related_count": 15,
+  "image_count": 25,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -435,7 +435,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261226-009-R01",
+          "images": [
+            {
+              "id": "20261226-009-R01-I01",
+              "type": "diagram",
+              "title": "旅行会社が使う共通の予約システム",
+              "caption": "旅行者から申し込みを受けた旅行会社が、共通のシステムに予約の日付や人数を記録し、確認する仕組みを示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261226-009-R01-105d6da57ac8cfdd68f3.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261226-009-R01-105d6da57ac8cfdd68f3.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261226-010",
