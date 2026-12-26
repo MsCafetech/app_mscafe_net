@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -182,6 +182,30 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000557866.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261225-009",
+      "related": [
+        {
+          "id": "20261225-009-R01",
+          "relation_type": "question",
+          "title": "アメリカ国防総省の役割",
+          "description": "アメリカでは、州ごとの政府とは別に、国全体の仕事をする連邦政府（れんぽうせいふ）があります。国防総省はその一部で、国を守るための方針を立て、陸軍や海軍、空軍などをまとめる役割を持っています。",
+          "relationship": "新しいサイバー戦略を公表した国防総省について、ふだんはどのような仕事をしているのかを学びます。",
+          "keywords": [
+            "アメリカ",
+            "国防総省",
+            "連邦政府",
+            "防衛"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261225de97266"
             }
           ]
         }
