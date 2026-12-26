@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -119,6 +119,29 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261226de98038"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-006",
+      "related": [
+        {
+          "id": "20261226-006-R01",
+          "relation_type": "question",
+          "title": "光の点めつで情報を送るしくみ",
+          "description": "光で情報を送る方法の一つに、光がついているときを「1」、消えているときを「0」とする方法があります。例えば、同じ長さに区切った三つの時間で、光が「つく・消える・つく」と変われば、受け取る側は「101」と読み取れます。どんな並びがどんな文字を表すかを決めておけば、文字も送れます。",
+          "relationship": "ニュースに出てくる部品は電気信号を光の信号に変えます。この記事では、光の信号で情報を表す方法の一つを学びます。",
+          "keywords": [
+            "光通信",
+            "光の点めつ",
+            "0と1"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC25A2B0V21C26A2000000/"
             }
           ]
         }
