@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -73,6 +73,29 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOGR055030V01C26A0000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-004",
+      "related": [
+        {
+          "id": "20261226-004-R01",
+          "relation_type": "question",
+          "title": "すき通った水でも水質検査が必要なのはなぜ？",
+          "description": "食塩を水に入れて全部とかすと、つぶは見えなくなります。食塩水はすき通っていますが、食塩は水の中にあります。このように、水がすき通っていても、何がどれくらいとけているかは見た目だけでは分かりません。水質検査では、調べたい物質が一定の量の水にどれくらいふくまれているかを測ります。",
+          "relationship": "PFAS（ピーファス）という化学物質による水道水の汚染（おせん）が話題になったことをきっかけに、水の見た目と水質検査で分かることのちがいを学びます。",
+          "keywords": [
+            "水質検査",
+            "食塩水",
+            "水道水"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/537579"
             }
           ]
         }
