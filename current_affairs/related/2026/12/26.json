@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -50,6 +50,29 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000558141.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-003",
+      "related": [
+        {
+          "id": "20261226-003-R01",
+          "relation_type": "question",
+          "title": "NATO（ナトー）の集団防衛",
+          "description": "NATOは、加盟国（かめいこく）が協力して安全を守るための組織（そしき）です。集団防衛とは、加盟国の一国が武力攻撃（ぶりょくこうげき）を受けたとき、その国だけでなく加盟国全体への攻撃とみなし、ほかの加盟国が助ける仕組みです。",
+          "relationship": "日本に防衛協力のための条約を提案したNATOについて、加盟国どうしで安全を守る仕組みを学びます。",
+          "keywords": [
+            "NATO",
+            "集団防衛",
+            "加盟国"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOGR055030V01C26A0000000/"
             }
           ]
         }
