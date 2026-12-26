@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261225-001",
@@ -140,6 +140,25 @@
               "url": "https://news.web.nhk/newsweb/na/nd-20261225de97288"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261225-007",
+      "related": [
+        {
+          "id": "20261225-007-R01",
+          "relation_type": "question",
+          "title": "国の予算を決める内閣（ないかく）と国会",
+          "description": "国の予算案は、国にどれだけお金が入り、何にいくら使うかを示す計画の案です。内閣が予算案を作り、国会に提出します。国会は案の内容を話し合い、議決（ぎけつ）によって予算を決めます。",
+          "relationship": "外務省の予算案をきっかけに、案を作る内閣と予算を決める国会の役割の違いを学びます。",
+          "keywords": [
+            "予算案",
+            "内閣",
+            "国会",
+            "議決"
+          ],
+          "sources": []
         }
       ]
     }
