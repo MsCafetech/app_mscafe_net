@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -209,6 +209,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261226de98257"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-010",
+      "related": [
+        {
+          "id": "20261226-010-R01",
+          "relation_type": "question",
+          "title": "個人情報とは何か",
+          "description": "個人情報とは、生きている人についての情報で、だれのことか分かるものや、マイナンバーなどの個人識別符号が含まれるものです。たとえば、氏名や、顔を見て本人だと分かる写真は個人情報です。「出席番号は12番」だけではだれのことか分からなくても、学校名や学年、組が分かり、その組の名ぼとすぐに照らし合わせられるなら、だれのことか分かります。このように、ほかの情報とすぐに照らし合わせて本人が分かる情報も、個人情報に当たります。",
+          "relationship": "情報が外部に出たおそれがあるというニュースをきっかけに、どんな情報が個人情報に当たるかを学ぶ。",
+          "keywords": [
+            "個人情報",
+            "氏名",
+            "顔写真",
+            "情報の組み合わせ"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/537685"
             }
           ]
         }
