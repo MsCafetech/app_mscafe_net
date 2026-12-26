@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-26",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -185,6 +185,30 @@
             {
               "name": "産経新聞",
               "url": "https://www.sankei.com/article/20261226-XMTIJRE4XVE6BID2AUJAXZOLYQ/?outputType=asynd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261226-009",
+      "related": [
+        {
+          "id": "20261226-009-R01",
+          "relation_type": "question",
+          "title": "旅行の予約を支える共通システム",
+          "description": "旅行会社は、旅行者から旅行の申しこみを受け付けます。旅行会社が別の会社の予約システムを使う場合、受け付けた予約の日付や人数は、そのシステムに記録されます。旅行会社は記録を見て、予約の内容を確かめられます。同じ会社が、いくつもの旅行会社に予約の仕組みを提供（ていきょう）することもあります。",
+          "relationship": "ニュースに出てきたのは、旅行会社向けの予約システムを提供する会社です。旅行者が申しこむ相手と、予約を記録する仕組みを用意する会社は、別の場合があります。",
+          "keywords": [
+            "旅行会社",
+            "予約システム",
+            "予約の記録",
+            "役割分担"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261226de98257"
             }
           ]
         }
