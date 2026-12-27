@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -197,6 +197,30 @@
             "インターネット"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-010",
+      "related": [
+        {
+          "id": "20261227-010-R01",
+          "relation_type": "question",
+          "title": "地図で見る北陸の位置",
+          "description": "北陸は、本州の中央部の日本海側にあります。日本海に面した海岸を地図でたどると、北東から南西へ、新潟県（にいがたけん）、富山県、石川県、福井県の順に並んでいます。石川県の能登半島（のとはんとう）は、日本海に突き出しています。",
+          "relationship": "大雪が報じられた北陸が、日本列島のどこにあり、どの海に面しているかを学びます。",
+          "keywords": [
+            "北陸",
+            "本州",
+            "日本海",
+            "能登半島"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179681"
+            }
+          ]
         }
       ]
     }
