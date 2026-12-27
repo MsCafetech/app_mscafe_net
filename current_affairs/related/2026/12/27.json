@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -152,6 +152,30 @@
             {
               "name": "共同通信・47NEWS",
               "url": "https://www.47news.jp/15442214.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-008",
+      "related": [
+        {
+          "id": "20261227-008-R01",
+          "relation_type": "question",
+          "title": "アメリカとメキシコの国境",
+          "description": "アメリカとメキシコは、どちらも北アメリカにある国です。メキシコはアメリカの南にあり、二つの国は陸続きで国境を接しています。",
+          "relationship": "ニュースで取り上げられた女性たちはメキシコ人で、身柄（みがら）を取り押さえられた場所はアメリカです。",
+          "keywords": [
+            "アメリカ",
+            "メキシコ",
+            "北アメリカ",
+            "国境"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669301"
             }
           ]
         }
