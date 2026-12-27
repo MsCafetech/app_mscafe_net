@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -83,6 +83,31 @@
             "会社の持ち主"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-005",
+      "related": [
+        {
+          "id": "20261227-005-R01",
+          "relation_type": "question",
+          "title": "サウジアラビアの首都リヤドはどこ？",
+          "description": "リヤドはサウジアラビアの首都で、国の中央よりやや東の内陸にあります。地図で見ると、西の紅海（こうかい）と東のペルシャ湾（ペルシャわん）の間にあり、どちらの海岸にも面していません。",
+          "relationship": "元問題でミサイル攻撃（こうげき）の対象となった首都が、国内のどこにあるかを学びます。",
+          "keywords": [
+            "サウジアラビア",
+            "リヤド",
+            "内陸",
+            "紅海",
+            "ペルシャ湾"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261227de98665"
+            }
+          ]
         }
       ]
     }
