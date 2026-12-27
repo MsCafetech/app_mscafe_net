@@ -3,7 +3,7 @@
   "date": "2026-12-26",
   "language": "ja",
   "question_count": 10,
-  "related_count": 30,
+  "related_count": 31,
   "questions": [
     {
       "question_id": "20261226-001",
@@ -561,6 +561,24 @@
             "保険料"
           ],
           "sources": []
+        },
+        {
+          "id": "20261226-010-R04",
+          "relation_type": "question",
+          "title": "引っ越しの届け出を家から",
+          "description": "別の市区町村へ引っ越（ひっこ）すときは、今住んでいる市区町村に「転出届（てんしゅつとどけ）」を出します。転出届は、役所の窓口に行かなくても、マイナポータルを使ってインターネットで出せます。",
+          "relationship": "ニュースに出てくるマイナポータルで、どんな手続きができるかを引っ越しの例で学びます。",
+          "keywords": [
+            "マイナポータル",
+            "転出届",
+            "引っ越し"
+          ],
+          "sources": [
+            {
+              "name": "デジタル庁",
+              "url": "https://digital.go.jp/policies/moving_onestop_service"
+            }
+          ]
         }
       ]
     }
