@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "count": 1057,
+  "count": 1060,
   "articles": [
     {
       "id": "0047162bd9e7bcef05a93f1db148b4bef9481162397da367dd400559cba4e256",
@@ -7079,6 +7079,34 @@
       "first_collected_at": "2026-12-26T00:02:10+09:00"
     },
     {
+      "id": "3bb1461fc522e421b9a6318914fe853df7d351db25d7e0f6a4407ad56a9176d1",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "物価考：「インパしない」ディズニー愛　夢の国を外から楽しむ人たち - 毎日新聞",
+      "discovery_title": "9 「インパしない」ディズニー愛　夢の国を外から楽しむ人たち 12/25 12:00",
+      "published_at": "2026-12-25T12:00:00+09:00",
+      "publication_day": "2026-12-25",
+      "updated_at": "2026-12-25T16:42:10+09:00",
+      "url": "https://mainichi.jp/articles/20261223/k00/00m/020/133000c",
+      "discovered_url": "https://mainichi.jp/articles/20261223/k00/00m/020/133000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:59+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:59+09:00"
+    },
+    {
       "id": "3bd42165bde5d4f055d4cc73cc65d9fa1d2525122a9388298bea7b5bdbc6000c",
       "source_id": "itmedia",
       "publisher_id": "itmedia",
@@ -7553,6 +7581,34 @@
       "collected_at": "2026-12-26T00:02:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:02:11+09:00"
+    },
+    {
+      "id": "4088e093803390b34b79de61f1c68a20df321ec8e5b0a0aded502624c69e9f7a",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "私ってコミュ障?・受験する君へ・変わるおいしさ【1月のおすすめ】",
+      "discovery_title": "1月の注目ラインナップ",
+      "published_at": "2026-12-25T20:00:00+09:00",
+      "publication_day": "2026-12-25",
+      "updated_at": "2026-12-25T20:00:00+09:00",
+      "url": "https://www.asahi.com/articles/ASVDQ0R87VDQDIFI00BM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ0R87VDQDIFI00BM.html?iref=comtop_lead",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:04:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:04:48+09:00"
     },
     {
       "id": "40b41f554ff8d338be4e17a956ceb7ea0ad8aca4e391186fa928c74141f39603",
@@ -13098,7 +13154,7 @@
       "role": "discovery",
       "category": "news",
       "title": "老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表　",
-      "discovery_title": "5 老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表",
+      "discovery_title": "9 老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表",
       "published_at": "2026-12-25T10:55:50+09:00",
       "publication_day": "2026-12-25",
       "updated_at": "2026-12-25T10:55:50+09:00",
@@ -13114,7 +13170,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:34+09:00",
+      "collected_at": "2026-12-27T18:01:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:01:59+09:00"
     },
@@ -18791,7 +18847,7 @@
       "role": "discovery",
       "category": "news",
       "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-      "discovery_title": "1 AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "discovery_title": "2 AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
       "published_at": "2026-12-25T07:42:53+09:00",
       "publication_day": "2026-12-25",
       "updated_at": "2026-12-25T10:04:20+09:00",
@@ -18807,7 +18863,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T06:01:21+09:00",
+      "collected_at": "2026-12-27T18:01:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:02:03+09:00"
     },
@@ -24262,6 +24318,34 @@
       "first_collected_at": "2026-12-26T00:02:46+09:00"
     },
     {
+      "id": "d13ca092bd07f9bf3374aa6a07ddb99f3106dd5978553c9284ef986a0ec1b3c6",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "血統の不安を覆したキタサンブラック　有馬制覇の系譜は子のクロワへ",
+      "discovery_title": "血統の不安を覆したキタサンブラック　有馬制覇の系譜は子のクロワへ",
+      "published_at": "2026-12-25T07:30:00+09:00",
+      "publication_day": "2026-12-25",
+      "updated_at": "2026-12-25T07:30:00+09:00",
+      "url": "https://www.asahi.com/articles/ASVDS2K16VDSPPTB00DM.html",
+      "discovered_url": "https://www.asahi.com/articles/ASVDS2K16VDSPPTB00DM.html?iref=comtop_ThemeRightS_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:03:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:03:57+09:00"
+    },
+    {
       "id": "d1794d81c222144836179fe9b4f7eeaf6fefa24e7fa9327ed9a0bb32ccf59b6e",
       "source_id": "ap_yahoo",
       "publisher_id": "ap",
@@ -28885,7 +28969,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
-      "discovery_title": "4 「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
+      "discovery_title": "6 「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
       "published_at": "2026-12-25T11:56:02+09:00",
       "publication_day": "2026-12-25",
       "updated_at": "2026-12-25T11:56:02+09:00",
@@ -28901,7 +28985,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:31+09:00",
+      "collected_at": "2026-12-27T18:01:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:01:57+09:00"
     },

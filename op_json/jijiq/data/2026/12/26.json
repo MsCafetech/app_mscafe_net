@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "count": 640,
+  "count": 647,
   "articles": [
     {
       "id": "001ddbb907e53686a862f795dbe08b8786f54f7ee7e1cf406491aebb326faca7",
@@ -1410,7 +1410,7 @@
       "role": "discovery",
       "category": "news",
       "title": "帰省ラッシュに影響も　空の欠航相次ぐ　北日本から西日本で大雪予報",
-      "discovery_title": "15時間前 帰省ラッシュに影響も　空の欠航相次ぐ　北日本から西日本で大雪予報",
+      "discovery_title": "21時間前 帰省ラッシュに影響も　空の欠航相次ぐ　北日本から西日本で大雪予報",
       "published_at": "2026-12-26T14:30:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T20:46:57+09:00",
@@ -1426,7 +1426,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:03:47+09:00",
+      "collected_at": "2026-12-27T18:03:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:04:02+09:00"
     },
@@ -2080,7 +2080,7 @@
       "role": "discovery",
       "category": "news",
       "title": "中井の演技に涙の中庭コーチ　「いろいろなものを背負って…」 - 毎日新聞",
-      "discovery_title": "1 中井の演技に涙の中庭コーチ　「いろいろなものを背負って…」 12/26 23:28",
+      "discovery_title": "中井の演技に涙の中庭コーチ　「いろいろなものを背負って…」 12/26 23:28",
       "published_at": "2026-12-26T23:28:41+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T23:33:50+09:00",
@@ -2096,7 +2096,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T06:01:21+09:00",
+      "collected_at": "2026-12-27T18:02:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:32+09:00"
     },
@@ -3253,6 +3253,34 @@
       "first_collected_at": "2026-12-27T00:01:28+09:00"
     },
     {
+      "id": "2c3b00ee9b657efe44d8146ef1d99af26520b71d8cf68e008d69b3f4f0aad381",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 - 毎日新聞",
+      "discovery_title": "バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 12/26 07:00",
+      "published_at": "2026-12-26T07:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:13+09:00",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/417000c",
+      "discovered_url": "https://mainichi.jp/articles/20261225/k00/00m/310/417000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:32+09:00"
+    },
+    {
       "id": "2d279c4ff51391cbb25b3929a5f6323417b2c3adeae4c483b70d8a2bb20b393f",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -3308,6 +3336,34 @@
       "collected_at": "2026-12-27T00:02:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:48+09:00"
+    },
+    {
+      "id": "2dceb1cfff4fb690e36d2806b4f0ec11f04bbf1454028e41cb18494211daee17",
+      "source_id": "nippon",
+      "publisher_id": "nippon",
+      "source_name": "nippon.com",
+      "role": "discovery",
+      "category": "news",
+      "title": "自殺予防へＡＩ活用検証＝ＳＮＳ相談、来年度から―民間とモデル事業実施・厚労省",
+      "discovery_title": "自殺予防へＡＩ活用検証＝ＳＮＳ相談、来年度から―民間とモデル事業実施・厚労省 NEWS  |  2026. 12. 26",
+      "published_at": "2026-12-26T14:15:20+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": "2026-12-27T14:05:24+09:00",
+      "url": "https://www.nippon.com/ja/articles/-/59592",
+      "discovered_url": "https://www.nippon.com/ja/articles/-/59592",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:16+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:16+09:00"
     },
     {
       "id": "2ddfbe702695f4eb396ad50340ac06096b1eafc8730dcd7b5f36084b90e7db91",
@@ -3457,7 +3513,7 @@
       "role": "discovery",
       "category": "news",
       "title": "能登半島地震の広域避難者の会が初発足　「ちょっこし、来てみんけ」",
-      "discovery_title": "18時間前 能登半島地震の広域避難者の会が初発足　「ちょっこし、来てみんけ」",
+      "discovery_title": "24時間前 能登半島地震の広域避難者の会が初発足　「ちょっこし、来てみんけ」",
       "published_at": "2026-12-26T17:45:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T17:45:00+09:00",
@@ -3473,7 +3529,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:03:58+09:00",
+      "collected_at": "2026-12-27T18:03:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:03:13+09:00"
     },
@@ -3649,7 +3705,7 @@
       "role": "discovery",
       "category": "news",
       "title": "世田谷一家殺害事件から26年　「諦めない」解決願う、現場隣で集会",
-      "discovery_title": "20時間前 世田谷一家殺害事件から26年　「諦めない」解決願う、現場隣で集会",
+      "discovery_title": "26時間前 世田谷一家殺害事件から26年　「諦めない」解決願う、現場隣で集会",
       "published_at": "2026-12-26T15:55:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T15:55:00+09:00",
@@ -3665,7 +3721,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:04:00+09:00",
+      "collected_at": "2026-12-27T18:03:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:03:15+09:00"
     },
@@ -4354,7 +4410,7 @@
       "role": "discovery",
       "category": "news",
       "title": "北朝鮮、日本標的の決定を「絶対秘密」に指定　軍幹部の人事強化 - 毎日新聞",
-      "discovery_title": "10 北朝鮮、日本標的の決定を「絶対秘密」に指定　軍幹部の人事強化 12/26 17:25",
+      "discovery_title": "北朝鮮、日本標的の決定を「絶対秘密」に指定　軍幹部の人事強化 12/26 17:25",
       "published_at": "2026-12-26T17:25:26+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T17:51:24+09:00",
@@ -4370,7 +4426,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:58+09:00",
+      "collected_at": "2026-12-27T18:03:02+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:39+09:00"
     },
@@ -4387,7 +4443,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T17:55:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDV2HNYVDVULOB018M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDV2HNYVDVULOB018M.html?iref=comtop_AcsRank_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDV2HNYVDVULOB018M.html?iref=comtop_AcsRank_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4398,7 +4454,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:05:07+09:00",
+      "collected_at": "2026-12-27T18:04:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:04:11+09:00"
     },
@@ -4606,7 +4662,7 @@
       "role": "discovery",
       "category": "news",
       "title": "教育のいま：人気の年内入試に異変　志願者90万人の裏で「大赤字」の大学も - 毎日新聞",
-      "discovery_title": "3 人気の年内入試に異変　志願者90万人の裏で「大赤字」の大学も 12/26 07:00 深掘り",
+      "discovery_title": "8 人気の年内入試に異変　志願者90万人の裏で「大赤字」の大学も 12/26 07:00 深掘り",
       "published_at": "2026-12-26T07:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T07:00:14+09:00",
@@ -4622,7 +4678,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:40+09:00",
+      "collected_at": "2026-12-27T18:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:58+09:00"
     },
@@ -5532,7 +5588,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T11:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDR0H04VDRUCVL041M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDR0H04VDRUCVL041M.html?iref=comtop_Culture_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVDR0H04VDRUCVL041M.html?iref=comtop_Topic_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5543,9 +5599,37 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T00:02:28+09:00",
+      "collected_at": "2026-12-27T18:04:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:28+09:00"
+    },
+    {
+      "id": "540ce5c03d9a1fca4d3182d25490240ccfa0c186fd7dc8355c08ce5c2a4927cb",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "冬ごもり特選集：「万世一系」「男系男子」は本当なのか　実証史学で確認されず - 毎日新聞",
+      "discovery_title": "「万世一系」「男系男子」は本当なのか　実証史学で確認されず 12/26 17:00 インタビュー",
+      "published_at": "2026-12-26T17:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": "2026-12-26T17:00:15+09:00",
+      "url": "https://mainichi.jp/articles/20261221/k00/00m/040/228000c",
+      "discovered_url": "https://mainichi.jp/articles/20261221/k00/00m/040/228000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:37+09:00"
     },
     {
       "id": "5454619c5120a128726295c60fb0f7ee613a32481ca11a814fcfee814fe05e77",
@@ -5840,7 +5924,7 @@
       "role": "discovery",
       "category": "news",
       "title": "28年ぶり「日米協調介入」なぜ実現した？「アメリカも嫌がっているというメッセージ」 中尾武彦元財務官に聞く“円安の正体”【報道の日】",
-      "discovery_title": "28年ぶり「日米協調介入」なぜ実現した？「アメリカも嫌がっているというメッセージ」 中尾武彦元財務官に聞く“円安の正体”【報道の日】 23時間前",
+      "discovery_title": "28年ぶり「日米協調介入」なぜ実現した？「アメリカも嫌がっているというメッセージ」 中尾武彦元財務官に聞く“円安の正体”【報道の日】 2026/12/26",
       "published_at": "2026-12-26T12:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T12:23:00+09:00",
@@ -5856,7 +5940,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:40+09:00",
+      "collected_at": "2026-12-27T18:01:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:40+09:00"
     },
@@ -5924,12 +6008,12 @@
       "role": "discovery",
       "category": "news",
       "title": "ふたのある側溝で発見の3歳児が死亡　新潟で雪遊び中に行方不明",
-      "discovery_title": "ふたのある側溝で発見の3歳児が死亡　新潟で雪遊び中に行方不明",
+      "discovery_title": "20時間前 ふたのある側溝で発見の3歳児が死亡　新潟で雪遊び中に行方不明",
       "published_at": "2026-12-26T19:48:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T21:45:52+09:00",
       "url": "https://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?iref=comtop_AreaArticle_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5940,7 +6024,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:05:16+09:00",
+      "collected_at": "2026-12-27T18:03:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:03:57+09:00"
     },
@@ -6539,7 +6623,7 @@
       "role": "discovery",
       "category": "news",
       "title": "拘束中の日本人記者から感謝の言葉、米紙記者の動画も　東京で集会",
-      "discovery_title": "13時間前 拘束中の日本人記者から感謝の言葉、米紙記者の動画も　東京で集会",
+      "discovery_title": "19時間前 拘束中の日本人記者から感謝の言葉、米紙記者の動画も　東京で集会",
       "published_at": "2026-12-26T22:10:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T22:10:00+09:00",
@@ -6555,7 +6639,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:03:43+09:00",
+      "collected_at": "2026-12-27T18:03:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:17+09:00"
     },
@@ -6567,7 +6651,7 @@
       "role": "discovery",
       "category": "news",
       "title": "蔵からダイナマイト？機動隊が調査、周囲の住民ら避難　山形・米沢市",
-      "discovery_title": "16時間前 蔵からダイナマイト？機動隊が調査、周囲の住民ら避難　山形・米沢市",
+      "discovery_title": "22時間前 蔵からダイナマイト？機動隊が調査、周囲の住民ら避難　山形・米沢市",
       "published_at": "2026-12-26T19:11:51+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T19:11:51+09:00",
@@ -6583,7 +6667,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:03:49+09:00",
+      "collected_at": "2026-12-27T18:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:03:59+09:00"
     },
@@ -6623,7 +6707,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ナフサ不足で再発見、木を薄く削る「経木」の底力　ファインダー越しに見た匠の技術と伝統　お蔵入り写真「傑作選」2026",
-      "discovery_title": "ナフサ不足で再発見、木を薄く削る「経木」の底力　ファインダー越しに見た匠の技術と伝統",
+      "discovery_title": "ナフサ不足で再発見、木を薄く削る「経木」の底力　ファインダー越しに見た匠の技術と伝統　お蔵入り写真「傑作選」2026",
       "published_at": "2026-12-26T15:30:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T15:30:00+09:00",
@@ -6639,7 +6723,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:50+09:00",
+      "collected_at": "2026-12-27T18:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T12:01:50+09:00"
     },
@@ -7914,7 +7998,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T09:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDR1GJ7VDRUPQJ002M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDR1GJ7VDRUPQJ002M.html?iref=comtop_Opinion_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDR1GJ7VDRUPQJ002M.html?iref=comtop_Opinion_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -7925,7 +8009,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T00:04:24+09:00",
+      "collected_at": "2026-12-27T18:04:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:04:24+09:00"
     },
@@ -8783,7 +8867,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T07:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT20RNVDTOXIE03XM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT20RNVDTOXIE03XM.html?iref=comtop_Tech_science_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT20RNVDTOXIE03XM.html?iref=comtop_Tech_science_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8794,7 +8878,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:02:20+09:00",
+      "collected_at": "2026-12-27T18:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:33+09:00"
     },
@@ -9315,7 +9399,7 @@
       "role": "discovery",
       "category": "news",
       "title": "冬ごもり特選集：「万世一系」「男系男子」は本当なのか　実証史学で確認されず - 毎日新聞",
-      "discovery_title": "冬ごもり特選集 「万世一系」「男系男子」は本当なのか　実証史学で確認されず 12/26 17:00 インタビュー",
+      "discovery_title": "「万世一系」「男系男子」は本当なのか　実証史学で確認されず 12/26 17:00 インタビュー",
       "published_at": "2026-12-26T17:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T17:00:15+09:00",
@@ -9331,7 +9415,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T00:01:30+09:00",
+      "collected_at": "2026-12-27T18:02:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:30+09:00"
     },
@@ -11005,7 +11089,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T12:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDS7D1YVDSIIPE009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDS7D1YVDSIIPE009M.html?iref=comtop_Edu_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVDS7D1YVDSIIPE009M.html?iref=comtop_Tech_science_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -11016,7 +11100,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:02:56+09:00",
+      "collected_at": "2026-12-27T18:02:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:10+09:00"
     },
@@ -11506,7 +11590,7 @@
       "role": "discovery",
       "category": "news",
       "title": "世界最大級の「ねぼとけさん」、1年の汚れすっきり　福岡で御身拭い",
-      "discovery_title": "17時間前 世界最大級の「ねぼとけさん」、1年の汚れすっきり　福岡で御身拭い",
+      "discovery_title": "23時間前 世界最大級の「ねぼとけさん」、1年の汚れすっきり　福岡で御身拭い",
       "published_at": "2026-12-26T18:30:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T18:30:00+09:00",
@@ -11522,7 +11606,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:03:52+09:00",
+      "collected_at": "2026-12-27T18:03:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:19+09:00"
     },
@@ -11775,6 +11859,34 @@
       "collected_at": "2026-12-27T00:01:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:50+09:00"
+    },
+    {
+      "id": "a86672768f282e01ac5ce4631f4c14b7195fd92b062c0ca76dd6d05d068707e1",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "石川：［足音１２月　長寿園］　外国人材　職場に活気：地域ニュース",
+      "discovery_title": "［足音１２月　長寿園］　外国人材　職場に活気",
+      "published_at": "2026-12-26T05:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": "2026-12-26T05:00:00+09:00",
+      "url": "https://www.yomiuri.co.jp/local/ishikawa/feature/CO075900/20261227-GYTAT00001/",
+      "discovered_url": "https://www.yomiuri.co.jp/local/ishikawa/feature/CO075900/20261227-GYTAT00001/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:54+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:54+09:00"
     },
     {
       "id": "a88ccc21169e54cc981c86b89bc45ffd00d23fd79ac86a4e1b5884e5e3863eca",
@@ -12710,7 +12822,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【経費の詳細も】郡和子仙台市長の米国出張　旅費730万円・セミナー開催費500万円　内訳を公表　",
-      "discovery_title": "4 【経費の詳細も】郡和子仙台市長の米国出張　旅費730万円・セミナー開催費500万円　…",
+      "discovery_title": "5 【経費の詳細も】郡和子仙台市長の米国出張　旅費730万円・セミナー開催費500万円　…",
       "published_at": "2026-12-26T11:39:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T17:01:00+09:00",
@@ -12726,7 +12838,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T06:01:48+09:00",
+      "collected_at": "2026-12-27T18:01:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:48+09:00"
     },
@@ -13602,6 +13714,34 @@
       "first_collected_at": "2026-12-27T00:03:49+09:00"
     },
     {
+      "id": "c113afeedd14c324209b6cde015323bc19b2992384cae94a5872a3b134a4e8ec",
+      "source_id": "mainichi",
+      "publisher_id": "mainichi",
+      "source_name": "毎日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 - 毎日新聞",
+      "discovery_title": "5 バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 12/26 07:00",
+      "published_at": "2026-12-26T07:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": "2026-12-26T07:00:13+09:00",
+      "url": "https://mainichi.jp/articles/20261225/k00/00m/310/417000c",
+      "discovered_url": "https://mainichi.jp/articles/20261225/k00/00m/310/417000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:52+09:00"
+    },
+    {
       "id": "c1350f090aad027ab698b4118bf1ce8008d2873a8c24505ec6b5d62383744bda",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -14386,6 +14526,35 @@
       "collected_at": "2026-12-27T06:02:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:01+09:00"
+    },
+    {
+      "id": "cee856662df5c4f5ccb136e726ae39d10a12db63f2d74866a7d178aa792d046c",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「私の履歴書復刻版」スタート初年は36人　本田宗一郎氏ら電子版に",
+      "discovery_title": "「私の履歴書復刻版」スタート初年は36人　本田宗一郎氏ら電子版に",
+      "published_at": "2026-12-26T05:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUD183NR0Y6A211C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUD183NR0Y6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:27+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:27+09:00"
     },
     {
       "id": "cf1331d932d980cb3d57a86f10fa139845d25ca52eec7a0baee1d15ee27984f1",
@@ -15745,7 +15914,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T18:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDV1G59VDVUTQP001M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDV1G59VDVUTQP001M.html?iref=comtop_list_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDV1G59VDVUTQP001M.html?iref=comtop_ThemeRightS_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15756,7 +15925,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:04:19+09:00",
+      "collected_at": "2026-12-27T18:03:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:04:15+09:00"
     },
@@ -16274,7 +16443,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ドンキのポイント不正入手→酒など買ったか　「買い子」複数人を逮捕",
-      "discovery_title": "17時間前 ドンキのポイント不正入手→酒など買ったか　「買い子」複数人を逮捕",
+      "discovery_title": "23時間前 ドンキのポイント不正入手→酒など買ったか　「買い子」複数人を逮捕",
       "published_at": "2026-12-26T12:45:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T18:01:23+09:00",
@@ -16290,7 +16459,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:03:54+09:00",
+      "collected_at": "2026-12-27T18:03:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:23+09:00"
     },
@@ -16800,6 +16969,35 @@
       "first_collected_at": "2026-12-27T00:04:32+09:00"
     },
     {
+      "id": "ef5f44449851488fa8ba812a3dbb37205166048fac6485caf1ac2625db0ee3bb",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ミステリー・ノンフィクション…　目利きが選んだ「3冊」はこれだ!",
+      "discovery_title": "ミステリー・ノンフィクション…　目利きが選んだ「3冊」はこれだ!",
+      "published_at": "2026-12-26T02:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUD2421M0U6A121C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUD2421M0U6A121C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-27T18:01:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-27T18:01:36+09:00"
+    },
+    {
       "id": "f0393f72dc997369208d4f1de6f69da8e898f899af5b51fa04e6f555ddb5e809",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -16896,7 +17094,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T07:30:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDP0FB7VDPUQIP01JM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDP0FB7VDPUQIP01JM.html?iref=comtop_Tech_science_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDP0FB7VDPUQIP01JM.html?iref=comtop_Tech_science_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16907,7 +17105,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:02:18+09:00",
+      "collected_at": "2026-12-27T18:02:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:13+09:00"
     },
@@ -16947,7 +17145,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203年後 税を徴収しなくて済む」果たして現在の残高は？",
-      "discovery_title": "1 【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203年後 税を徴…",
+      "discovery_title": "3 【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203年後 税を徴…",
       "published_at": "2026-12-26T08:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T08:00:00+09:00",
@@ -16963,7 +17161,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:01:47+09:00",
+      "collected_at": "2026-12-27T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:44+09:00"
     },
@@ -17003,7 +17201,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高市首相への疑心も 地元自民が候補擁立また先送り 奈良県知事選",
-      "discovery_title": "20時間前 高市首相への疑心も 地元自民が候補擁立また先送り 奈良県知事選",
+      "discovery_title": "26時間前 高市首相への疑心も 地元自民が候補擁立また先送り 奈良県知事選",
       "published_at": "2026-12-26T15:48:12+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T15:48:12+09:00",
@@ -17019,7 +17217,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:04:03+09:00",
+      "collected_at": "2026-12-27T18:03:31+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:04:04+09:00"
     },
@@ -17176,7 +17374,7 @@
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T07:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html?iref=comtop_AcsRank_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html?iref=comtop_AcsRank_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -17187,7 +17385,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T12:05:09+09:00",
+      "collected_at": "2026-12-27T18:04:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:02:55+09:00"
     },
