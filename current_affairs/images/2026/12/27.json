@@ -3,8 +3,8 @@
   "date": "2026-12-27",
   "language": "ja",
   "question_count": 10,
-  "related_count": 9,
-  "image_count": 19,
+  "related_count": 10,
+  "image_count": 20,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -23,7 +23,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20261227-001-R02",
+          "images": [
+            {
+              "id": "20261227-001-R02-I01",
+              "type": "diagram",
+              "title": "国連の専門機関が支える分野",
+              "caption": "保健を聴診器、教育・科学・文化を本・試験管・絵筆で示したAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261227-001-R02-c087ba8b03b6f55a063c.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261227-001-R02-c087ba8b03b6f55a063c.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20261227-002",
