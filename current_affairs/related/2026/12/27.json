@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -106,6 +106,29 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261227de98665"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-006",
+      "related": [
+        {
+          "id": "20261227-006-R01",
+          "relation_type": "question",
+          "title": "仕事の進め方を点検する防衛監察（ぼうえいかんさつ）",
+          "description": "防衛監察では、防衛省や自衛隊の仕事が法律や決まりに沿（そ）って行われているかを点検します。問題が見つかったときは、その原因を調べ、同じ問題が起きないように仕事の進め方を見直すことにつなげます。",
+          "relationship": "陸上自衛隊から防衛大臣への報告の問題が特別な調査で明らかになったニュースをきっかけに、仕事を点検し、改善につなげる仕組みを学びます。",
+          "keywords": [
+            "防衛監察",
+            "点検",
+            "改善"
+          ],
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122700144&g=soc"
             }
           ]
         }
