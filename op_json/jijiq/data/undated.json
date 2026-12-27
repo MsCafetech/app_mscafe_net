@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 795,
+  "count": 796,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -18914,6 +18914,35 @@
       "collected_at": "2026-11-29T12:34:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:37+09:00"
+    },
+    {
+      "id": "cae96a2d1f5a1106b9b231a3fc04d07d17d553f7e70ce5aff57a66b9028e0735",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "1 1:05 宮崎県知事選挙の投票始まる　午前11時現在の推計投票率9.57％ 12月27日 12:26",
+      "discovery_title": "1 1:05 宮崎県知事選挙の投票始まる　午前11時現在の推計投票率9.57％ 12月27日 12:26",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://news.ntv.co.jp/category/politics/umaa5606011c274af68606c098687233f0",
+      "discovered_url": "https://news.ntv.co.jp/category/politics/umaa5606011c274af68606c098687233f0",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-28T00:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-28T00:01:58+09:00"
     },
     {
       "id": "cb53f44c1164ba74a4f6541d19ae51e25df6ec1b250db6b53f84fde7b377a78e",
