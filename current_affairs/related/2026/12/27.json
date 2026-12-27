@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -129,6 +129,29 @@
             {
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?k=2026122700144&g=soc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-007",
+      "related": [
+        {
+          "id": "20261227-007-R01",
+          "relation_type": "question",
+          "title": "どんな情報が個人情報なのか",
+          "description": "個人情報とは、生きている人に関する情報で、その人がだれか分かるものや、個人識別符号が含まれるものです。たとえば、氏名は個人情報にあたります。「５年１組」だけでは一人にしぼれなくても、出席番号を組み合わせて名ぼと照らし合わせれば、その学校のだれのことか分かります。このように、ほかの情報と簡単に照らし合わせて一人を見分けられる情報も、個人情報にあたります。",
+          "relationship": "個人情報が外部に出た可能性を伝えるニュースをきっかけに、どんな情報からだれのことか分かるのかを学びます。",
+          "keywords": [
+            "個人情報",
+            "氏名",
+            "情報の組み合わせ"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15442214.html"
             }
           ]
         }
