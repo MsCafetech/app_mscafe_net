@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -43,6 +43,26 @@
             "ロシア",
             "国境",
             "ヨーロッパ"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-003",
+      "related": [
+        {
+          "id": "20261227-003-R01",
+          "relation_type": "question",
+          "title": "地中海の東岸にあるレバノンとイスラエル",
+          "description": "レバノンとイスラエルは、地中海の東岸にあるとなり合った国です。地図では、レバノンの南の国境がイスラエルに接しています。レバノンの首都ベイルートは、その国境より北にあり、地中海に面しています。",
+          "relationship": "問題に出てくる二つの国とベイルートの位置を、地中海を目印に地図で確かめます。",
+          "keywords": [
+            "地中海",
+            "レバノン",
+            "イスラエル",
+            "ベイルート",
+            "国境"
           ],
           "sources": []
         }
