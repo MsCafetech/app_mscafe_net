@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-26",
-  "count": 646,
+  "count": 647,
   "articles": [
     {
       "id": "001ddbb907e53686a862f795dbe08b8786f54f7ee7e1cf406491aebb326faca7",
@@ -732,6 +732,34 @@
       "collected_at": "2026-12-27T00:01:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:26+09:00"
+    },
+    {
+      "id": "0dd5ba6394f105fb71462a7633c7b7e4116df4aecd5713091c63da928930c1da",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "全国高校サッカー 沖縄 興南:むやみに追いかけない「金魚すくい」守備で安定感…初舞台で狙う「ワンチャンス」",
+      "discovery_title": "むやみに追いかけない「金魚すくい」守備で安定感、沖縄・興南…初の舞台で耐えながら狙う「ワンチャンス」",
+      "published_at": "2026-12-26T05:00:00+09:00",
+      "publication_day": "2026-12-26",
+      "updated_at": "2026-12-28T05:33:58+09:00",
+      "url": "https://www.yomiuri.co.jp/sports/soccer/general/20261225-GYT1T00458/",
+      "discovered_url": "https://www.yomiuri.co.jp/sports/soccer/general/20261225-GYT1T00458/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-28T06:01:34+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-28T06:01:34+09:00"
     },
     {
       "id": "0df120deae7798c0e3610ff0a8a1cfab4cbb207db1a253264214602cb7275daa",
@@ -4662,7 +4690,7 @@
       "role": "discovery",
       "category": "news",
       "title": "教育のいま：人気の年内入試に異変　志願者90万人の裏で「大赤字」の大学も - 毎日新聞",
-      "discovery_title": "8 人気の年内入試に異変　志願者90万人の裏で「大赤字」の大学も 12/26 07:00 深掘り",
+      "discovery_title": "11 人気の年内入試に異変　志願者90万人の裏で「大赤字」の大学も 12/26 07:00 深掘り",
       "published_at": "2026-12-26T07:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T07:00:14+09:00",
@@ -4678,7 +4706,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T18:01:57+09:00",
+      "collected_at": "2026-12-28T06:01:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:58+09:00"
     },
@@ -6008,12 +6036,12 @@
       "role": "discovery",
       "category": "news",
       "title": "ふたのある側溝で発見の3歳児が死亡　新潟で雪遊び中に行方不明",
-      "discovery_title": "ふたのある側溝で発見の3歳児が死亡　新潟で雪遊び中に行方不明",
+      "discovery_title": "32時間前 ふたのある側溝で発見の3歳児が死亡　新潟で雪遊び中に行方不明",
       "published_at": "2026-12-26T19:48:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T21:45:52+09:00",
       "url": "https://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?iref=comtop_AcsRank_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6024,7 +6052,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T00:04:42+09:00",
+      "collected_at": "2026-12-28T06:02:00+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:03:57+09:00"
     },
@@ -6623,7 +6651,7 @@
       "role": "discovery",
       "category": "news",
       "title": "拘束中の日本人記者から感謝の言葉、米紙記者の動画も　東京で集会",
-      "discovery_title": "25時間前 拘束中の日本人記者から感謝の言葉、米紙記者の動画も　東京で集会",
+      "discovery_title": "31時間前 拘束中の日本人記者から感謝の言葉、米紙記者の動画も　東京で集会",
       "published_at": "2026-12-26T22:10:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T22:10:00+09:00",
@@ -6639,7 +6667,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T00:03:44+09:00",
+      "collected_at": "2026-12-28T06:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:17+09:00"
     },
@@ -13665,7 +13693,7 @@
       "role": "discovery",
       "category": "news",
       "title": "バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 - 毎日新聞",
-      "discovery_title": "5 バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 12/26 07:00",
+      "discovery_title": "7 バイク騒音通報でタイヤの空気抜いた疑い　警官ら4人書類送検 12/26 07:00",
       "published_at": "2026-12-26T07:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T07:00:13+09:00",
@@ -13681,7 +13709,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-27T18:01:52+09:00",
+      "collected_at": "2026-12-28T06:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T18:01:52+09:00"
     },
@@ -13917,7 +13945,7 @@
       "role": "discovery",
       "category": "news",
       "title": "感謝状を受けた女が「トクリュウ」の中心人物に… 特殊詐欺の実行役斡旋で男女4人起訴の事件 裁判で進む実態解明 【前編】",
-      "discovery_title": "5 感謝状を受けた女が「トクリュウ」の中心人物に… 特殊詐欺の実行役斡旋で男女4人起…",
+      "discovery_title": "2 感謝状を受けた女が「トクリュウ」の中心人物に… 特殊詐欺の実行役斡旋で男女4人起…",
       "published_at": "2026-12-26T07:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-27T08:34:00+09:00",
@@ -13933,7 +13961,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T00:01:48+09:00",
+      "collected_at": "2026-12-28T06:01:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:46+09:00"
     },
@@ -17119,7 +17147,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203年後 税を徴収しなくて済む」果たして現在の残高は？",
-      "discovery_title": "4 【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203年後 税を徴…",
+      "discovery_title": "1 【2026年振り返り】100年前の町長発案「100円貯金」運用し増やせば「203年後 税を徴…",
       "published_at": "2026-12-26T08:00:00+09:00",
       "publication_day": "2026-12-26",
       "updated_at": "2026-12-26T08:00:00+09:00",
@@ -17135,7 +17163,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T00:01:45+09:00",
+      "collected_at": "2026-12-28T06:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-27T00:01:44+09:00"
     },
