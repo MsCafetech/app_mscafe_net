@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261227-001",
@@ -26,6 +26,25 @@
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000558236.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261227-002",
+      "related": [
+        {
+          "id": "20261227-002-R01",
+          "relation_type": "question",
+          "title": "地図で見るロシアとウクライナの国境",
+          "description": "ウクライナはヨーロッパの東部にあり、ロシアと陸の国境を接しています。国際的に認められている国境を地図で見ると、ウクライナの北東から東にかけてロシアがとなり合っています。",
+          "relationship": "ニュースに登場する両国が、地図のどこでとなり合っているかを学びます。",
+          "keywords": [
+            "ウクライナ",
+            "ロシア",
+            "国境",
+            "ヨーロッパ"
+          ],
+          "sources": []
         }
       ]
     }
