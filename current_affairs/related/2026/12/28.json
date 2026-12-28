@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -137,6 +137,29 @@
             {
               "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261228-007",
+      "related": [
+        {
+          "id": "20261228-007-R01",
+          "relation_type": "question",
+          "title": "食料の輸入先を分ける理由",
+          "description": "ある食料の輸入先が一つの国だけだと、その国からの輸入が止まったとき、別の輸入先を確保するまで海外からその食料を調達できなくなる場合がある。ふだんからいくつかの国から買っていれば、一つの国から買えなくなっても、ほかの国からの輸入を続けられる場合があります。",
+          "relationship": "ロシアがそばの実の輸出を一時的に禁止したニュースは、食料の輸入先を分ける意味を考えるきっかけになります。",
+          "keywords": [
+            "食料",
+            "輸入先",
+            "貿易"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/900207666.html"
             }
           ]
         }
