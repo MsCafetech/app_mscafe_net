@@ -3,7 +3,7 @@
   "date": "2026-12-28",
   "language": "ja",
   "question_count": 10,
-  "related_count": 18,
+  "related_count": 19,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -262,6 +262,24 @@
             "食料",
             "輸入先",
             "貿易"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/900207666.html"
+            }
+          ]
+        },
+        {
+          "id": "20261228-007-R02",
+          "relation_type": "question",
+          "title": "そばの実からそば粉へ",
+          "description": "そばの実は、外側のかたい殻（から）を取りのぞき、中身を細かくひいてそば粉にします。そば粉に水を加えてこね、うすくのばして細く切ると、そばの麺（めん）ができます。",
+          "relationship": "ロシアが一時的に輸出を禁止したそばの実は、そば粉の原料です。",
+          "keywords": [
+            "そばの実",
+            "そば粉",
+            "食品加工"
           ],
           "sources": [
             {
