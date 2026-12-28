@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -23,6 +23,30 @@
             {
               "name": "読売新聞",
               "url": "https://www.yomiuri.co.jp/science/20261228-GYT1T00199/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261228-002",
+      "related": [
+        {
+          "id": "20261228-002-R01",
+          "relation_type": "question",
+          "title": "大雨で川の水が増える仕組み",
+          "description": "山などに降った雨の一部は、地面の低い方へ流れ、小さな川に集まります。本流に合流する川を支流といいます。大雨でいくつもの支流から本流に流れこむ水が増えると、本流を流れる水の量も増えます。",
+          "relationship": "海岸近くの川で、大雨の後に川底の形が変わったことをきっかけに、川の周りに降った雨が本流に集まる道すじを学びます。",
+          "keywords": [
+            "雨水",
+            "支流",
+            "本流",
+            "大雨"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261227de98438"
             }
           ]
         }
