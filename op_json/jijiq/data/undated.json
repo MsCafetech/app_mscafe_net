@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 801,
+  "count": 803,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -16227,6 +16227,35 @@
       "first_collected_at": "2026-11-27T15:36:36+09:00"
     },
     {
+      "id": "a80e79e2885f84036e4c80e0eb9dbc54768edc8294e6e85e88f0bb5e5096e1e6",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「聞き慣れない鈍い音が5、6発」　現地の日本人が語るキューバ攻撃",
+      "discovery_title": "「聞き慣れない鈍い音が5、6発」　現地の日本人が語るキューバ攻撃",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDX3CMVVDXEHIT008M.html?iref=comtop_list_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX3CMVVDXEHIT008M.html?iref=comtop_list_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-29T00:04:01+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-29T00:04:01+09:00"
+    },
+    {
       "id": "a8111266dab455d667063d5f8dd09b444b2e21b453bd3f927921067aafc9bd0a",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -22802,6 +22831,35 @@
       "collected_at": "2026-11-29T12:35:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:59+09:00"
+    },
+    {
+      "id": "f643ca644ec5e7c2defc5ce10760a5505c298d103265a81e8d697daff2b4dc12",
+      "source_id": "ntv",
+      "publisher_id": "ntv",
+      "source_name": "日テレNEWS NNN",
+      "role": "discovery",
+      "category": "news",
+      "title": "0:56 給食費の着服やカラ出張も…　愛知県西尾市の小学校事務職員を懲戒免職 12月28日 17:09",
+      "discovery_title": "0:56 給食費の着服やカラ出張も…　愛知県西尾市の小学校事務職員を懲戒免職 12月28日 17:09",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://news.ntv.co.jp/category/society/ctba78bfd73b874b329c760abaf2e3771d",
+      "discovered_url": "https://news.ntv.co.jp/category/society/ctba78bfd73b874b329c760abaf2e3771d",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "network_error",
+      "collected_at": "2026-12-29T00:01:55+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-29T00:01:55+09:00"
     },
     {
       "id": "f6490d45519ec0f031f3452d43cac97e4a2cd0c3260083e9b960941f6002a4eb",

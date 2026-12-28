@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "count": 1060,
+  "count": 1055,
   "articles": [
     {
       "id": "0047162bd9e7bcef05a93f1db148b4bef9481162397da367dd400559cba4e256",
@@ -2419,34 +2419,6 @@
       "collected_at": "2026-12-26T00:01:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:01:32+09:00"
-    },
-    {
-      "id": "1496d801b787178cd575bec48ffb1c4f6613995862d1d079240ddea5dcdee1d0",
-      "source_id": "tvasahi",
-      "publisher_id": "tvasahi",
-      "source_name": "テレ朝news",
-      "role": "discovery",
-      "category": "news",
-      "title": "【更新中】関文科大臣の政治資金パーティー問題　高市総理が改めて擁護、大臣の進退は「心身疲れ、所管行政に没頭できなければ判断も」＜これまでの経緯＞",
-      "discovery_title": "【更新中】関文科大臣の政治資金パーティー問題　高市総理が改めて擁護、大臣の進退は「心身疲れ、所管行政に没頭できなければ判断も」＜これまでの経緯＞ 2026 年 12 月 25 日 13:30",
-      "published_at": "2026-12-25T13:30:00+09:00",
-      "publication_day": "2026-12-25",
-      "updated_at": "2026-12-25T13:42:26+09:00",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900204826.html",
-      "discovered_url": "https://news.tv-asahi.co.jp/news_politics/articles/900204826.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "structured_metadata",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-26T00:02:41+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:27:08+09:00"
     },
     {
       "id": "14c46893d096901da9bfd77f96a723345b806043212c570bc7bebfee05134a26",
@@ -7049,36 +7021,6 @@
       "first_collected_at": "2026-12-26T00:01:50+09:00"
     },
     {
-      "id": "3b3af139993dd6e25d534d43e95dd67632590a319cb15ece5562c267ad363f24",
-      "source_id": "soumu",
-      "publisher_id": "soumu",
-      "source_name": "総務省",
-      "role": "discovery",
-      "category": "government",
-      "title": "総務省｜マイナポータルの一部機能停止に伴う各種手続きへの影響について",
-      "discovery_title": "マイナポータルの一部機能停止に伴う各種手続きへの影響について（令和8年12月25日更新）",
-      "published_at": "2026-12-25",
-      "publication_day": "2026-12-25",
-      "updated_at": null,
-      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html",
-      "discovered_url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000691.html",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "heading_nearby_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified",
-        "article_identity_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-26T00:02:10+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-26T00:02:10+09:00"
-    },
-    {
       "id": "3bb1461fc522e421b9a6318914fe853df7d351db25d7e0f6a4407ad56a9176d1",
       "source_id": "mainichi",
       "publisher_id": "mainichi",
@@ -9132,32 +9074,6 @@
       "collected_at": "2026-12-26T00:02:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:02:37+09:00"
-    },
-    {
-      "id": "4eba7bb89cc53bd17e71342b041e70366f9e7c07bd08fe2a66af7c75b769e65b",
-      "source_id": "nhk",
-      "publisher_id": "nhk",
-      "source_name": "NHK NEWS WEB",
-      "role": "discovery",
-      "category": "news",
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "discovery_title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "published_at": "2026-12-25T20:20:57+09:00",
-      "publication_day": "2026-12-25",
-      "updated_at": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "discovered_url": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [],
-      "article_status": "metadata_only",
-      "collected_at": "2026-12-26T00:01:27+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-04T00:01:26+09:00"
     },
     {
       "id": "4f0c827a1b3c25e823b4f0d4aba9bd59d1eb3ce40e10454e7b68b61fd6b9a71a",
@@ -11429,35 +11345,6 @@
       "collected_at": "2026-12-26T00:03:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:03:18+09:00"
-    },
-    {
-      "id": "6521c9c611bd9128f0d90b634792f41346e3c8d402cd4df16c576fcbba21bb99",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "調達情報｜デジタル庁",
-      "discovery_title": "意見招請：令和9～10年度法人設立等各種ワンストップサービスのシステム更改に係る設計・開発及び 運用・保守業務一式を掲載しました",
-      "published_at": "2026-12-25",
-      "publication_day": "2026-12-25",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/procurement",
-      "discovered_url": "https://www.digital.go.jp/procurement",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "visible_date_unverified",
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unverified"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-26T00:02:59+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-11-27T15:34:24+09:00"
     },
     {
       "id": "655a894155bff65ce48823a8ff4e579dc2cf85b59e8f5d9f5cb16a81fa3a61ed",
@@ -22328,34 +22215,6 @@
       "collected_at": "2026-12-26T06:01:36+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-26T00:02:22+09:00"
-    },
-    {
-      "id": "c00e415f760abe4fdcdb96d483f115c0375922132a792275c4a6abf48d27c586",
-      "source_id": "digital",
-      "publisher_id": "digital",
-      "source_name": "デジタル庁",
-      "role": "discovery",
-      "category": "government",
-      "title": "古川大臣記者会見（令和8年12月25日）｜デジタル庁",
-      "discovery_title": "古川大臣記者会見（令和8年12月25日）動画を掲載しました",
-      "published_at": "2026-12-25T15:45:52+09:00",
-      "publication_day": "2026-12-25",
-      "updated_at": null,
-      "url": "https://www.digital.go.jp/speech/minister-261225-01",
-      "discovered_url": "https://www.digital.go.jp/speech/minister-261225-01",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": "feed_date",
-      "quality_flags": [
-        "body_extraction_deferred"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-26T00:02:45+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-26T00:02:45+09:00"
     },
     {
       "id": "c09930a42fdced38521e2463aa9aea2b998364af427e7ed85dbad3fa35659d61",
