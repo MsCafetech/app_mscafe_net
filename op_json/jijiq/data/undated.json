@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 796,
+  "count": 798,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1297,6 +1297,37 @@
       "collected_at": "2026-12-23T12:04:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-23T12:04:47+09:00"
+    },
+    {
+      "id": "0ad3d37cc2eb1d2de12e7a9fbd9f2457d8977f95c6543c9fe13f836a03263897",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "discovery_title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048696/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048696/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-28T12:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-28T12:01:58+09:00"
     },
     {
       "id": "0bfe8d1526bae85ff2b474637f2a1f80b6a2a79fe13244a9e2327ac7e173f5bd",
@@ -18203,6 +18234,37 @@
       "collected_at": "2026-11-29T12:32:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:57+09:00"
+    },
+    {
+      "id": "c30ef5860ce70fa07e31de0c0ab408ccf5134db2ae7d9a5fd2c94ac88ebb40ce",
+      "source_id": "caa",
+      "publisher_id": "caa",
+      "source_name": "消費者庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について",
+      "discovery_title": "消費者機構日本と株式会社ONE MESSAGE及び泉忠司との間の共通義務確認訴訟に関する判決の確定について",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.caa.go.jp/notice/entry/048602/",
+      "discovered_url": "https://www.caa.go.jp/notice/entry/048602/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-28T12:02:00+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-28T12:02:00+09:00"
     },
     {
       "id": "c328d735d8815f20aa50cbadde92225aee8ac3a1e438817fa37381535721e2e9",
