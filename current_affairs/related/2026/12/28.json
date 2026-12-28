@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -179,6 +179,25 @@
             "気温",
             "土地の高さ",
             "雪"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261228-009",
+      "related": [
+        {
+          "id": "20261228-009-R01",
+          "relation_type": "question",
+          "title": "バンパーの外側にはなぜプラスチックを使うの？",
+          "description": "自動車の前と後ろにあるバンパーは、外側をおおう部分にプラスチックがよく使われます。プラスチックは同じ体積の鉄より軽く、部品を軽くできます。また、型を使って、車体に合う曲面のある形を作りやすい材料です。",
+          "relationship": "再生プラスチックのニュースをきっかけに、自動車の部品にプラスチックが選ばれる理由を考えます。",
+          "keywords": [
+            "自動車",
+            "バンパー",
+            "プラスチック",
+            "材料"
           ],
           "sources": []
         }
