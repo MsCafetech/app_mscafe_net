@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -49,6 +49,24 @@
               "url": "https://news.web.nhk/newsweb/na/nd-20261227de98438"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261228-003",
+      "related": [
+        {
+          "id": "20261228-003-R01",
+          "relation_type": "question",
+          "title": "キューバとアメリカの位置関係",
+          "description": "フロリダ半島は、アメリカの南東部から南にのびています。その南にあるのがキューバ島です。フロリダ半島とキューバ島は、フロリダ海峡（フロリダかいきょう）をはさんで向かい合っています。海峡とは、陸地の間にあるせまい海の通り道のことです。",
+          "relationship": "元問題に出てくるアメリカとキューバの位置を、二つの陸地を隔てる海峡に注目して学びます。",
+          "keywords": [
+            "キューバ島",
+            "フロリダ半島",
+            "フロリダ海峡"
+          ],
+          "sources": []
         }
       ]
     }
