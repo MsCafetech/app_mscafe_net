@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -67,6 +67,31 @@
             "フロリダ海峡"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261228-004",
+      "related": [
+        {
+          "id": "20261228-004-R01",
+          "relation_type": "question",
+          "title": "カリブ海の島国キューバとフロリダ半島",
+          "description": "キューバはカリブ海に面した島国です。首都ハバナは、キューバ本島の北西部にあります。地図でハバナから北へ目を移すと、海をはさんでアメリカ南東部のフロリダ半島が見つかります。",
+          "relationship": "記者会見が開かれたハバナを手がかりに、キューバとアメリカが海をはさんで近いことを地図で確かめます。",
+          "keywords": [
+            "キューバ",
+            "ハバナ",
+            "カリブ海",
+            "フロリダ半島",
+            "アメリカ"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15448132.html"
+            }
+          ]
         }
       ]
     }
