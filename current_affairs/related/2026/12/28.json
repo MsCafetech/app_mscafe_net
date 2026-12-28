@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -114,6 +114,29 @@
             {
               "name": "AP通信（Yahoo!ニュース配信）",
               "url": "https://news.yahoo.co.jp/articles/ad69c402f2ec5dfd98801d4cc5280ffdc1bf334d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261228-006",
+      "related": [
+        {
+          "id": "20261228-006-R01",
+          "relation_type": "question",
+          "title": "学校で学ぶ内容の全国共通の基準",
+          "description": "学校で何を学ぶかの全国共通の基準を、学習指導要領（がくしゅうしどうようりょう）といいます。文部科学省が示し、国語や算数などの教科ごとに、学習の目標や学ぶ内容を定めています。学校はこの基準をもとに、授業（じゅぎょう）の計画を立てます。",
+          "relationship": "文部科学大臣の交代のニュースをきっかけに、文部科学省が学校教育で果たす役割（やくわり）を学びます。",
+          "keywords": [
+            "文部科学省",
+            "学習指導要領",
+            "学校教育"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720"
             }
           ]
         }
