@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 804,
+  "count": 805,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -23560,6 +23560,35 @@
       "collected_at": "2026-11-29T12:33:08+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:41+09:00"
+    },
+    {
+      "id": "fd87c3f742cae63ac5a14ff8a9f38f86cf164a45d2b61c75524fab197b0a6ab7",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "【まとめてわかる】キューバってどんな国　元親米　チェ・ゲバラ有名",
+      "discovery_title": "【まとめてわかる】キューバってどんな国　元親米　チェ・ゲバラ有名",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDX2GB3VDXUHBI007M.html?iref=comtop_ThemeLeftS_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX2GB3VDXUHBI007M.html?iref=comtop_ThemeLeftS_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-29T12:04:26+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-29T12:04:26+09:00"
     },
     {
       "id": "fe4b99ea105bcd2452171fb7f090aa42e8030e281cb2d3d0cd65c2bcbeaf1e1f",
