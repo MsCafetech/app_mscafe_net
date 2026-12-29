@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -70,6 +70,30 @@
             {
               "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000558759.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261229-004",
+      "related": [
+        {
+          "id": "20261229-004-R01",
+          "relation_type": "question",
+          "title": "小さくても強いネオジム磁石（ねおじむじしゃく）",
+          "description": "ネオジムはレアアースの一種です。ネオジムを使った磁石は、小さくても強い磁力（じりょく）を持つため、モーターを小さくするのに役立ちます。たとえば、電気自動車の車輪を回すモーターに、この磁石を使うものがあります。",
+          "relationship": "中国の輸出許可制が話題になったレアアースが、工業製品にどう使われるかを、電気自動車のモーターを例に学びます。",
+          "keywords": [
+            "レアアース",
+            "ネオジム磁石",
+            "モーター",
+            "電気自動車"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/international/d92854a61ec843a287d3d6c29f6c2bf7"
             }
           ]
         }
