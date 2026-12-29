@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "language": "ja",
   "question_count": 10,
-  "related_count": 18,
+  "related_count": 19,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -21,6 +21,25 @@
             "スエズ運河"
           ],
           "sources": []
+        },
+        {
+          "id": "20261229-001-R02",
+          "relation_type": "question",
+          "title": "人が乗らない船はどう動くか",
+          "description": "海の水温などを調べる船には、人が乗らずに動くものがあります。遠隔操作（えんかくそうさ）では、はなれた場所にいる人が船に指示を送り、進む向きなどを変えます。自動航行（じどうこうこう）では、たとえば、船が自分の位置を確かめながら、前もって決めたコースを進みます。",
+          "relationship": "元問題に出てくる無人の船をきっかけに、海を調べる船を例として、人がそのつど指示を出す方法と、船が決められたコースを自動で進む方法のちがいを学びます。",
+          "keywords": [
+            "無人の船",
+            "観測船",
+            "遠隔操作",
+            "自動航行"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558760.html"
+            }
+          ]
         }
       ]
     },
