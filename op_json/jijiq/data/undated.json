@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 805,
+  "count": 807,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -1320,12 +1320,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T12:01:58+09:00",
+      "collected_at": "2026-12-29T18:01:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-28T12:01:58+09:00"
     },
@@ -2973,6 +2973,35 @@
       "collected_at": "2026-11-29T12:33:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:35:27+09:00"
+    },
+    {
+      "id": "1b486f528bb2399b214cda9417f3dd2818f9542171131039eedab7dac4f4eb95",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "核兵器のウランが日本の原発にも？　「世紀の取引」を動画でたどる 動画：朝日新聞",
+      "discovery_title": "核兵器のウランが日本の原発にも？　「世紀の取引」を動画でたどる",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDS1FN2VDSDIFI003M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDS1FN2VDSDIFI003M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-29T18:04:32+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-29T18:04:32+09:00"
     },
     {
       "id": "1bc6bc22a78028016f23230c4b504ef83199965ff8faa10da561c5bce68f47db",
@@ -15966,6 +15995,35 @@
       "first_collected_at": "2026-11-27T15:34:49+09:00"
     },
     {
+      "id": "a401f8f7d52b326dc8d2bda2c68b348278cbb125d6dc12c39d800f63977a2723",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "響くつち音、更地の中で　能登の被災地、3年の変化を動画で記録 動画：朝日新聞",
+      "discovery_title": "響くつち音、更地の中で　能登の被災地、3年の変化を動画で記録",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDX1PKLVDXPJLB001M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDX1PKLVDXPJLB001M.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-29T18:04:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-29T18:04:30+09:00"
+    },
+    {
       "id": "a44daf292cb4795e2db16bd0168ff057686aac4ed52b0b9b66e766193fae090a",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -18407,12 +18465,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T12:02:00+09:00",
+      "collected_at": "2026-12-29T18:01:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-28T12:02:00+09:00"
     },
