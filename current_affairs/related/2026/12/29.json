@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -46,6 +46,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261229de99225"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261229-003",
+      "related": [
+        {
+          "id": "20261229-003-R01",
+          "relation_type": "question",
+          "title": "地中海の東岸にあるガザ地区",
+          "description": "ガザ地区は、地中海の東のはしにある、海岸にそった細長い地域（ちいき）です。北と東はイスラエルに、南西はエジプトに陸で接しています。",
+          "relationship": "食料や薬の不足が伝えられたガザ地区を、地中海と二つの国を目印に地図で見つけましょう。",
+          "keywords": [
+            "ガザ地区",
+            "地中海",
+            "イスラエル",
+            "エジプト"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558759.html"
             }
           ]
         }
