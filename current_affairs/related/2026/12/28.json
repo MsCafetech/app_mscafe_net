@@ -3,7 +3,7 @@
   "date": "2026-12-28",
   "language": "ja",
   "question_count": 10,
-  "related_count": 25,
+  "related_count": 26,
   "questions": [
     {
       "question_id": "20261228-001",
@@ -469,6 +469,25 @@
             "救命ボート"
           ],
           "sources": []
+        },
+        {
+          "id": "20261228-010-R03",
+          "relation_type": "question",
+          "title": "重い貨物を一度に運ぶ海上輸送",
+          "description": "日本が輸出・輸入する貨物は、金額ではなく重さで見ると、そのほとんどが船で運ばれます。大型の貨物船には荷物を積む場所が広く取られていて、鉄鉱石（てっこうせき）のような重い原料も一度に大量に運べます。",
+          "relationship": "日本が非常時にも物を運べるように船を確保しようとする背景には、貿易で重い貨物の輸送を船にたよっていることがあります。",
+          "keywords": [
+            "海上輸送",
+            "貿易",
+            "貨物船",
+            "鉄鉱石"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC144DI0U6A211C2000000/"
+            }
+          ]
         }
       ]
     }
