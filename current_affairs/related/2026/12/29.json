@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 4,
+  "question_count": 5,
+  "related_count": 5,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -94,6 +94,30 @@
             {
               "name": "日テレNEWS NNN",
               "url": "https://news.ntv.co.jp/category/international/d92854a61ec843a287d3d6c29f6c2bf7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261229-005",
+      "related": [
+        {
+          "id": "20261229-005-R01",
+          "relation_type": "question",
+          "title": "デモと集会の自由",
+          "description": "アメリカの憲法（けんぽう）の修正（しゅうせい）第1条は、人々が平和的に集まる自由を守っています。この自由があることで、同じ意見を持つ人たちは、暴力（ぼうりょく）を使わずに集まり、政府の方針（ほうしん）に反対する声を伝えることができます。",
+          "relationship": "アメリカ各地で人々がデモを行い、政府に意見を伝えたニュースから、集会の自由を学びます。",
+          "keywords": [
+            "集会の自由",
+            "アメリカ",
+            "デモ",
+            "修正第1条"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558738.html"
             }
           ]
         }
