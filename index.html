@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MsCafe.tech</title>
-<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ（TourCam）、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
+<meta name="description" content="MsCafe.tech は、M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店です。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、MP4圧縮、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ（TourCam）、HAKAi（脆弱性診断）の紹介と、プライバシーポリシー・利用規約・お問い合わせを掲載しています。">
 <meta name="theme-color" content="#0A2622">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MsCafe.tech">
 <meta property="og:title" content="MsCafe.tech｜アプリを紹介する喫茶店">
-<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi を紹介しています。">
+<meta property="og:description" content="M.A.C.Y が店長をつとめる、アプリを紹介する喫茶店。タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、MP4圧縮、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi を紹介しています。">
 <meta property="og:locale" content="ja_JP">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7306127770048632"
      crossorigin="anonymous"></script>
@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 656,695 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 693,539 バイト）。</pre>';
   }
 });
 </script>
@@ -69,6 +69,10 @@ const SITE = {
   lead: L('アプリを紹介する喫茶店です。気になるアプリを開いて、ゆっくりご覧ください。', 'Welcome to a caf\u00E9 that serves apps. Open any app that catches your eye and take your time.'),
 };
 const NEWS = [
+  { date: '2026/12/29', tag: 'RAY', text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
+      'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
+  { date: '2026/12/29', tag: L('MP4圧縮', 'MP4 Compressor'), text: L('新しいアプリ「MP4圧縮」を仕込み中です。MP3変換の姉妹アプリで、動画の解像度を保ったまま、ファイルサイズを小さくします。',
+      'We are brewing a new app, “MP4 Compressor”: a sister app to MP3 Converter that makes video files smaller while keeping their resolution.') },
   { date: '2026/12/21', tag: L('時事Q', 'JijiQ'), text: L('Android 版を Google Play でリリースしました。クローズドテストにご協力いただいたテスターの皆さま、ありがとうございました。',
       'The Android version is now released on Google Play. Many thanks to all the testers who joined the closed test.') },
   { date: '2026/12/21', tag: L('旅行カメラ', 'TourCam'), text: L('新しいアプリ「旅行カメラ」のクローズドテストを始めました。約5秒の連続撮影から、通り過ぎる人や車を消した1枚に仕上げるカメラです。',
@@ -114,6 +118,7 @@ const TEST_URL_FR = 'https://play.google.com/store/apps/details?id=net.mscafe.fu
 const STORE_URL_TP = 'https://play.google.com/store/apps/details?id=net.mscafe.tapru';
 const STORE_URL_M2A = 'https://play.google.com/store/apps/details?id=net.mscafe.movie2audio';
 const STORE_URL_JQ = 'https://play.google.com/store/apps/details?id=net.mscafe.jijiq';
+const STORE_URL_RAY = 'https://play.google.com/store/apps/details?id=net.mscafe.ray';
 const SHOW_TODO = true;
 const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCAEAAQADASIAAhEBAxEB/8QAHQABAAEFAQEBAAAA',
@@ -163,7 +168,7 @@ const ADMIN_ICON = 'data:image/jpeg;base64,' + [
   'BSoRQhKhFKFGajNFOSAgKURAERMkAREQBERAEQIgGaIiAIiIAiIgCZoiAKETJCBTmijJATmoUqEBOahMkVB//9k=',
 ].join('');
 const LEGAL_DATE = '2026年10月11日';
-const LEGAL_UPDATED = '2026年12月24日';
+const LEGAL_UPDATED = '2026年12月29日';
 const MAIL_R = '==QbvNmLslWYtdGQ5JXZ25SeuFWbukncyVWb';
 const TEAM = [
   { cls: 'pm',     role: 'PM',      name: 'M.A.C.Y', kind: 'human', desc: L('企画と優先順位を決める', 'Plans the menu and sets priorities') },
@@ -485,6 +490,13 @@ h2{font:900 clamp(26px,4vw,38px)/1.3 var(--f-display);text-wrap:balance}
 .m2d-ok{width:56px;height:56px;border-radius:50%;background:#0F766E;color:#fff;display:grid;place-content:center;font:900 28px/1 var(--f-body)}
 .m2d-kv{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;text-align:left;font-size:12px}.m2d-kv dt{color:#577083}.m2d-kv dd{margin:0;font-weight:700;overflow-wrap:anywhere}
 .m2d-row{display:flex;gap:8px;width:100%}.m2d-row .m2d-go{flex:1}
+.m4d .m2d-scr{background:#F1FBF6;color:#12301F}.m4d .m2d-ad{background:#E2EFE8}.m4d .m2d-ad i{background:#C3DCCD}
+.m4d .m2d-cta,.m4d .m2d-sub{color:#047857;border-color:#047857;box-shadow:inset 0 0 0 1px #047857}.m4d .m2d-cta{box-shadow:none}
+.m4d .m2d-th{background:linear-gradient(135deg,#047857,#34D399)}.m4d .m2d-vid,.m4d .m2d-c{border-color:#D0E6DA}
+.m4d .m2d-c[aria-pressed="true"],.m4d .m2d-go:not(.m2d-sub),.m4d .m2d-ok,.m4d .m2d-bar i{background:#047857;border-color:#047857}
+.m4d .m2d-est{background:#DDF5E8}.m4d .m2d-est b,.m4d .m2d-pct{color:#047857}.m4d .m2d-bar{background:#D0E6DA}
+.m4d .m2d-lab,.m4d .m2d-note,.m4d .m2d-vm,.m4d .m2d-ad small,.m4d .m2d-kv dt{color:#52705F}
+.m4d-res{font-size:11.5px;line-height:1.5}.m4d-warn{font-size:11px;line-height:1.5;color:#8A5300;background:#FFF1D6;border-radius:8px;padding:6px 9px}.m4d-warn[hidden]{display:none}
 .jqd-scr{background:#F3F9FF;color:#16324F;border-radius:25px;overflow:hidden;display:grid;grid-template-rows:auto auto 1fr auto;min-height:500px}
 .jqd-ad{height:54px;margin:8px 8px 0;border-radius:10px;background:#E3EDF6;display:flex;align-items:center;gap:8px;padding:6px 10px;font-size:11px;line-height:1.3;min-width:0}
 .jqd-ad i{width:34px;height:34px;border-radius:8px;background:#C5D6E6;flex:none}.jqd-ad b{display:block;font-size:11.5px}.jqd-ad small{color:#5A7590}
@@ -964,6 +976,24 @@ const M2A_ICON = 'data:image/webp;base64,' + [
   '8Qf0hyAq28d9OtqMF+skSsTMlUA5ttwMNj6N+N9g09v4ceI7AfqdAAAA',
 ].join('');
 const m2aIcon = (s = 48) => `<img src="${M2A_ICON}" width="${s}" height="${s}" alt="${L('MP3変換のアイコン', 'MP3 Converter icon')}" style="display:block;border-radius:22%">`;
+const M4C_ICON = 'data:image/webp;base64,' + [
+  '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',
+  '3JpcoHB4YbY/E6zAmPymuq7fdxVKNe2NQgAAAA==',
+].join('');
+const m4cIcon = (s = 48) => `<img src="${M4C_ICON}" width="${s}" height="${s}" alt="${L('MP4圧縮のアイコン', 'MP4 Compressor icon')}" style="display:block;border-radius:22%">`;
 const HK_ICON = 'data:image/webp;base64,' + [
   'UklGRuIVAABXRUJQVlA4INYVAADQTwCdASrAAMAAPmEqkUakIqGhKZX6mIAMCWMDxO4oYQeA8r+WAE7oDn7z0+k3bj+YDzZvTb/fvUM/t3U++iB5dfs4/3X/pWMvi4+M/Rf5L+0fuh7A2fO0b+Wfiv',
   '+H5y98fx/1Avyv+pf7ffmQE/Wz/oeIBqg+HvYD/Wf0//2HhT/iP+H7AX9C/vf/e/yfsK/+f+59A31B+0fwIfrr6avsr/cz2Zv3JOXNhsO2u+xqyl3LERT+8m4NNE+VqU9pVQRKVyqF1sM3Uy617Enj',
@@ -1202,6 +1232,29 @@ ${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15].map(i => `<rect class="
 <path class="s-ink" d="M48 90v56M186 90v56"/><text class="t" x="48" y="84" text-anchor="middle">${L('開始', 'Start')}</text><text class="t" x="186" y="84" text-anchor="middle">${L('末尾', 'End')}</text></svg>`,
   m2aDone: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('完了画面から再生・共有する様子', 'Playing or sharing from the done screen')}"><circle class="f-mask" cx="120" cy="46" r="24"/><path d="M108 46l8 8 16-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect class="f-mask" x="46" y="92" width="68" height="28" rx="14"/><text class="t-ans" x="80" y="111" text-anchor="middle" style="fill:#fff">${L('再生', 'Play')}</text><rect class="f-paper" x="126" y="92" width="68" height="28" rx="14"/><text class="t-ans" x="160" y="111" text-anchor="middle">${L('共有', 'Share')}</text></svg>`,
+  m4cRes: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('解像度はそのままで、ファイルだけ小さくなる様子', 'Same resolution, smaller file')}"><rect class="f-paper" x="16" y="30" width="92" height="56" rx="6"/><path class="f-mask" d="M54 46v24l20-12z"/>
+<text class="t" x="62" y="104" text-anchor="middle">1920×1080</text><text class="t-ans" x="62" y="124" text-anchor="middle">244 MB</text><path class="s-ink" d="M114 58h16m-7-7 7 7-7 7"/>
+<rect class="f-paper" x="136" y="30" width="92" height="56" rx="6"/><path class="f-mask" d="M174 46v24l20-12z"/><text class="t" x="182" y="104" text-anchor="middle">1920×1080</text><text class="t-ans" x="182" y="124" text-anchor="middle">63 MB</text></svg>`,
+  m4cPreset: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('高画質・標準・小容量から選ぶ様子', 'Choosing high quality, standard or small size')}">${[[L('高画質', 'High'), 16, 0], [L('標準', 'Standard'), 88, 1], [L('小容量', 'Small'), 160, 0]].map(([t, x, on]) => `<rect x="${x}" y="22" width="64" height="30" rx="15" class="${on ? 'f-mask' : 'f-paper'}"/><text x="${x + 32}" y="42" text-anchor="middle" class="t-ans"${on ? ' style="fill:#fff"' : ''}>${t}</text>`).join('')}
+<rect class="f-line" x="30" y="76" width="180" height="10" rx="5"/><rect class="f-mask" x="30" y="76" width="47" height="10" rx="5"/><text class="t-jp" x="120" y="114" text-anchor="middle">${L('推定 約 63 MB', 'About 63 MB')}</text>
+<text class="t" x="120" y="136" text-anchor="middle">${L('推定削減率 約 74%', 'Estimated reduction about 74%')}</text></svg>`,
+  m4cTarget: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('目標サイズを選んで、それを超えないように圧縮する様子', 'Choosing a target size and compressing to fit')}">${[['10', 14, 0], ['25', 58, 1], ['50', 102, 0], ['100', 146, 0]].map(([t, x, on]) => `<rect x="${x}" y="22" width="40" height="26" rx="13" class="${on ? 'f-mask' : 'f-paper'}"/><text x="${x + 20}" y="39" text-anchor="middle" class="t-ans"${on ? ' style="fill:#fff"' : ''}>${t}</text>`).join('')}
+<text class="t" x="196" y="40">MB</text><rect class="f-line" x="30" y="72" width="180" height="12" rx="6"/><rect class="f-mask" x="30" y="72" width="168" height="12" rx="6"/><path class="s-ink" d="M210 64v28"/>
+<text class="t" x="210" y="108" text-anchor="end">25 MB</text><text class="t" x="120" y="134" text-anchor="middle">${L('超えたら自動で圧縮し直し', 'Recompresses if it is still too big')}</text></svg>`,
+  m4cCodec: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('映像コーデックと解像度を選ぶ詳細設定', 'Advanced settings for codec and resolution')}"><rect class="f-paper" x="24" y="14" width="192" height="122" rx="10"/><text class="t" x="38" y="36">${L('映像コーデック', 'Video codec')}</text>
+<rect class="f-mask" x="38" y="44" width="76" height="22" rx="11"/><text class="t-ans" x="76" y="59" text-anchor="middle" style="fill:#fff">H.264</text><rect class="f-paper" x="122" y="44" width="80" height="22" rx="11"/><text class="t-ans" x="162" y="59" text-anchor="middle">H.265</text>
+<text class="t" x="38" y="88">${L('解像度', 'Resolution')}</text><rect class="f-paper" x="38" y="96" width="164" height="24" rx="6"/><text class="t-ans" x="48" y="112">${L('オリジナル（変更しない）', 'Original (no change)')}</text></svg>`,
+  m4cJoin: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('複数の動画を順につなげて1本にする様子', 'Joining several videos into one')}">${[16, 62, 108].map((x, i) => `<rect class="f-paper" x="${x}" y="26" width="40" height="30" rx="4"/><text class="t-ans" x="${x + 20}" y="46" text-anchor="middle">${i + 1}</text>`).join('')}
+<path class="s-ink" d="M154 41h14m-6-6 6 6-6 6"/><rect class="f-mask" x="176" y="22" width="50" height="38" rx="5"/><path d="M195 32v18l14-9z" fill="#fff"/>
+<rect class="f-paper" x="40" y="84" width="160" height="34" rx="6"/><rect class="f-mask" x="66" y="84" width="108" height="34" opacity=".55"/><text class="t" x="120" y="138" text-anchor="middle">${L('最大20本・余白は黒', 'Up to 20 clips; black bars')}</text></svg>`,
+  m4cRec: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('浮かぶ録画ボタンで画面を録画する様子', 'Recording the screen with a floating button')}"><rect class="f-paper" x="70" y="6" width="100" height="138" rx="12"/>${lines(80, 22, 80, 6, 13, 57)}
+<circle cx="150" cy="104" r="16" fill="#D93B3B"/><circle cx="150" cy="104" r="6" fill="#fff"/><text class="t" x="176" y="96" style="font-size:9.5px">${L('● 録画', '● Rec')}</text>
+<text class="t" x="176" y="112" style="font-size:9.5px">${L('映らない', 'not filmed')}</text><text class="t" x="20" y="72" style="font-size:9.5px">${L('音量「下」', 'Vol down')}</text><text class="t" x="20" y="86" style="font-size:9.5px">${L('×2 で停止', '×2 to stop')}</text></svg>`,
+  m4cBg: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('アプリを離れても圧縮が続き、通知で進み具合が出る様子', 'Compression continues in the background with a progress notification')}"><rect class="f-paper" x="22" y="24" width="196" height="54" rx="10"/><circle class="f-mask" cx="46" cy="51" r="12"/>
+<text class="t" x="66" y="46">${L('圧縮しています 62%', 'Compressing 62%')}</text><rect class="f-line" x="66" y="56" width="136" height="6" rx="3"/><rect class="f-mask" x="66" y="56" width="84" height="6" rx="3"/>
+<rect class="f-paper" x="22" y="92" width="196" height="38" rx="10"/><text class="t" x="40" y="116">${L('\u2713 圧縮が完了しました', '\u2713 Compression complete')}</text></svg>`,
+  m4cLib: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('圧縮済み動画の一覧', 'The list of compressed videos')}">${[18, 58, 98].map((y, i) => `<rect class="f-paper" x="24" y="${y}" width="192" height="34" rx="8"/><rect class="f-mask" x="32" y="${y + 6}" width="34" height="22" rx="3" opacity="${1 - i * .2}"/>
+<text class="t-ans" x="76" y="${y + 15}">${L('動画', 'video')}_${i + 1}_compressed.mp4</text><text class="t" x="76" y="${y + 28}" style="font-size:9px">${[63, 41, 18][i]} MB</text><text class="t" x="204" y="${y + 22}" text-anchor="end">\u22EE</text>`).join('')}</svg>`,
   tcBurst: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('約5秒で十数枚を連続撮影する様子', 'Shooting a dozen or so frames in about 5 seconds')}">${[0, 1, 2, 3, 4].map(i => `<rect x="${18 + i * 10}" y="${20 + i * 8}" width="82" height="60" rx="6" fill="#ABC6DA" stroke="#fff" stroke-width="2" opacity="${0.45 + i * 0.13}"/>`).join('')}
 <circle class="f-mask" cx="196" cy="68" r="22"/><circle cx="196" cy="68" r="12" fill="#fff"/><text class="t" x="196" y="114" text-anchor="middle">${L('5秒（10秒）', '5 s (10 s)')}</text><text class="t-ans" x="78" y="136" text-anchor="middle">${L('約3枚／秒', 'About 3 per second')}</text></svg>`,
   tcErase: () => `<svg class="ill" viewBox="0 0 240 150" role="img" aria-label="${L('通り過ぎた人が消えた1枚になる様子', 'Passers-by disappearing from the final photo')}"><rect x="14" y="24" width="92" height="84" rx="8" fill="#ABC6DA"/><rect x="134" y="24" width="92" height="84" rx="8" fill="#ABC6DA"/>
@@ -1695,6 +1748,30 @@ const m2aDemo = () => `<div class="demo">
   </div>
   <p class="demo-note">${L('形式と音質を選ぶと、推定サイズが変わります。「音声に変換する」で変換から完了までを見られます。上の広告枠は見本で、動画は架空です。', 'Choose a format and quality to see the estimated size change. Press “Convert to audio” to see it through to the end. The ad frame at the top is a sample, and the video is made up.')}</p>
 </div>`;
+const M4C_V = { w: 1920, h: 1080, fps: 30, sec: 120, vk: 16000, ak: 256 };
+const m4cDemo = () => `<div class="demo m4d">
+  <div class="phone" role="group" aria-label="${L('操作デモ', 'Interactive demo')}">
+    <div class="m2d-scr">
+      <div class="m2d-ad" aria-label="${L('広告枠（見本）', 'Ad frame (sample)')}"><i></i><div><b><em>${L('広告', 'Ad')}</em>${L('広告の見出し', 'Ad headline')}</b><small>${L('広告はこの枠の中だけ', 'Ads stay in this frame')}</small></div><span class="m2d-cta">${L('詳しく', 'Learn more')}</span></div>
+      <div class="m2d-body">
+        <div class="m2d-vid"><span class="m2d-th" aria-hidden="true">\u25B6</span><div><div class="m2d-vn">${L('旅行動画_2026.mp4', 'trip_2026.mp4')}</div><div class="m2d-vm">2:00 \u00B7 1920×1080 \u00B7 30fps \u00B7 244 MB</div></div></div>
+        <span class="m2d-lab">${L('圧縮設定', 'Compression')}</span>
+        <div class="m2d-chips m4d-pre">${[L('高画質', 'High quality'), L('標準', 'Standard'), L('小容量', 'Small size'), L('目標サイズ', 'Target size')].map((t, i) => `<button type="button" class="m2d-c" data-i="${i}" aria-pressed="${i === 1}">${t}</button>`).join('')}</div>
+        <div class="m2d-chips m4d-tg" hidden>${[10, 25, 50, 100].map(n => `<button type="button" class="m2d-c" data-n="${n}" aria-pressed="${n === 25}">${n} MB</button>`).join('')}</div>
+        <span class="m2d-lab">${L('映像コーデック', 'Video codec')}</span>
+        <div class="m2d-chips m4d-cd">${['H.264', 'H.265'].map((t, i) => `<button type="button" class="m2d-c" data-i="${i}" aria-pressed="${i === 0}">${t}</button>`).join('')}</div>
+        <div class="m2d-est"><span>${L('圧縮後の推定サイズ', 'Estimated size')}</span><b></b></div>
+        <p class="m2d-note m4d-res"></p><p class="m4d-warn" hidden></p>
+      </div>
+      <div class="m2d-run" hidden aria-live="polite"><span class="m2d-lab">${L('圧縮しています', 'Compressing')}</span><b class="m2d-pct">0%</b><div class="m2d-bar"><i></i></div>
+        <p class="m2d-note">${L('ほかのアプリに切り替えても圧縮は続きます。完了したら通知でお知らせします。', 'Compression continues if you switch apps. You’ll get a notification when it’s done.')}</p><button type="button" class="m2d-go m2d-sub m2d-stop">${L('キャンセル', 'Cancel')}</button></div>
+      <div class="m2d-done" hidden aria-live="polite"><span class="m2d-ok" aria-hidden="true">\u2713</span><b>${L('圧縮が完了しました', 'Compression complete')}</b><dl class="m2d-kv"></dl>
+        <div class="m2d-row"><span class="m2d-go" style="text-align:center">${L('再生', 'Play')}</span><span class="m2d-go m2d-sub" style="text-align:center">${L('共有', 'Share')}</span></div><button type="button" class="m2d-go m2d-sub m2d-again">${L('別の動画を圧縮', 'Compress another video')}</button></div>
+      <div class="m2d-foot"><button type="button" class="m2d-go m2d-start">${L('圧縮する', 'Compress')}</button></div>
+    </div>
+  </div>
+  <p class="demo-note">${L('圧縮設定とコーデックを選ぶと、推定サイズと削減率が変わります。「圧縮する」で圧縮から完了までを見られます。上の広告枠は見本で、動画は架空です。', 'Choose a setting and codec to see the estimated size and reduction change. Press “Compress” to see it through to the end. The ad frame at the top is a sample, and the video is made up.')}</p>
+</div>`;
 const tcScene = () => `<svg class="tcd-svg" viewBox="0 0 300 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs><linearGradient id="tcdSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CCDE8"/><stop offset="1" stop-color="#E6F4FA"/></linearGradient></defs>
   <rect width="300" height="360" fill="url(#tcdSky)"/><path d="M0 190L60 140 120 175 190 120 260 165 300 145V230H0z" fill="#9FC3B5"/>
@@ -1845,18 +1922,18 @@ const APPS = [
         'The game is still in development, so stages, scores, items and other details may change. Progress and items are saved on the device (if Android backup is on, they can move with you to a new device).'),
   },
   {
-    id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, stage: 'test', status: L('クローズドテスト中', 'In closed testing'),
+    id: 'ray', name: 'RAY', genre: L('ゲーム', 'Game'), icon: rayIcon, status: L('リリース ／ Android版', 'Released / Android'),
     one: L('指でなぞって放つビームの軌跡を重ねて、押し寄せるゾンビの群れを薙ぎ払う、縦画面の防衛ゲーム。', 'A portrait defense game: swipe to fire a beam, overlap its trails and sweep away the hordes of zombies.'),
     headline: L('<span class="nb">なぞって、重ねて、</span><span class="nb"><span class="hl">薙ぎ払え</span>。</span>', '<span class="nb">Swipe, overlap,</span> <span class="nb"><span class="hl">sweep</span> them away.</span>'),
     lead: L('一杯のコーヒーでは晴れないモヤモヤも、ビームでまとめて薙ぎ払いましょう。廃墟の街の道路を、ゾンビの群れがフェンスへ押し寄せてきます。'
         + '画面の下のビーム砲から、指でなぞった所へビームを照射。ビームの軌跡はしばらく残り、同じ場所に重ねるほどダメージが大きくなります。'
         + 'WAVE ごとに倍々に増えるゾンビを倒しきり、9 WAVE ごとに現れるボスを倒して、フェンスを守り抜いてください。ステージが進むと、投げ物や充電装置の故障などの邪魔も入ります。'
-        + 'ただいま Android 版のクローズドテスト中です。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
+        + 'Google Play で公開中です。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
         'Whatever a cup of coffee cannot clear away, sweep it away with a beam. Hordes of zombies come down the roads of a ruined city toward your fence. '
         + 'Swipe the screen to fire the beam from the cannon at the bottom. Its trail stays for a moment, and the more you overlap it in the same place, the more damage it does. '
         + 'Wipe out the zombies, which double with every wave, beat the boss that appears every 9 waves, and hold the fence. As the stages go on, hazards such as thrown objects and a broken charger get in your way. '
-        + 'The Android version is now in closed testing. The screens on this site differ in detail from the real app.'),
-    os: L('対応OS　Android 8.0 以上　　料金　無料（広告あり）', 'OS: Android 8.0 or later　　Price: Free (with ads)'), store: { label: L('クローズドテスト中', 'In closed testing'), url: '' },
+        + 'Now available on Google Play. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 8.0 以上　　料金　無料（広告あり）', 'OS: Android 8.0 or later　　Price: Free (with ads)'), store: { label: L('Google Play で公開', 'On Google Play'), url: STORE_URL_RAY },
     demo: rayDemo, init: initRay,
     features: [
       [ILL.rayTrail, L('軌跡を重ねるほど強く', 'Overlap the trails for more power'), L('ビームの軌跡はしばらく残り、その上を通ったゾンビにもダメージを与えます。同じ所に止めたままではダメージは増えません。'
@@ -1894,14 +1971,14 @@ const APPS = [
       [L('フェンスを守り抜く', 'Hold the fence'), L('全滅させれば WAVE クリア。フェンスが壊れたら GAME OVER で、到達した WAVE と撃破数が記録されます。', 'Wipe them all out to clear the wave. When the fence breaks, the game is over, and your wave and kills are recorded.')],
     ],
     info: [[L('アプリ名', 'App name'), 'RAY'], [L('ジャンル', 'Genre'), L('ゲーム（防衛）', 'Game (defense)')], [L('対応OS', 'OS'), L('Android 8.0 以上（縦画面）',
-        'Android 8.0 or later (portrait)')], [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（クローズドテスト中）',
-        'Google Play (closed testing)')], [L('記録', 'Records'), L('進み具合（WAVE・フェンス・敵の強さ）、累計撃破数・強化・解放したビームは、端末の中だけに保存します。',
+        'Android 8.0 or later (portrait)')], [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('Google Play（Android版）',
+        'Google Play (Android)')], [L('記録', 'Records'), L('進み具合（WAVE・フェンス・敵の強さ）、累計撃破数・強化・解放したビームは、端末の中だけに保存します。',
         'Progress (wave, fence and enemy strength), total kills, upgrades and unlocked beams are saved on the device only.')],
         [L('サウンド', 'Sound'), L('HOME とバトルの BGM、ビーム・爆発・フェンスなどの効果音', 'BGM for HOME and battle, and sound effects for beams, explosions, the fence and more')],
         [L('外部との通信', 'External connections'), L('広告の表示（Google AdMob）と、不具合の調査・利用状況の分析（Firebase）だけ。遊んだ記録は店長に送りません。',
         'Only to show ads (Google AdMob) and for bug reports and usage analytics (Firebase). Your play records are never sent to the Manager.')], [L('言語', 'Languages'), L('日本語・English', 'Japanese, English')]],
-    note: L('クローズドテスト中のため、敵・WAVE・ビーム・アイテムなどの内容は変わることがあります。ボスの登場時の赤い点滅など、画面の点滅や大量の敵が出る場面があります。長く遊ぶときは、適度に休憩してください。',
-        'The game is in closed testing, so enemies, waves, beams, items and other details may change. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
+    note: L('アップデートで、敵・WAVE・ビーム・アイテムなどの内容は変わることがあります。ボスの登場時の赤い点滅など、画面の点滅や大量の敵が出る場面があります。長く遊ぶときは、適度に休憩してください。',
+        'Enemies, waves, beams, items and other details may change with updates. Some scenes flash, such as the red warning when a boss appears, or show huge numbers of enemies. Take breaks when you play for a long time.'),
   },
   {
     id: 'jijiq', name: L('時事Q', 'JijiQ'), genre: L('アプリ', 'App'), gcls: 'app', icon: jqIcon, status: L('リリース ／ Android版', 'Released / Android'),
@@ -2043,6 +2120,56 @@ const APPS = [
         'Showing ads and checking ad consent (Google AdMob), downloading the video file you specify by URL, and showing the web pages you open in “Record web audio”. Videos and audio are never sent.')]],
     note: L('内容は、アップデートで変わることがあります。変換するのは、ご自身で撮影した動画など、使ってよい動画だけにしてください。コピー防止（DRM）のかかった動画や壊れた動画、一部の形式（WMV・FLV・TS など）は、変換できないことがあります。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。URL指定・WEB再生録音も、権利をお持ちのコンテンツにだけお使いください。サイトや端末によっては、取り込みや録音ができないことがあります。',
         'Details may change with updates. Please convert only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats (such as WMV, FLV and TS) may not convert. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. Please use “Specify a URL” and “Record web audio” only for content you have the rights to. Some sites or devices may not allow downloading or recording.'),
+  },
+  {
+    id: 'mp4-compress', name: L('MP4圧縮', 'MP4 Compressor'), genre: L('アプリ', 'App'), gcls: 'app', icon: m4cIcon, stage: 'dev', status: L('開発中', 'In development'),
+    one: L('動画の解像度を保ったまま、ファイルサイズを小さくする Android アプリ。高画質・標準・小容量・目標サイズから選ぶだけ。動画をつなげたり、画面を録画したりもできます。',
+        'An Android app that makes video files smaller while keeping their resolution. Just choose high quality, standard, small size or a target size. It can also join videos and record the screen.'),
+    headline: L('<span class="nb">解像度はそのまま、</span><span class="nb"><span class="hl">軽く</span>する。</span>', '<span class="nb">Same resolution,</span> <span class="nb"><span class="hl">lighter</span> file.</span>'),
+    lead: L('エスプレッソのように、中身はそのまま、ぎゅっと小さく。MP3変換の姉妹アプリとして、動画の解像度・フレームレート・再生時間を保ったまま、ファイルサイズを小さくするアプリを仕込み中です。'
+        + '4K は 4K、1080p は 1080p のまま、元の動画を調べて動画ごとに映像のビットレートを決めて圧縮します。SNS への投稿やメッセージで送る前に、容量を気にせず使えます。'
+        + '圧縮は端末の中だけで行い、動画をサーバーへ送りません。元の動画は上書きも削除もしません。本サイトでの画面と、実際に動作させたときの画面は細部が異なります。',
+        'Like an espresso: the same good stuff, packed small. As a sister app to MP3 Converter, we are brewing an app that makes video files smaller while keeping their resolution, frame rate and length. '
+        + '4K stays 4K and 1080p stays 1080p; the app examines each video and chooses its video bitrate to compress it. Use it before posting to social media or sending a video in a message. '
+        + 'Everything happens on your device; videos are never sent to a server, and the original is never overwritten or deleted. The screens on this site differ in detail from the real app.'),
+    os: L('対応OS　Android 10 以上　　料金　無料（広告あり）', 'OS: Android 10 or later　　Price: Free (with ads)'), store: { label: L('開発中', 'In development'), url: '' },
+    demo: m4cDemo, init: initM4c,
+    features: [
+      [ILL.m4cRes, L('解像度はそのまま', 'Resolution stays the same'), L('元の動画の解像度・縦横比・フレームレート・再生時間はそのままに、映像のビットレートを下げて小さくします。元の動画を調べて、動画ごとに設定を計算します（一律の固定値ではありません）。'
+          + '解像度は保っても、圧縮によって画質は変わります。「無劣化」ではありません。', 'The resolution, aspect ratio, frame rate and length stay as they are; the video bitrate is lowered to make the file smaller. The app examines each video and works out its own settings (no one-size-fits-all values). '
+          + 'Even with the resolution kept, compression changes the picture quality. It is not lossless.')],
+      [ILL.m4cPreset, L('高画質・標準・小容量', 'High quality, standard, small size'), L('プリセットは、解像度ではなくビットレートで圧縮の強さを変えます。選ぶたびに、圧縮後の推定サイズと推定削減率が出ます。元の動画より大きくなる設定にはしません。',
+          'The presets change how hard the video is compressed through the bitrate, not the resolution. Each time you choose, the estimated size and reduction are shown. The app never picks settings that make the video bigger than the original.')],
+      [ILL.m4cTarget, L('目標サイズで圧縮', 'Compress to a target size'), L('5・10・25・50・100MB や好きな容量を指定すると、そのサイズを超えないように圧縮します。超えてしまったときは、自動で最大2回圧縮し直します。画質が大きく落ちそうなときは、圧縮の前に警告します。',
+          'Set 5, 10, 25, 50 or 100 MB, or any size you like, and the video is compressed so it does not go over. If it still does, the app automatically compresses again, up to twice. If quality is likely to drop a lot, you are warned before compressing.')],
+      [ILL.m4cCodec, L('詳細設定', 'Advanced settings'), L('映像コーデックは H.264（互換性重視）と H.265 / HEVC（同じ画質でより小さく。対応している端末だけ）から選べます。解像度（オリジナル・自動・1080p\u301C360p）と音声のビットレートも変えられ、カスタムでは映像のビットレートを直接決められます。',
+          'Choose H.264 (most compatible) or H.265 / HEVC (smaller at the same quality, on supported devices only). You can also change the resolution (original, auto, or 1080p down to 360p) and the audio bitrate, and set the video bitrate yourself with Custom.')],
+      [ILL.m4cJoin, L('動画をつなげて1本に', 'Join videos into one'), L('動画を複数選ぶか「動画を追加してつなげる」で、最大20本を順につなげて1本にできます。並べ替えもできます。解像度と向きは1本目に合わせ、ほかの動画は縦横比を保って収めます（余白は黒）。',
+          'Pick several videos, or use “Add videos to join”, to join up to 20 clips into one in order. You can reorder them. The size and orientation follow the first video; the others keep their shape and get black bars where needed.')],
+      [ILL.m4cRec, L('画面を録画して圧縮', 'Record the screen, then compress'), L('「画面を録画」を押すとアプリが小さくなり、画面に浮かぶ「● 録画」で録画を始めます。ボタンは録画に映りません。止めるときは音量ボタンの「下」を2回続けて押すか、通知から。クイック設定の「画面録画」タイルからも始められます。'
+          + '音は「録らない」「端末の音」「マイク」、画質は軽量（720p）と標準（1080p）から選べ、録画が終わるとそのまま圧縮の画面へ進みます。', 'Tap “Record the screen” and the app minimizes; tap the floating ● to start. The buttons do not appear in the video. To stop, press volume down twice, or use the notification. You can also start from the “Screen recording” tile in Quick Settings. '
+          + 'Choose the sound (none, device sound or microphone) and quality (light 720p or standard 1080p); when recording ends, you go straight to compressing.')],
+      [ILL.m4cBg, L('アプリを離れても続く', 'Keeps going in the background'), L('圧縮中にほかのアプリへ切り替えても、圧縮は続きます。進み具合を通知に出し、終わったら通知でお知らせします。端末が熱くなりすぎたときは、圧縮を止めます。',
+          'Compression keeps going when you switch to another app. Progress appears in a notification, and you are notified when it is done. If the device gets too hot, compression stops.')],
+      [ILL.m4cLib, L('圧縮済み動画の一覧', 'Your compressed videos'), L('メニューの「圧縮済み動画」から、このアプリで圧縮した動画を一覧で見て、再生・共有・名前の変更・別の場所に保存・削除ができます。保存先は、動画フォルダ（初めの設定）・ダウンロード・元の動画と同じフォルダ・指定したフォルダから選べます。',
+          'Open “Compressed videos” from the menu to see the videos compressed with this app, and play, share, rename, save a copy elsewhere or delete them. Save to the Movies folder (the default), Downloads, the same folder as the original, or a folder you choose.')],
+      [ILL.m2aAd, L('邪魔にならない広告', 'Ads that stay out of the way'), L('MP3変換と同じく、広告は画面の上の決まった枠（画面の高さの15%）にだけ出します。全画面の広告や、ボタンに重なる広告はありません。ストレージの権限も求めません。',
+          'As in MP3 Converter, ads appear only in a fixed frame at the top (15% of the screen height). There are no full-screen ads and no ads over buttons. The app does not ask for storage permission.')],
+    ],
+    steps: [
+      [L('動画を選ぶ', 'Choose a video'), L('「動画を選ぶ」から端末の動画を選びます。ほかのアプリの共有メニューから送ったり、「画面を録画」から始めたりもできます。', 'Press “Choose a video” and pick a video on your device. You can also send one from another app’s share menu, or start from “Record the screen”.')],
+      [L('圧縮設定を選ぶ', 'Choose how to compress'), L('高画質・標準・小容量・目標サイズから選びます。推定サイズと削減率を見て決められます。', 'Choose high quality, standard, small size or a target size, checking the estimated size and reduction.')],
+      [L('「圧縮する」を押す', 'Press “Compress”'), L('画面の下のボタンで圧縮が始まります。完了画面で、圧縮前・圧縮後のサイズと削減率を確かめて、再生・共有できます。', 'The button at the bottom starts compressing. On the done screen, check the sizes before and after and the reduction, then play or share.')],
+    ],
+    info: [[L('アプリ名', 'App name'), L('MP4圧縮（MP4 Compressor）', 'MP4圧縮 (MP4 Compressor)')], [L('対応OS', 'OS'), L('Android 10 以上（縦・横画面、タブレット対応）', 'Android 10 or later (portrait and landscape, tablets)')],
+        [L('料金', 'Price'), L('無料（広告あり）', 'Free (with ads)')], [L('配布', 'Available on'), L('未公開（開発中）', 'Not yet available (in development)')],
+        [L('出力', 'Output'), 'MP4（H.264 / H.265・AAC）'], [L('言語', 'Languages'), L('日本語・English', 'Japanese, English')],
+        [L('外部との通信', 'External connections'), L('広告の表示と広告の同意の確認（Google AdMob）と、不具合の調査（Firebase Crashlytics）だけ。動画を送ることはありません。',
+        'Only to show ads and check ad consent (Google AdMob) and for crash reports (Firebase Crashlytics). Videos are never sent.')]],
+    note: L('開発中のため、機能や画面は変わることがあります。圧縮するのは、ご自身で撮影した動画など、使ってよい動画だけにしてください。コピー防止（DRM）のかかった動画や壊れた動画、一部の形式は、圧縮できないことがあります。'
+        + '圧縮すると画質は変わります。動画によっては元より小さくならないこともあり、そのときは完了画面でお知らせします。画面録画は、録画してよい画面だけにお使いください。',
+        'The app is in development, so features and screens may change. Please compress only videos you are allowed to use, such as ones you filmed yourself. Copy-protected (DRM) or damaged videos and some formats may not compress. '
+        + 'Compression changes the picture quality. Some videos may not get smaller, and the done screen tells you when that happens. Please record only screens you are allowed to record.'),
   },
   {
     id: 'app-monitor', name: L('アプリ見守り', 'App Monitor'), genre: L('アプリ', 'App'), gcls: 'app', icon: amIcon, stage: 'hold', status: L('リリース延期', 'Release postponed'),
@@ -2412,6 +2539,53 @@ function initM2a(root) {
   $('.m2d-again', root).addEventListener('click', () => show(0));
   draw();
 }
+function initM4c(root) {
+  const st = { p: 1, n: 25, c: 0 }, V = M4C_V, px = V.w * V.h * V.fps;
+  const body = $('.m2d-body', root), foot = $('.m2d-foot', root), run = $('.m2d-run', root), done = $('.m2d-done', root);
+  const calc = () => {
+    const k = st.c ? .65 : 1, ak = [192, 128, 96, 128][st.p];
+    let vk = st.p < 3 ? Math.min([.10, .065, .04][st.p] * k * px / 1000, V.vk * [.75, .5, .3][st.p]) : ((st.n * 1e6 * .97 - 64000) * 8 / V.sec / 1000 - ak);
+    vk = Math.min(vk, V.vk);
+    const bytes = (vk + ak) * 1000 * V.sec / 8 + 64000, bpp = vk * 1000 / k / px;
+    return { vk, ak, bytes, warn: bpp < .02, red: Math.round((1 - bytes / ((V.vk + V.ak) * 1000 * V.sec / 8)) * 100) };
+  };
+  const mb = b => `${Math.round(b / 1e6)} MB`;
+  const draw = () => {
+    $$('.m4d-pre .m2d-c', root).forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === st.p));
+    $$('.m4d-tg .m2d-c', root).forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === st.n));
+    $$('.m4d-cd .m2d-c', root).forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === st.c));
+    $('.m4d-tg', root).hidden = st.p !== 3;
+    const r = calc();
+    $('.m2d-est b', root).textContent = `${L('約 ', 'About ')}${mb(r.bytes)}`;
+    $('.m4d-res', root).textContent = `${L('推定削減率 約 ', 'Estimated reduction about ')}${r.red}%　${L('解像度 1920×1080 → 1920×1080（元の解像度を維持）', 'Resolution 1920×1080 → 1920×1080 (original resolution kept)')}`;
+    const w = $('.m4d-warn', root); w.hidden = !r.warn;
+    w.textContent = L('この設定では画質が大きく低下する見込みです。目標サイズを大きくするか、詳細設定で解像度を「自動」にしてください。', 'These settings are likely to reduce quality a lot. Use a larger target size, or set the resolution to Auto in Advanced settings.');
+  };
+  const show = v => { body.hidden = foot.hidden = v !== 0; run.hidden = v !== 1; done.hidden = v !== 2; };
+  let timer = 0;
+  $$('.m4d-pre .m2d-c', root).forEach(b => b.addEventListener('click', () => { st.p = +b.dataset.i; draw(); }));
+  $$('.m4d-tg .m2d-c', root).forEach(b => b.addEventListener('click', () => { st.n = +b.dataset.n; draw(); }));
+  $$('.m4d-cd .m2d-c', root).forEach(b => b.addEventListener('click', () => { st.c = +b.dataset.i; draw(); }));
+  $('.m2d-start', root).addEventListener('click', () => {
+    let p = 0; show(1);
+    const bar = $('.m2d-bar i', root), pct = $('.m2d-pct', root);
+    bar.style.width = '0%'; pct.textContent = '0%';
+    clearInterval(timer);
+    timer = setInterval(() => {
+      p = Math.min(100, p + 3); bar.style.width = p + '%'; pct.textContent = p + '%';
+      if (p < 100) return;
+      clearInterval(timer);
+      const after = calc().bytes;
+      $('.m2d-kv', root).innerHTML = [[L('ファイル名', 'File name'), L('旅行動画_2026', 'trip_2026') + '_compressed.mp4'], [L('圧縮前', 'Before'), '244 MB'], [L('圧縮後', 'After'), mb(after)],
+        [L('削減率', 'Reduction'), Math.round((1 - after / 244e6) * 100) + '%'], [L('解像度', 'Resolution'), '1920×1080'], [L('形式', 'Format'), `MP4 \u00B7 ${st.c ? 'H.265' : 'H.264'} \u00B7 AAC`],
+        [L('保存先', 'Saved to'), 'Movies/MP4Compressor/']].map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
+      show(2);
+    }, 90);
+  });
+  $('.m2d-stop', root).addEventListener('click', () => { clearInterval(timer); show(0); });
+  $('.m2d-again', root).addEventListener('click', () => show(0));
+  draw();
+}
 function initJq(root) {
   const cs = $$('.jqd-c', root), go = $('.jqd-go', root), ans = $('.jqd-ans', root), rel = $('.jqd-rel', root), res = $('.jqd-res', root), body = $('.jqd-body', root);
   let pick = -1, step = 0;
@@ -2747,12 +2921,12 @@ const dateLine = `<p class="dm">制定：${LEGAL_DATE}　最終更新：${LEGAL_
 const dateLineEn = `<p class="dm">Established: ${enDate(LEGAL_DATE)} / Last updated: ${enDate(LEGAL_UPDATED)}</p>`;
 const MAILBOX = `<div class="mailbox"><canvas class="mail" aria-label="メールアドレス（スパム対策のため画像で表示しています）" role="img"></canvas><small>スパム対策のため、アドレスは画像で表示しています。お手数ですが、画像を見ながら入力してください。</small></div>`;
 const MAILBOX_EN = `<div class="mailbox"><canvas class="mail" aria-label="Email address (shown as an image to prevent spam)" role="img"></canvas><small>To prevent spam, the address is shown as an image. Please type it in by looking at the image.</small></div>`;
-const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、自然言語Terminal、旅行カメラ';
+const AD_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、MP4圧縮、アプリ見守り、自然言語Terminal、旅行カメラ';
 const NOAD_APPS = 'マルチ翻訳PDFビューワー、HAKAi';
-const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), 自然言語Terminal (NLTerminal) and 旅行カメラ (TourCam)';
+const AD_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), MP4圧縮 (MP4 Compressor), アプリ見守り (App Monitor), 自然言語Terminal (NLTerminal) and 旅行カメラ (TourCam)';
 const NOAD_APPS_EN = 'マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer) and HAKAi';
-const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi';
-const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), 旅行カメラ (TourCam) and HAKAi';
+const ALL_APPS = 'タップる？、BOMBOM、RAY、時事Q、FuRUSH、PDF暗記マーカー、MP3変換、MP4圧縮、アプリ見守り、マルチ翻訳PDFビューワー、自然言語Terminal、旅行カメラ、HAKAi';
+const ALL_APPS_EN = 'タップる？ (TaPru), BOMBOM, RAY, 時事Q (JijiQ), FuRUSH, PDF暗記マーカー (PDF Memorization Marker), MP3変換 (MP3 Converter), MP4圧縮 (MP4 Compressor), アプリ見守り (App Monitor), マルチ翻訳PDFビューワー (Multi-Translation PDF Viewer), 自然言語Terminal (NLTerminal), 旅行カメラ (TourCam) and HAKAi';
 const L_GOOGLE_PARTNER = 'https://policies.google.com/technologies/partner-sites';
 const L_GOOGLE_ADS = 'https://policies.google.com/technologies/ads';
 const L_GOOGLE_PRIV = 'https://policies.google.com/privacy';
@@ -2766,6 +2940,8 @@ const L_FFMPEGKIT = 'https://github.com/arthenica/ffmpeg-kit';
 const L_LAME = 'https://lame.sourceforge.io/';
 const L_LGPL21 = 'https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html';
 const L_LGPL3 = 'https://www.gnu.org/licenses/lgpl-3.0.html';
+const L_MEDIA3 = 'https://github.com/androidx/media';
+const L_APACHE2 = 'https://www.apache.org/licenses/LICENSE-2.0';
 const L_GEMINI_TERMS = 'https://ai.google.dev/gemini-api/terms';
 const L_SSHJ = 'https://github.com/hierynomus/sshj';
 const L_BC = 'https://www.bouncycastle.org/';
@@ -2838,8 +3014,8 @@ const LG = [
       'RAY’s on-screen titles such as WAVE, WARNING and GAME OVER use part of the Black Ops One font (SIL Open Font License 1.1). Generative AI is used in creating RAY’s background and on-screen artwork. RAY’s BGM was made by the Manager with Flow Music (generative AI), and its copyright belongs to the Manager.'],
   ],
   terms: [
-    ['クローズドテスト中のゲームで、敵・WAVE・ビーム・アイテムの内容は予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
-      'RAY is a game in closed testing, and its enemies, waves, beams and items may change without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.'],
+    ['敵・WAVE・ビーム・アイテムの内容は、アップデートにより予告なく変わることがあります。記録は端末の中に保存しているため、店長は復元できません。画面の点滅や大量の敵が出る場面があります。長時間のプレイは避け、適度に休憩してください。',
+      'RAY’s enemies, waves, beams and items may change with updates without notice. Records are saved on your device, and the Manager cannot restore them. Some scenes flash or show huge numbers of enemies. Avoid playing for long periods and take breaks.'],
   ] },
 { n: ['時事Q', 'JijiQ (時事Q)'],
   privacy: [
@@ -2935,6 +3111,31 @@ const LG = [
     ['禁止事項：URL指定・WEB再生録音を、権利者の許諾のないコンテンツや、ダウンロード・録音を利用規約で認めていないサイトのコンテンツに使う行為、およびアプリが対象外としている配信サイトを録音するために制限を回避する行為。', 'Prohibited: using “Specify a URL” or “Record web audio” for content without the rights holder’s permission or from sites whose terms do not allow downloading or recording, and getting around the app’s restrictions to record streaming sites that the app does not support.'],
     ['端末の中で動画の音声を変換する道具です。すべての動画が変換できることや、変換後の音質を保証するものではありません。MP3・AAC は圧縮し直すため、元の音より少し劣化することがあります。変換した音声の利用について、店長は責任を負いません。長い動画の変換では、端末の発熱や電池の消費にご注意ください。URL指定・WEB再生録音は、サイトや端末の仕様によって取り込みや録音ができないことがあります。開いたWebページの内容や、そのサイトの利用について、店長は責任を負いません。',
       'MP3 Converter is a tool that converts the audio of videos on your device. The Manager does not guarantee that every video can be converted or the quality of the converted audio. MP3 and AAC are re-compressed, so the sound may be slightly lower in quality than the original. The Manager is not responsible for how you use converted audio. When converting long videos, please watch out for device heat and battery use. “Specify a URL” and “Record web audio” may not work on some sites or devices. The Manager is not responsible for the content of web pages you open or for your use of those sites.'],
+  ] },
+{ n: ['MP4圧縮', 'MP4 Compressor (MP4圧縮)'],
+  privacy: [
+    ['利用者が選んだ（または共有・画面録画した）動画を端末の中で読み込み、圧縮します。動画、圧縮した動画、ファイル名を、店長を含む外部へ送信することはありません。共有やクラウドから受け取った動画は、圧縮のためにアプリの中へ一時的にコピーし、圧縮のあとや選び直したときに削除します。元の動画は読むだけで、上書き・削除しません。'
+      + '圧縮した動画は、利用者が選んだ保存先（動画フォルダ、ダウンロードフォルダ、元の動画と同じフォルダ、指定したフォルダ）に保存し、フォルダを使うときは Android のフォルダ選択で利用者が許可したフォルダにだけアクセスします。「圧縮済み動画」の一覧と設定は端末内に保存し、Android のバックアップには含めません。',
+      'MP4 Compressor reads and compresses the videos you choose (or share or record) on your device. Videos, compressed videos and file names are never sent outside the device, including to the Manager. Videos received by sharing or from cloud storage are copied into the app temporarily for compression and deleted afterwards or when you choose another video. The original is only read, never overwritten or deleted. '
+      + 'Compressed videos are saved to the location you choose (the Movies folder, the Downloads folder, the same folder as the original, or a folder you choose); when a folder is used, the app accesses only folders you have allowed through Android’s folder picker. The list of compressed videos and the settings are stored on your device and are not included in Android backups.'],
+    ['画面録画：利用者が録画を始めてから止めるまでの画面と、選んだ音（端末の音またはマイク）を録画し、端末の中に保存します。録画には、毎回の Android の画面キャプチャの確認と、「他のアプリの上に重ねて表示」の許可、音を録るときは「マイク」の権限が必要です。録画中は通知を表示します。録画した内容を店長へ送信することはありません。',
+      'Screen recording: the app records the screen, and the sound you choose (device sound or microphone), from when you start to when you stop, and saves it on your device. Recording needs Android’s screen-capture confirmation each time, the “Display over other apps” permission, and the “Microphone” permission when recording sound. A notification is shown while recording. Recordings are never sent to the Manager.'],
+    ['通信は、広告の表示と広告の同意の確認（Google AdMob、Google の User Messaging Platform）と、クラッシュ報告（Firebase Crashlytics）だけです。圧縮に失敗したときは、エラーの種類と動画の形式だけを記録し、動画の中身やファイル名は送りません。Firebase Analytics（利用状況の分析）は使っていません。進み具合と完了の通知のため、Android 13 以上では通知の許可を求めます（断っても圧縮はできます）。',
+      'MP4 Compressor connects to the network only to show ads and check ad consent (Google AdMob and Google’s User Messaging Platform) and for crash reports (Firebase Crashlytics). When compression fails, only the error type and the video format are recorded; the video itself and file names are never sent. Firebase Analytics (usage analytics) is not used. On Android 13 or later, the app asks for notification permission to show progress and completion (you can still compress without it).'],
+    ['広告：画面の上の決まった枠に表示するネイティブ広告だけです。同意が必要な地域では、アプリのメニューの「プライバシー設定」から、広告に関する同意をいつでも変更できます。',
+      'Ads: only native ads in a fixed frame at the top of the screen. In regions where consent is required, you can change your ad consent at any time from “Privacy options” in the app’s menu.'],
+  ],
+  copyright: [
+    [`動画の圧縮と解析に ${A(L_MEDIA3, 'AndroidX Media3')}（Transformer など、${A(L_APACHE2, 'Apache License 2.0')}）を利用しています。圧縮そのものは、端末に入っている動画エンコーダで行います。`,
+      `MP4 Compressor uses ${A(L_MEDIA3, 'AndroidX Media3')} (Transformer and related libraries, ${A(L_APACHE2, 'Apache License 2.0')}) to compress and analyze videos. The compression itself is done by the video encoders on your device.`],
+    ['圧縮する動画、画面録画した内容と、圧縮した動画の著作権は、それぞれの権利者に帰属します。圧縮・録画は、ご自身で撮影した動画など、使ってよいコンテンツに限ってください。権利者の許諾なく、圧縮・録画した動画を配布・公開しないでください。',
+      'The copyright of videos you compress, what you record on screen, and the compressed videos belongs to their respective owners. Please compress and record only content you are allowed to use, such as videos you filmed yourself. Do not distribute or publish compressed or recorded videos without the owner’s permission.'],
+  ],
+  terms: [
+    ['禁止事項：コピー防止（DRM）などの技術的な保護を外して、動画を圧縮・録画する行為。権利者の許諾のないコンテンツや、他人の個人情報が映った画面を、無断で録画・公開する行為。',
+      'Prohibited: removing copy protection (DRM) or other technical protection measures to compress or record videos; recording or publishing, without permission, content you do not have the rights to or screens showing other people’s personal information.'],
+    ['端末の中で動画を圧縮する道具です。すべての動画が圧縮できることや、圧縮後の画質・サイズを保証するものではありません。推定サイズ・推定削減率は目安で、実際の結果とは異なることがあります。圧縮した動画の利用について、店長は責任を負いません。長い動画の圧縮や画面録画では、端末の発熱や電池の消費にご注意ください。',
+      'MP4 Compressor is a tool that compresses videos on your device. The Manager does not guarantee that every video can be compressed or the quality or size after compression. Estimated sizes and reductions are approximate and may differ from the actual results. The Manager is not responsible for how you use compressed videos. When compressing long videos or recording the screen, please watch out for device heat and battery use.'],
   ] },
 { n: ['アプリ見守り', 'App Monitor (アプリ見守り)'],
   privacy: [
