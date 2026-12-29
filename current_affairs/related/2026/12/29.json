@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -120,6 +120,25 @@
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000558738.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261229-006",
+      "related": [
+        {
+          "id": "20261229-006-R01",
+          "relation_type": "question",
+          "title": "アラビア半島のサウジアラビアとイエメン",
+          "description": "サウジアラビアはアラビア半島の大部分をしめています。イエメンは半島の南西部にあります。サウジアラビアの南側とイエメンの北側は、陸上で国境を接しています。",
+          "relationship": "ニュースに登場する二つの国が、半島のどこでとなり合うかを地図で確かめる。",
+          "keywords": [
+            "アラビア半島",
+            "サウジアラビア",
+            "イエメン",
+            "国境"
+          ],
+          "sources": []
         }
       ]
     }
