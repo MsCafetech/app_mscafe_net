@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T18:05:31+09:00",
+  "updated_at": "2026-12-30T00:05:18+09:00",
   "changed_dates": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "removed_dates": [],
   "files": {
@@ -1193,8 +1194,13 @@
     },
     "2026-12-28": {
       "path": "2026/12/28.json",
-      "count": 805,
-      "sha256": "890cd09de6afbc0cb8f667d2d4ba613ce6d6bfdb69fc635db64cd4cd0cd75116"
+      "count": 804,
+      "sha256": "37f31c08a61cd16d6a9aa5a751e621e6013f288908df0ff263fb81f4620bbb51"
+    },
+    "2026-12-29": {
+      "path": "2026/12/29.json",
+      "count": 651,
+      "sha256": "e50f1d14f46d3163c6ace2c2d41e9c76b542347fce005b0ef61da786909533a5"
     }
   }
 }

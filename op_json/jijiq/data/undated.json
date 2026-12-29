@@ -2975,35 +2975,6 @@
       "first_collected_at": "2026-11-27T15:35:27+09:00"
     },
     {
-      "id": "1b486f528bb2399b214cda9417f3dd2818f9542171131039eedab7dac4f4eb95",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "核兵器のウランが日本の原発にも？　「世紀の取引」を動画でたどる 動画：朝日新聞",
-      "discovery_title": "核兵器のウランが日本の原発にも？　「世紀の取引」を動画でたどる",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVDS1FN2VDSDIFI003M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDS1FN2VDSDIFI003M.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-29T18:04:32+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-29T18:04:32+09:00"
-    },
-    {
       "id": "1bc6bc22a78028016f23230c4b504ef83199965ff8faa10da561c5bce68f47db",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -17814,12 +17785,12 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
         "publication_date_unknown",
-        "article_identity_unverified"
+        "article_identity_unverified",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-28T18:01:48+09:00",
+      "collected_at": "2026-12-30T00:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-28T18:01:48+09:00"
     },
@@ -20662,6 +20633,37 @@
       "collected_at": "2026-11-29T12:34:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:11+09:00"
+    },
+    {
+      "id": "dec42c2f54dd0aef8291c8700731b32547351cffe3299bca0bc4cd4277e0172a",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "築地で進む東京最大級の再開発　新スタジアムや地下鉄計画を3D解説",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6410120035112",
+      "discovered_url": "https://www.nikkei.com/video/6410120035112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T00:02:43+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T00:02:43+09:00"
     },
     {
       "id": "df020bd2add10b697e0d4dc64c410f84fde266bab96614dfee4959cccf53d760",
