@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -21,6 +21,33 @@
             "スエズ運河"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261229-002",
+      "related": [
+        {
+          "id": "20261229-002-R01",
+          "relation_type": "question",
+          "title": "避難所（ひなんじょ）を指定するのはだれ？",
+          "description": "災害に備えて、どの施設（しせつ）を指定避難所（していひなんじょ）にするかを決めるのは、市町村長です。市町村は、防災（ぼうさい）マップや公式ウェブサイトなどで、指定した避難所の場所を住民に知らせます。",
+          "relationship": "寺や神社を災害時に活用するという話題から、地域の避難所をだれが指定し、住民にどう知らせるかを学びます。",
+          "keywords": [
+            "指定避難所",
+            "市町村長",
+            "防災マップ"
+          ],
+          "sources": [
+            {
+              "name": "防災情報のページ - 防災庁",
+              "url": "https://www.bousai.go.jp/taisaku/hinanbasyo.html"
+            },
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99225"
+            }
+          ]
         }
       ]
     }
