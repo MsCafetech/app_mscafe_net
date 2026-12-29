@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "language": "ja",
   "question_count": 10,
-  "related_count": 12,
+  "related_count": 13,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -145,6 +145,24 @@
             "アメリカ",
             "デモ",
             "修正第1条"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558738.html"
+            }
+          ]
+        },
+        {
+          "id": "20261229-005-R02",
+          "relation_type": "question",
+          "title": "カリブ海の島国キューバの位置",
+          "description": "キューバはカリブ海の北西部にある島国です。アメリカ合衆国（アメリカがっしゅうこく）の南東部にあるフロリダ半島から見ると、キューバは海をはさんで南にあります。",
+          "relationship": "デモで取り上げられたキューバを地図で探し、フロリダ半島との位置関係を確かめます。",
+          "keywords": [
+            "キューバ",
+            "カリブ海",
+            "フロリダ半島"
           ],
           "sources": [
             {
