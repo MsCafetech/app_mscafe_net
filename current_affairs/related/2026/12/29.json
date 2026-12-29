@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -184,6 +184,26 @@
               "url": "https://www.sankei.com/article/20261229-LTMGXAL3XRPQZOQO5Z4FVEHIRM/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261229-009",
+      "related": [
+        {
+          "id": "20261229-009-R01",
+          "relation_type": "answer",
+          "title": "川に水が集まる土地「流域（りゅういき）」",
+          "description": "ある川に雨水が集まる土地の広がりを、その川の流域といいます。地図で、中心となる川を本流、それに合流する川を支流として色分けしてみましょう。本流のすぐそばだけでなく、支流に雨水が流れこむ土地も、本流の流域に入ります。山地では、雨水がどちら側に流れるかを分ける山の尾根（おね）が、流域の境目になります。",
+          "relationship": "川があふれるおそれを考えるときは、本流の近くの雨だけでなく、支流に水が集まる場所の雨も大切です。支流を通って本流に水が集まると、本流の水位が上がることがあるからです。",
+          "keywords": [
+            "流域",
+            "本流",
+            "支流",
+            "尾根",
+            "水位"
+          ],
+          "sources": []
         }
       ]
     }
