@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 5,
+  "question_count": 6,
+  "related_count": 6,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -105,6 +105,29 @@
             "市民"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-004",
+      "related": [
+        {
+          "id": "20261230-004-R01",
+          "relation_type": "question",
+          "title": "一次資料とは何か",
+          "description": "ある出来事を調べるとき、その場にいた人が当時書いた日記は、一次資料の一つです。その人が何を見て、どう感じたと書き残したかを直接知る手がかりになります。一方、後の人がその日記をもとに出来事を説明した文章は、二次資料です。",
+          "relationship": "見つかった江戸川乱歩（えどがわらんぽ）本人の日記は、乱歩が作品づくりについて何を書き残したかを調べるための一次資料です。",
+          "keywords": [
+            "一次資料",
+            "二次資料",
+            "日記"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99401"
+            }
+          ]
         }
       ]
     }
