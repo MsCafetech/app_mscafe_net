@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "language": "ja",
   "question_count": 10,
-  "related_count": 39,
+  "related_count": 40,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -351,6 +351,26 @@
           "sources": [
             {
               "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558738.html"
+            }
+          ]
+        },
+        {
+          "id": "20261229-005-R05",
+          "relation_type": "question",
+          "title": "アメリカ本土の東と西にある二つの都市",
+          "description": "ロサンゼルスはアメリカ本土の西側にあり、太平洋に面する地域にあります。ニューヨークは本土の東側にあり、大西洋に面する地域にあります。",
+          "relationship": "ニュースに出てきた二つの都市を地図で探し、アメリカ本土の東と西に広がる海を見比べましょう。",
+          "keywords": [
+            "ロサンゼルス",
+            "ニューヨーク",
+            "アメリカ本土",
+            "太平洋",
+            "大西洋"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000558738.html"
             }
           ]
