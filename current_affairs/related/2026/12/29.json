@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "language": "ja",
   "question_count": 10,
-  "related_count": 32,
+  "related_count": 33,
   "questions": [
     {
       "question_id": "20261229-001",
@@ -189,6 +189,25 @@
           "sources": [
             {
               "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558759.html"
+            }
+          ]
+        },
+        {
+          "id": "20261229-003-R04",
+          "relation_type": "question",
+          "title": "食事と子どもの成長",
+          "description": "食事からは、体を動かすためのエネルギーや、骨や筋肉（きんにく）などをつくるための栄養素（えいようそ）がとれます。成長期の子どもが必要なエネルギーや栄養素を十分にとれない状態が長く続くと、体重が増えにくくなったり、身長の伸び（のび）がゆるやかになったりすることがあります。",
+          "relationship": "ガザで食料が不足しているというニュースをきっかけに、十分な食事が子どもの成長にとってなぜ大切なのかを学びます。",
+          "keywords": [
+            "食事",
+            "栄養素",
+            "成長",
+            "食料不足"
+          ],
+          "sources": [
+            {
+              "name": "テレビ朝日",
               "url": "https://news.tv-asahi.co.jp/news_international/articles/000558759.html"
             }
           ]
