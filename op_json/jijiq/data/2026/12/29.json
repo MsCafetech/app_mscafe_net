@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "count": 669,
+  "count": 673,
   "articles": [
     {
       "id": "0065d9be5713fd548bb224dff468576f5d07725f35d2ee18abd059bc7edeaac1",
@@ -2735,7 +2735,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T12:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ1RBFVDQDIFI00ZM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ1RBFVDQDIFI00ZM.html?iref=comtop_Tech_science_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ1RBFVDQDIFI00ZM.html?iref=comtop_Tech_science_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -2746,7 +2746,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:02:15+09:00",
+      "collected_at": "2026-12-30T18:02:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:41+09:00"
     },
@@ -2812,7 +2812,7 @@
       "role": "discovery",
       "category": "news",
       "title": "小学館に不正アクセス　約228万人分の個人情報漏えいの可能性",
-      "discovery_title": "13時間前 小学館に不正アクセス　約228万人分の個人情報漏えいの可能性",
+      "discovery_title": "19時間前 小学館に不正アクセス　約228万人分の個人情報漏えいの可能性",
       "published_at": "2026-12-29T22:21:53+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T22:21:53+09:00",
@@ -2828,7 +2828,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:24+09:00",
+      "collected_at": "2026-12-30T18:03:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:04:10+09:00"
     },
@@ -5585,7 +5585,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T06:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html?iref=comtop_Topic_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDG3SMKVDGUTFK02DM.html?iref=comtop_Topic_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5596,7 +5596,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:04:34+09:00",
+      "collected_at": "2026-12-30T18:04:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T06:02:48+09:00"
     },
@@ -6613,6 +6613,34 @@
       "first_collected_at": "2026-12-30T00:02:17+09:00"
     },
     {
+      "id": "56cf66a93109de9421263f80781c0130c71356a384da412d0bc8916b3fd8d2ad",
+      "source_id": "nippon",
+      "publisher_id": "nippon",
+      "source_name": "nippon.com",
+      "role": "discovery",
+      "category": "news",
+      "title": "サイバー対応、迫られた銀行界＝「ミュトス」危機、ＡＩで脅威増大",
+      "discovery_title": "サイバー対応、迫られた銀行界＝「ミュトス」危機、ＡＩで脅威増大 NEWS  |  2026. 12. 29",
+      "published_at": "2026-12-29T21:56:35+09:00",
+      "publication_day": "2026-12-29",
+      "updated_at": "2026-12-30T16:30:31+09:00",
+      "url": "https://www.nippon.com/ja/articles/-/59680",
+      "discovered_url": "https://www.nippon.com/ja/articles/-/59680",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T18:01:25+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T18:01:25+09:00"
+    },
+    {
       "id": "5705f6453337f5d232231ded8ba1a3f84500ebb105715fbdd1f27891752f5cfd",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -6810,6 +6838,34 @@
       "first_collected_at": "2026-12-30T00:01:47+09:00"
     },
     {
+      "id": "5997343f91763694b328892cc4032bf3b7347ec9c44eb25deb918902aaba2f66",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "［一条ゆかりさん］緑内障（２）長期連載「やり切った」",
+      "discovery_title": "［一条ゆかりさん］緑内障　長期連載「やり切った」",
+      "published_at": "2026-12-29T05:00:00+09:00",
+      "publication_day": "2026-12-29",
+      "updated_at": "2026-12-23T12:57:55+09:00",
+      "url": "https://www.yomiuri.co.jp/yomidr/article/20261214-GYTET00013/",
+      "discovered_url": "https://www.yomiuri.co.jp/yomidr/article/20261214-GYTET00013/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T18:01:35+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T18:01:35+09:00"
+    },
+    {
       "id": "5a24c9e5bb72f1143ca506700b2b772a54f2a62b411f36fdfbb891866c83e4cd",
       "source_id": "asahi",
       "publisher_id": "asahi",
@@ -6822,7 +6878,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T14:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT3PNZVDTUNHB00YM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT3PNZVDTUNHB00YM.html?iref=comtop_Tech_science_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT3PNZVDTUNHB00YM.html?iref=comtop_Tech_science_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6833,7 +6889,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:02:12+09:00",
+      "collected_at": "2026-12-30T18:02:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:04:14+09:00"
     },
@@ -7403,7 +7459,7 @@
       "role": "discovery",
       "category": "news",
       "title": "佐藤天彦九段「歴史の淘汰に耐える作品を」　振り飛車で銀河戦優勝",
-      "discovery_title": "14時間前 佐藤天彦九段「歴史の淘汰に耐える作品を」　振り飛車で銀河戦優勝",
+      "discovery_title": "20時間前 佐藤天彦九段「歴史の淘汰に耐える作品を」　振り飛車で銀河戦優勝",
       "published_at": "2026-12-29T21:37:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T21:37:00+09:00",
@@ -7419,7 +7475,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:28+09:00",
+      "collected_at": "2026-12-30T18:03:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:03:01+09:00"
     },
@@ -7786,6 +7842,35 @@
       "collected_at": "2026-12-30T00:03:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:03:01+09:00"
+    },
+    {
+      "id": "69a90a1a87a0247cfc6c9148743297d5a80c4f33ba1b6bc57fbef8b7b02a5f75",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "クマが食べる柿、渋み減ってから　兵庫県立大が採食時期調査",
+      "discovery_title": "クマが食べる柿、渋み減ってから　兵庫県立大が採食時期調査",
+      "published_at": "2026-12-29T16:49:06+09:00",
+      "publication_day": "2026-12-29",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUD262GG0W6A221C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUD262GG0W6A221C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T18:01:41+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T18:01:41+09:00"
     },
     {
       "id": "6a3d34c96df21524e55bfcc18dcddd2f328cd55d5a2e0ef6b060e21d7b014714",
@@ -12026,7 +12111,7 @@
       "role": "discovery",
       "category": "news",
       "title": "韓国の旅客機着陸事故から2年　遺族ら真相究明と責任者の処罰求める",
-      "discovery_title": "12時間前 韓国の旅客機着陸事故から2年　遺族ら真相究明と責任者の処罰求める",
+      "discovery_title": "18時間前 韓国の旅客機着陸事故から2年　遺族ら真相究明と責任者の処罰求める",
       "published_at": "2026-12-29T23:13:13+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T23:13:13+09:00",
@@ -12042,7 +12127,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:22+09:00",
+      "collected_at": "2026-12-30T18:03:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:18+09:00"
     },
@@ -12250,7 +12335,7 @@
       "role": "discovery",
       "category": "news",
       "title": "約1トンの資材に挟まれ、フォークリフト作業員の男性が死亡　大津市",
-      "discovery_title": "11時間前 約1トンの資材に挟まれ、フォークリフト作業員の男性が死亡　大津市",
+      "discovery_title": "17時間前 約1トンの資材に挟まれ、フォークリフト作業員の男性が死亡　大津市",
       "published_at": "2026-12-29T17:37:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-30T00:22:48+09:00",
@@ -12266,7 +12351,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:19+09:00",
+      "collected_at": "2026-12-30T18:03:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:22+09:00"
     },
@@ -12306,7 +12391,7 @@
       "role": "discovery",
       "category": "news",
       "title": "小池都知事、政府にJR中央線の複々線化を要望　毎日新聞インタ - 毎日新聞",
-      "discovery_title": "4 小池都知事、政府にJR中央線の複々線化を要望　毎日新聞インタ 12/29 06:15",
+      "discovery_title": "9 小池都知事、政府にJR中央線の複々線化を要望　毎日新聞インタ 12/29 06:15",
       "published_at": "2026-12-29T06:15:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T06:15:11+09:00",
@@ -12322,7 +12407,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:02:00+09:00",
+      "collected_at": "2026-12-30T18:01:52+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:50+09:00"
     },
@@ -12969,6 +13054,34 @@
       "first_collected_at": "2026-12-30T00:01:27+09:00"
     },
     {
+      "id": "b0498deddbb6ffe766e933f2fbee5b9c3391cbd21ca48196af8d6e195f8b6a46",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "愛子さま、多文化に触れ「貴重な機会に」　シンガポール訪問、スピーチや服装に心配り",
+      "discovery_title": "愛子さま、多文化に触れ「貴重な機会に」　シンガポール訪問、スピーチや服装に心配り 12月29日 共同通信",
+      "published_at": "2026-12-29T07:02:37+09:00",
+      "publication_day": "2026-12-29",
+      "updated_at": "2026-12-29T07:17:27+09:00",
+      "url": "https://www.47news.jp/15448615.html",
+      "discovered_url": "https://www.47news.jp/15448615.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T18:02:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T18:02:17+09:00"
+    },
+    {
       "id": "b051823d148ea1877590738ddd66ccff89c1ba80b624b962290bd53d8c44e694",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -13283,7 +13396,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「決して自民党と同化してはならない」与党入り1年　“満身創痍”の成果と「与党病」への危機感…吉村代表が語る2027年の次の一手【単独インタ】",
-      "discovery_title": "「決して自民党と同化してはならない」与党入り1年　“満身創痍”の成果と「与党病」への危機感…吉村代表が語る2027年の次の一手【単独インタ】 16時間前",
+      "discovery_title": "「決して自民党と同化してはならない」与党入り1年　“満身創痍”の成果と「与党病」への危機感…吉村代表が語る2027年の次の一手【単独インタ】 22時間前",
       "published_at": "2026-12-29T19:00:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T21:01:00+09:00",
@@ -13299,7 +13412,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:01:40+09:00",
+      "collected_at": "2026-12-30T18:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:36+09:00"
     },
@@ -15364,7 +15477,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T20:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT2329VDTTLTB006M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT2329VDTTLTB006M.html?iref=comtop_Tech_science_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT2329VDTTLTB006M.html?iref=comtop_Tech_science_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15375,7 +15488,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T00:02:17+09:00",
+      "collected_at": "2026-12-30T18:02:20+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:25+09:00"
     },
@@ -16446,7 +16559,7 @@
       "role": "discovery",
       "category": "news",
       "title": "千葉市の民家に子ども含む4人の遺体、住人か　服着たまま浴室で発見",
-      "discovery_title": "14時間前 千葉市の民家に子ども含む4人の遺体、住人か　服着たまま浴室で発見",
+      "discovery_title": "20時間前 千葉市の民家に子ども含む4人の遺体、住人か　服着たまま浴室で発見",
       "published_at": "2026-12-29T07:00:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T21:54:23+09:00",
@@ -16462,7 +16575,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:26+09:00",
+      "collected_at": "2026-12-30T18:03:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:20+09:00"
     },
@@ -18106,7 +18219,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T08:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX25ZRVDXUTIL00HM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX25ZRVDXUTIL00HM.html?iref=comtop_Tech_science_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX25ZRVDXUTIL00HM.html?iref=comtop_Tech_science_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -18117,7 +18230,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:02:17+09:00",
+      "collected_at": "2026-12-30T18:02:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:02:21+09:00"
     },

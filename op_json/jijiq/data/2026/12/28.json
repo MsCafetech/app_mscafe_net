@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "count": 806,
+  "count": 808,
   "articles": [
     {
       "id": "00084f9315764bc47225da7755fcc2cc97dbcf174aeb98f9677eeea68a5e6195",
@@ -4143,7 +4143,7 @@
       "publication_day": "2026-12-28",
       "updated_at": "2026-12-28T18:30:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX2GJDVDXTNAB009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX2GJDVDXTNAB009M.html?iref=comtop_AcsRank_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX2GJDVDXTNAB009M.html?iref=comtop_AcsRank_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4154,7 +4154,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T06:02:44+09:00",
+      "collected_at": "2026-12-30T18:04:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-29T18:04:37+09:00"
     },
@@ -4890,6 +4890,34 @@
       "collected_at": "2026-12-29T00:03:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-29T00:03:27+09:00"
+    },
+    {
+      "id": "383ed08735e85d9fe09a27a3877111900296373fbce3465ea9ea800aaee3643c",
+      "source_id": "sankei",
+      "publisher_id": "sankei",
+      "source_name": "産経新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "給食費着服や架空の旅費請求などで2千万円超横領か、市立小事務職員を懲戒免職　愛知",
+      "discovery_title": "給食費着服や架空の旅費請求などで2千万円超横領か、市立小事務職員を懲戒免職　愛知",
+      "published_at": "2026-12-28T15:10:17+09:00",
+      "publication_day": "2026-12-28",
+      "updated_at": "2026-12-28T15:11:45+09:00",
+      "url": "https://www.sankei.com/article/20261228-5RFU6OV7PJMJVF77N775HMYRFQ/",
+      "discovered_url": "https://www.sankei.com/article/20261228-5RFU6OV7PJMJVF77N775HMYRFQ/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T18:01:57+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T18:01:57+09:00"
     },
     {
       "id": "3872fe4216ba88a946913c5e443de1ef550b110e71584a7eb13c170a7738d8e7",
@@ -7413,7 +7441,7 @@
       "role": "discovery",
       "category": "news",
       "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた（1/2 ページ）",
-      "discovery_title": "3 しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
+      "discovery_title": "4 しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
       "published_at": "2026-12-28T07:20:00+09:00",
       "publication_day": "2026-12-28",
       "updated_at": "2026-12-28T07:20:00+09:00",
@@ -7429,7 +7457,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T06:01:20+09:00",
+      "collected_at": "2026-12-30T18:01:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-29T00:02:03+09:00"
     },
@@ -11066,6 +11094,35 @@
       "first_collected_at": "2026-12-29T00:02:45+09:00"
     },
     {
+      "id": "81fc3adccbe7313bb0a5f3446944f45f36b6b276d93ad9b94aa2a2644c538689",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "関芳弘文科相が辞任、「政治とカネ」問題で引責　後任に高階恵美子氏",
+      "discovery_title": "関芳弘文科相が辞任、「政治とカネ」問題で引責　後任に高階恵美子氏",
+      "published_at": "2026-12-28T09:31:04+09:00",
+      "publication_day": "2026-12-28",
+      "updated_at": "2026-12-28T19:00:00+09:00",
+      "url": "https://www.nikkei.com/article/DGXZQOUA2227E0S6A221C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUA2227E0S6A221C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T18:01:48+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T18:01:48+09:00"
+    },
+    {
       "id": "82844d32fbf23f129459c8b8620e47791bac06d28130b56115e32b0b58d15448",
       "source_id": "tvasahi",
       "publisher_id": "tvasahi",
@@ -14276,7 +14333,7 @@
       "publication_day": "2026-12-28",
       "updated_at": "2026-12-28T14:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDS3QTKVDSUNHB021M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDS3QTKVDSUNHB021M.html?iref=comtop_Apital_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVDS3QTKVDSUNHB021M.html?iref=comtop_AcsRank_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14287,7 +14344,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-29T18:02:57+09:00",
+      "collected_at": "2026-12-30T18:04:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-29T00:02:38+09:00"
     },
@@ -16865,7 +16922,7 @@
       "role": "discovery",
       "category": "news",
       "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
-      "discovery_title": "6 クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
+      "discovery_title": "8 クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
       "published_at": "2026-12-28T11:22:32+09:00",
       "publication_day": "2026-12-28",
       "updated_at": "2026-12-28T11:22:32+09:00",
@@ -16881,7 +16938,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:01:30+09:00",
+      "collected_at": "2026-12-30T18:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-29T00:01:59+09:00"
     },
@@ -20683,12 +20740,12 @@
       "role": "discovery",
       "category": "news",
       "title": "「顔なき」学生運動の政権交代　セルビアに見る強権政治脱却への挑戦",
-      "discovery_title": "「顔なき」学生運動の政権交代　セルビアに見る強権政治脱却への挑戦",
+      "discovery_title": "「顔なき」学生運動の政権交代　セルビアに見る強権政治脱却への挑戦　きっかけは腐敗の追及、不満が一気に",
       "published_at": "2026-12-28T17:00:00+09:00",
       "publication_day": "2026-12-28",
       "updated_at": "2026-12-28T17:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ2S6RVDQULLI00NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ2S6RVDQULLI00NM.html?iref=comtop_International_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ2S6RVDQULLI00NM.html?iref=comtop_Opinion_06",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -20699,7 +20756,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-29T00:01:57+09:00",
+      "collected_at": "2026-12-30T18:04:04+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-29T00:01:57+09:00"
     },
