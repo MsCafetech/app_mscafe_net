@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 9,
+  "question_count": 10,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -194,6 +194,30 @@
             "身元の証明"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-010",
+      "related": [
+        {
+          "id": "20261230-010-R01",
+          "relation_type": "answer",
+          "title": "為替（かわせ）レートとは何か",
+          "description": "為替レートとは、二つの通貨を交換（こうかん）するときの割合です。たとえば、1ドル＝150円とすると、3ドルは150×3＝450円に当たります。",
+          "relationship": "外貨を得たと報じられたニュースをきっかけに、外国のお金が日本円でいくらに当たるかを考えます。",
+          "keywords": [
+            "為替レート",
+            "通貨",
+            "円",
+            "ドル"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/"
+            }
+          ]
         }
       ]
     }
