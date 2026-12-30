@@ -14831,35 +14831,6 @@
       "first_collected_at": "2026-11-27T15:36:14+09:00"
     },
     {
-      "id": "93d0f1967a348d90f46688aace539058df30a8f0690a676f655fc2e29ca76761",
-      "source_id": "asahi",
-      "publisher_id": "asahi",
-      "source_name": "朝日新聞",
-      "role": "discovery",
-      "category": "news",
-      "title": "モナキのサカイJr.さん「受験は人生の基礎工事」　今に生きる学び 動画：朝日新聞",
-      "discovery_title": "モナキのサカイJr.さん「受験は人生の基礎工事」　今に生きる学び",
-      "published_at": null,
-      "publication_day": null,
-      "updated_at": null,
-      "url": "https://www.asahi.com/articles/ASVDT2PCBVDTUTIL009M.html",
-      "discovered_url": "https://www.asahi.com/video/articles/ASVDT2PCBVDTUTIL009M.html?iref=comtop_Movie_02",
-      "summary": null,
-      "body": null,
-      "body_chars": 0,
-      "body_url": null,
-      "body_method": null,
-      "date_method": null,
-      "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
-      ],
-      "article_status": "ok",
-      "collected_at": "2026-12-30T12:04:36+09:00",
-      "permission_status": "unverified",
-      "first_collected_at": "2026-12-30T12:04:36+09:00"
-    },
-    {
       "id": "93e13e46493f3859e610164bd0fee7cbc7a7199fb9e75e73de254eff64268ab7",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -22518,6 +22489,35 @@
       "collected_at": "2026-11-29T12:35:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:39:50+09:00"
+    },
+    {
+      "id": "ee4980911b3797cc5c4a662988fb7eebee8f58effc270b68bf3cbcfb2df5a42b",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳",
+      "discovery_title": "秋葉原駅の名物ミルクスタンド営業終了　社長が事前告知しなかった訳",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html?iref=comtop_7_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html?iref=comtop_7_03",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-31T00:03:41+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-31T00:03:41+09:00"
     },
     {
       "id": "ee7e883716aa611275d49ae1a765affe950775293f5f96d718d095de11eb51cf",
