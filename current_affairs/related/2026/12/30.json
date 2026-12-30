@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -150,6 +150,30 @@
             {
               "name": "日テレNEWS NNN",
               "url": "https://news.ntv.co.jp/category/society/9f960b2450c04ad787c1555fec788d24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-008",
+      "related": [
+        {
+          "id": "20261230-008-R01",
+          "relation_type": "question",
+          "title": "公立と私立の学校は、だれがつくる？",
+          "description": "公立の小学校・中学校を設置（せっち）するのは、市区町村などの地方公共団体です。私立の小学校・中学校は、主に学校法人が設置します。学校法人とは、学校をつくり、運営するための団体です。",
+          "relationship": "学習費の調査では、公立と私立を分けて費用を集計しています。この区分を、費用の金額ではなく、だれが学校をつくるのかという点から見てみましょう。",
+          "keywords": [
+            "公立学校",
+            "私立学校",
+            "地方公共団体",
+            "学校法人"
+          ],
+          "sources": [
+            {
+              "name": "NHK NEWS WEB",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99439"
             }
           ]
         }
