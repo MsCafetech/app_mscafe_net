@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 816,
+  "count": 819,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -14831,6 +14831,35 @@
       "first_collected_at": "2026-11-27T15:36:14+09:00"
     },
     {
+      "id": "93d0f1967a348d90f46688aace539058df30a8f0690a676f655fc2e29ca76761",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "モナキのサカイJr.さん「受験は人生の基礎工事」　今に生きる学び 動画：朝日新聞",
+      "discovery_title": "モナキのサカイJr.さん「受験は人生の基礎工事」　今に生きる学び",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDT2PCBVDTUTIL009M.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDT2PCBVDTUTIL009M.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-30T12:04:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T12:04:36+09:00"
+    },
+    {
       "id": "93e13e46493f3859e610164bd0fee7cbc7a7199fb9e75e73de254eff64268ab7",
       "source_id": "nikkei",
       "publisher_id": "nikkei",
@@ -17205,6 +17234,36 @@
       "collected_at": "2026-11-29T12:33:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:42+09:00"
+    },
+    {
+      "id": "b0d85a91ecfdd50052a9e9696b0b761a13e9341695ff182f41b4328bfae94fce",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "【速報】NY株続落、25ドル安 06時33分 共同通信",
+      "discovery_title": "【速報】NY株続落、25ドル安 06時33分 共同通信",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.47news.jp/15451836.html",
+      "discovered_url": "https://www.47news.jp/15451836.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed",
+        "article_identity_unverified"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-30T12:03:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T12:03:17+09:00"
     },
     {
       "id": "b1ffb5190689c5203133a30a85835fa8211b1a5b53ea2f5d347e42081a3e581a",
@@ -20581,6 +20640,35 @@
       "collected_at": "2026-11-29T12:35:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:38:06+09:00"
+    },
+    {
+      "id": "d85cbeca7a5729d4bc3614ab7c1b0b4c6d0c347f19f71bd7d07dbc7ba2c8a276",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "17時間前 みずほ、三が日はネットバンキング休止　サイバー攻撃への予防的措置",
+      "discovery_title": "17時間前 みずほ、三が日はネットバンキング休止　サイバー攻撃への予防的措置",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDY2VKSVDYULFA002M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDY2VKSVDYULFA002M.html?iref=comtop_BreakingNews_list",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2026-12-30T12:03:39+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T12:03:39+09:00"
     },
     {
       "id": "d953cf2b0b55b17a8f14c30f47744702cdd340db28fb42981877312cfbb6554c",
