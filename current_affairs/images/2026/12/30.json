@@ -2,9 +2,9 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 4,
+  "question_count": 5,
   "related_count": 0,
-  "image_count": 4,
+  "image_count": 5,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -74,6 +74,25 @@
           "is_reference": true,
           "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261230-004-a917f963925fb2c62b5f.webp",
           "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261230-004-a917f963925fb2c62b5f.webp",
+          "credit": "時事Q（AI生成）",
+          "license": "OpenAI利用規約（生成出力）",
+          "license_url": "https://openai.com/policies/terms-of-use/",
+          "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+        }
+      ],
+      "related": []
+    },
+    {
+      "question_id": "20261230-005",
+      "images": [
+        {
+          "id": "20261230-005-I01",
+          "type": "diagram",
+          "title": "発電所周辺の住宅被害",
+          "caption": "イメージ図（実物とは異なります）：発電所の周辺に屋根が壊れたり傾いたりした住宅があることを示す、AI生成の資料イラスト。",
+          "is_reference": true,
+          "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2026/12/20261230-005-822307e5cf6f86cb295a.webp",
+          "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2026/12/20261230-005-822307e5cf6f86cb295a.webp",
           "credit": "時事Q（AI生成）",
           "license": "OpenAI利用規約（生成出力）",
           "license_url": "https://openai.com/policies/terms-of-use/",
