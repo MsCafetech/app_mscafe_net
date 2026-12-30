@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -25,6 +25,24 @@
               "url": "https://www.nikkei.com/article/DGXZQOCB301WR0Q6A231C2000000/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-002",
+      "related": [
+        {
+          "id": "20261230-002-R01",
+          "relation_type": "question",
+          "title": "条約とはどのような約束か",
+          "description": "条約は、国どうしが結ぶ国際的な約束です。原則として、条約に加わった国には、その約束を守る義務があります。身近な例は、子どもの権利（けんり）条約です。この条約に加わった国は、子どもが教育を受ける権利を守るために取り組みます。",
+          "relationship": "核不拡散（かくふかくさん）条約をきっかけに、条約の約束を守る義務を負うのはどの国かを学びます。",
+          "keywords": [
+            "条約",
+            "国際的な約束",
+            "子どもの権利条約"
+          ],
+          "sources": []
         }
       ]
     }
