@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -126,6 +126,30 @@
             {
               "name": "NHK",
               "url": "https://news.web.nhk/newsweb/na/nd-20261230de99401"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-007",
+      "related": [
+        {
+          "id": "20261230-007-R01",
+          "relation_type": "question",
+          "title": "家族の関係を定める民法",
+          "description": "民法は、家族の関係についてもきまりを定めている法律です。たとえば、結婚（けっこん）は、役所に届け出ることで法律上認められます。また、民法には、親が子を育て、教育することについてのきまりもあります。",
+          "relationship": "裁判で争われている結婚のきまりを入口に、民法が親子の関係についても定めていることを学びます。",
+          "keywords": [
+            "民法",
+            "家族",
+            "結婚",
+            "親子"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/9f960b2450c04ad787c1555fec788d24"
             }
           ]
         }
