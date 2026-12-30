@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -43,6 +43,30 @@
             "子どもの権利条約"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-003",
+      "related": [
+        {
+          "id": "20261230-003-R01",
+          "relation_type": "question",
+          "title": "カリブ海の島国キューバ",
+          "description": "キューバは、カリブ海の北西部にある島国です。地図でアメリカ南東部のフロリダ半島を見つけ、そこから南へ目を移すと、フロリダ海峡（フロリダかいきょう）をはさんでキューバがあります。",
+          "relationship": "ニュースに登場するキューバが、アメリカのどちら側にあるかを地図で確かめます。",
+          "keywords": [
+            "キューバ",
+            "カリブ海",
+            "フロリダ半島",
+            "フロリダ海峡"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000558898.html"
+            }
+          ]
         }
       ]
     }
