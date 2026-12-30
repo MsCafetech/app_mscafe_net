@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -176,6 +176,24 @@
               "url": "https://news.web.nhk/newsweb/na/nd-20261230de99439"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261230-009",
+      "related": [
+        {
+          "id": "20261230-009-R01",
+          "relation_type": "question",
+          "title": "パスポートは何を証明するのか",
+          "description": "日本のパスポートは、日本政府が発行する公的な書類です。持ち主が日本国籍（にほんこくせき）を持つことを証明します。氏名や顔写真が載っていて、持ち主がだれなのかを確かめるためにも使われます。",
+          "relationship": "海外でこまったときに相談できる先を知ることとあわせて、海外で自分がだれなのかを示す書類についても学べます。",
+          "keywords": [
+            "パスポート",
+            "国籍",
+            "身元の証明"
+          ],
+          "sources": []
         }
       ]
     }
