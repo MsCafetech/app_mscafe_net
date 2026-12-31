@@ -3,7 +3,7 @@
   "date": "2026-12-30",
   "language": "ja",
   "question_count": 10,
-  "related_count": 42,
+  "related_count": 43,
   "questions": [
     {
       "question_id": "20261230-001",
@@ -589,6 +589,25 @@
             "国会",
             "内閣",
             "裁判所"
+          ],
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/9f960b2450c04ad787c1555fec788d24"
+            }
+          ]
+        },
+        {
+          "id": "20261230-007-R05",
+          "relation_type": "question",
+          "title": "戸籍（こせき）は何を記録するの？",
+          "description": "戸籍は、日本国民の出生や結婚（けっこん）などを記録するもので、市区町村が管理します。戸籍の証明書を使うと、だれが親や子なのかなど、家族の関係を公的に証明できます。",
+          "relationship": "ニュースで取り上げられた結婚を入口に、家族の関係を公的に記録する仕組みを学びます。",
+          "keywords": [
+            "戸籍",
+            "出生",
+            "結婚",
+            "市区町村"
           ],
           "sources": [
             {
