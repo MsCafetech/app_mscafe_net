@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -47,6 +47,30 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3669601"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261231-003",
+      "related": [
+        {
+          "id": "20261231-003-R01",
+          "relation_type": "question",
+          "title": "国連安全保障理事会（こくれんあんぜんほしょうりじかい）の役割",
+          "description": "安全保障理事会は、世界の平和と安全を守ることを主な役割とする国連の機関です。争いが起きたときには、戦いをやめるよう求めることがあります。平和を保つために国連の部隊を送ることや、その部隊が現地で何をするかを決めることもあります。",
+          "relationship": "レバノン南部で活動した国連の部隊も、安全保障理事会が決めた任務にしたがって活動しました。",
+          "keywords": [
+            "国連",
+            "安全保障理事会",
+            "平和",
+            "レバノン南部"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15456481.html"
             }
           ]
         }
