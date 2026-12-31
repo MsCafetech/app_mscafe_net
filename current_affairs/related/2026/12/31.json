@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "language": "ja",
   "question_count": 10,
-  "related_count": 11,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -42,6 +42,25 @@
             "温度計",
             "日かげ",
             "空気の流れ"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669601"
+            }
+          ]
+        },
+        {
+          "id": "20261231-002-R02",
+          "relation_type": "question",
+          "title": "汗（あせ）が蒸発（じょうはつ）すると体が冷えるしくみ",
+          "description": "皮ふの上の汗にふくまれる水が水蒸気（すいじょうき）に変わることを、蒸発といいます。このとき、水はふれている皮ふから熱をうばいます。そのため皮ふが冷え、体温が上がりすぎるのをおさえる助けになります。",
+          "relationship": "アルゼンチンの猛暑（もうしょ）のニュースをきっかけに、暑いときに汗が体を冷やすしくみを学びます。",
+          "keywords": [
+            "汗",
+            "蒸発",
+            "皮ふ",
+            "体温"
           ],
           "sources": [
             {
