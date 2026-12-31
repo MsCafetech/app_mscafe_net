@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 819,
+  "count": 820,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -10949,6 +10949,36 @@
       "first_collected_at": "2026-11-27T15:37:06+09:00"
     },
     {
+      "id": "67395e13549f735d5f78ee5104bc2abbf3118c3c49b4a34817db2ee49db1e118",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "「2027年は穏やかな年に」　明治神宮、初詣でにぎわう:写真　:日本経済新聞",
+      "discovery_title": "「2027年は穏やかな年に」　明治神宮、初詣でにぎわう",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/photo/news/article/?ng=DGXZQOUD3111I0R31C26A2000000",
+      "discovered_url": "https://www.nikkei.com/photo/news/article/?ng=DGXZQOUD3111I0R31C26A2000000",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-01T06:02:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-01T06:02:36+09:00"
+    },
+    {
       "id": "67893e293d14f19f74ea696ac9c60f4524821c8bf90fc25975c7039f684fc7e1",
       "source_id": "mod",
       "publisher_id": "mod",
@@ -13363,7 +13393,7 @@
       "role": "discovery",
       "category": "news",
       "title": "12月から大幅拡充！　iDeCo最大活用法、60歳から資産1000万円も - 日本経済新聞",
-      "discovery_title": "12月から大幅拡充、iDeCo最大活用法　60歳から資産1000万円も",
+      "discovery_title": "iDeCo大幅拡充、最大活用法　60歳から資産1000万円も",
       "published_at": null,
       "publication_day": null,
       "updated_at": null,
@@ -13377,12 +13407,12 @@
       "date_method": null,
       "quality_flags": [
         "article_identity_unverified",
-        "body_extraction_deferred",
         "publication_unverified",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-22T12:02:02+09:00",
+      "collected_at": "2027-01-01T06:02:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-22T12:02:02+09:00"
     },
