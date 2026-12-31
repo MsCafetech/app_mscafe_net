@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 3,
+  "question_count": 4,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -73,6 +73,25 @@
               "url": "https://www.47news.jp/15456481.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261231-004",
+      "related": [
+        {
+          "id": "20261231-004-R01",
+          "relation_type": "question",
+          "title": "妊婦健診（にんぷけんしん）は何のために受けるの？",
+          "description": "妊婦健診では、母親の健康状態と、おなかの赤ちゃんの育ち方を確かめます。たとえば、母親の血圧をはかります。血圧が高くなっていないかを調べることで、母親の体の変化に早く気づくことができます。",
+          "relationship": "出産費用の話題をきっかけに、出産前の健診の役割を学びます。",
+          "keywords": [
+            "妊婦健診",
+            "母親",
+            "赤ちゃん",
+            "血圧"
+          ],
+          "sources": []
         }
       ]
     }
