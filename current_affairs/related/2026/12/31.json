@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 7,
+  "question_count": 8,
+  "related_count": 8,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -162,6 +162,30 @@
             {
               "name": "産経新聞",
               "url": "https://www.sankei.com/article/20261231-OP7DIURIBBHPHPR7FPSXDB767Y/?outputType=asynd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261231-008",
+      "related": [
+        {
+          "id": "20261231-008-R01",
+          "relation_type": "question",
+          "title": "東シナ海はどこにあるか",
+          "description": "東シナ海は、中国大陸の東、九州の西から南西に広がる海です。九州の南西に連なる南西諸島（なんせいしょとう）を地図で見つけると、その西側に東シナ海があります。",
+          "relationship": "中国が天然ガスを調べるために海底をほったと報じられた東シナ海を、地図で見つける手がかりになります。",
+          "keywords": [
+            "東シナ海",
+            "中国大陸",
+            "九州",
+            "南西諸島"
+          ],
+          "sources": [
+            {
+              "name": "共同通信・47NEWS",
+              "url": "https://www.47news.jp/15457486.html"
             }
           ]
         }
