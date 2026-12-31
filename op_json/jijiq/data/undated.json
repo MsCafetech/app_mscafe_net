@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 818,
+  "count": 819,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -16089,6 +16089,37 @@
       "collected_at": "2026-12-10T18:02:23+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-09T18:02:19+09:00"
+    },
+    {
+      "id": "a12eab161fac9690a0819f836c6b8592542201335c686d5d1221a213ea40b82f",
+      "source_id": "aist",
+      "publisher_id": "aist",
+      "source_name": "産業技術総合研究所",
+      "role": "discovery",
+      "category": "science",
+      "title": "ニュース",
+      "discovery_title": "2027年　年頭ごあいさつ",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.aist.go.jp/aist_j/news/au20270101.html",
+      "discovered_url": "https://www.aist.go.jp/aist_j/news/au20270101.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-01T00:02:12+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-01T00:02:12+09:00"
     },
     {
       "id": "a14565d9d8ecee8316f67d25532d04ba4fa864a0eebbb2e4fc4ac0bca70609bc",
