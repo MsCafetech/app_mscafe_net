@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "count": 674,
+  "count": 676,
   "articles": [
     {
       "id": "0065d9be5713fd548bb224dff468576f5d07725f35d2ee18abd059bc7edeaac1",
@@ -86,6 +86,36 @@
       "collected_at": "2026-12-30T00:01:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:21+09:00"
+    },
+    {
+      "id": "010013d59e261daeae42ff4a3f692bed13642a98e5f0d3e35c976bf65636d444",
+      "source_id": "tokyo_np",
+      "publisher_id": "tokyo_np",
+      "source_name": "東京新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ひたちなか市で発生のサツマイモ基腐病、土壌から感染と推定　茨城県が防除支援の対象拡大へ：東京新聞デジタル",
+      "discovery_title": "ひたちなか市で発生のサツマイモ基腐病、土壌から感染と推定　茨城県が防除支援の対象拡大へ",
+      "published_at": "2026-12-29T08:00:04+09:00",
+      "publication_day": "2026-12-29",
+      "updated_at": "2026-12-30T08:31:17+09:00",
+      "url": "https://www.tokyo-np.co.jp/article/538110",
+      "discovered_url": "https://www.tokyo-np.co.jp/article/538110",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-31T12:02:11+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-30T06:05:03+09:00"
     },
     {
       "id": "010e32745dccc1f031b4be85122a248f9b484bbea89d1d2369ccf27ac691b01b",
@@ -1448,7 +1478,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T14:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDS2P8WVDSUJUB00DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDS2P8WVDSUJUB00DM.html?iref=comtop_Apital_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDS2P8WVDSUJUB00DM.html?iref=comtop_Apital_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1459,7 +1489,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:00+09:00",
+      "collected_at": "2026-12-31T12:03:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:02:57+09:00"
     },
@@ -2735,7 +2765,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T12:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDQ1RBFVDQDIFI00ZM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDQ1RBFVDQDIFI00ZM.html?iref=comtop_Tech_science_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDQ1RBFVDQDIFI00ZM.html?iref=comtop_Tech_science_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -2746,7 +2776,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T18:02:24+09:00",
+      "collected_at": "2026-12-31T12:02:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:41+09:00"
     },
@@ -6253,6 +6283,34 @@
       "first_collected_at": "2026-12-30T00:01:42+09:00"
     },
     {
+      "id": "501416764cc4a56bf090953e8efa3e448378736e3dbf1f64dfcb55958c63d69c",
+      "source_id": "sankei",
+      "publisher_id": "sankei",
+      "source_name": "産経新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "紅白はAKB、乃木坂、イコラブら出場…今年は「国内回帰」か　Spotifyから分析",
+      "discovery_title": "今年の紅白はアイドル「国内回帰」データで分析",
+      "published_at": "2026-12-29T23:37:25+09:00",
+      "publication_day": "2026-12-29",
+      "updated_at": "2026-12-31T10:38:03+09:00",
+      "url": "https://www.sankei.com/article/20261229-QEIF3KAHOBDO7HQWKT3U4S2O2E/",
+      "discovered_url": "https://www.sankei.com/article/20261229-QEIF3KAHOBDO7HQWKT3U4S2O2E/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2026-12-31T12:01:52+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2026-12-31T12:01:52+09:00"
+    },
+    {
       "id": "5031dff54037a34dec1da9bf68084827c2824fb314db30e5032558548751f00f",
       "source_id": "nhk",
       "publisher_id": "nhk",
@@ -6878,7 +6936,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T14:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT3PNZVDTUNHB00YM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT3PNZVDTUNHB00YM.html?iref=comtop_Tech_science_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT3PNZVDTUNHB00YM.html?iref=comtop_Tech_science_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6889,7 +6947,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T18:02:22+09:00",
+      "collected_at": "2026-12-31T12:02:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:04:14+09:00"
     },
@@ -8666,7 +8724,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T08:20:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX349MVDXUTNB01RM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX349MVDXUTNB01RM.html?iref=comtop_Apital_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX349MVDXUTNB01RM.html?iref=comtop_Apital_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8677,7 +8735,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T12:03:02+09:00",
+      "collected_at": "2026-12-31T12:03:11+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:02:59+09:00"
     },
@@ -12198,7 +12256,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T06:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDP44HWVDPPJLB00BM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDP44HWVDPPJLB00BM.html?iref=comtop_ThemeRightS_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDP44HWVDPPJLB00BM.html?iref=comtop_Rensai1_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -12209,7 +12267,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T00:04:33+09:00",
+      "collected_at": "2026-12-31T12:04:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:04:33+09:00"
     },
@@ -15161,7 +15219,7 @@
       "category": "news",
       "title": "寺や神社を災害時の避難所に 国や宗教界など連携 協議会設立",
       "discovery_title": "寺や神社を災害時の避難所に 国や宗教界など連携 協議会設立",
-      "published_at": "2026-12-29T14:07:41+09:00",
+      "published_at": "2026-12-29T14:07:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": null,
       "url": "https://news.web.nhk/newsweb/na/nd-20261229de99225",
@@ -15174,7 +15232,7 @@
       "date_method": "feed_date",
       "quality_flags": [],
       "article_status": "metadata_only",
-      "collected_at": "2026-12-30T00:01:27+09:00",
+      "collected_at": "2026-12-31T12:01:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:27+09:00"
     },
@@ -15271,7 +15329,7 @@
       "role": "discovery",
       "category": "news",
       "title": "沖縄の世界遺産「首里城」正殿へ：どこが変わった？“琉球レッド”の建築美【首里城公園ガイド】",
-      "discovery_title": "沖縄の世界遺産「首里城」正殿へ：どこが変わった？“琉球レッド”の建築美【首里城公園ガイド】 首里城公園（那覇市）のメインスポット「首里城正殿」が11月に復活。再建を機に、琉球王国黄金期の姿に近づいた。宮殿や櫓門（やぐらもん）、エキゾチックな意匠など、国際的観光地の見どころをガイドする。 TRAVEL  |  2026. 12. 29  |  ニッポンドットコム編集部",
+      "discovery_title": "沖縄の世界遺産「首里城」正殿へ：どこが変わった？“琉球レッド”の建築美【首里城公園ガイド】 TRAVEL  |  2026. 12. 29  |  ニッポンドットコム編集部",
       "published_at": "2026-12-29T06:00:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T06:00:00+09:00",
@@ -15287,7 +15345,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T00:01:15+09:00",
+      "collected_at": "2026-12-31T12:01:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:15+09:00"
     },
@@ -15473,7 +15531,7 @@
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-29T20:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT2329VDTTLTB006M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT2329VDTTLTB006M.html?iref=comtop_Tech_science_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT2329VDTTLTB006M.html?iref=comtop_Tech_science_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15484,7 +15542,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-30T18:02:20+09:00",
+      "collected_at": "2026-12-31T12:02:22+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:25+09:00"
     },
@@ -17844,7 +17902,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「他に移動手段が無かった」生徒乗せ約16㎞を4往復半…高校教員の懲戒処分にSNSは「重すぎる」 県教委への追加取材で見えた事実【後編】",
-      "discovery_title": "2 「他に移動手段が無かった」生徒乗せ約16㎞を4往復半…高校教員の懲戒処分にSNSは「…",
+      "discovery_title": "4 「他に移動手段が無かった」生徒乗せ約16㎞を4往復半…高校教員の懲戒処分にSNSは「…",
       "published_at": "2026-12-29T10:01:00+09:00",
       "publication_day": "2026-12-29",
       "updated_at": "2026-12-30T08:15:00+09:00",
@@ -17860,7 +17918,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2026-12-31T06:01:45+09:00",
+      "collected_at": "2026-12-31T12:01:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T00:01:40+09:00"
     },
