@@ -40,7 +40,7 @@ window.addEventListener('error', function (e) {
 window.addEventListener('load', function () {
   var a = document.getElementById('app');
   if (a && !a.children.length && !window.__siteReady) {
-    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 693,539 バイト）。</pre>';
+    a.innerHTML = '<pre style="white-space:pre-wrap;padding:16px;font:13px/1.6 monospace;color:#b00020;background:#fff">表示エラー: スクリプトが実行されませんでした。ファイルが途中で切れていないか確認してください（正しいサイズ: 694,134 バイト）。</pre>';
   }
 });
 </script>
@@ -227,6 +227,7 @@ button{font:inherit;color:inherit}
 .nav ul a{color:var(--on-deep-muted);text-decoration:none;padding:4px 0}
 .nav ul a:hover{color:var(--on-deep)}
 .hero-copy{padding-block:36px 72px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px}.hero-cta span{font-size:14px;color:var(--on-deep-muted)}
 .tag{font:500 12px/1.4 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--on-deep-muted)}
 h1{font:900 clamp(34px,6vw,60px)/1.2 var(--f-display);margin:14px 0 20px;text-wrap:balance}
 h1 .hl,.pn-h .hl{background:var(--mask);color:var(--mask-ink);padding:0 .14em;border-radius:.16em}
@@ -3779,17 +3780,19 @@ const render = () => {
     document.head.appendChild(font);
     const st = document.createElement('style'); st.id = 'site-css'; st.textContent = CSS; document.head.appendChild(st);
   }
+  const YOMITAP_URL = 'https://mscafe.net/english/';
   $('#app').innerHTML = `
 <header class="hero" id="top"><canvas id="bg" aria-hidden="true"></canvas>
   <div class="wrap">
     <nav class="nav" aria-label="${L('サイト内メニュー', 'Site menu')}">
       <a class="brand" href="#top"><img class="brand-ico" src="${ADMIN_ICON}" alt="" width="40" height="40"><span>${SITE.name}</span><span class="tld">${SITE.tld}</span></a>
-      <div class="nav-r"><ul><li><a href="#apps">${L('アプリ', 'Apps')}</a></li><li><a href="#team">${L('開発体制', 'Our team')}</a></li><li><a href="#admin">${L('店長', 'Caf\u00E9 Manager')}</a></li><li><a href="#legal">${L('ポリシー・お問い合わせ', 'Policies & contact')}</a></li></ul>${langSw('hd')}</div>
+      <div class="nav-r"><ul><li><a href="#apps">${L('アプリ', 'Apps')}</a></li><li><a href="#team">${L('開発体制', 'Our team')}</a></li><li><a href="#admin">${L('店長', 'Caf\u00E9 Manager')}</a></li><li><a href="${YOMITAP_URL}">${L('英語読み上げ', 'English read-aloud')}</a></li><li><a href="#legal">${L('ポリシー・お問い合わせ', 'Policies & contact')}</a></li></ul>${langSw('hd')}</div>
     </nav>
     <div class="hero-copy">
       <p class="tag">App Caf\u00E9 by ${SITE.admin}</p>
       <h1>${L('<span class="nb">毎日使う<span class="hl">道具</span>を、</span><span class="nb">少しずつ。</span>', '<span class="nb">Brewing everyday <span class="hl">tools</span>,</span> <span class="nb">a little at a time.</span>')}</h1>
       <p class="lead">${SITE.lead}</p>
+      <p class="hero-cta"><a class="btn btn-main" href="${YOMITAP_URL}">${L('英語読み上げ「タップで英語」を開く', 'Open “Tap English” read-aloud')}</a><span>${L('英文をタップすると、一文ずつ読み上げます。', 'Tap an English sentence to hear it read aloud.')}</span></p>
     </div>
   </div>
 </header>
