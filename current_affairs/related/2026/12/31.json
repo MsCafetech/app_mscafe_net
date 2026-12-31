@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 6,
+  "question_count": 7,
+  "related_count": 7,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -138,6 +138,30 @@
             {
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?k=2026123100323&g=int"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261231-007",
+      "related": [
+        {
+          "id": "20261231-007-R01",
+          "relation_type": "question",
+          "title": "日本の最西端（さいせいたん）にある与那国島（よなぐにじま）",
+          "description": "日本の領土で最も西にあるのは、沖縄県（おきなわけん）の与那国島です。北を上にした地図で見ると、台湾（たいわん）は与那国島の左側、つまり西にあります。与那国島から台湾までは、直線で約110キロメートルです。",
+          "relationship": "船の活動が報じられた海は、与那国島の南にあります。地図では、島の南の海と西にある台湾を分けて確かめましょう。",
+          "keywords": [
+            "最西端",
+            "与那国島",
+            "沖縄県",
+            "台湾"
+          ],
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261231-OP7DIURIBBHPHPR7FPSXDB767Y/?outputType=asynd"
             }
           ]
         }
