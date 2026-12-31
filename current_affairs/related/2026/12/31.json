@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 8,
+  "question_count": 9,
+  "related_count": 9,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -188,6 +188,24 @@
               "url": "https://www.47news.jp/15457486.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261231-009",
+      "related": [
+        {
+          "id": "20261231-009-R01",
+          "relation_type": "question",
+          "title": "キューバ島とフロリダ半島の位置関係",
+          "description": "フロリダ半島は、アメリカの南東部から南にのびています。キューバ島は、その半島の南にあります。地図では、半島の先からフロリダ海峡（フロリダかいきょう）をはさんで、キューバ島を見つけられます。",
+          "relationship": "ニュースに出てくるキューバとアメリカが、海をはさんで近いことを地図で確かめられます。",
+          "keywords": [
+            "キューバ島",
+            "フロリダ半島",
+            "フロリダ海峡"
+          ],
+          "sources": []
         }
       ]
     }
