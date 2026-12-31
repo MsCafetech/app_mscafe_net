@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -23,6 +23,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20261231-002",
+      "related": [
+        {
+          "id": "20261231-002-R01",
+          "relation_type": "question",
+          "title": "気温はなぜ日かげで測るのか",
+          "description": "気温とは、空気の温度のことです。温度計に強い日差しが直接当たると、温度計そのものが温まり、空気の温度よりも高い値を示すことがあります。そこで、日差しをさえぎり、まわりの空気が温度計の近くを通りぬけるようにして測ります。空気が流れると、温度計の温度がまわりの空気の温度に近づきやすくなります。",
+          "relationship": "アルゼンチンの猛暑（もうしょ）のニュースに出てくる「気温」を手がかりに、空気の温度の測り方を学びます。",
+          "keywords": [
+            "気温",
+            "温度計",
+            "日かげ",
+            "空気の流れ"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669601"
             }
           ]
         }
