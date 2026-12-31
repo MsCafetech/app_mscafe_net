@@ -120,7 +120,36 @@
         }
       ],
       "id": "20261231-004"
+    },
+    {
+      "news_date": "2026-12-31",
+      "category": "science",
+      "difficulty": 1,
+      "question_type": "current_affairs",
+      "news_title": "ハワイ島のキラウエア火山で大規模な噴火（ふんか）",
+      "news_summary": "ハワイ島のキラウエア火山が噴火し、1秒あたりに流れ出た溶岩の量は、最も多いときに過去最大となった。",
+      "question": "ハワイ島のキラウエア火山が噴火しました。1秒あたりに流れ出た溶岩（ようがん）の量は、最も多いときに過去最大となりました。\n\n地表に出る前の、地下で高温のためにとけている岩石を何とよびますか。",
+      "choices": [
+        "マグマ",
+        "溶岩",
+        "火山灰",
+        "火山ガス"
+      ],
+      "correct_index": 0,
+      "explanation": "地下にある、高温でとけた岩石をマグマといいます。マグマが地表に流れ出ると、溶岩とよばれます。火山灰は噴火で飛び散る細かい粒（つぶ）で、火山ガスは火山から出る気体です。",
+      "keywords": [
+        "ハワイ島",
+        "キラウエア火山",
+        "流出率"
+      ],
+      "sources": [
+        {
+          "name": "テレ朝news",
+          "url": "https://news.tv-asahi.co.jp/news_international/articles/000559016.html"
+        }
+      ],
+      "id": "20261231-005"
     }
   ],
-  "question_count": 4
+  "question_count": 5
 }
