@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 9,
-  "related_count": 15,
+  "question_count": 10,
+  "related_count": 16,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -320,6 +320,31 @@
             {
               "name": "FNNプライムオンライン",
               "url": "https://www.fnn.jp/articles/-/1181478"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-010",
+      "related": [
+        {
+          "id": "20270101-010-R01",
+          "relation_type": "question",
+          "title": "紅海の南の出入り口、バブ・エル・マンデブ海峡（ばぶ・える・まんでぶかいきょう）",
+          "description": "バブ・エル・マンデブ海峡は、紅海の南のはしとアデン湾（あでんわん）を結んでいます。地図で見ると、北東側はアラビア半島の南西のはし、南西側はアフリカ大陸の東部です。このように、陸地にはさまれ、二つの海を結ぶせまい水路を海峡といいます。",
+          "relationship": "発表で取り上げられた紅海南部に注目し、紅海から南へ出る場所を地図でたどります。",
+          "keywords": [
+            "紅海",
+            "バブ・エル・マンデブ海峡",
+            "アデン湾",
+            "アラビア半島",
+            "アフリカ大陸"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000559106.html"
             }
           ]
         }
