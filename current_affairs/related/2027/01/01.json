@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 6,
-  "related_count": 12,
+  "question_count": 7,
+  "related_count": 13,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -256,6 +256,26 @@
               "url": "https://www.asahi.com/articles/ASVD05DRZVD0UHBI00XM.html"
             }
           ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-007",
+      "related": [
+        {
+          "id": "20270101-007-R01",
+          "relation_type": "answer",
+          "title": "インドとパキスタンの分離独立",
+          "description": "今のインドやパキスタンをふくむ地域は、かつてイギリスの支配下にありました。1947年にその支配が終わり、インドとパキスタンは別々の国として独立しました。国を分ける際（さい）には、イスラム教を信じる人が多数をしめる地域が、主にパキスタンになりました。",
+          "relationship": "インドとパキスタンの国境が生まれたきっかけは、1947年の分離独立です。",
+          "keywords": [
+            "インド",
+            "パキスタン",
+            "イギリス",
+            "分離独立",
+            "1947年"
+          ],
+          "sources": []
         }
       ]
     }
