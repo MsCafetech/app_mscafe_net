@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 5,
-  "related_count": 11,
+  "question_count": 6,
+  "related_count": 12,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -227,6 +227,33 @@
             {
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUA2557V0V21C26A2000000/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-006",
+      "related": [
+        {
+          "id": "20270101-006-R01",
+          "relation_type": "question",
+          "title": "アメリカの法律ができるまで",
+          "description": "アメリカの連邦議会（れんぽうぎかい）は、上院と下院の二つに分かれています。法律の案を「法案」といいます。上院と下院が同じ内容の法案をそれぞれ可決すると、その法案は大統領に送られます。可決とは、議会が案を認めることです。大統領が法案に署名（しょめい）すると、法律として成立します。",
+          "relationship": "ニュースに出てくる大統領の署名を手がかりに、法律が成立するまでに議会と大統領がどう関わるかを学びます。",
+          "keywords": [
+            "アメリカ",
+            "連邦議会",
+            "上院",
+            "下院",
+            "法案",
+            "大統領",
+            "署名"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD05DRZVD0UHBI00XM.html"
             }
           ]
         }
