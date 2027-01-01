@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 7,
-  "related_count": 13,
+  "question_count": 8,
+  "related_count": 14,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -276,6 +276,29 @@
             "1947年"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-008",
+      "related": [
+        {
+          "id": "20270101-008-R01",
+          "relation_type": "question",
+          "title": "言い渡された刑（けい）を軽くする「減刑（げんけい）」",
+          "description": "裁判で、罪（つみ）を犯したと認められることを有罪（ゆうざい）といいます。刑は、その罪に対して科される罰（ばつ）です。アメリカのカリフォルニア州の減刑では、言い渡された刑を軽くしますが、有罪の判断は取り消しません。",
+          "relationship": "知事が刑を軽くするよう求めたニュースをきっかけに、刑を軽くすることと、有罪の判断を取り消すことの違いを学びます。",
+          "keywords": [
+            "減刑",
+            "有罪",
+            "カリフォルニア州"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669694"
+            }
+          ]
         }
       ]
     }
