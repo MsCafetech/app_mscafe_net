@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "language": "ja",
   "question_count": 10,
-  "related_count": 41,
+  "related_count": 42,
   "questions": [
     {
       "question_id": "20261231-001",
@@ -423,6 +423,25 @@
             "地形図",
             "坂",
             "谷"
+          ],
+          "sources": [
+            {
+              "name": "テレ朝news",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000559016.html"
+            }
+          ]
+        },
+        {
+          "id": "20261231-005-R05",
+          "relation_type": "question",
+          "title": "溶岩（ようがん）が固まった土地に植物が育つまで",
+          "description": "溶岩が冷えて固まったばかりの土地には、土がほとんどありません。それでも、風などで運ばれた種が岩の割れ目に入りこむことがあります。割れ目には雨水や細かな砂がたまりやすく、種が芽を出して根をのばせる場所になることがあります。",
+          "relationship": "ハワイ島のキラウエア火山から溶岩が流れ出たニュースをきっかけに、土の少ない岩場で植物が育ち始める条件を学びます。",
+          "keywords": [
+            "溶岩",
+            "岩の割れ目",
+            "種",
+            "植物"
           ],
           "sources": [
             {
