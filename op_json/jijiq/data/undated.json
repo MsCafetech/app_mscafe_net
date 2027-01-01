@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 822,
+  "count": 824,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -7276,6 +7276,36 @@
       "first_collected_at": "2026-11-27T15:38:54+09:00"
     },
     {
+      "id": "4038e286b634ff990c589850226605ddcced35a32f158852e45f3a86006fedcb",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "能登半島地震3年　続く仮設住宅の暮らし（写真特集）:写真　:日本経済新聞",
+      "discovery_title": "能登半島地震3年　続く仮設住宅の暮らし（写真特集）",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/photo/special/article/?ng=DGXZQOFH283GN0Y6A221C2000000",
+      "discovered_url": "https://www.nikkei.com/photo/special/article/?ng=DGXZQOFH283GN0Y6A221C2000000",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-01T18:01:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-01T18:01:53+09:00"
+    },
+    {
       "id": "4064718315a55f0cb90a4729881d9ea82d904c41a3a47609e06a6301afd25abb",
       "source_id": "boj",
       "publisher_id": "boj",
@@ -13712,6 +13742,35 @@
       "collected_at": "2026-12-01T21:34:18+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:33:42+09:00"
+    },
+    {
+      "id": "85d710ab37d56b9ef007d8401d68bdd26a029987d3dff51a75f19caa666b2bcc",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "長州力さん「もういいかなAIは」　ハマったのに心が離れた理由とは 動画：朝日新聞",
+      "discovery_title": "長州力さん「もういいかなAIは」　ハマったのに心が離れた理由とは",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDX1TVWVDXTIPE00NM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDX1TVWVDXTIPE00NM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-01T18:03:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-01T18:03:53+09:00"
     },
     {
       "id": "85ffd89f41c80ff8e24c4ff6f2e864234e7bb36b5d099e53a01792eec5a0f729",
