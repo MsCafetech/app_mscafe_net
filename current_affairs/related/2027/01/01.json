@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 2,
-  "related_count": 2,
+  "question_count": 3,
+  "related_count": 3,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -43,6 +43,29 @@
             {
               "name": "FNNプライムオンライン",
               "url": "https://www.fnn.jp/articles/-/1181688"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-003",
+      "related": [
+        {
+          "id": "20270101-003-R01",
+          "relation_type": "question",
+          "title": "新聞は取材した事実をどう伝えるか",
+          "description": "新聞記者は、出来事が起きた場所を自分の目で見たり、その場にいた人から話を聞いたりして情報を集めます。これを取材といいます。聞いた話を別の人の話や記録と照らし合わせるのは、思いちがいなどによるまちがいを防ぐためです。新聞では、いつ、どこで、何が起きたのかといった大切な情報を記事の初めの方に示すことが多く、読者は出来事のあらましをつかめます。",
+          "relationship": "作家の織田作之助（おださくのすけ）が新聞記者として書いた記事が見つかったことをきっかけに、新聞が出来事を確かめて伝える方法を学びます。",
+          "keywords": [
+            "新聞記者",
+            "取材",
+            "事実確認（じじつかくにん）"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261231de99755"
             }
           ]
         }
