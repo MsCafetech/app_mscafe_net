@@ -3,7 +3,7 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 17,
+  "related_count": 18,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -240,6 +240,25 @@
             "ホルムズ海峡",
             "ペルシャ湾",
             "オマーン湾"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA2557V0V21C26A2000000/"
+            }
+          ]
+        },
+        {
+          "id": "20270101-005-R02",
+          "relation_type": "question",
+          "title": "パイプラインで原油を運ぶ仕組み",
+          "description": "原油を運ぶパイプラインは、長くつないだ管です。ポンプで原油を押（お）し、管の中を流します。こうして、原油を取り出す油田から、原油を船に積む港などへ運びます。",
+          "relationship": "イラクで整備が計画されているパイプラインに着目し、原油が管の中をどう移動するかを学びます。",
+          "keywords": [
+            "原油",
+            "パイプライン",
+            "ポンプ",
+            "油田"
           ],
           "sources": [
             {
