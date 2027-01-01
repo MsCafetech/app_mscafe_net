@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 8,
-  "related_count": 14,
+  "question_count": 9,
+  "related_count": 15,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -297,6 +297,29 @@
             {
               "name": "AFPBB News",
               "url": "https://www.afpbb.com/articles/-/3669694"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-009",
+      "related": [
+        {
+          "id": "20270101-009-R01",
+          "relation_type": "question",
+          "title": "カシミール地方はどこにある？",
+          "description": "カシミール地方は南アジアの北部にあります。カシミール地方はインド北部とパキスタン北東部の境界付近に広がり、中国が実効支配する地域も含みます。そのあたりにあるヒマラヤ山脈（ひまらやさんみゃく）の西部と、その周りの山地に広がるのがカシミール地方です。",
+          "relationship": "雪崩（なだれ）が起きた地方を、南アジアの地図でヒマラヤ山脈を目印にして探します。",
+          "keywords": [
+            "カシミール地方",
+            "南アジア",
+            "ヒマラヤ山脈"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1181478"
             }
           ]
         }
