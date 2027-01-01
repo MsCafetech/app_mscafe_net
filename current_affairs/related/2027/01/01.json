@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 4,
-  "related_count": 10,
+  "question_count": 5,
+  "related_count": 11,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -204,6 +204,29 @@
             {
               "name": "東京新聞",
               "url": "https://www.tokyo-np.co.jp/article/538490"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-005",
+      "related": [
+        {
+          "id": "20270101-005-R01",
+          "relation_type": "question",
+          "title": "ホルムズ海峡（ホルムズかいきょう）はどこにある？",
+          "description": "海峡とは、陸と陸の間にあるせまい海の通り道です。地図でペルシャ湾を見つけたら、その南東のはしを見てみましょう。そこにホルムズ海峡があり、ペルシャ湾からオマーン湾へ出る船はここを通ります。",
+          "relationship": "イラクで計画されている原油パイプラインの整備は、原油を運ぶときにホルムズ海峡にたよらずにすむ道をつくるためです。",
+          "keywords": [
+            "ホルムズ海峡",
+            "ペルシャ湾",
+            "オマーン湾"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA2557V0V21C26A2000000/"
             }
           ]
         }
