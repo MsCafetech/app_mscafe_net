@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 820,
+  "count": 822,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -3062,6 +3062,35 @@
       "collected_at": "2026-11-29T12:38:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:40:52+09:00"
+    },
+    {
+      "id": "1c0b4ea446a55f1c473358e628df496e016857fb791d52c6001e58bb4058157e",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "元日の能登半島地震から3年　上空写真で比較する輪島と珠洲の変化 動画：朝日新聞",
+      "discovery_title": "元日の能登半島地震から3年　上空写真で比較する輪島と珠洲の変化",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDS0JG7VDSUQIP02WM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDS0JG7VDSUQIP02WM.html?iref=comtop_Movie_01",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-01T12:04:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-01T12:04:33+09:00"
     },
     {
       "id": "1c22f5b76104a13694b0c29e49a892bb40b5cfe36e470dfed95d4a66b48cc92d",
@@ -12919,6 +12948,35 @@
       "collected_at": "2026-12-15T12:02:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-13T00:01:57+09:00"
+    },
+    {
+      "id": "8046864d63d86f7bddf040aadd42fdba249cb13c1b4f0b43cde56b03028d1e8b",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "物価高の年の瀬に買うもの、見送るもの　全国で聞いた譲れない一品 動画：朝日新聞",
+      "discovery_title": "物価高の年の瀬に買うもの、見送るもの　全国で聞いた譲れない一品",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDY32NMVDYUQIP00BM.html",
+      "discovered_url": "https://www.asahi.com/video/articles/ASVDY32NMVDYUQIP00BM.html?iref=comtop_Movie_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-01T12:04:36+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-01T12:04:36+09:00"
     },
     {
       "id": "8048f1684c359b41d4051194a03c63b94348fc7861eb37252c71b4671bab58f7",
