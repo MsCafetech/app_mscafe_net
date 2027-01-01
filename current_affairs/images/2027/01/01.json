@@ -3,8 +3,8 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 17,
-  "image_count": 27,
+  "related_count": 18,
+  "image_count": 28,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -449,7 +449,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20270101-007-R01",
+          "images": [
+            {
+              "id": "20270101-007-R01-I01",
+              "type": "diagram",
+              "title": "1947年のインドとパキスタンの分離独立",
+              "caption": "イメージ図（実物とは異なります）：イギリスの支配下にあった地域から、1947年にインドとパキスタンが別々に独立したことを示すAI生成の資料イラストです。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2027/01/20270101-007-R01-de87ace2d9fd51f72be8.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2027/01/20270101-007-R01-de87ace2d9fd51f72be8.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20270101-008",
