@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 3,
-  "related_count": 9,
+  "question_count": 4,
+  "related_count": 10,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -180,6 +180,30 @@
             {
               "name": "NHK NEWS WEB",
               "url": "https://news.web.nhk/newsweb/na/nd-20261231de99755"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-004",
+      "related": [
+        {
+          "id": "20270101-004-R01",
+          "relation_type": "question",
+          "title": "工場の排熱（はいねつ）で温室を暖めるしくみ",
+          "description": "工場でものを作るときに出る熱のうち、使われずに外へ放たれる熱を排熱といいます。この熱を利用する方法の一つは、工場で水を温め、その温水を管で温室まで運ぶことです。温水が通る管からまわりの空気に熱が伝わり、温室が暖まります。",
+          "relationship": "日本では、工場から出る熱を使ってコーヒーを育てる試みが行われています。温水を使う方法は、工場の熱を植物を育てる場所に届けるしくみの一例です。",
+          "keywords": [
+            "排熱",
+            "温水",
+            "温室",
+            "熱の伝わり方"
+          ],
+          "sources": [
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/538490"
             }
           ]
         }
