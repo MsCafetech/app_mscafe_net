@@ -3,7 +3,7 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 3,
-  "related_count": 3,
+  "related_count": 4,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -21,6 +21,25 @@
             "司法"
           ],
           "sources": []
+        },
+        {
+          "id": "20270101-001-R02",
+          "relation_type": "question",
+          "title": "台湾（たいわん）と台湾海峡（たいわんかいきょう）の位置",
+          "description": "台湾は、東アジアにある島です。地図では、中国大陸の南東の海岸から海をはさんだところに見つかります。台湾と中国大陸の間にある海を、台湾海峡といいます。",
+          "relationship": "ニュースで武器の輸出先として出てくる台湾を、東アジアの地図で見つける手がかりになります。",
+          "keywords": [
+            "台湾",
+            "台湾海峡",
+            "中国大陸",
+            "東アジア"
+          ],
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOGN0102H0R00C27A1000000/"
+            }
+          ]
         }
       ]
     },
