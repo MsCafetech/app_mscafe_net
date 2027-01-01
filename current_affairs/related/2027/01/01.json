@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2027-01-01",
   "language": "ja",
-  "question_count": 1,
-  "related_count": 1,
+  "question_count": 2,
+  "related_count": 2,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -21,6 +21,30 @@
             "司法"
           ],
           "sources": []
+        }
+      ]
+    },
+    {
+      "question_id": "20270101-002",
+      "related": [
+        {
+          "id": "20270101-002-R01",
+          "relation_type": "question",
+          "title": "キューバとフロリダ半島の間にある海",
+          "description": "キューバはカリブ海の島国です。アメリカ南東部にあるフロリダ半島の南に位置します。フロリダ半島とキューバの間にある細長い海を、フロリダ海峡（フロリダかいきょう）といいます。",
+          "relationship": "ニュースに登場するアメリカとキューバが、海をはさんでどこで近づくかを地図で確かめられます。",
+          "keywords": [
+            "キューバ",
+            "カリブ海",
+            "フロリダ半島",
+            "フロリダ海峡"
+          ],
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1181688"
+            }
+          ]
         }
       ]
     }
