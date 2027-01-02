@@ -3,7 +3,7 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 45,
+  "related_count": 46,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -686,6 +686,24 @@
             "州の法律",
             "テキサス州",
             "ミシガン州"
+          ],
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669694"
+            }
+          ]
+        },
+        {
+          "id": "20270101-008-R05",
+          "relation_type": "question",
+          "title": "太平洋に面するカリフォルニア州",
+          "description": "カリフォルニア州は、アメリカ本土の西側にあります。北を上にした地図では、カリフォルニア州の西（左）に太平洋が広がっています。州と太平洋が接する線が海岸線です。",
+          "relationship": "ニュースの舞台となったカリフォルニア州を地図で探し、太平洋に面する海岸を確かめます。",
+          "keywords": [
+            "カリフォルニア州",
+            "アメリカ西海岸",
+            "太平洋"
           ],
           "sources": [
             {
