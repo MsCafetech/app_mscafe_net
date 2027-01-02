@@ -3,7 +3,7 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 36,
+  "related_count": 37,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -440,6 +440,24 @@
             "国際分業",
             "部品",
             "組み立て"
+          ],
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVD05DRZVD0UHBI00XM.html"
+            }
+          ]
+        },
+        {
+          "id": "20270101-006-R04",
+          "relation_type": "question",
+          "title": "完成した自動車を運ぶ専用船（せんようせん）",
+          "description": "自動車専用船に車を積むときは、運転手が車を運転し、岸と船をつなぐスロープ（坂道）を通って船内に入ります。船の中は立体駐車場（りったいちゅうしゃじょう）のように何階にも分かれていて、それぞれの階に車を並べることで、一度に多くの車を運べます。",
+          "relationship": "中国製の車の輸入をめぐるニュースをきっかけに、完成した車を海の向こうへ運ぶ船の工夫を学びます。",
+          "keywords": [
+            "自動車専用船",
+            "スロープ",
+            "海上輸送"
           ],
           "sources": [
             {
