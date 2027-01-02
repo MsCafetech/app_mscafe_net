@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 826,
+  "count": 828,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -3084,11 +3084,11 @@
       "body_method": null,
       "date_method": null,
       "quality_flags": [
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T12:04:33+09:00",
+      "collected_at": "2027-01-02T18:04:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T12:04:33+09:00"
     },
@@ -7326,11 +7326,11 @@
       "date_method": null,
       "quality_flags": [
         "possible_paywall",
-        "body_extraction_deferred",
-        "publication_date_unknown"
+        "publication_date_unknown",
+        "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T18:01:53+09:00",
+      "collected_at": "2027-01-02T18:02:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T18:01:53+09:00"
     },
@@ -9333,6 +9333,37 @@
       "collected_at": "2026-11-29T12:33:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:54+09:00"
+    },
+    {
+      "id": "5719c839b563f154548892fd9d50d074dd2f3c244d4abbeac3939c2798dcb3ad",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "映像　：日本経済新聞",
+      "discovery_title": "百貨店やイオンで初売り　物価高で食料品の福袋が人気",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.nikkei.com/video/6410396343112",
+      "discovered_url": "https://www.nikkei.com/video/6410396343112",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "article_identity_unverified",
+        "body_extraction_deferred",
+        "publication_unverified",
+        "publication_date_unknown"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T18:02:08+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T18:02:08+09:00"
     },
     {
       "id": "572fae019a602b7e6d549aa7bece44066f9582b686e6971b4e1b36936f64d7e3",
@@ -18891,6 +18922,35 @@
       "collected_at": "2026-11-29T12:32:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-11-27T15:37:57+09:00"
+    },
+    {
+      "id": "c15c85e41a8fe0a8066573a59704327c10a6201e301d363a807e69db00e8c675",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "ナチスも試みた人間の再定義　「もの」化する社会に問う　藤原辰史氏",
+      "discovery_title": "ナチスも試みた人間の再定義　「もの」化する社会に問う　藤原辰史氏",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDR41BQVDRUPQJ00JM.html?iref=comtop_Opinion_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDR41BQVDRUPQJ00JM.html?iref=comtop_Opinion_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2027-01-02T18:04:06+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T18:04:06+09:00"
     },
     {
       "id": "c30ef5860ce70fa07e31de0c0ab408ccf5134db2ae7d9a5fd2c94ac88ebb40ce",
