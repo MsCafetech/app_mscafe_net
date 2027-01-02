@@ -3,7 +3,7 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 42,
+  "related_count": 43,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -326,6 +326,31 @@
             "種子"
           ],
           "sources": []
+        },
+        {
+          "id": "20270101-004-R05",
+          "relation_type": "answer",
+          "title": "日本はどこからコーヒーの生豆を輸入する？",
+          "description": "コーヒーの豆は、焙煎していないものを生豆といいます。2023年に日本が生豆を輸入した相手国には、南アメリカのブラジルとコロンビア、東南アジアのベトナムがあります。",
+          "relationship": "コーヒーの産地を考える問題から、日本で飲まれるコーヒーと海外の農業とのつながりを、輸入相手国に注目して学びます。",
+          "keywords": [
+            "コーヒー",
+            "生豆",
+            "輸入",
+            "ブラジル",
+            "コロンビア",
+            "ベトナム"
+          ],
+          "sources": [
+            {
+              "name": "全日本コーヒー協会",
+              "url": "https://coffee.ajca.or.jp/wordpress/wp-content/uploads/2026/03/data-24-2025-2.pdf"
+            },
+            {
+              "name": "全日本コーヒー協会",
+              "url": "https://www.ajca.or.jp/pdf/data-gc-yunyuryou-tanka2024.pdf"
+            }
+          ]
         }
       ]
     },
