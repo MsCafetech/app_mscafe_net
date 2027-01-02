@@ -3,8 +3,8 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 34,
-  "image_count": 44,
+  "related_count": 35,
+  "image_count": 45,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -291,6 +291,24 @@
               "is_reference": true,
               "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2027/01/20270101-003-R04-7e7282b238c0301381f0.webp",
               "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2027/01/20270101-003-R04-7e7282b238c0301381f0.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        },
+        {
+          "related_id": "20270101-003-R05",
+          "images": [
+            {
+              "id": "20270101-003-R05-I01",
+              "type": "diagram",
+              "title": "道頓堀の水路と芝居小屋・法善寺",
+              "caption": "イメージ図（実物とは異なります）：道頓堀の水路の南側に集まった芝居小屋と、同じ南側にある法善寺を示すAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2027/01/20270101-003-R05-23dc07138809de1d7f8f.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2027/01/20270101-003-R05-23dc07138809de1d7f8f.webp",
               "credit": "時事Q（AI生成）",
               "license": "OpenAI利用規約（生成出力）",
               "license_url": "https://openai.com/policies/terms-of-use/",
