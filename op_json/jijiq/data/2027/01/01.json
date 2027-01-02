@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2027-01-01",
-  "count": 623,
+  "count": 635,
   "articles": [
     {
       "id": "000b0de0d4aac1a6501856edaa6fedb41bec3b952bd4b9c4b825ddb3588c4dbe",
@@ -1053,7 +1053,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVD00664VD0UHBI00LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD00664VD0UHBI00LM.html?iref=comtop_Rensai2_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVD00664VD0UHBI00LM.html?iref=comtop_International_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1064,7 +1064,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:03:15+09:00",
+      "collected_at": "2027-01-02T12:01:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:51+09:00"
     },
@@ -1693,7 +1693,7 @@
       "role": "discovery",
       "category": "news",
       "title": "トランプ氏私邸、キューバが標的に？　イスラエルが情報提供と米報道",
-      "discovery_title": "17時間前 トランプ氏私邸、キューバが標的に？　イスラエルが情報提供と米報道",
+      "discovery_title": "23時間前 トランプ氏私邸、キューバが標的に？　イスラエルが情報提供と米報道",
       "published_at": "2027-01-01T12:28:19+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T12:28:19+09:00",
@@ -1709,7 +1709,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:12+09:00",
+      "collected_at": "2027-01-02T12:03:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:54+09:00"
     },
@@ -1918,12 +1918,12 @@
       "role": "discovery",
       "category": "news",
       "title": "元日から関東各地で強風相次ぐ　明治神宮では倒木で複数のけが人",
-      "discovery_title": "元日から関東各地で強風相次ぐ　明治神宮では倒木で複数のけが人",
+      "discovery_title": "19時間前 元日から関東各地で強風相次ぐ　明治神宮では倒木で複数のけが人",
       "published_at": "2027-01-01T15:49:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T16:33:05+09:00",
       "url": "https://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html?iref=comtop_7_02",
+      "discovered_url": "https://www.asahi.com/articles/ASW1124MWW11OXIE00CM.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -1934,7 +1934,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:03:42+09:00",
+      "collected_at": "2027-01-02T12:03:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:42+09:00"
     },
@@ -2081,6 +2081,34 @@
       "first_collected_at": "2027-01-02T00:01:40+09:00"
     },
     {
+      "id": "1aea8c2c7d7edda1403b65181afabd94fcafbf471bab7a1ca513f135077fb9bf",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "データセンター進化論、GPUから核融合まで　2027年を読む - 日経テックフォーサイト",
+      "discovery_title": "NIKKEI Tech Foresight データセンター進化論、GPUから核融合まで　2027年を読む 新春・記者座談会（1）",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC240640U6A221C2000000",
+      "discovered_url": "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC240640U6A221C2000000",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:02:18+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:02:18+09:00"
+    },
+    {
       "id": "1b24398522b3cfec1af26179bbed9f795033f135bd67ff391c4c0dabe25a7ca7",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -2107,6 +2135,34 @@
       "collected_at": "2027-01-02T06:02:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:53+09:00"
+    },
+    {
+      "id": "1b9cf6350241d0dcb0e170c6bd5a1f89af9a11f69eee367436fe7b53b011a188",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "FT2027年大予測　トランプ氏弾劾は？　円は上昇するのか？ - 日経FTザ・ワールド",
+      "discovery_title": "NIKKEI FT the World FT2027年大予測　トランプ氏弾劾は？　円は上昇するのか？",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/prime/ft/article/DGXZQOCB280I00Y6A221C2000000",
+      "discovered_url": "https://www.nikkei.com/prime/ft/article/DGXZQOCB280I00Y6A221C2000000",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:02:21+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:02:21+09:00"
     },
     {
       "id": "1bbd4c6d2987653e6e608a3316a5bd4d6a08ecb4c4bc97cc754c0bc8ca86c3b5",
@@ -3541,7 +3597,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「妹と連絡取れず不安に…」知ってるけど使えなかった・覚えてなかった「災害用伝言ダイヤル（171）」を体験して分かった“戸惑うポイント”",
-      "discovery_title": "「妹と連絡取れず不安に…」知ってるけど使えなかった・覚えてなかった「災害用伝言ダイヤル（171）」を体験して分かった“戸惑うポイント” 23時間前",
+      "discovery_title": "「妹と連絡取れず不安に…」知ってるけど使えなかった・覚えてなかった「災害用伝言ダイヤル（171）」を体験して分かった“戸惑うポイント” 2027/01/01",
       "published_at": "2027-01-01T06:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T06:00:00+09:00",
@@ -3557,7 +3613,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:34+09:00",
+      "collected_at": "2027-01-02T12:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:33+09:00"
     },
@@ -3679,7 +3735,7 @@
       "role": "discovery",
       "category": "news",
       "title": "日本海側中心に警報級の大雪のおそれ　北陸地方は3日にかけて暴風雪 新潟山沿いで予想降雪量3日正午までに100センチも　交通障害に注意・警戒",
-      "discovery_title": "日本海側中心に警報級の大雪のおそれ　北陸地方は3日にかけて暴風雪 新潟山沿いで予想降雪量3日正午までに100センチも　交通障害に注意・警戒 日本付近は強い冬型の気圧配置となり、日本海側を中心に警報級の大雪となるおそれが出ています。急速に発… 14時間前",
+      "discovery_title": "日本海側中心に警報級の大雪のおそれ　北陸地方は3日にかけて暴風雪 新潟山沿いで予想降雪量3日正午までに100センチも　交通障害に注意・警戒 20時間前",
       "published_at": "2027-01-01T15:40:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:45:00+09:00",
@@ -3695,9 +3751,38 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:14+09:00",
+      "collected_at": "2027-01-02T12:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:14+09:00"
+    },
+    {
+      "id": "323cd5ebbdb3e186176a5716a92c5c59f391298f09e09296ebd74578b91c14a2",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "AI主権、Europe2031で描かれた「絶望シナリオ」　日本への教訓は",
+      "discovery_title": "AI主権、Europe2031で描かれた「絶望シナリオ」　日本への教訓は",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUC104I40Q6A211C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUC104I40Q6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:58+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:58+09:00"
     },
     {
       "id": "330bc08d6b7a4a78ac8fa411aff1f5123c915e867a8137a5abd2e3ef20111bba",
@@ -3819,10 +3904,10 @@
       "role": "discovery",
       "category": "news",
       "title": "「相手が大きくても…」天理、伝統タックルで完封　高校ラグビー - 毎日新聞",
-      "discovery_title": "20:51 「相手が大きくても…」天理、伝統タックルで完封　高校ラグビー",
+      "discovery_title": "「相手が大きくても…」天理、伝統タックルで完封　高校ラグビー 1/1 20:51",
       "published_at": "2027-01-01T20:51:56+09:00",
       "publication_day": "2027-01-01",
-      "updated_at": "2027-01-01T20:52:04+09:00",
+      "updated_at": "2027-01-02T11:22:44+09:00",
       "url": "https://mainichi.jp/articles/20270101/k00/00m/050/148000c",
       "discovered_url": "https://mainichi.jp/articles/20270101/k00/00m/050/148000c",
       "summary": null,
@@ -3835,7 +3920,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:48+09:00",
+      "collected_at": "2027-01-02T12:01:59+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:48+09:00"
     },
@@ -4067,12 +4152,12 @@
       "role": "discovery",
       "category": "news",
       "title": "はがき120円、封書140円に　郵便料金、10月に値上げへ",
-      "discovery_title": "はがき120円、封書140円に　郵便料金、10月に値上げへ",
+      "discovery_title": "17時間前 はがき120円、封書140円に　郵便料金、10月に値上げへ",
       "published_at": "2027-01-01T18:36:22+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:36:22+09:00",
       "url": "https://www.asahi.com/articles/ASW1131X9W11ULFA004M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW1131X9W11ULFA004M.html?iref=comtop_7_05",
+      "discovered_url": "https://www.asahi.com/articles/ASW1131X9W11ULFA004M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4083,7 +4168,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:51+09:00",
+      "collected_at": "2027-01-02T12:03:06+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:46+09:00"
     },
@@ -4318,7 +4403,7 @@
       "role": "discovery",
       "category": "news",
       "title": "長野市で住宅が全焼　焼け跡から2人の遺体　1人が病院に搬送",
-      "discovery_title": "19時間前 長野市で住宅が全焼　焼け跡から2人の遺体　1人が病院に搬送",
+      "discovery_title": "25時間前 長野市で住宅が全焼　焼け跡から2人の遺体　1人が病院に搬送",
       "published_at": "2027-01-01T10:45:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T10:45:00+09:00",
@@ -4334,7 +4419,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:18+09:00",
+      "collected_at": "2027-01-02T12:03:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:11+09:00"
     },
@@ -4351,7 +4436,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T12:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX2CT2VDXUTFL02XM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX2CT2VDXUTFL02XM.html?iref=comtop_Tech_science_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX2CT2VDXUTFL02XM.html?iref=comtop_Tech_science_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -4362,7 +4447,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:11+09:00",
+      "collected_at": "2027-01-02T12:02:07+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:11+09:00"
     },
@@ -4374,7 +4459,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「粉っぽいもの吸った」徳島でボウリング客12人搬送、いずれも軽症",
-      "discovery_title": "18時間前 「粉っぽいもの吸った」徳島でボウリング客12人搬送、いずれも軽症",
+      "discovery_title": "24時間前 「粉っぽいもの吸った」徳島でボウリング客12人搬送、いずれも軽症",
       "published_at": "2027-01-01T11:53:55+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T11:53:55+09:00",
@@ -4390,7 +4475,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:14+09:00",
+      "collected_at": "2027-01-02T12:03:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:07+09:00"
     },
@@ -4794,7 +4879,7 @@
       "role": "discovery",
       "category": "news",
       "title": "離婚【 NON STYLE・井上裕介 】「隣で支え合う関係から、離れて応援し合う関係になるためのポジティブな選択」　22年に結婚を発表",
-      "discovery_title": "3 離婚【 NON STYLE・井上裕介 】「隣で支え合う関係から、離れて応援し合う関係にな…",
+      "discovery_title": "4 離婚【 NON STYLE・井上裕介 】「隣で支え合う関係から、離れて応援し合う関係にな…",
       "published_at": "2027-01-01T18:46:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:46:00+09:00",
@@ -4810,7 +4895,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:40+09:00",
+      "collected_at": "2027-01-02T12:01:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T06:01:40+09:00"
     },
@@ -4991,7 +5076,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T06:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDJ05GBVDJUTFL02PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDJ05GBVDJUTFL02PM.html?iref=comtop_Edu_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ05GBVDJUTFL02PM.html?iref=comtop_Edu_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5002,7 +5087,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:46+09:00",
+      "collected_at": "2027-01-02T12:02:43+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:46+09:00"
     },
@@ -5014,7 +5099,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「国民の幸せと国の発展を祈ります」 皇居で「新年祝賀の儀」 天皇皇后両陛下が新年のあいさつ受けられる　皇后さま愛子さまら女性皇族はティアラを着用",
-      "discovery_title": "「国民の幸せと国の発展を祈ります」 皇居で「新年祝賀の儀」 天皇皇后両陛下が新年のあいさつ受けられる　皇后さま愛子さまら女性皇族はティアラを着用 17時間前",
+      "discovery_title": "「国民の幸せと国の発展を祈ります」 皇居で「新年祝賀の儀」 天皇皇后両陛下が新年のあいさつ受けられる　皇后さま愛子さまら女性皇族はティアラを着用 23時間前",
       "published_at": "2027-01-01T12:23:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T13:36:00+09:00",
@@ -5030,7 +5115,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:20+09:00",
+      "collected_at": "2027-01-02T12:01:32+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:20+09:00"
     },
@@ -5187,7 +5272,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASV7315KMV73DIFI017M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASV7315KMV73DIFI017M.html?iref=comtop_Tech_science_01",
+      "discovered_url": "https://www.asahi.com/articles/ASV7315KMV73DIFI017M.html?iref=comtop_Tech_science_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5198,7 +5283,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:09+09:00",
+      "collected_at": "2027-01-02T12:02:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:17+09:00"
     },
@@ -5355,7 +5440,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T09:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDS2W44VDSULFA00NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDS2W44VDSULFA00NM.html?iref=comtop_Business_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDS2W44VDSULFA00NM.html?iref=comtop_Business_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5366,7 +5451,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:31+09:00",
+      "collected_at": "2027-01-02T12:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:31+09:00"
     },
@@ -5455,6 +5540,35 @@
       "first_collected_at": "2027-01-02T00:03:16+09:00"
     },
     {
+      "id": "4cfcac465a04b45aae0d2822cd7570e8aa9e73314688925f92a1ad7698e13ebf",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "財界3団体トップ、いずれも「変革」意識　投資と賃上げも　年頭所感",
+      "discovery_title": "財界3団体トップ、いずれも「変革」意識　投資と賃上げも　年頭所感",
+      "published_at": "2027-01-01",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASVDX215RVDXULFA002M.html?iref=comtop_Business_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX215RVDXULFA002M.html?iref=comtop_Business_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "publication_date_unverified",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2027-01-02T12:01:30+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:30+09:00"
+    },
+    {
       "id": "4dd52cb59b1fcea6a0a2510ee655b635c513f506ae5287976cccc7939ab95772",
       "source_id": "tbs",
       "publisher_id": "tbs",
@@ -5462,7 +5576,7 @@
       "role": "discovery",
       "category": "news",
       "title": "4回に3回はレベル3警報を飛び越し…「時間が足りない」現場も戸惑う土砂災害のレベル4危険警報のなぜ【防災気象情報 1年目の課題（1）】",
-      "discovery_title": "4回に3回はレベル3警報を飛び越し…「時間が足りない」現場も戸惑う土砂災害のレベル4危険警報のなぜ【防災気象情報 1年目の課題（1）】 23時間前",
+      "discovery_title": "4回に3回はレベル3警報を飛び越し…「時間が足りない」現場も戸惑う土砂災害のレベル4危険警報のなぜ【防災気象情報 1年目の課題（1）】 2027/01/01",
       "published_at": "2027-01-01T06:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T06:00:00+09:00",
@@ -5478,7 +5592,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:38+09:00",
+      "collected_at": "2027-01-02T12:01:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:37+09:00"
     },
@@ -5545,7 +5659,7 @@
       "role": "discovery",
       "category": "news",
       "title": "オコエ瑠偉が現役引退を発表　楽天、巨人でプレーした元ドラフト１位　甲子園を沸かせた身体能力抜群の外野手が２９歳で決断（スポーツ報知）",
-      "discovery_title": "1 オコエ瑠偉が現役引退を発表　楽天、巨人でプレーした元ドラフト１位　甲子園を沸かせた身体能力抜群の外野手が２９歳で決断 スポーツ報知 1/1(金) 19:33",
+      "discovery_title": "5 オコエ瑠偉が現役引退を発表　楽天、巨人でプレーした元ドラフト１位　甲子園を沸かせた身体能力抜群の外野手が２９歳で決断 スポーツ報知 1/1(金) 19:33",
       "published_at": "2027-01-01T19:33:42+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T22:05:09+09:00",
@@ -5561,7 +5675,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:50+09:00",
+      "collected_at": "2027-01-02T12:02:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:50+09:00"
     },
@@ -5743,7 +5857,7 @@
       "role": "discovery",
       "category": "news",
       "title": "冬ごもり特選集：中学受験は地頭か親の教え方か　偏差値40の娘に苦悩した京大卒父の結論 - 毎日新聞",
-      "discovery_title": "7 中学受験は地頭か親の教え方か　偏差値40の娘に苦悩した京大卒父の結論 1/1 09:00",
+      "discovery_title": "6 中学受験は地頭か親の教え方か　偏差値40の娘に苦悩した京大卒父の結論 1/1 09:00",
       "published_at": "2027-01-01T09:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T09:00:17+09:00",
@@ -5759,7 +5873,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:34+09:00",
+      "collected_at": "2027-01-02T12:01:47+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:46+09:00"
     },
@@ -5825,7 +5939,7 @@
       "role": "discovery",
       "category": "news",
       "title": "自由党・小沢一郎氏「激動の政局で大きな力に」　来年の参院選を意識",
-      "discovery_title": "13時間前 自由党・小沢一郎氏「激動の政局で大きな力に」　来年の参院選を意識",
+      "discovery_title": "19時間前 自由党・小沢一郎氏「激動の政局で大きな力に」　来年の参院選を意識",
       "published_at": "2027-01-01T16:45:40+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T16:45:40+09:00",
@@ -5841,7 +5955,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:59+09:00",
+      "collected_at": "2027-01-02T12:03:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:41+09:00"
     },
@@ -5853,7 +5967,7 @@
       "role": "discovery",
       "category": "news",
       "title": "台湾と中国「混同してはならない」　頼総統、トランプ大統領を念頭に",
-      "discovery_title": "17時間前 台湾と中国「混同してはならない」　頼総統、トランプ大統領を念頭に",
+      "discovery_title": "23時間前 台湾と中国「混同してはならない」　頼総統、トランプ大統領を念頭に",
       "published_at": "2027-01-01T12:34:25+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T12:34:25+09:00",
@@ -5869,7 +5983,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:10+09:00",
+      "collected_at": "2027-01-02T12:03:30+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:52+09:00"
     },
@@ -5886,7 +6000,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T11:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDL0D2HVDLIIPE003M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDL0D2HVDLIIPE003M.html?iref=comtop_Edu_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDL0D2HVDLIIPE003M.html?iref=comtop_Edu_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -5897,7 +6011,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:41+09:00",
+      "collected_at": "2027-01-02T12:02:39+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:34+09:00"
     },
@@ -6021,7 +6135,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「高い先端軍事力に到達」と金総書記　弾道ミサイル迎撃に成功と主張",
-      "discovery_title": "14時間前 「高い先端軍事力に到達」と金総書記　弾道ミサイル迎撃に成功と主張",
+      "discovery_title": "20時間前 「高い先端軍事力に到達」と金総書記　弾道ミサイル迎撃に成功と主張",
       "published_at": "2027-01-01T15:16:37+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T15:16:37+09:00",
@@ -6037,7 +6151,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:01+09:00",
+      "collected_at": "2027-01-02T12:03:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:47+09:00"
     },
@@ -6302,12 +6416,12 @@
       "role": "discovery",
       "category": "news",
       "title": "「仲良し家族」襲った火の手　新聞販売所火災、5人身元判明　北海道",
-      "discovery_title": "「仲良し家族」襲った火の手　新聞販売所火災、5人身元判明　北海道",
+      "discovery_title": "17時間前 「仲良し家族」襲った火の手　新聞販売所火災、5人身元判明　北海道",
       "published_at": "2027-01-01T17:36:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:44:21+09:00",
       "url": "https://www.asahi.com/articles/ASW112R26W11IIPE001M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW112R26W11IIPE001M.html?iref=comtop_AreaArticle_01",
+      "discovered_url": "https://www.asahi.com/articles/ASW112R26W11IIPE001M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6318,7 +6432,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:03:06+09:00",
+      "collected_at": "2027-01-02T12:03:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:44+09:00"
     },
@@ -6522,7 +6636,7 @@
       "role": "discovery",
       "category": "news",
       "title": "ニューイヤー駅伝、突風で4人けが　発着地点でテントや看板吹き飛ぶ",
-      "discovery_title": "16時間前 ニューイヤー駅伝、突風で4人けが　発着地点でテントや看板吹き飛ぶ",
+      "discovery_title": "22時間前 ニューイヤー駅伝、突風で4人けが　発着地点でテントや看板吹き飛ぶ",
       "published_at": "2027-01-01T13:51:48+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T13:51:48+09:00",
@@ -6538,7 +6652,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:03+09:00",
+      "collected_at": "2027-01-02T12:03:24+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:20+09:00"
     },
@@ -7085,7 +7199,7 @@
       "role": "discovery",
       "category": "news",
       "title": "広島の神社で高さ15m余の木が倒れる　参拝者ら3人搬送、意識あり",
-      "discovery_title": "16時間前 広島の神社で高さ15m余の木が倒れる　参拝者ら3人搬送、意識あり",
+      "discovery_title": "22時間前 広島の神社で高さ15m余の木が倒れる　参拝者ら3人搬送、意識あり",
       "published_at": "2027-01-01T13:12:23+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T13:12:23+09:00",
@@ -7101,7 +7215,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:08+09:00",
+      "collected_at": "2027-01-02T12:03:28+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:24+09:00"
     },
@@ -7217,6 +7331,34 @@
       "first_collected_at": "2027-01-02T00:02:20+09:00"
     },
     {
+      "id": "6ab1e12fe2d815eb905ebddcd396ea6577d44d92bf97e1cbb3ff1858959d76f2",
+      "source_id": "jiji",
+      "publisher_id": "jiji",
+      "source_name": "時事通信",
+      "role": "discovery",
+      "category": "news",
+      "title": "首相動静（１月１日）",
+      "discovery_title": "首相動静（１月１日）",
+      "published_at": "2027-01-01T23:47:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": "2027-01-01T23:47:00+09:00",
+      "url": "https://www.jiji.com/jc/article?k=2027010100219&g=pol",
+      "discovered_url": "https://www.jiji.com/jc/article?k=2027010100219&g=pol&m=rss",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:16+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:16+09:00"
+    },
+    {
       "id": "6abd3005ed1ad111265950577ace9c4bd7d84467513fcd785fb931c8e6fd297e",
       "source_id": "tbs",
       "publisher_id": "tbs",
@@ -7224,7 +7366,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】東京・渋谷センター街の「おたからや」で2人組が金のネックレスなど1000万円相当を強奪か　2人は逃走中　ハンマーでショーケース叩き割ったか　警視庁",
-      "discovery_title": "【速報】東京・渋谷センター街の「おたからや」で2人組が金のネックレスなど1000万円相当を強奪か　2人は逃走中　ハンマーでショーケース叩き割ったか　警視庁 9時間前",
+      "discovery_title": "【速報】東京・渋谷センター街の「おたからや」で2人組が金のネックレスなど1000万円相当を強奪か　2人は逃走中　ハンマーでショーケース叩き割ったか　警視庁 15時間前",
       "published_at": "2027-01-01T20:27:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-02T01:05:00+09:00",
@@ -7240,7 +7382,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:22+09:00",
+      "collected_at": "2027-01-02T12:01:34+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:16+09:00"
     },
@@ -8433,12 +8575,12 @@
       "role": "discovery",
       "category": "news",
       "title": "天皇陛下「国民の幸せと国の発展を祈る」 皇居で新年祝賀の儀",
-      "discovery_title": "天皇陛下「国民の幸せと国の発展を祈る」 皇居で新年祝賀の儀",
+      "discovery_title": "21時間前 天皇陛下「国民の幸せと国の発展を祈る」 皇居で新年祝賀の儀",
       "published_at": "2027-01-01T14:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T14:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASW111DTTW11UQIP008M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW111DTTW11UQIP008M.html?iref=comtop_Topnews2_01",
+      "discovered_url": "https://www.asahi.com/articles/ASW111DTTW11UQIP008M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8449,7 +8591,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:03:55+09:00",
+      "collected_at": "2027-01-02T12:03:21+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:55+09:00"
     },
@@ -8489,7 +8631,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【JPCZ】北陸で24時間100センチの大雪予想も…集団立ち往生どうする？JAFに聞く一酸化炭素中毒対策・燃料切れ・鍵の鉄則",
-      "discovery_title": "【JPCZ】北陸で24時間100センチの大雪予想も…集団立ち往生どうする？JAFに聞く一酸化炭素中毒対策・燃料切れ・鍵の鉄則 23時間前",
+      "discovery_title": "【JPCZ】北陸で24時間100センチの大雪予想も…集団立ち往生どうする？JAFに聞く一酸化炭素中毒対策・燃料切れ・鍵の鉄則 2027/01/01",
       "published_at": "2027-01-01T06:06:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T06:06:00+09:00",
@@ -8505,7 +8647,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:31+09:00",
+      "collected_at": "2027-01-02T12:01:15+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:31+09:00"
     },
@@ -8683,7 +8825,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【記録】ハーフマラソン上位10選手平均タイム　優勝候補の早稲田大15位 　青山学院大は8位　トップは“全員1時...",
-      "discovery_title": "【記録】ハーフマラソン上位10選手平均タイム　優勝候補の早稲田大15位 　青山学院大は8位　トップは“全員1時間2分切り”の國學院大＜箱根駅伝＞ 1月1日 18:00",
+      "discovery_title": "4 【記録】ハーフマラソン上位10選手平均タイム　優勝候補の早稲田大15位 　青山学院大は8位　トップは“全員1時間2分切り”の國學院大＜箱根駅伝＞ 1月1日 18:00",
       "published_at": "2027-01-01T18:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:00:03+09:00",
@@ -8699,7 +8841,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:34+09:00",
+      "collected_at": "2027-01-02T12:01:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:34+09:00"
     },
@@ -9050,7 +9192,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:09:49+09:00",
       "url": "https://www.afpbb.com/articles/-/3669696",
-      "discovered_url": "https://www.afpbb.com/articles/-/3669696?cx_part=top_latest",
+      "discovered_url": "https://www.afpbb.com/articles/-/3669696?cx_part=top_topstory&cx_position=5",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -9061,7 +9203,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:59+09:00",
+      "collected_at": "2027-01-02T12:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:33+09:00"
     },
@@ -9190,7 +9332,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T10:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX1TVWVDXTIPE00NM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX1TVWVDXTIPE00NM.html?iref=comtop_Tech_science_03",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX1TVWVDXTIPE00NM.html?iref=comtop_Tech_science_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -9201,7 +9343,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:14+09:00",
+      "collected_at": "2027-01-02T12:02:09+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T18:03:53+09:00"
     },
@@ -9471,7 +9613,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX263JVDXUTQP00DM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX263JVDXUTQP00DM.html?iref=comtop_Sports_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX263JVDXUTQP00DM.html?iref=comtop_Sports_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -9482,7 +9624,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:00+09:00",
+      "collected_at": "2027-01-02T12:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:00+09:00"
     },
@@ -9743,7 +9885,7 @@
       "role": "discovery",
       "category": "news",
       "title": "日本の探査機いざ火星圏へ　米中も28年打ち上げ、国際競争の時代に",
-      "discovery_title": "日本の探査機いざ火星圏へ　米中も来年打ち上げ、国際競争の時代に",
+      "discovery_title": "日本の探査機いざ火星圏へ　米中も28年打ち上げ、国際競争の時代に",
       "published_at": "2027-01-01T00:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T00:50:00+09:00",
@@ -9760,9 +9902,38 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:48+09:00",
+      "collected_at": "2027-01-02T12:02:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:48+09:00"
+    },
+    {
+      "id": "8d477840a2a37b83fa8cd087ddd11638196293501fb97ecada00a6c706936e1a",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "［スキャナー］２０２７年春の統一地方選挙、与野党が候補擁立など準備を加速",
+      "discovery_title": "［スキャナー］２０２７年春の統一地方選挙、与野党が候補擁立など準備を加速",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": "2027-01-02T10:27:07+09:00",
+      "url": "https://www.yomiuri.co.jp/election/local/20261231-GYT1T00230/",
+      "discovered_url": "https://www.yomiuri.co.jp/election/local/20261231-GYT1T00230/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "paywall_metadata",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:33+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:33+09:00"
     },
     {
       "id": "8d5648e582c7eb1768ca60aee83b41b73b765881a6471f7d78150fc4f864e7be",
@@ -10558,7 +10729,7 @@
       "role": "discovery",
       "category": "news",
       "title": "「再建の1年に」新たな気持ちで1歩踏み出す　能登地震から3年 - 毎日新聞",
-      "discovery_title": "22:28 「再建の1年に」新たな気持ちで1歩踏み出す　能登地震から3年",
+      "discovery_title": "「再建の1年に」新たな気持ちで1歩踏み出す　能登地震から3年 1/1 22:28",
       "published_at": "2027-01-01T22:28:52+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T22:28:59+09:00",
@@ -10574,7 +10745,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:41+09:00",
+      "collected_at": "2027-01-02T12:02:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:32+09:00"
     },
@@ -10727,7 +10898,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】住宅から炎　米子市で建物火災　消火活動中　鳥取県　",
-      "discovery_title": "3 【速報】住宅から炎　米子市で建物火災　消火活動中　鳥取県 1月1日 12:35",
+      "discovery_title": "1 【速報】住宅から炎　米子市で建物火災　消火活動中　鳥取県 1月1日 12:35",
       "published_at": "2027-01-01T12:35:02+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T12:35:02+09:00",
@@ -10743,7 +10914,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:59+09:00",
+      "collected_at": "2027-01-02T12:01:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:59+09:00"
     },
@@ -10858,6 +11029,34 @@
       "collected_at": "2027-01-02T00:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:14+09:00"
+    },
+    {
+      "id": "a0c71f48558f031119e158346f290dc136a0c2d41fc6284b595c050f011b8040",
+      "source_id": "kyodo",
+      "publisher_id": "kyodo",
+      "source_name": "共同通信・47NEWS",
+      "role": "discovery",
+      "category": "news",
+      "title": "2日に皇居で新年一般参賀　上皇ご夫妻は欠席",
+      "discovery_title": "2日に皇居で新年一般参賀　上皇ご夫妻は欠席 01月01日 共同通信",
+      "published_at": "2027-01-01T00:00:09+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": "2027-01-01T00:17:27+09:00",
+      "url": "https://www.47news.jp/15457850.html",
+      "discovered_url": "https://www.47news.jp/15457850.html",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:02:17+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:02:17+09:00"
     },
     {
       "id": "a14cfe838fbd669ad06e4aeac41d8cb57f814d0d394768e1f2b76499cbfc35c7",
@@ -11117,7 +11316,7 @@
       "role": "discovery",
       "category": "news",
       "title": "2027年の新成人は過去4番目に少ない110万人―総務省 : 年男・年女は987万人　",
-      "discovery_title": "2027年の新成人は過去4番目に少ない110万人―総務省 : 年男・年女は987万人 総務省が公表した人口推計によると、未年の年女・年男は987万人。シティ・ポップの代表的なシンガーとして世界から注目される竹内まりやさんは72歳。いまだ現役でプレーするサッカーの三浦知良さんは2月に還暦！ JAPAN LIFE  |  2027. 01. 01",
+      "discovery_title": "2027年の新成人は過去4番目に少ない110万人―総務省 : 年男・年女は987万人 JAPAN LIFE  |  2027. 01. 01",
       "published_at": "2027-01-01T00:01:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T00:01:00+09:00",
@@ -11133,7 +11332,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:16+09:00",
+      "collected_at": "2027-01-02T12:01:17+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:16+09:00"
     },
@@ -11365,12 +11564,12 @@
       "role": "discovery",
       "category": "news",
       "title": "東山紀之さん、STARTO社とエージェント契約　スマイル社前社長",
-      "discovery_title": "東山紀之さん、STARTO社とエージェント契約　スマイル社前社長",
+      "discovery_title": "20時間前 東山紀之さん、STARTO社とエージェント契約　スマイル社前社長",
       "published_at": "2027-01-01T11:10:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T15:07:20+09:00",
       "url": "https://www.asahi.com/articles/ASW110H7PW11UCVL005M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW110H7PW11UCVL005M.html?iref=comtop_Topnews2_01",
+      "discovered_url": "https://www.asahi.com/articles/ASW110H7PW11UCVL005M.html?iref=comtop_BreakingNews_list",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -11381,7 +11580,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:53+09:00",
+      "collected_at": "2027-01-02T12:03:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:49+09:00"
     },
@@ -11393,7 +11592,7 @@
       "role": "discovery",
       "category": "news",
       "title": "全国高校ラグビー、8強出そろう　準々決勝以降の対戦カード決定 - 毎日新聞",
-      "discovery_title": "5 全国高校ラグビー、8強出そろう　準々決勝以降の対戦カード決定 1/1 19:40",
+      "discovery_title": "11 全国高校ラグビー、8強出そろう　準々決勝以降の対戦カード決定 1/1 19:40",
       "published_at": "2027-01-01T19:40:28+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T19:41:23+09:00",
@@ -11409,7 +11608,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:29+09:00",
+      "collected_at": "2027-01-02T12:01:56+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:04+09:00"
     },
@@ -12066,7 +12265,7 @@
       "role": "discovery",
       "category": "news",
       "title": "冬ごもり特選集：山本草太「初めて言うんですけど」　母との別れ、固まった決意 - 毎日新聞",
-      "discovery_title": "冬ごもり特選集 山本草太「初めて言うんですけど」　母との別れ、固まった決意 1/1 18:00",
+      "discovery_title": "8 山本草太「初めて言うんですけど」　母との別れ、固まった決意 1/1 18:00",
       "published_at": "2027-01-01T18:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T18:00:24+09:00",
@@ -12082,7 +12281,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:28+09:00",
+      "collected_at": "2027-01-02T12:01:49+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:28+09:00"
     },
@@ -12565,6 +12764,36 @@
       "first_collected_at": "2027-01-02T06:02:09+09:00"
     },
     {
+      "id": "bbf4da22c199e5c3cdc67ab180d98522e7432104cbf51480e9a814787177c300",
+      "source_id": "fdma",
+      "publisher_id": "fdma",
+      "source_name": "消防庁",
+      "role": "discovery",
+      "category": "government",
+      "title": "令和9年1月1日からの大雪による被害及び消防機関等の対応状況（第1報・R9.1.2更新）",
+      "discovery_title": "令和9年1月1日からの大雪による被害及び消防機関等の対応状況（第1報・R9.1.2更新）",
+      "published_at": "2027-01-01",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.fdma.go.jp/disaster/info/items/20270101ooyuki1.pdf",
+      "discovered_url": "https://www.fdma.go.jp/disaster/info/items/20270101ooyuki1.pdf",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "list_row_unverified",
+      "quality_flags": [
+        "body_extraction_deferred",
+        "publication_date_unverified",
+        "article_identity_unverified"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:42+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:42+09:00"
+    },
+    {
       "id": "bbf5f21822797df21057cc239e272fc57afe034f4d286adbd94db37257bcbe39",
       "source_id": "kyodo",
       "publisher_id": "kyodo",
@@ -12621,6 +12850,35 @@
       "collected_at": "2027-01-02T00:01:16+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:16+09:00"
+    },
+    {
+      "id": "bcbe47118eaa2d019e8df1dc041fbc35cdb7db2a277ad048acc35a66116d6fc7",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "20回目迎える東京マラソン　主役は市民ランナー、世界基準のイベントに",
+      "discovery_title": "20回目迎える東京マラソン　主役は市民ランナー、世界基準のイベントに",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQODH230G60T21C26A1000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQODH230G60T21C26A1000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:47+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:47+09:00"
     },
     {
       "id": "bcf6a71206eeedb3a77236ab6954093f1d1f05881d0fa9c49c5d2d460cd0e68d",
@@ -12939,7 +13197,7 @@
       "role": "discovery",
       "category": "news",
       "title": "住宅全焼、2人の遺体見つかる　福島県泉崎村",
-      "discovery_title": "18時間前 住宅全焼、2人の遺体見つかる　福島県泉崎村",
+      "discovery_title": "24時間前 住宅全焼、2人の遺体見つかる　福島県泉崎村",
       "published_at": "2027-01-01T11:31:56+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T11:31:56+09:00",
@@ -12955,7 +13213,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:16+09:00",
+      "collected_at": "2027-01-02T12:03:37+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:09+09:00"
     },
@@ -13164,7 +13422,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（1月2日）",
-      "discovery_title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（1月2日） 11:00 ~18:00",
+      "discovery_title": "【ニュースライブ】昼のニュース（Japan News Digest Live）最新情報など（1月2日） LIVE 11:00 ~18:00",
       "published_at": "2027-01-01T17:58:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:59:00+09:00",
@@ -13180,7 +13438,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:48+09:00",
+      "collected_at": "2027-01-02T12:01:57+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:48+09:00"
     },
@@ -13220,7 +13478,7 @@
       "role": "discovery",
       "category": "news",
       "title": "高市早苗首相、習近平氏への接触「勇気振り絞ったわけではない」　G20サミット",
-      "discovery_title": "高市首相、習近平氏への接触「勇気振り絞ったわけではない」　G20サミット",
+      "discovery_title": "首相、習氏への接触「勇気振り絞ったわけではない」　G20サミット",
       "published_at": "2027-01-01T19:20:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": null,
@@ -13237,7 +13495,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:27+09:00",
+      "collected_at": "2027-01-02T12:02:05+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:19+09:00"
     },
@@ -13249,7 +13507,7 @@
       "role": "discovery",
       "category": "news",
       "title": "GMO2区で追い上げ、終盤3連続で区間賞　ニューイヤー駅伝 - 毎日新聞",
-      "discovery_title": "21:38 GMO2区で追い上げ、終盤3連続で区間賞　ニューイヤー駅伝",
+      "discovery_title": "GMO2区で追い上げ、終盤3連続で区間賞　ニューイヤー駅伝 1/1 21:38",
       "published_at": "2027-01-01T21:38:49+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T21:38:55+09:00",
@@ -13265,7 +13523,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:43+09:00",
+      "collected_at": "2027-01-02T12:03:03+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:43+09:00"
     },
@@ -13420,7 +13678,7 @@
       "role": "discovery",
       "category": "news",
       "title": "鹿島が10大会ぶり6度目V　PK戦でG大阪を下す　サッカー天皇杯",
-      "discovery_title": "12時間前 鹿島が10大会ぶり6度目V　PK戦でG大阪を下す　サッカー天皇杯",
+      "discovery_title": "18時間前 鹿島が10大会ぶり6度目V　PK戦でG大阪を下す　サッカー天皇杯",
       "published_at": "2027-01-01T17:03:51+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:03:51+09:00",
@@ -13436,7 +13694,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:57+09:00",
+      "collected_at": "2027-01-02T12:03:10+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:59+09:00"
     },
@@ -13495,6 +13753,34 @@
       "collected_at": "2027-01-02T00:01:35+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:35+09:00"
+    },
+    {
+      "id": "c7aaa2284381d25d86fc19c76a06414ef9b10531be82932dda58ce485ad208b9",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "静岡：静岡学園が３回戦に進出：地域ニュース",
+      "discovery_title": "静岡学園が３回戦に進出",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": "2027-01-02T11:38:27+09:00",
+      "url": "https://www.yomiuri.co.jp/local/shizuoka/news/20270102-GYTNT00001/",
+      "discovered_url": "https://www.yomiuri.co.jp/local/shizuoka/news/20270102-GYTNT00001/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:53+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:53+09:00"
     },
     {
       "id": "c7d90a353e1ae64e856c1eab4a1a13b87c0fd8c93f0aea4cf44f7e00c73feb14",
@@ -13813,7 +14099,7 @@
       "role": "discovery",
       "category": "news",
       "title": "【速報】東京・渋谷センター街店舗でネックレス強盗",
-      "discovery_title": "【速報】東京・渋谷センター街店舗でネックレス強盗 01月01日",
+      "discovery_title": "【速報】東京・渋谷センター街店舗でネックレス強盗 01月01日 共同通信",
       "published_at": "2027-01-01T22:36:42+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T22:55:53+09:00",
@@ -13829,7 +14115,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:25+09:00",
+      "collected_at": "2027-01-02T12:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:27+09:00"
     },
@@ -14149,11 +14435,11 @@
       "source_name": "読売新聞",
       "role": "discovery",
       "category": "news",
-      "title": "「私的訓練」死亡で陸自ＯＢ、凄惨な訓練動画など投稿しグループ内で共有…現役人脈を誇示し服従要求",
-      "discovery_title": "「私的訓練」死亡で陸自ＯＢ、凄惨な訓練動画など投稿しグループ内で共有…現役人脈を誇示し服従要求",
+      "title": "「私的訓練」死亡で陸自ＯＢ、凄惨な訓練動画などグループ内で共有…現役人脈を誇示して服従要求",
+      "discovery_title": "「私的訓練」死亡で陸自ＯＢ、凄惨な訓練動画などグループ内で共有…現役人脈を誇示して服従要求",
       "published_at": "2027-01-01T05:00:00+09:00",
       "publication_day": "2027-01-01",
-      "updated_at": "2027-01-02T05:06:54+09:00",
+      "updated_at": "2027-01-02T11:45:05+09:00",
       "url": "https://www.yomiuri.co.jp/national/20270101-GYT1T00014/",
       "discovered_url": "https://www.yomiuri.co.jp/national/20270101-GYT1T00014/",
       "summary": null,
@@ -14166,7 +14452,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:14+09:00",
+      "collected_at": "2027-01-02T12:01:27+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:40+09:00"
     },
@@ -14348,7 +14634,7 @@
       "role": "discovery",
       "category": "news",
       "title": "韓国26年輸出額で日本超え　1兆1931億ドルで世界4位へ - 毎日新聞",
-      "discovery_title": "8 韓国26年輸出額で日本超え　1兆1931億ドルで世界4位へ 1/1 18:15",
+      "discovery_title": "韓国26年輸出額で日本超え　1兆1931億ドルで世界4位へ 1/1 18:15",
       "published_at": "2027-01-01T18:15:36+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T23:28:52+09:00",
@@ -14364,7 +14650,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:36+09:00",
+      "collected_at": "2027-01-02T12:02:53+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:00+09:00"
     },
@@ -14629,7 +14915,7 @@
       "role": "discovery",
       "category": "news",
       "title": "元日に火災相次ぐ、7人死亡　横浜、長野、福島で住宅から出火",
-      "discovery_title": "16時間前 元日に火災相次ぐ、7人死亡　横浜、長野、福島で住宅から出火",
+      "discovery_title": "22時間前 元日に火災相次ぐ、7人死亡　横浜、長野、福島で住宅から出火",
       "published_at": "2027-01-01T13:39:17+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T13:39:17+09:00",
@@ -14645,7 +14931,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:05+09:00",
+      "collected_at": "2027-01-02T12:03:26+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:22+09:00"
     },
@@ -14662,7 +14948,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T09:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX2JDTVDXULZU00CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX2JDTVDXULZU00CM.html?iref=comtop_Tech_science_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX2JDTVDXULZU00CM.html?iref=comtop_Tech_science_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14673,7 +14959,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:17+09:00",
+      "collected_at": "2027-01-02T12:02:12+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:17+09:00"
     },
@@ -14798,7 +15084,7 @@
       "role": "discovery",
       "category": "news",
       "title": "苦境越えGMO連覇　新人・黒田朝日が激走　ニューイヤー駅伝 - 毎日新聞",
-      "discovery_title": "22:05 苦境越えGMO連覇　新人・黒田朝日が激走　ニューイヤー駅伝",
+      "discovery_title": "苦境越えGMO連覇　新人・黒田朝日が激走　ニューイヤー駅伝 1/1 22:05",
       "published_at": "2027-01-01T22:05:36+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T22:05:41+09:00",
@@ -14814,7 +15100,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:41+09:00",
+      "collected_at": "2027-01-02T12:03:01+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:41+09:00"
     },
@@ -15042,6 +15328,35 @@
       "first_collected_at": "2027-01-02T00:03:56+09:00"
     },
     {
+      "id": "da61d7a2b5bf440b135365e7c516ff1e59f460b007a37ad2fdf9d81e245ccc29",
+      "source_id": "nikkei",
+      "publisher_id": "nikkei",
+      "source_name": "日本経済新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "Z世代は飲み会も余暇　5000人調査で見えた「自分で決める」価値観",
+      "discovery_title": "Z世代は飲み会も余暇　5000人調査で見えた「自分で決める」価値観",
+      "published_at": "2027-01-01T02:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": null,
+      "url": "https://www.nikkei.com/article/DGXZQOUC141HK0U6A211C2000000/",
+      "discovered_url": "https://www.nikkei.com/article/DGXZQOUC141HK0U6A211C2000000/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "possible_paywall",
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:43+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:43+09:00"
+    },
+    {
       "id": "db9a257be4d904b7cd90661335121cfe36835782be805881d8f333c938b40c95",
       "source_id": "tvtokyo",
       "publisher_id": "tvtokyo",
@@ -15107,7 +15422,7 @@
       "role": "discovery",
       "category": "news",
       "title": "横浜市の住宅火災で男女3人が死亡　「建物から火と煙が出ている」",
-      "discovery_title": "19時間前 横浜市の住宅火災で男女3人が死亡　「建物から火と煙が出ている」",
+      "discovery_title": "25時間前 横浜市の住宅火災で男女3人が死亡　「建物から火と煙が出ている」",
       "published_at": "2027-01-01T10:32:29+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T10:32:29+09:00",
@@ -15123,7 +15438,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:21+09:00",
+      "collected_at": "2027-01-02T12:03:42+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:13+09:00"
     },
@@ -15275,7 +15590,7 @@
       "role": "discovery",
       "category": "news",
       "title": "冬ごもり特選集：「トランプ氏は敗北の大統領」　エマニュエル・トッド氏が見る世界 - 毎日新聞",
-      "discovery_title": "冬ごもり特選集 「トランプ氏は敗北の大統領」　エマニュエル・トッド氏が見る世界 1/1 17:00 インタビュー 米国によるイラン攻撃や国際刑事裁判所（ICC）に対する制裁など、2026年はトランプ米大統領の判断によって世界が揺れた1年でした。これに先立ち、エマニュエル・トッド氏は2025年10月のインタビューで、トランプ氏が軍事行動を相次いで起こすことを予期するような指摘を重ねていました。27年",
+      "discovery_title": "3 「トランプ氏は敗北の大統領」　エマニュエル・トッド氏が見る世界 1/1 17:00 インタビュー",
       "published_at": "2027-01-01T17:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:58:46+09:00",
@@ -15291,7 +15606,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:19+09:00",
+      "collected_at": "2027-01-02T12:01:40+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:19+09:00"
     },
@@ -15303,12 +15618,12 @@
       "role": "discovery",
       "category": "news",
       "title": "カジノ含むIR「初期投資額、もう膨らまない」運営会社トップが説明",
-      "discovery_title": "22時間前 カジノ含むIR「初期投資額、もう膨らまない」運営会社トップが説明",
+      "discovery_title": "カジノ含むIR「初期投資額、もう膨らまない」運営会社トップが説明",
       "published_at": "2027-01-01T07:00:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T07:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT21Y6VDTPLFA007M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT21Y6VDTPLFA007M.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT21Y6VDTPLFA007M.html?iref=comtop_Business_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15319,7 +15634,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:32+09:00",
+      "collected_at": "2027-01-02T12:01:38+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:33+09:00"
     },
@@ -15336,7 +15651,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T16:50:00+09:00",
       "url": "https://www.asahi.com/articles/ASW1123RQW11UHBI009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW1123RQW11UHBI009M.html?iref=comtop_7_07",
+      "discovered_url": "https://www.asahi.com/articles/ASW1123RQW11UHBI009M.html?iref=comtop_International_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15347,7 +15662,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:03:53+09:00",
+      "collected_at": "2027-01-02T12:01:49+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:03:53+09:00"
     },
@@ -15638,7 +15953,7 @@
       "role": "discovery",
       "category": "news",
       "title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】",
-      "discovery_title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】 23時間前",
+      "discovery_title": "“極秘会談”イラン攻撃の引き金に？トランプ大統領・ネタニヤフ首相の会談で浮上「4つの計画」に誤算か イスラエル元首相と読み解く舞台裏【#報道の日 2026】 2027/01/01",
       "published_at": "2027-01-01T06:30:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T06:30:00+09:00",
@@ -15654,7 +15969,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:36+09:00",
+      "collected_at": "2027-01-02T12:01:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:35+09:00"
     },
@@ -15946,12 +16261,12 @@
       "role": "discovery",
       "category": "news",
       "title": "トランプ氏、カナダ製の車関税を35%に引き上げ　日本企業に影響も",
-      "discovery_title": "20時間前 トランプ氏、カナダ製の車関税を35%に引き上げ　日本企業に影響も",
+      "discovery_title": "トランプ氏、カナダ製の車関税を35%に引き上げ　日本企業に影響も",
       "published_at": "2027-01-01T08:31:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T09:11:13+09:00",
       "url": "https://www.asahi.com/articles/ASVD07QX8VD0UHBI00ZM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD07QX8VD0UHBI00ZM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD07QX8VD0UHBI00ZM.html?iref=comtop_Business_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -15962,7 +16277,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:29+09:00",
+      "collected_at": "2027-01-02T12:01:33+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:29+09:00"
     },
@@ -16198,7 +16513,7 @@
       "role": "discovery",
       "category": "news",
       "title": "CTや緊急手術も…24時間診療の動物病院「最善尽くしたい」 - 毎日新聞",
-      "discovery_title": "6 CTや緊急手術も…24時間診療の動物病院「最善尽くしたい」 1/1 17:30",
+      "discovery_title": "5 CTや緊急手術も…24時間診療の動物病院「最善尽くしたい」 1/1 17:30",
       "published_at": "2027-01-01T17:30:00+09:00",
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T17:43:17+09:00",
@@ -16214,7 +16529,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:01:31+09:00",
+      "collected_at": "2027-01-02T12:01:45+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:04:05+09:00"
     },
@@ -16301,6 +16616,34 @@
       "collected_at": "2027-01-02T00:02:25+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:25+09:00"
+    },
+    {
+      "id": "ec50c99b79f3baa05b2c797ea51a058d50478105b36645f11c416d1716563414",
+      "source_id": "yomiuri",
+      "publisher_id": "yomiuri",
+      "source_name": "読売新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "政治資金パーティー券、外国人・企業の購入を禁止…公開基準額２０万円超から５万円超に引き下げ",
+      "discovery_title": "政治資金パーティー券、外国人・企業の購入を禁止…公開基準額２０万円超から５万円超に引き下げ",
+      "published_at": "2027-01-01T05:00:00+09:00",
+      "publication_day": "2027-01-01",
+      "updated_at": "2027-01-02T09:48:42+09:00",
+      "url": "https://www.yomiuri.co.jp/politics/20261231-GYT1T00255/",
+      "discovered_url": "https://www.yomiuri.co.jp/politics/20261231-GYT1T00255/",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:31+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:31+09:00"
     },
     {
       "id": "ecb4d5d5933cd9839c1dd26f7ec79fd10c250f90da4d4290568879578d29d188",
@@ -16790,7 +17133,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T10:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDJ0BZ1VDJOXIE02LM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDJ0BZ1VDJOXIE02LM.html?iref=comtop_Edu_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDJ0BZ1VDJOXIE02LM.html?iref=comtop_Edu_03",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -16801,7 +17144,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:43+09:00",
+      "collected_at": "2027-01-02T12:02:41+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:02:43+09:00"
     },
@@ -17040,7 +17383,7 @@
       "publication_day": "2027-01-01",
       "updated_at": "2027-01-01T22:42:10+09:00",
       "url": "https://www.asahi.com/articles/ASW113PJ9W11UTQP01PM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASW113PJ9W11UTQP01PM.html?iref=comtop_Sports_01",
+      "discovered_url": "https://www.asahi.com/articles/ASW113PJ9W11UTQP01PM.html?iref=comtop_Sports_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -17051,7 +17394,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:58+09:00",
+      "collected_at": "2027-01-02T12:01:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-02T00:01:58+09:00"
     },

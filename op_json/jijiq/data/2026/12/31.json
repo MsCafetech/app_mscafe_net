@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "count": 596,
+  "count": 597,
   "articles": [
     {
       "id": "00d8c15b6d006214bc9d4e485cbdf2ad1139569b150dd66fdc98200dd53b1430",
@@ -2455,7 +2455,7 @@
       "publication_day": "2026-12-31",
       "updated_at": "2027-01-01T18:28:05+09:00",
       "url": "https://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?iref=comtop_7_04",
+      "discovered_url": "https://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?iref=comtop_AreaArticle_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -2466,7 +2466,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T06:02:49+09:00",
+      "collected_at": "2027-01-02T12:04:48+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:01:16+09:00"
     },
@@ -3302,7 +3302,7 @@
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T07:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDV7F2CVDVUCVL00TM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDV7F2CVDVUCVL00TM.html?iref=comtop_Apital_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDV7F2CVDVUCVL00TM.html?iref=comtop_Apital_04",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -3313,7 +3313,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T00:02:56+09:00",
+      "collected_at": "2027-01-02T12:02:54+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:02:56+09:00"
     },
@@ -4948,7 +4948,7 @@
       "role": "discovery",
       "category": "news",
       "title": "福岡県議会、視察で仏ワイン「5大シャトー」に　報告書で不記載 - 毎日新聞",
-      "discovery_title": "福岡県議会、視察で仏ワイン「5大シャトー」に　報告書で不記載 12/31 05:00",
+      "discovery_title": "福岡県議会、視察で仏ワイン「5大シャトー」に　報告書で不記載 12/31 05:00 独自",
       "published_at": "2026-12-31T05:00:00+09:00",
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T05:00:15+09:00",
@@ -4964,7 +4964,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T18:03:02+09:00",
+      "collected_at": "2027-01-02T12:02:58+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:01:57+09:00"
     },
@@ -6320,7 +6320,7 @@
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T12:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDX2SF9VDXUSPT009M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDX2SF9VDXUSPT009M.html?iref=comtop_Rensai3_01",
+      "discovered_url": "https://www.asahi.com/articles/ASVDX2SF9VDXUSPT009M.html?iref=comtop_Opinion_02",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -6331,7 +6331,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:04:54+09:00",
+      "collected_at": "2027-01-02T12:04:19+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:04:22+09:00"
     },
@@ -6446,6 +6446,34 @@
       "collected_at": "2027-01-01T00:01:50+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:01:50+09:00"
+    },
+    {
+      "id": "650d0af85fa0cd13635a9690f2e3882f4c79fe90cd845c7649fb615a64992959",
+      "source_id": "maisho",
+      "publisher_id": "maisho",
+      "source_name": "毎日小学生新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "正月休み　ランサム直撃　管理者権限奪われ、復旧断念 - 毎日新聞",
+      "discovery_title": "正月休み　ランサム直撃　管理者権限奪われ、復旧断念 12/31 05:01",
+      "published_at": "2026-12-31T05:01:52+09:00",
+      "publication_day": "2026-12-31",
+      "updated_at": "2027-01-02T11:17:01+09:00",
+      "url": "https://mainichi.jp/articles/20261231/ddp/041/040/002000c",
+      "discovered_url": "https://mainichi.jp/articles/20261231/ddp/041/040/002000c",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": "structured_metadata",
+      "quality_flags": [
+        "body_extraction_deferred"
+      ],
+      "article_status": "ok",
+      "collected_at": "2027-01-02T12:01:24+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:01:24+09:00"
     },
     {
       "id": "65e03021a2734e1874e5333b45295f31859772322574e673d9472ec75728bb1f",
@@ -8923,7 +8951,7 @@
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T10:30:00+09:00",
       "url": "https://www.asahi.com/articles/ASVD005ZQVD0UHBI00VM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD005ZQVD0UHBI00VM.html?iref=comtop_International_05",
+      "discovered_url": "https://www.asahi.com/articles/ASVD005ZQVD0UHBI00VM.html?iref=comtop_list_01",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -8934,7 +8962,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T00:01:52+09:00",
+      "collected_at": "2027-01-02T12:03:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:01:52+09:00"
     },
@@ -12367,12 +12395,12 @@
       "role": "discovery",
       "category": "news",
       "title": "帝京は好機生かせず2回戦で敗退　米子北に0―2　全国高校サッカー",
-      "discovery_title": "17時間前 帝京は好機生かせず2回戦で敗退　米子北に0―2　全国高校サッカー",
+      "discovery_title": "帝京は好機生かせず2回戦で敗退　米子北に0―2　全国高校サッカー",
       "published_at": "2026-12-31T18:00:00+09:00",
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T18:00:00+09:00",
       "url": "https://www.asahi.com/articles/ASVD02F84VD0OXIE00XM.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVD02F84VD0OXIE00XM.html?iref=comtop_BreakingNews_list",
+      "discovered_url": "https://www.asahi.com/articles/ASVD02F84VD0OXIE00XM.html?iref=comtop_Edu_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -12383,7 +12411,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T12:03:42+09:00",
+      "collected_at": "2027-01-02T12:02:46+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:01:55+09:00"
     },
@@ -14079,7 +14107,7 @@
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T06:50:00+09:00",
       "url": "https://www.asahi.com/articles/ASVDT31QZVDTDIFI022M.html",
-      "discovered_url": "https://www.asahi.com/articles/ASVDT31QZVDTDIFI022M.html?iref=comtop_AcsRank_02",
+      "discovered_url": "https://www.asahi.com/articles/ASVDT31QZVDTDIFI022M.html?iref=comtop_AcsRank_05",
       "summary": null,
       "body": null,
       "body_chars": 0,
@@ -14090,7 +14118,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-01T18:03:58+09:00",
+      "collected_at": "2027-01-02T12:04:44+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:02:50+09:00"
     },
@@ -14438,7 +14466,7 @@
       "role": "discovery",
       "category": "news",
       "title": "インフラ再構築や起業家育成、被災から3年の能登でどう進めるか",
-      "discovery_title": "インフラ再構築や起業家育成、被災から3年の能登でどう進めるか 1日 9:10",
+      "discovery_title": "インフラ再構築や起業家育成、被災から3年の能登でどう進めるか 1日",
       "published_at": "2026-12-31T05:00:00+09:00",
       "publication_day": "2026-12-31",
       "updated_at": "2027-01-01T09:10:00+09:00",
@@ -14455,7 +14483,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:02:44+09:00",
+      "collected_at": "2027-01-02T12:02:14+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T00:02:40+09:00"
     },
@@ -16604,7 +16632,7 @@
       "role": "discovery",
       "category": "news",
       "title": "元TOKIOの山口達也氏「助けてください」二度目の過ちで初めて口にできた心からのSOS【2026年　MRTニュースを振り返る】",
-      "discovery_title": "2 元TOKIOの山口達也氏「助けてください」二度目の過ちで初めて口にできた心からのSOS…",
+      "discovery_title": "3 元TOKIOの山口達也氏「助けてください」二度目の過ちで初めて口にできた心からのSOS…",
       "published_at": "2026-12-31T08:00:00+09:00",
       "publication_day": "2026-12-31",
       "updated_at": "2026-12-31T08:00:00+09:00",
@@ -16620,7 +16648,7 @@
         "body_extraction_deferred"
       ],
       "article_status": "ok",
-      "collected_at": "2027-01-02T00:01:39+09:00",
+      "collected_at": "2027-01-02T12:01:51+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2027-01-01T12:01:55+09:00"
     },

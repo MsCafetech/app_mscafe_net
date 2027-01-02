@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": null,
-  "count": 825,
+  "count": 826,
   "articles": [
     {
       "id": "00ccd9ce66535b6f4727f3dda071b6b7f7475d0f6d1b83fb0029d4a3bd8615bd",
@@ -5865,6 +5865,35 @@
       "collected_at": "2026-12-30T06:04:13+09:00",
       "permission_status": "unverified",
       "first_collected_at": "2026-12-30T06:04:13+09:00"
+    },
+    {
+      "id": "3417dc8a64cb14dffd16dba2124e4290ec4ccc683b42a867500a6974f4173798",
+      "source_id": "asahi",
+      "publisher_id": "asahi",
+      "source_name": "朝日新聞",
+      "role": "discovery",
+      "category": "news",
+      "title": "米軍がイラン攻撃再開、トランプ氏発表　イスラエルも　イランは報復",
+      "discovery_title": "米軍がイラン攻撃再開、トランプ氏発表　イスラエルも　イランは報復",
+      "published_at": null,
+      "publication_day": null,
+      "updated_at": null,
+      "url": "https://www.asahi.com/articles/ASW117R9WW11UHBI003M.html?iref=comtop_AcsRank_02",
+      "discovered_url": "https://www.asahi.com/articles/ASW117R9WW11UHBI003M.html?iref=comtop_AcsRank_02",
+      "summary": null,
+      "body": null,
+      "body_chars": 0,
+      "body_url": null,
+      "body_method": null,
+      "date_method": null,
+      "quality_flags": [
+        "publication_date_unknown",
+        "article_fetch_failed"
+      ],
+      "article_status": "http_error",
+      "collected_at": "2027-01-02T12:04:37+09:00",
+      "permission_status": "unverified",
+      "first_collected_at": "2027-01-02T12:04:37+09:00"
     },
     {
       "id": "343c4ee5493c48006eff9fadcc5d8974c685de9605ea1c8accff199fc870adf3",
