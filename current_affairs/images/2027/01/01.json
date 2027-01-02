@@ -3,8 +3,8 @@
   "date": "2027-01-01",
   "language": "ja",
   "question_count": 10,
-  "related_count": 20,
-  "image_count": 30,
+  "related_count": 21,
+  "image_count": 31,
   "questions": [
     {
       "question_id": "20270101-001",
@@ -523,7 +523,26 @@
           "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
         }
       ],
-      "related": []
+      "related": [
+        {
+          "related_id": "20270101-008-R01",
+          "images": [
+            {
+              "id": "20270101-008-R01-I01",
+              "type": "diagram",
+              "title": "減刑の前後：有罪の判断は変わらず、刑は軽くなる",
+              "caption": "「有罪」の表示を変えず、おもりの大小で刑が軽くなることを示したAI生成の資料イラスト。",
+              "is_reference": true,
+              "url": "https://app.mscafe.net/data/jijiq/current_affairs/images/generated/2027/01/20270101-008-R01-d2d3628aa48427df6881.webp",
+              "source_url": "https://github.com/MsCafetech/app_mscafe_net/blob/main/current_affairs/images/generated/2027/01/20270101-008-R01-d2d3628aa48427df6881.webp",
+              "credit": "時事Q（AI生成）",
+              "license": "OpenAI利用規約（生成出力）",
+              "license_url": "https://openai.com/policies/terms-of-use/",
+              "usage_notes": "時事Q用のAI生成教材。実物写真ではない。生成出力の利用条件はOpenAI利用規約に従う。第三者の権利は別途尊重する。WebP変換・1200×900に比率維持で調整済み。"
+            }
+          ]
+        }
+      ]
     },
     {
       "question_id": "20270101-009",
